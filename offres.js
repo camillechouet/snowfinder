@@ -152,7 +152,7 @@
       ".sfx-note{font-size:.66rem;opacity:.85;text-align:center;margin-top:10px}" +
       "@media(max-width:700px){.sfx-txt b{font-size:1.08rem}.sfx-txt small{font-size:.72rem}.sfx-count{display:none}.sfx-go{padding:8px 11px;font-size:.76rem}.sfx-fire{flex-basis:34px;height:34px;font-size:1.2rem}}" +
       "@media print{.sfx{display:none!important}}" +
-      ".sfo-rail{position:fixed;top:84px;width:270px;max-height:calc(100vh - 160px);overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;z-index:20}" +
+      ".sfo-rail{position:fixed;top:84px;width:210px;max-height:calc(100vh - 160px);overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;z-index:20}" +
       ".sfo-inline{max-width:640px;margin:22px auto}" +
       "@media print{#sfo-root{display:none!important}}";
     document.head.appendChild(css);
@@ -227,7 +227,7 @@
     }
 
     // ── Placement ──────────────────────────────────────────────────────────
-    var RAIL_W = 270, GAP = 24;
+    var RAIL_W = 210, GAP = 24;
     var wrapper = null, origMax = 0;
     if (kind === "article") { var ar = document.querySelector("article"); wrapper = ar && (ar.closest(".wrap") || ar.parentNode); }
     if (kind === "duel") wrapper = document.querySelector("main.page");

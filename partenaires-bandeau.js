@@ -94,7 +94,7 @@
   try {
     var EN = String(document.documentElement.getAttribute('lang') || 'fr').toLowerCase().indexOf('en') === 0;
     var forced = /[?&]colonnes=1/.test(location.search);
-    var GAP = 14, MIN_W = 128, MAX_W = 300;
+    var GAP = 14, MIN_W = 128, MAX_W = 190;
 
     function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
     function safeUrl(u) { return /^https?:\/\//i.test(String(u || '')) ? u : ''; }
@@ -109,8 +109,8 @@
       { re: /^\/comparatifs\/tous-les-comparatifs\.html$/, key: 'duels', top: '.page', box: '.page' },
       { re: /^\/articles\/toutes-les-actus\.html$/, key: 'actus', top: '.wrap', box: '.wrap' },
       { re: /^\/station-du-moment\/toutes-les-stations-du-moment\.html$/, key: 'moment', top: '.wrap', box: '.wrap' },
-      { re: /^\/enneigement\.html$/, key: 'meteo', top: '.snow-hero', box: '.snow-hero-inner', fixed: 900, maxw: 210, edge: true },
-      { re: /^\/hebergement\.html$/, key: 'hebergement', top: '.page-wrap', box: '.heb-hero-inner', fixed: 900, offset: 70, maxw: 210, edge: true, inlineFirst: true },
+      { re: /^\/enneigement\.html$/, key: 'meteo', top: '.snow-hero', box: '.snow-hero-inner', fixed: 900, maxw: 190, edge: true, end: '#introState' },
+      { re: /^\/hebergement\.html$/, key: 'hebergement', top: '.page-wrap', box: '.heb-hero-inner', fixed: 900, offset: 70, maxw: 190, edge: true, inlineFirst: true, end: '.heb-hero' },
       { re: /^\/tinder\.html$/, key: 'tinder', top: '.page-wrap', box: '.quiz-content-wrap', fixed: 1000, offset: 70, inlineFirst: true },
       { re: /^\/comparateur\.html$/, key: 'comparateur', top: '.hero', box: '.container', fixed: 900 }
     ];
@@ -244,7 +244,8 @@
         var sy = window.pageYOffset || 0;
         var top = sep.getBoundingClientRect().top + sy + (PAGE.offset || 0);
         var foot = document.querySelector('footer');
-        var end = foot ? foot.getBoundingClientRect().top + sy : document.documentElement.scrollHeight;
+        var endEl = PAGE.end ? document.querySelector(PAGE.end) : null; /* météo / hébergement : colonnes limitées au fond bleu */
+        var end = endEl ? endEl.getBoundingClientRect().bottom + sy : (foot ? foot.getBoundingClientRect().top + sy : document.documentElement.scrollHeight);
         var h = Math.max(0, end - top - 24);
         if (w < MIN_W || h < 320) { L.style.display = R.style.display = 'none'; document.documentElement.classList.remove('sfc-on', 'sfc-edge'); return; }
         if (PAGE.edge) document.documentElement.classList.add('sfc-edge');
@@ -283,4 +284,62 @@
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
   } catch (e) { /* une colonne ne doit jamais casser la page */ }
+})();
+
+
+/* SnowFinder — « Bons plans du moment » de la page Actus : affiche les offres actives de /partenaires.json (liste « offres »).
+   Une offre s'affiche ici si : actif, dates valides, pas limitée à des stations, et "pages" vide (ou contenant "accueil"). */
+(function () {
+  try {
+    var host = document.getElementById('sfBonsPlans');
+    if (!host) return;
+    var EN = String(document.documentElement.getAttribute('lang') || 'fr').toLowerCase().indexOf('en') === 0;
+    function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+    function safeUrl(u) { return /^https?:\/\//i.test(String(u || '')) ? u : ''; }
+    function imgUrl(u) { u = String(u || ''); if (!u) return ''; return /^(https?:)?\//.test(u) ? u : '/' + u.replace(/^\.?\//, ''); }
+    fetch('/partenaires.json?v=' + Math.floor(Date.now() / 3600000), { credentials: 'omit' })
+      .then(function (r) { return r.ok ? r.json() : { offres: [] }; })
+      .catch(function () { return { offres: [] }; })
+      .then(function (d) {
+        var t = new Date(); t.setHours(0, 0, 0, 0);
+        var iso = t.getFullYear() + '-' + ('0' + (t.getMonth() + 1)).slice(-2) + '-' + ('0' + t.getDate()).slice(-2);
+        var list = (d.offres || []).filter(function (o) {
+          if (!o || o.actif === false || !o.titre || !safeUrl(o.lien)) return false;
+          if (o.debut && iso < o.debut) return false;
+          if (o.fin && iso > o.fin) return false;
+          if (o.stations && o.stations.length) return false;
+          if (o.pages && o.pages.length && o.pages.indexOf('accueil') < 0) return false;
+          return true;
+        }).sort(function (a, b) { return (b.priorite || 0) - (a.priorite || 0); }).slice(0, 6);
+        if (!list.length) return;
+        var css = document.createElement('style');
+        css.textContent =
+          '.sfbp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}' +
+          '.sfbp-card{position:relative;display:block;min-height:220px;border-radius:18px;overflow:hidden;text-decoration:none;background:linear-gradient(160deg,#0B2942,#1a5a8a);box-shadow:0 8px 24px rgba(13,34,64,.18)}' +
+          '.sfbp-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}' +
+          '.sfbp-card:hover .sfbp-img{transform:scale(1.05)}' +
+          '.sfbp-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,41,66,.35) 0%,rgba(11,41,66,.05) 30%,rgba(11,41,66,.92) 100%)}' +
+          '.sfbp-badge{position:absolute;top:12px;left:12px;font-size:.62rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0B2942;background:linear-gradient(135deg,#F0D78C,#C9982F);border-radius:14px;padding:4px 10px}' +
+          '.sfbp-body{position:absolute;left:0;right:0;bottom:0;padding:0 16px 16px}' +
+          '.sfbp-h{display:block;font-family:"DM Serif Display",serif;font-size:1.2rem;line-height:1.15;color:#fff;margin-bottom:6px}' +
+          '.sfbp-p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.8rem;line-height:1.4;color:rgba(255,255,255,.88);margin-bottom:10px}' +
+          '.sfbp-cta{display:inline-block;background:linear-gradient(135deg,#F0D78C,#C9982F);color:#0B2942;font-weight:800;font-size:.8rem;padding:8px 16px;border-radius:20px}';
+        document.head.appendChild(css);
+        var html = '<div class="section" style="padding-top:8px;padding-bottom:4px"><div class="section-header"><div class="section-title">' +
+          (EN ? '🔥 Deals right now' : '🔥 Bons plans du moment') + '</div></div><div class="sfbp-grid">';
+        list.forEach(function (o) {
+          var e = (EN && o.en) || {};
+          var label = o.label || (EN ? 'Deal' : 'Bon plan');
+          if (EN) label = ({ 'Partenaire': 'Partner', 'Bon plan': 'Deal', 'Publicité': 'Ad' })[label] || label;
+          var img = imgUrl(o.image);
+          html += '<a class="sfbp-card" href="' + esc(safeUrl(o.lien)) + '" target="_blank" rel="sponsored nofollow noopener" data-sfc="' + esc(o.id || o.titre) + '">' +
+            (img ? '<img class="sfbp-img" src="' + esc(img) + '" alt="" loading="lazy">' : '') +
+            '<span class="sfbp-shade"></span><span class="sfbp-badge">' + esc(label) + '</span><span class="sfbp-body">' +
+            '<span class="sfbp-h">' + esc(e.titre || o.titre) + '</span>' +
+            ((e.texte || o.texte) ? '<span class="sfbp-p">' + esc(e.texte || o.texte) + '</span>' : '') +
+            '<span class="sfbp-cta">' + esc(e.cta || o.cta || (EN ? 'See the offer' : "Voir l'offre")) + ' →</span></span></a>';
+        });
+        host.innerHTML = html + '</div></div>';
+      });
+  } catch (e) { }
 })();
