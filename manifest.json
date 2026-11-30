@@ -4,7 +4,7 @@
   "description": "Trouve et compare les meilleures stations de ski en France et en Europe. + de 700 stations dans 9 pays, filtres avancés, enneigement en temps réel.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#1a5a8a",
+  "background_color": "#000000",
   "theme_color": "#1a5a8a",
   "orientation": "portrait",
   "lang": "fr",
