@@ -11,11 +11,11 @@
   var mq = window.matchMedia(MQ);
 
   var LABELS = {
-    fr: { recherche: 'Recherche', enneigement: 'M\u00E9t\u00E9o & neige', index: 'Accueil', tinder: 'Tinder', hebergement: 'H\u00E9bergement', aria: 'Navigation principale' },
-    en: { recherche: 'Search', enneigement: 'Weather & snow', index: 'Home', tinder: 'Tinder', hebergement: 'Stay', aria: 'Main navigation' }
+    fr: { 'actus-bons-plans': 'Actus & bons plans', enneigement: 'M\u00E9t\u00E9o & neige', index: 'Recherche', tinder: 'Tinder', hebergement: 'H\u00E9bergement', aria: 'Navigation principale' },
+    en: { 'actus-bons-plans': 'News & deals', enneigement: 'Weather & snow', index: 'Search', tinder: 'Tinder', hebergement: 'Stay', aria: 'Main navigation' }
   };
-  var EMOJI = { recherche: '\uD83D\uDD0D', enneigement: '\u2744\uFE0F', index: '\uD83C\uDFE1', tinder: '\uD83D\uDC95', hebergement: '\uD83D\uDECF\uFE0F' };
-  var ORDER = ['index', 'recherche', 'tinder', 'enneigement', 'hebergement'];
+  var EMOJI = { 'actus-bons-plans': '\uD83D\uDCF0', index: '\uD83D\uDD0D', enneigement: '\u2744\uFE0F', tinder: '\uD83D\uDC95', hebergement: '\uD83D\uDECF\uFE0F' };
+  var ORDER = ['index', 'actus-bons-plans', 'tinder', 'enneigement', 'hebergement'];
 
   function build() {
     if (document.getElementById('sfPcNav')) return;
@@ -26,6 +26,7 @@
     var isEn = /^\/en(\/|$)/.test(location.pathname);
     var L = isEn ? LABELS.en : LABELS.fr;
     var here = location.pathname.replace(/\/+$/, '').split('/').pop() || 'index.html';
+    if (here === 'en') here = 'index';
     if (here.indexOf('.') < 0) here += '.html';
 
     var found = {};
