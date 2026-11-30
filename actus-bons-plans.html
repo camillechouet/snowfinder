@@ -3,7 +3,6 @@
 <head>
 
     <link rel="manifest" href="/manifest.json">
-    <link rel="preload" as="image" href="/img/avoriaz-hero.jpg" fetchpriority="high">
     <meta name="theme-color" content="#1a5a8a">
     <style>html,body{background:#1a5a8a}</style>
   <title>Actus &amp; bons plans ski — SnowFinder</title>
@@ -1061,18 +1060,6 @@ function expediaUrl(station, sid) {
 <!--sf-i18n--><link rel="alternate" hreflang="fr" href="https://snowfinder.fr/actus-bons-plans.html"><link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/actus-bons-plans.html"><link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/actus-bons-plans.html"><!--/sf-i18n--></head>
 <body>
 
-<!-- ── SPLASH SCREEN ── -->
-<div id="splash" style="position:fixed;inset:0;z-index:99999;background:#1a5a8a url('/img/avoriaz-hero.jpg') center/cover no-repeat;display:flex;align-items:center;justify-content:center;animation:splashFade .7s ease 1.6s forwards;">
-  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,90,138,.45) 0%,rgba(10,40,70,.85) 100%);"></div>
-  <div style="position:relative;text-align:center;animation:splashPop .8s cubic-bezier(.2,.8,.3,1.2) both;padding:0 24px;">
-    <img src="/logo.png" alt="SnowFinder" style="width:120px;height:120px;border-radius:32px;background:white;padding:10px;box-shadow:0 16px 48px rgba(0,0,0,.45),0 0 0 4px rgba(255,255,255,.18);object-fit:contain;">
-    <div style="font-family:'DM Serif Display',Georgia,serif;font-size:2.4rem;color:white;margin-top:22px;text-shadow:0 2px 16px rgba(0,0,0,.55);letter-spacing:.5px;line-height:1.1;">SnowFinder</div>
-    <div style="font-family:'DM Sans',-apple-system,sans-serif;font-size:.82rem;color:rgba(255,255,255,.88);margin-top:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;text-shadow:0 1px 8px rgba(0,0,0,.4);">Votre station de ski idéale</div>
-    <div style="margin:32px auto 0;width:120px;height:2px;background:rgba(255,255,255,.2);border-radius:2px;overflow:hidden;">
-      <div style="height:100%;background:white;border-radius:2px;animation:barFill 1.6s ease-out forwards;"></div>
-    </div>
-  </div>
-</div>
 
 <script>
 // Forcer mode hiver sur page d'accueil
@@ -1515,53 +1502,7 @@ function toggleCompareStation(id){
 </style>
 <div class="sf-actus-head">
   <h1>Actus &amp; bons plans</h1>
-  <p>La station du moment, les bons plans hébergement, les duels et nos derniers articles.</p>
-</div>
-
-<!-- STATIONS DU MOMENT — 2 cartes (à mettre à jour chaque mois : photo, nom, lien, mois) -->
-<style>
-.sf-mom-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:14px}
-.sf-mom-card{position:relative;display:block;min-height:270px;border-radius:18px;overflow:hidden;text-decoration:none;box-shadow:0 8px 26px rgba(13,34,64,.18);background:#1f4d3a}
-.sf-mom-card.now{border:2px solid #e8b64f;box-shadow:0 0 0 3px rgba(232,182,79,.16),0 10px 30px rgba(13,34,64,.22)}
-.sf-mom-img{position:absolute;inset:0;background:center/cover no-repeat;transition:transform .6s}
-.sf-mom-card:hover .sf-mom-img{transform:scale(1.05)}
-.sf-mom-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,45,.05) 0%,rgba(8,20,45,.25) 45%,rgba(6,16,36,.9) 100%)}
-.sf-mom-badge{position:absolute;top:14px;left:14px;display:inline-flex;align-items:center;gap:7px;border-radius:18px;padding:5px 12px;font-size:.66rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;background:rgba(255,255,255,.2);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.3);color:#fff}
-.sf-mom-card.now .sf-mom-badge{background:linear-gradient(120deg,#c99a3a,#e8b64f 55%,#c99a3a);border-color:rgba(255,255,255,.35);color:#3a2a08;box-shadow:0 3px 10px rgba(0,0,0,.25)}
-.sf-mom-body{position:absolute;left:0;right:0;bottom:0;padding:18px 20px 20px}
-.sf-mom-name{display:block;font-family:'DM Serif Display',serif;font-style:italic;font-size:1.9rem;line-height:1.05;color:#fff;margin-bottom:6px}
-.sf-mom-card:not(.now) .sf-mom-name{font-size:1.5rem}
-.sf-mom-sub{display:block;font-size:.8rem;color:rgba(255,255,255,.78);line-height:1.45;margin-bottom:12px}
-.sf-mom-cta{display:inline-block;background:#fff;color:#0d2240;padding:8px 18px;border-radius:20px;font-size:.8rem;font-weight:800}
-@media(max-width:760px){.sf-mom-grid{grid-template-columns:1fr}.sf-mom-card{min-height:215px}.sf-mom-name{font-size:1.6rem}}
-</style>
-<div class="section" style="padding-bottom:4px">
-  <div class="section-header">
-    <div class="section-title">⭐ Stations du moment</div>
-    <a href="/station-du-moment/toutes-les-stations-du-moment.html" class="section-link">Voir toutes les stations du moment →</a>
-  </div>
-  <div class="sf-mom-grid">
-    <a class="sf-mom-card now" href="/station-du-moment/saint-francois-longchamp-ouverture-hiver-2026.html">
-      <span class="sf-mom-img" style="background-image:url('/img/thumbs/saintfrancoislongchamp1.jpg')"></span>
-      <span class="sf-mom-shade"></span>
-      <span class="sf-mom-badge">⭐ Novembre 2026</span>
-      <span class="sf-mom-body">
-        <span class="sf-mom-name">Saint-François-Longchamp</span>
-        <span class="sf-mom-sub">📍 Maurienne, Savoie · 1 450 – 2 650 m<br>Au pied du col de la Madeleine, une station familiale au rapport qualité-prix imbattable.</span>
-        <span class="sf-mom-cta">Découvrir →</span>
-      </span>
-    </a>
-    <a class="sf-mom-card" href="/station-du-moment/le-lioran-tour-de-france-2026.html">
-      <span class="sf-mom-img" style="background-image:url('/img/lioran-hero.jpg')"></span>
-      <span class="sf-mom-shade"></span>
-      <span class="sf-mom-badge">📅 Juillet 2026</span>
-      <span class="sf-mom-body">
-        <span class="sf-mom-name">Le Lioran</span>
-        <span class="sf-mom-sub">📍 Cantal, Massif Central · Tour de France 2026</span>
-        <span class="sf-mom-cta">Voir la fiche →</span>
-      </span>
-    </a>
-  </div>
+  <p>Les bons plans hébergement, les duels et nos derniers articles.</p>
 </div>
 
 <!-- Séparateur À la une -->
