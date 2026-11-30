@@ -315,26 +315,24 @@
         var css = document.createElement('style');
         css.textContent =
           '.sfbp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}' +
-          '.sfbp-card{position:relative;display:block;min-height:220px;border-radius:18px;overflow:hidden;text-decoration:none;background:linear-gradient(160deg,#0B2942,#1a5a8a);box-shadow:0 8px 24px rgba(13,34,64,.18)}' +
+          '.sfbp-card{position:relative;display:block;min-height:250px;border-radius:18px;overflow:hidden;text-decoration:none;background:linear-gradient(160deg,#0B2942,#1a5a8a);box-shadow:0 8px 24px rgba(13,34,64,.18)}' +
           '.sfbp-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}' +
           '.sfbp-card:hover .sfbp-img{transform:scale(1.05)}' +
-          '.sfbp-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,41,66,.35) 0%,rgba(11,41,66,.05) 30%,rgba(11,41,66,.92) 100%)}' +
+          '.sfbp-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,41,66,.05) 0%,rgba(11,41,66,.2) 28%,rgba(8,28,48,.9) 62%,rgba(8,28,48,.97) 100%)}' +
           '.sfbp-badge{position:absolute;top:12px;left:12px;font-size:.62rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0B2942;background:linear-gradient(135deg,#F0D78C,#C9982F);border-radius:14px;padding:4px 10px}' +
-          '.sfbp-body{position:absolute;left:0;right:0;bottom:0;padding:0 16px 16px}' +
-          '.sfbp-h{display:block;font-family:"DM Serif Display",serif;font-size:1.2rem;line-height:1.15;color:#fff;margin-bottom:6px}' +
-          '.sfbp-p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.8rem;line-height:1.4;color:rgba(255,255,255,.88);margin-bottom:10px}' +
+          '.sfbp-body{position:absolute;left:0;right:0;bottom:0;padding:0 18px 18px}' +
+          '.sfbp-h{display:block;font-family:"DM Serif Display",serif;font-size:1.35rem;line-height:1.15;color:#fff;margin-bottom:7px;text-shadow:0 2px 10px rgba(0,0,0,.6)}' +
+          '.sfbp-p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.88rem;line-height:1.45;color:#fff;margin-bottom:12px;text-shadow:0 1px 6px rgba(0,0,0,.6)}' +
           '.sfbp-cta{display:inline-block;background:linear-gradient(135deg,#F0D78C,#C9982F);color:#0B2942;font-weight:800;font-size:.8rem;padding:8px 16px;border-radius:20px}';
         document.head.appendChild(css);
         var html = '<div class="section" style="padding-top:8px;padding-bottom:4px"><div class="section-header"><div class="section-title">' +
           (EN ? '🔥 Deals right now' : '🔥 Bons plans du moment') + '</div></div><div class="sfbp-grid">';
         list.forEach(function (o) {
           var e = (EN && o.en) || {};
-          var label = o.label || (EN ? 'Deal' : 'Bon plan');
-          if (EN) label = ({ 'Partenaire': 'Partner', 'Bon plan': 'Deal', 'Publicité': 'Ad' })[label] || label;
           var img = imgUrl(o.image);
           html += '<a class="sfbp-card" href="' + esc(safeUrl(o.lien)) + '" target="_blank" rel="sponsored nofollow noopener" data-sfc="' + esc(o.id || o.titre) + '">' +
             (img ? '<img class="sfbp-img" src="' + esc(img) + '" alt="" loading="lazy">' : '') +
-            '<span class="sfbp-shade"></span><span class="sfbp-badge">' + esc(label) + '</span><span class="sfbp-body">' +
+            '<span class="sfbp-shade"></span><span class="sfbp-body">' +
             '<span class="sfbp-h">' + esc(e.titre || o.titre) + '</span>' +
             ((e.texte || o.texte) ? '<span class="sfbp-p">' + esc(e.texte || o.texte) + '</span>' : '') +
             '<span class="sfbp-cta">' + esc(e.cta || o.cta || (EN ? 'See the offer' : "Voir l'offre")) + ' →</span></span></a>';

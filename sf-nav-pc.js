@@ -86,9 +86,9 @@
       '.sf-topbar-slogan{font-size:.52rem!important}' +
       /* liens du menu */
       '.sf-pcnav{display:flex!important;align-items:center;gap:2px;margin-left:12px}' +
-      '.sf-pcnav-link{position:relative;display:inline-flex;align-items:center;gap:8px;padding:10px 13px;border-radius:10px;text-decoration:none;font-family:"DM Sans",sans-serif;font-size:.9rem;font-weight:600;letter-spacing:.005em;color:#33506b;white-space:nowrap;transition:color .15s,background .15s}' +
+      '.sf-pcnav-link{position:relative;display:inline-flex;align-items:center;gap:8px;padding:10px 13px;border-radius:10px;text-decoration:none;font-family:"Inter","DM Sans",system-ui,sans-serif;font-size:.88rem;font-weight:500;letter-spacing:-.006em;color:#3d566e;white-space:nowrap;transition:color .15s,background .15s}' +
       '.sf-pcnav-link:hover{color:var(--blue-dark,#1a5a8a);background:rgba(58,125,184,.08)}' +
-      '.sf-pcnav-link.active{color:var(--blue-dark,#1a5a8a)}' +
+      '.sf-pcnav-link.active{color:var(--blue-dark,#1a5a8a);font-weight:600}' +
       '.sf-pcnav-link.active::after{content:"";position:absolute;left:13px;right:13px;bottom:2px;height:2.5px;border-radius:2px;background:var(--blue-mid,#3a7db8)}' +
       '.sf-pcnav-link:focus-visible{outline:2px solid var(--blue-mid,#3a7db8);outline-offset:2px}' +
       '.sf-pcnav-em{display:inline-flex;line-height:0;opacity:.9}' +
@@ -104,9 +104,10 @@
       '.sf-topbar-slogan{display:none!important}' +
       '.sf-topbar-app{display:none!important}' +
       '.sf-topbar-right{margin-left:auto!important}' +
-      '.sf-pcnav-link{padding:8px 9px;font-size:.86rem;gap:6px}.sf-pcnav-link.active::after{left:9px;right:9px}' +
+      '.sf-pcnav-link{padding:8px 9px;font-size:.84rem;gap:6px}.sf-pcnav-link.active::after{left:9px;right:9px}' +
       '}';
     document.head.appendChild(css);
+    var fl = document.createElement('link'); fl.rel = 'stylesheet'; fl.href = 'https://fonts.googleapis.com/css2?family=Inter:wght@500;600&display=swap'; document.head.appendChild(fl);
   }
 
   function start() { if (mq.matches) build(); }
