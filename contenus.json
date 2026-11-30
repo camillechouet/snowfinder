@@ -283,6 +283,12 @@
   ],
   "duels": [
     {
+      "a": "Combloux",
+      "b": "Les Contamines-Montjoie",
+      "img": "/img/combloux1.jpg",
+      "img_b": "/img/lescontaminesmontjoie1.jpg"
+    },
+    {
       "a": "La Giettaz",
       "b": "Valmorel",
       "img": "/img/lagiettaz1.jpg",

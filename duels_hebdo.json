@@ -418,5 +418,65 @@
     ],
     "date": "2026-11-23",
     "modele": "claude-opus-5-5"
+  },
+  {
+    "a": "Combloux",
+    "b": "Les Contamines-Montjoie",
+    "img_a": "combloux1",
+    "img_b": "lescontaminesmontjoie1",
+    "teaser": "Combloux et Les Contamines-Montjoie sont toutes deux rattachées à Évasion Mont-Blanc, en Haute-Savoie, mais ne proposent pas le même ski. D'un côté, un village à 1000 m surnommé le balcon du Mont-Blanc, avec 100 km de pistes adaptées aux débutants. De l'autre, une station à 1164 m dans la Réserve de Biosphère UNESCO, avec 120 km de pistes et un point culminant à 2480 m.",
+    "profils": [
+      [
+        "👨‍👩‍👧 Familles avec enfants débutants",
+        "Combloux",
+        "Avec 12 pistes vertes, une garderie et un domaine orienté débutants et intermédiaires, Combloux offre un cadre calme pour les premiers pas sur les skis."
+      ],
+      [
+        "⛷️ Skieurs confirmés",
+        "Les Contamines-Montjoie",
+        "La station compte 10 pistes noires contre 3 à Combloux et culmine à 2480 m, soit 628 m plus haut. Elle est aussi la seule des deux à afficher le niveau avancé."
+      ],
+      [
+        "🎿 Skieurs intermédiaires",
+        "Les Contamines-Montjoie",
+        "Avec 28 pistes bleues et 20 rouges, contre 16 bleues et 14 rouges à Combloux, la station offre davantage de variété pour progresser."
+      ],
+      [
+        "💶 Budget forfait serré",
+        "Combloux",
+        "Le forfait est affiché à 52 € contre 56 € aux Contamines-Montjoie, soit 4 € d'écart (7 %)."
+      ],
+      [
+        "🌲 Amoureux de nature",
+        "Les Contamines-Montjoie",
+        "Située dans la Réserve de Biosphère UNESCO, la station met en avant une ambiance nature, loin de l'agitation des grandes stations."
+      ],
+      [
+        "🏔️ Amateurs de panoramas et de villages",
+        "Combloux",
+        "Surnommé le balcon du Mont-Blanc, Combloux offre une vue panoramique à 360° sur les massifs alpins, ainsi qu'un village avec chalets traditionnels et chapelle classée."
+      ]
+    ],
+    "verdict": "<strong>Combloux</strong> convient aux familles et aux skieurs débutants ou intermédiaires qui recherchent un village savoyard authentique, une vue panoramique sur le Mont-Blanc et un forfait à 52 €. <strong>Les Contamines-Montjoie</strong>, station labellisée « Village de caractère » et située dans la Réserve de Biosphère UNESCO, s'adresse à un public plus large, des débutants aux skieurs avancés, avec 120 km de pistes et 10 pistes noires. L'écart de forfait reste limité à 4 €, soit 7 %, pour 20 km de domaine supplémentaires et un point culminant plus haut de 628 m.",
+    "faq": [
+      [
+        "Quelle station a le plus grand domaine skiable ?",
+        "Les Contamines-Montjoie annoncent 120 km de pistes contre 100 km pour Combloux, soit 20 km d'écart. Selon sa fiche, Combloux est par ailleurs relié au domaine Évasion Mont-Blanc (445 km)."
+      ],
+      [
+        "Quelle est la différence d'altitude entre les deux stations ?",
+        "Combloux s'étend de 1000 à 1852 m, Les Contamines-Montjoie de 1164 à 2480 m. Le point culminant des Contamines-Montjoie est donc plus haut de 628 m."
+      ],
+      [
+        "Quelle station a le forfait le moins cher ?",
+        "Combloux, avec un forfait à 52 € contre 56 € aux Contamines-Montjoie. L'écart est de 4 €, soit 7 %."
+      ],
+      [
+        "Peut-on faire garder les enfants dans ces stations ?",
+        "Oui, les deux stations disposent d'une garderie. Elles mettent toutes deux en avant une ambiance familiale."
+      ]
+    ],
+    "date": "2026-11-30",
+    "modele": "claude-opus-5-5"
   }
 ]
