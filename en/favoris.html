@@ -404,6 +404,7 @@ function expediaUrl(station, sid) {
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-S0C748Y0DX"></script>
 <script>try{if(localStorage.getItem("sf_cookie_consent")==="refused")window["ga-disable-G-S0C748Y0DX"]=true;}catch(e){}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-S0C748Y0DX");</script>
 <script src="/en/stations-data.js"></script>
+<script>function sfThumb(u){return(typeof u==="string"&&/^\/img\/[^\/]+\.jpe?g$/i.test(u)&&!/^\/img\/(hero|chalet-|plan-|logo)/i.test(u))?u.replace("/img/","/img/thumbs/"):u}</script>
 <link href="https://snowfinder.fr/en/favoris.html" rel="canonical"/><link href="https://snowfinder.fr/favoris.html" hreflang="fr" rel="alternate"/><link href="https://snowfinder.fr/en/favoris.html" hreflang="en" rel="alternate"/><link href="https://snowfinder.fr/favoris.html" hreflang="x-default" rel="alternate"/></head>
 <body>
 <style>
@@ -984,9 +985,14 @@ function renderGrid(stations){
     // Niveau 1 : photo perso uploadée sur GitHub (/img/...)
     // Niveau 2 : une des 20 photos de secours choisies par Camille — rien d'autre.
     if (s.photo && s.photo.startsWith('/img/')) {
+      // Miniature légère (img/thumbs/) pour la carte ; si elle n'existe pas encore → photo d'origine → photo de secours
+      var thumb = sfThumb(s.photo), triedOrig = (thumb === s.photo);
       img.onload = function(){ this.style.opacity='1'; };
-      img.onerror = function(){ img.onerror=null; img.src = fallback; img.style.opacity='1'; };
-      img.src = s.photo;
+      img.onerror = function(){
+        if (!triedOrig) { triedOrig = true; img.src = s.photo; return; }
+        img.onerror=null; img.src = fallback; img.style.opacity='1';
+      };
+      img.src = thumb;
     } else {
       img.src = fallback;
       img.style.opacity = '1';
@@ -1106,6 +1112,13 @@ function checkImg(url){
   });
 }
 
+// Sonde l'existence d'une photo via sa miniature (légère) ; si la miniature n'existe pas encore, via l'original.
+// Renvoie toujours l'URL de l'ORIGINAL (galerie en grand), ou null si la photo n'existe pas.
+function probePhoto(slug,n){
+  const orig='/img/'+slug+n+'.jpg';
+  return checkImg(sfThumb(orig)).then(()=>orig).catch(()=>checkImg(orig).catch(()=>null));
+}
+
 // Retourne les URLs des photos perso disponibles pour une station.
 // Cherche /img/{photoSlug}1.jpg, /img/{photoSlug}2.jpg, ... (jusqu'au premier trou, max 8).
 // Convention de nommage : chamonix1.jpg, valthorens1.jpg, alpedhuez1.jpg, saintlarysoulan1.jpg.
@@ -1115,7 +1128,7 @@ async function getCustomPhotos(s){
   if(CUSTOM_PHOTO_CACHE[slug]!==undefined) return CUSTOM_PHOTO_CACHE[slug];
   // Vérification en PARALLÈLE (jusqu'à 8 photos) pour accélérer vs séquentiel
   const promises=[];
-  for(let n=1;n<=8;n++) promises.push(checkImg('/img/'+slug+n+'.jpg').catch(()=>null));
+  for(let n=1;n<=8;n++) promises.push(probePhoto(slug,n));
   const raw=await Promise.all(promises);
   // Les trous sont tolérés (ex. vent2.jpg sans vent1.jpg : la 2 devient la photo principale)
   const results=[];
@@ -2328,8 +2341,8 @@ async function loadWikimediaCardPhoto(s, imgEl) {
     // Photo perso trouvée : l'appliquer (ou la laisser si déjà là)
     if(imgEl.src && imgEl.src.includes('/img/')) return; // déjà bonne
     imgEl.onload = function(){ this.style.opacity='1'; };
-    imgEl.onerror = function(){ this.onerror=null; };
-    imgEl.src = custom[0];
+    imgEl.onerror = function(){ this.onerror=null; this.src = custom[0]; };   // miniature absente → original
+    imgEl.src = sfThumb(custom[0]);
     return;
   }
   // Pas de photo perso → Wikimedia
@@ -2580,7 +2593,7 @@ function render(){
     var ambTags=(s.amb||[]).slice(0,2).map(function(a){return '<span class="tag tag-amb">'+(AMB[a]||a)+'</span>';}).join("");
     return '<div class="card" data-sid="'+s.id+'" onclick="window.location.href=\'/en/stations/'+slugifyStation(s.name)+'.html\'" style="cursor:pointer">'
       +'<div class="card-top" style="'+cardTopStyle+'">'
-      +'<img class="card-photo" alt="'+s.name+'" src="'+(s.photo&&s.photo.startsWith("/img/")?s.photo:fallbackPhotoFor(s))+'" onerror="this.onerror=null;this.src=\''+fallbackPhotoFor(s)+'\';" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0">'
+      +'<img class="card-photo" alt="'+s.name+'" src="'+(s.photo&&s.photo.startsWith("/img/")?sfThumb(s.photo):fallbackPhotoFor(s))+'" onerror="'+(s.photo&&s.photo.startsWith("/img/")&&sfThumb(s.photo)!==s.photo?'if(!this.dataset.o){this.dataset.o=1;this.src=\''+s.photo+'\';return;}':'')+'this.onerror=null;this.src=\''+fallbackPhotoFor(s)+'\';" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0">'
       +'<div class="card-top-overlay" style="z-index:1"></div>'
       +'<div class="card-massif-tag" style="z-index:2">'+s.massif+'</div>'
       +'<button onclick="event.stopPropagation();removeFav('+s.id+')" title="Retirer des favoris" style="position:absolute;top:10px;right:10px;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);border:none;font-size:1.1rem;cursor:pointer;padding:4px 8px;border-radius:20px;line-height:1;z-index:3">⭐</button>'
@@ -2660,7 +2673,7 @@ function toggleSaison(){}
 </div>
 <div style="display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-bottom:16px;font-size:.82rem"><a href="/en/index.html" style="color:rgba(255,255,255,.55);text-decoration:none">Home</a> <a href="/en/recherche.html" style="color:rgba(255,255,255,.55);text-decoration:none">All resorts</a> <a href="/en/tinder.html" style="color:rgba(255,255,255,.55);text-decoration:none">Ski Tinder</a> <a href="/en/comparateur.html" style="color:rgba(255,255,255,.55);text-decoration:none">Comparison tool</a> <a href="/en/enneigement.html" style="color:rgba(255,255,255,.55);text-decoration:none">Snow reliability</a> <a href="/en/hebergement.html" style="color:rgba(255,255,255,.55);text-decoration:none">Accommodation</a> <a href="/en/favoris.html" style="color:rgba(255,255,255,.55);text-decoration:none">My favourites</a> <a href="/en/index.html" style="color:rgba(255,255,255,.55);text-decoration:none">Resort of the moment</a> <a href="/en/mentions-legales.html" style="color:rgba(255,255,255,.55);text-decoration:none">Legal notice</a></div>
 <div style="display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:16px;flex-wrap:wrap"><span style="font-size:.66rem;color:rgba(255,255,255,.3);text-transform:uppercase;letter-spacing:.05em">Partners</span> <span style="background:#003580;color:white;font-size:.66rem;font-weight:700;padding:3px 10px;border-radius:4px">Booking.com</span> <span style="background:#f26024;color:white;font-size:.66rem;font-weight:700;padding:3px 10px;border-radius:4px">Expedia</span></div>
-<div style="text-align:center;font-size:.7rem;color:rgba(255,255,255,.28);line-height:1.8">© 2025 SnowFinder — All rights reserved  ·  <a href="/en/mentions-legales.html" style="color:rgba(255,255,255,.38);text-decoration:underline">Legal notice &amp; GDPR</a></div>
+<div style="text-align:center;font-size:.7rem;color:rgba(255,255,255,.28);line-height:1.8">© 2026 SnowFinder — All rights reserved  ·  <a href="/en/mentions-legales.html" style="color:rgba(255,255,255,.38);text-decoration:underline">Legal notice &amp; GDPR</a></div>
 </div>
 </footer>
 <!-- POPUP ALERTES NEIGE -->
@@ -3046,8 +3059,8 @@ function acceptSfNotif(){
   window.iaGoStation = function(id){ closeIaPanel(); window.location.href = "/en/stations/" + slugifyStation(DATA.find(function(s){return s.id===id;}).name) + ".html"; };
 })();
 </script>
-<!--sf-lang--><a class="sf-lang-switch" href="/favoris.html" hreflang="fr" lang="fr" rel="alternate">🇫🇷 Français</a><style>.sf-lang-switch{position:fixed;left:10px;bottom:76px;z-index:900;background:rgba(255,255,255,.94);color:#1d4f7a;border:1px solid #d6dde4;border-radius:20px;padding:6px 12px;font:600 .74rem/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.15)}.sf-lang-switch:hover{background:#fff}</style><!--/sf-lang--><script src="/sf-nav-pc.js" defer></script>
-</body>
+<script defer="" src="/sf-nav-pc.js"></script>
+<!--sf-lang--><a class="sf-lang-switch" href="/favoris.html" hreflang="fr" lang="fr" rel="alternate">🇫🇷 Français</a><style>.sf-lang-switch{position:fixed;left:10px;bottom:76px;z-index:900;background:rgba(255,255,255,.94);color:#1d4f7a;border:1px solid #d6dde4;border-radius:20px;padding:6px 12px;font:600 .74rem/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.15)}.sf-lang-switch:hover{background:#fff}</style><!--/sf-lang--></body>
 </html>
 <script>
 // Carte : redessinée quand le choix des pays change

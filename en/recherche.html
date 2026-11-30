@@ -1515,6 +1515,7 @@ function expediaUrl(station, sid) {
 </script>
 <!-- ══ FIN FILTRE PAYS ══ -->
 <script src="/en/stations-data.js"></script>
+<script>function sfThumb(u){return(typeof u==="string"&&/^\/img\/[^\/]+\.jpe?g$/i.test(u)&&!/^\/img\/(hero|chalet-|plan-|logo)/i.test(u))?u.replace("/img/","/img/thumbs/"):u}</script>
 <link href="https://snowfinder.fr/en/recherche.html" rel="canonical"/><link href="https://snowfinder.fr/recherche.html" hreflang="fr" rel="alternate"/><link href="https://snowfinder.fr/en/recherche.html" hreflang="en" rel="alternate"/><link href="https://snowfinder.fr/recherche.html" hreflang="x-default" rel="alternate"/></head>
 <body>
 <!-- ══ SIDEBAR ══ -->
@@ -1873,7 +1874,7 @@ function closeFilterPanel(){
 <div class="sf-pays-head"><span class="sf-pays-title">Country</span><span class="sf-pays-note">saved choice</span></div>
 <div class="sf-pays-row"></div>
 </div>
-<a class="domains-link" href="/en/domaines.html"><span class="dl-ico">🏔️</span> <span class="dl-txt"> <span class="dl-t">See the ski areas</span> <span class="dl-s">The 50 large linked ski areas</span> </span> <span class="dl-go">→</span></a>
+<a class="domains-link" href="/en/domaines.html"><span class="dl-ico">🏔️</span> <span class="dl-txt"> <span class="dl-t">See the ski areas</span> <span class="dl-s" id="sfDomCount">The 58 linked large ski areas</span> </span> <span class="dl-go">→</span></a>
 <div class="filter-box" data-keep-open="1">
 <div class="filter-box-title">Sort by<span class="filter-box-title-count">•</span></div>
 <div class="filter-box-body"><select class="sort-sel" id="sortSelect">
@@ -2948,6 +2949,7 @@ function cardHook(s){
   if(score >= 4.5)         return `One of the best-rated resorts on SnowFinder. Skiers won over.`;
   return s.desc ? s.desc.split('.')[0] + '.' : `${km} km of runs in an exceptional setting.`;
 }
+try{var _n={};Object.keys(GRAND_DOMAINS).forEach(function(k){_n[GRAND_DOMAINS[k].slug]=1;});var _c=Object.keys(_n).length,_e=document.getElementById('sfDomCount');if(_e&&_c>0)_e.textContent=_e.textContent.replace(/\d+/,_c);}catch(e){}
 
 function renderGrid(stations){
   const g=document.getElementById("grid"),e=document.getElementById("emptyState");
@@ -3035,9 +3037,14 @@ function renderGrid(stations){
     // Niveau 1 : photo perso uploadée sur GitHub (/img/...)
     // Niveau 2 : une des 20 photos de secours choisies par Camille — rien d'autre.
     if (s.photo && s.photo.startsWith('/img/')) {
+      // Miniature légère (img/thumbs/) pour la carte ; si elle n'existe pas encore → photo d'origine → photo de secours
+      var thumb = sfThumb(s.photo), triedOrig = (thumb === s.photo);
       img.onload = function(){ this.style.opacity='1'; };
-      img.onerror = function(){ img.onerror=null; img.src = fallback; img.style.opacity='1'; };
-      img.src = s.photo;
+      img.onerror = function(){
+        if (!triedOrig) { triedOrig = true; img.src = s.photo; return; }
+        img.onerror=null; img.src = fallback; img.style.opacity='1';
+      };
+      img.src = thumb;
     } else {
       img.src = fallback;
       img.style.opacity = '1';
@@ -3157,6 +3164,13 @@ function checkImg(url){
   });
 }
 
+// Sonde l'existence d'une photo via sa miniature (légère) ; si la miniature n'existe pas encore, via l'original.
+// Renvoie toujours l'URL de l'ORIGINAL (galerie en grand), ou null si la photo n'existe pas.
+function probePhoto(slug,n){
+  const orig='/img/'+slug+n+'.jpg';
+  return checkImg(sfThumb(orig)).then(()=>orig).catch(()=>checkImg(orig).catch(()=>null));
+}
+
 // Retourne les URLs des photos perso disponibles pour une station.
 // Cherche /img/{photoSlug}1.jpg, /img/{photoSlug}2.jpg, ... (jusqu'au premier trou).
 // Convention de nommage : chamonix1.jpg, valthorens1.jpg, alpedhuez1.jpg, saintlarysoulan1.jpg.
@@ -3200,7 +3214,7 @@ async function getCustomPhotos(s, maxProbe){
 
   // Vérification en PARALLÈLE (jusqu'à maxProbe photos) pour accélérer vs séquentiel
   const promises=[];
-  for(let n=1;n<=maxProbe;n++) promises.push(checkImg('/img/'+slug+n+'.jpg').catch(()=>null));
+  for(let n=1;n<=maxProbe;n++) promises.push(probePhoto(slug,n));
   const raw=await Promise.all(promises);
   // Stopper au premier trou (convention : pas de gap)
   const results=[];
@@ -4407,8 +4421,8 @@ async function loadWikimediaCardPhoto(s, imgEl, maxProbe) {
     // Photo perso trouvée : l'appliquer (ou la laisser si déjà là)
     if(imgEl.src && imgEl.src.includes('/img/')) return; // déjà bonne
     imgEl.onload = function(){ this.style.opacity='1'; };
-    imgEl.onerror = function(){ this.onerror=null; };
-    imgEl.src = custom[0];
+    imgEl.onerror = function(){ this.onerror=null; this.src = custom[0]; };   // miniature absente → original
+    imgEl.src = sfThumb(custom[0]);
     return;
   }
   // Pas de photo perso → Wikimedia
@@ -5940,8 +5954,8 @@ function acceptSfNotif(){
 </script>
 <script src="/partenaires-data.js"></script>
 <script src="/partenaires-bandeau.js"></script>
-<!--sf-lang--><a class="sf-lang-switch" href="/recherche.html" hreflang="fr" lang="fr" rel="alternate">🇫🇷 Français</a><style>.sf-lang-switch{position:fixed;left:10px;bottom:76px;z-index:900;background:rgba(255,255,255,.94);color:#1d4f7a;border:1px solid #d6dde4;border-radius:20px;padding:6px 12px;font:600 .74rem/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.15)}.sf-lang-switch:hover{background:#fff}</style><!--/sf-lang--><script src="/sf-nav-pc.js" defer></script>
-</body>
+<script defer="" src="/sf-nav-pc.js"></script>
+<!--sf-lang--><a class="sf-lang-switch" href="/recherche.html" hreflang="fr" lang="fr" rel="alternate">🇫🇷 Français</a><style>.sf-lang-switch{position:fixed;left:10px;bottom:76px;z-index:900;background:rgba(255,255,255,.94);color:#1d4f7a;border:1px solid #d6dde4;border-radius:20px;padding:6px 12px;font:600 .74rem/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.15)}.sf-lang-switch:hover{background:#fff}</style><!--/sf-lang--></body>
 </html>
 <script>
 // Carte : redessinée quand le choix des pays change
