@@ -14,7 +14,15 @@
     fr: { 'actus-bons-plans': 'Actus & bons plans', enneigement: 'M\u00E9t\u00E9o & neige', index: 'Recherche', tinder: 'Tinder', hebergement: 'H\u00E9bergement', aria: 'Navigation principale' },
     en: { 'actus-bons-plans': 'News & deals', enneigement: 'Weather & snow', index: 'Search', tinder: 'Tinder', hebergement: 'Stay', aria: 'Main navigation' }
   };
-  var EMOJI = { 'actus-bons-plans': '\uD83D\uDCF0', index: '\uD83D\uDD0D', enneigement: '\u2744\uFE0F', tinder: '\uD83D\uDC95', hebergement: '\uD83D\uDECF\uFE0F' };
+  /* Icônes dessinées (SVG, couleur = celle du texte) : plus nettes et identiques sur tous les ordinateurs que les emojis. */
+  function svg(d) { return '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + d + '</svg>'; }
+  var EMOJI = {
+    'actus-bons-plans': svg('<path d="M5 4h11a1 1 0 0 1 1 1v14H6a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M8 8h6M8 12h6M8 16h4"/>'),
+    index: svg('<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/>'),
+    enneigement: svg('<path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/><path d="M9.6 4.6L12 6.6l2.4-2M9.6 19.4L12 17.4l2.4 2"/>'),
+    tinder: svg('<path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.4a4.2 4.2 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/>'),
+    hebergement: svg('<path d="M3 18V6M3 14h18v4M21 14v-2.5A2.5 2.5 0 0 0 18.5 9H11v5"/><circle cx="7" cy="11" r="1.6"/>')
+  };
   var ORDER = ['index', 'actus-bons-plans', 'tinder', 'enneigement', 'hebergement'];
 
   function build() {
@@ -51,7 +59,7 @@
       var em = document.createElement('span');
       em.className = 'sf-pcnav-em';
       em.setAttribute('aria-hidden', 'true');
-      em.textContent = EMOJI[key];
+      em.innerHTML = EMOJI[key];
       var t = document.createElement('span');
       t.textContent = L[key];
       a.appendChild(em);
@@ -78,11 +86,12 @@
       '.sf-topbar-slogan{font-size:.52rem!important}' +
       /* liens du menu */
       '.sf-pcnav{display:flex!important;align-items:center;gap:2px;margin-left:12px}' +
-      '.sf-pcnav-link{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:12px;text-decoration:none;font-family:"DM Sans",sans-serif;font-size:.92rem;font-weight:600;color:var(--text-mid,#4a5d70);white-space:nowrap;transition:background .15s,color .15s}' +
-      '.sf-pcnav-link:hover{background:var(--wood-pale,#f4ece0);color:var(--blue-dark,#1a5a8a)}' +
-      '.sf-pcnav-link.active{background:var(--blue-light,#eaf4ff);color:var(--blue-dark,#1a5a8a)}' +
+      '.sf-pcnav-link{position:relative;display:inline-flex;align-items:center;gap:8px;padding:10px 13px;border-radius:10px;text-decoration:none;font-family:"DM Sans",sans-serif;font-size:.9rem;font-weight:600;letter-spacing:.005em;color:#33506b;white-space:nowrap;transition:color .15s,background .15s}' +
+      '.sf-pcnav-link:hover{color:var(--blue-dark,#1a5a8a);background:rgba(58,125,184,.08)}' +
+      '.sf-pcnav-link.active{color:var(--blue-dark,#1a5a8a)}' +
+      '.sf-pcnav-link.active::after{content:"";position:absolute;left:13px;right:13px;bottom:2px;height:2.5px;border-radius:2px;background:var(--blue-mid,#3a7db8)}' +
       '.sf-pcnav-link:focus-visible{outline:2px solid var(--blue-mid,#3a7db8);outline-offset:2px}' +
-      '.sf-pcnav-em{font-size:1.05rem;line-height:1}' +
+      '.sf-pcnav-em{display:inline-flex;line-height:0;opacity:.9}' +
       /* « appli » poussé à droite ; on neutralise les décalages prévus pour le smartphone */
       '.sf-topbar-app{position:static!important;left:auto!important;margin-left:auto!important;font-size:.72rem!important;padding:6px 12px!important}' +
       '.sf-topbar-right .sf-topbar-fav{position:static!important;left:auto!important;margin-right:0!important}' +
@@ -95,7 +104,7 @@
       '.sf-topbar-slogan{display:none!important}' +
       '.sf-topbar-app{display:none!important}' +
       '.sf-topbar-right{margin-left:auto!important}' +
-      '.sf-pcnav-link{padding:8px 10px;font-size:.88rem}' +
+      '.sf-pcnav-link{padding:8px 9px;font-size:.86rem;gap:6px}.sf-pcnav-link.active::after{left:9px;right:9px}' +
       '}';
     document.head.appendChild(css);
   }

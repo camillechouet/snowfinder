@@ -1506,228 +1506,19 @@ function toggleCompareStation(id){
 })();
 </script>
 
-<!-- HERO -->
+<!-- EN-TÊTE ACTUS & BONS PLANS -->
 <style>
-.hero-track {
-  position: absolute; inset: 0;
-  display: flex;
-  transition: transform .9s cubic-bezier(.77,0,.18,1);
-  will-change: transform;
-}
-.hero-slide {
-  min-width: 100%;
-  height: 100%;
-  background-size: cover;
-  background-position: center;
-  flex-shrink: 0;
-}
-.hero-dots {
-  position: absolute; bottom: 22px; left: 50%; transform: translateX(-50%);
-  display: flex; gap: 8px; z-index: 3;
-}
-.hero-dot {
-  width: 9px; height: 9px; border-radius: 50%;
-  background: rgba(255,255,255,.45); border: 2px solid rgba(255,255,255,.7);
-  cursor: pointer; transition: all .3s;
-}
-.hero-dot.active { background: white; transform: scale(1.25); border-color: white; }
+.sf-actus-head{max-width:960px;margin:0 auto;padding:30px 20px 18px;text-align:center}
+.sf-actus-head h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:2.1rem;line-height:1.1;color:var(--blue-dark,#1a5a8a);margin:0 0 8px}
+.sf-actus-head p{margin:0;font-size:.95rem;color:var(--text-mid,#4a5d70)}
+@media(max-width:600px){.sf-actus-head{padding:22px 16px 14px}.sf-actus-head h1{font-size:1.7rem}.sf-actus-head p{font-size:.88rem}}
 </style>
-
-<div class="hero" style="position:relative;overflow:hidden;min-height:540px;display:flex;align-items:center">
-  <!-- Piste coulissante -->
-  <div class="hero-track" id="heroTrack"></div>
-
-  <!-- Filtre léger -->
-  <div style="position:absolute;inset:0;background:linear-gradient(160deg,rgba(5,18,45,.60) 0%,rgba(12,45,85,.35) 50%,rgba(0,0,0,.08) 100%);z-index:1"></div>
-  <!-- Voile renforcé en bas pour la lisibilité des bandeaux et des stats -->
-  <div style="position:absolute;inset:0;background:linear-gradient(180deg,transparent 0%,transparent 42%,rgba(4,14,32,.32) 70%,rgba(3,12,28,.55) 100%);z-index:1"></div>
-
-  <!-- Points navigation dynamiques -->
-  <div class="hero-dots" id="heroDots"></div>
-
-<script>
-(function(){
-  var track = document.getElementById('heroTrack');
-  var dotsWrap = document.getElementById('heroDots');
-  var cur = 0, timer, slides = [], dots = [];
-
-  function goTo(n) {
-    if (!slides.length) return;
-    slides[cur].classList.remove('active');
-    if (dots[cur]) dots[cur].classList.remove('active');
-    cur = (n + slides.length) % slides.length;
-    track.style.transform = 'translateX(-' + (cur * 100) + '%)';
-    slides[cur].classList.add('active');
-    if (dots[cur]) dots[cur].classList.add('active');
-  }
-  window.heroGoTo = function(n){ clearInterval(timer); goTo(n); timer = setInterval(next, 4000); };
-  function next(){ goTo(cur + 1); }
-
-  function buildCarousel(urls) {
-    clearInterval(timer);
-    track.innerHTML = '';
-    dotsWrap.innerHTML = '';
-    slides = []; dots = [];
-    urls.forEach(function(url, i) {
-      var div = document.createElement('div');
-      div.className = 'hero-slide';
-      div.style.backgroundImage = 'url(' + url + ')';
-      div.style.backgroundPosition = 'center 50%';
-      track.appendChild(div);
-      slides.push(div);
-      var dot = document.createElement('div');
-      dot.className = 'hero-dot';
-      dot.onclick = function(){ clearInterval(timer); goTo(i); timer = setInterval(next, 4000); };
-      dotsWrap.appendChild(dot);
-      dots.push(dot);
-    });
-    cur = 0;
-    goTo(0);
-    if (urls.length > 1) timer = setInterval(next, 4000);
-  }
-
-  // Charge les photos hero1..hero20 SANS bloquer l'affichage :
-  // - dès qu'une photo est prête, on l'affiche tout de suite (plus besoin d'attendre les 20)
-  // - les suivantes complètent le carrousel dès qu'elles arrivent
-  // - un garde-fou de 5s fige le résultat pour qu'une photo lente/absente ne bloque plus rien
-  var found = [], total = 20, checked = 0, shown = false, settled = false;
-
-  function maybeShowFirst() {
-    if (shown || !found.length) return;
-    shown = true;
-    var first = found.slice().sort(function(a,b){ return a.n - b.n; })[0];
-    buildCarousel([first.url]);
-  }
-
-  function finalize() {
-    if (settled) return;
-    settled = true;
-    found.sort(function(a,b){ return a.n - b.n; });
-    if (found.length) buildCarousel(found.map(function(x){ return x.url; }));
-  }
-
-  for (var k = 1; k <= total; k++) {
-    (function(n) {
-      var url = 'img/hero' + n + '.jpg';
-      var img = new Image();
-      img.onload = function() { found.push({n: n, url: url}); maybeShowFirst(); check(); };
-      img.onerror = function() { check(); };
-      img.src = url;
-    })(k);
-  }
-  function check() {
-    checked++;
-    if (checked === total) finalize();
-  }
-  // Après 5s, on fige avec ce qui est arrivé — les traînards ne bloquent plus l'affichage
-  setTimeout(finalize, 5000);
-})();
-</script>
-
-  <div class="hero-inner" style="position:relative;z-index:1;padding:52px 20px 56px;width:100%">
-
-
-
-    <!-- Titre accrocheur -->
-    <h1 style="font-size:clamp(2.2rem,6vw,3.8rem);margin-bottom:10px;animation:fadeInUp .6s .1s ease both;line-height:1.1;letter-spacing:-.01em;color:white;">
-      Tu ne sais pas<br>où partir <em style="color:var(--wood-light)">skier ?</em>
-    </h1>
-
-    <p style="font-size:1.35rem;color:rgba(255,255,255,.88);margin:0 auto 28px;animation:fadeInUp .6s .18s ease both;font-weight:400;line-height:1.4;font-style:italic">
-      + de 700 stations dans 9 pays d'Europe. Dis-nous ce que tu veux — on te trouve la bonne.
-    </p>
-
-    <!-- 2 chemins clairs, empilés en bandeaux -->
-    <style>
-      .hero-cta-card{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:space-between;border-radius:22px;padding:15px 20px}
-      .hero-cta-info{display:flex;align-items:center;gap:13px;text-align:left}
-      @media (max-width:520px){
-        .hero-cta-card{flex-direction:column;justify-content:center}
-        .hero-cta-info{justify-content:center}
-        .hero-cta-card a{width:100%;justify-content:center}
-      }
-    </style>
-    <div style="display:flex;flex-direction:column;gap:14px;max-width:640px;margin:24px auto 0;animation:fadeInUp .6s .3s ease both">
-
-      <div class="hero-cta-card" style="background:rgba(15,35,60,.4);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1.5px solid rgba(255,255,255,.3);box-shadow:0 8px 28px rgba(0,0,0,.22)">
-        <div class="hero-cta-info">
-          <div style="width:40px;height:40px;flex-shrink:0;border-radius:50%;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;font-size:1.2rem">🔍</div>
-          <span style="color:#fff;font-size:.98rem;font-weight:700;text-shadow:0 2px 8px rgba(0,0,0,.45)">Recherche manuelle ?</span>
-        </div>
-        <a href="index.html?focus=1" style="flex-shrink:0;display:inline-flex;align-items:center;gap:8px;background:white;color:var(--blue-dark);padding:13px 24px;border-radius:26px;font-weight:700;font-size:.92rem;text-decoration:none;transition:all .22s;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.18)" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform=''">
-          Trouver ma station →
-        </a>
-      </div>
-
-      <div class="hero-cta-card" style="background:linear-gradient(120deg,rgba(26,90,138,.42),rgba(13,58,110,.46));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1.5px solid rgba(245,197,24,.45);box-shadow:0 8px 28px rgba(13,58,110,.3)">
-        <div class="hero-cta-info">
-          <div style="width:40px;height:40px;flex-shrink:0;border-radius:50%;background:rgba(245,197,24,.2);border:1px solid rgba(245,197,24,.45);display:flex;align-items:center;justify-content:center;font-size:1.2rem">✨</div>
-          <span style="color:#fff;font-size:.98rem;font-weight:700;text-shadow:0 2px 8px rgba(0,0,0,.45)">Une envie précise en tête ?</span>
-        </div>
-        <a href="javascript:void(0)" onclick="openIaPanel()" style="flex-shrink:0;display:inline-flex;align-items:center;gap:8px;background:white;color:var(--blue-dark);padding:13px 24px;border-radius:26px;font-weight:700;font-size:.92rem;text-decoration:none;transition:all .22s;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.18)" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform=''">
-          Demander au Conseiller →
-        </a>
-      </div>
-
-    </div>
-
-  </div><!-- /hero-inner -->
-</div><!-- /hero -->
-
-
-
-
-<style>
-@keyframes fadeInUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
-.hero-stat-val{background:rgba(255,255,255,.72);color:var(--blue-dark)!important;padding:5px 16px;border-radius:20px;display:inline-block;box-shadow:0 4px 16px rgba(0,0,0,.28);font-size:1.35rem}.hero-stat-lbl{color:rgba(255,255,255,.9)!important;text-shadow:0 1px 8px rgba(0,0,0,.5);margin-top:8px}
-</style>
-
-
-<style>
-/* Raccourcis « Trouver rapidement » : tout sur une ligne sur smartphone (PC inchangé) */
-.sf-quick .qc-short{display:none}
-@media(max-width:600px){
-  .sf-quick-wrap{padding:14px 10px!important}
-  .sf-quick{flex-wrap:nowrap!important;gap:5px!important}
-  .sf-quick .sf-qc{flex:1 1 0;min-width:0;flex-direction:column;justify-content:center;gap:3px!important;padding:8px 2px!important;border-radius:14px!important;font-size:.7rem!important;text-align:center}
-  .sf-quick .qc-em{font-size:1.15rem;line-height:1}
-  .sf-quick .qc-long{display:none}
-  .sf-quick .qc-short{display:block;white-space:nowrap}
-}
-</style>
-<!-- RACCOURCIS 1-CLIC -->
-<div class="sf-quick-wrap" style="background:var(--bg);border-bottom:2px solid var(--wood-light);padding:18px 24px">
-  <div style="max-width:960px;margin:0 auto">
-    <div style="text-align:center;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--text-light);margin-bottom:12px">⚡ Trouver rapidement</div>
-    <div class="sf-quick" style="display:flex;gap:7px;justify-content:center;flex-wrap:wrap">
-      <a class="sf-qc" href="index.html?budget=eco" style="display:inline-flex;align-items:center;gap:8px;padding:8px 14px;background:white;border:2px solid var(--border);border-radius:30px;font-size:.78rem;font-weight:600;color:var(--text);text-decoration:none;transition:all .18s;box-shadow:0 1px 4px rgba(0,0,0,.07)" onmouseover="this.style.borderColor='var(--blue-mid)';this.style.color='var(--blue-mid)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border)';this.style.color='var(--text)';this.style.transform=''">
-        <span class="qc-em">💰</span> <span class="qc-long">Petit budget</span><span class="qc-short">Budget</span>
-      </a>
-      <a class="sf-qc" href="index.html?amb=famille" style="display:inline-flex;align-items:center;gap:8px;padding:8px 14px;background:white;border:2px solid var(--border);border-radius:30px;font-size:.78rem;font-weight:600;color:var(--text);text-decoration:none;transition:all .18s;box-shadow:0 1px 4px rgba(0,0,0,.07)" onmouseover="this.style.borderColor='var(--blue-mid)';this.style.color='var(--blue-mid)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border)';this.style.color='var(--text)';this.style.transform=''">
-        <span class="qc-em">👨‍👩‍👧</span> <span class="qc-long">En famille</span><span class="qc-short">Famille</span>
-      </a>
-      <a class="sf-qc" href="index.html?niv=avance,expert" style="display:inline-flex;align-items:center;gap:8px;padding:8px 14px;background:white;border:2px solid var(--border);border-radius:30px;font-size:.78rem;font-weight:600;color:var(--text);text-decoration:none;transition:all .18s;box-shadow:0 1px 4px rgba(0,0,0,.07)" onmouseover="this.style.borderColor='var(--blue-mid)';this.style.color='var(--blue-mid)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border)';this.style.color='var(--text)';this.style.transform=''">
-        <span class="qc-em">🎿</span> <span class="qc-long">Ski expert</span><span class="qc-short">Expert</span>
-      </a>
-      <a class="sf-qc" href="index.html?alt_sommet=high,vhigh" style="display:inline-flex;align-items:center;gap:8px;padding:8px 14px;background:white;border:2px solid var(--border);border-radius:30px;font-size:.78rem;font-weight:600;color:var(--text);text-decoration:none;transition:all .18s;box-shadow:0 1px 4px rgba(0,0,0,.07)" onmouseover="this.style.borderColor='var(--blue-mid)';this.style.color='var(--blue-mid)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border)';this.style.color='var(--text)';this.style.transform=''">
-        <span class="qc-em">❄️</span> <span class="qc-long">Neige garantie</span><span class="qc-short">Neige</span>
-      </a>
-      <a class="sf-qc" href="index.html?amb=luxe" style="display:inline-flex;align-items:center;gap:8px;padding:8px 14px;background:white;border:2px solid var(--border);border-radius:30px;font-size:.78rem;font-weight:600;color:var(--text);text-decoration:none;transition:all .18s;box-shadow:0 1px 4px rgba(0,0,0,.07)" onmouseover="this.style.borderColor='var(--blue-mid)';this.style.color='var(--blue-mid)';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border)';this.style.color='var(--text)';this.style.transform=''">
-        <span class="qc-em">💎</span> <span class="qc-long">Station luxe</span><span class="qc-short">Luxe</span>
-      </a>
-    </div>
-  </div>
+<div class="sf-actus-head">
+  <h1>Actus &amp; bons plans</h1>
+  <p>La station du moment, les bons plans hébergement, les duels et nos derniers articles.</p>
 </div>
 
-
-
-
-
-
-
-
-
-
+<div style="max-width:960px;margin:0 auto;padding:0 16px">
 <!-- STATION DU MOMENT -->
 <div style="position:relative;overflow:hidden;border-radius:18px;box-shadow:0 8px 32px rgba(13,34,64,.22)">
   <a href="/station-du-moment/saint-francois-longchamp-ouverture-hiver-2026.html" style="display:block;position:relative;height:440px;text-decoration:none;cursor:pointer">
@@ -1767,6 +1558,8 @@ function toggleCompareStation(id){
 </div>
 
 <style>@keyframes sotwPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(1.6)}}</style>
+
+</div>
 
 <!-- Séparateur À la une -->
 <div style="display:flex;align-items:center;gap:12px;margin:28px 0 16px">
