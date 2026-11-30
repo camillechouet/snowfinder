@@ -2,6 +2,15 @@
   "_aide": "Manifeste des contenus SnowFinder. Un nouvel article = une entrée dans 'articles' (date ISO, le plus récent est trié en premier). Un nouveau duel = une entrée EN TÊTE de 'duels' (le premier est le héros de l'accueil, les 2 suivants les bandeaux). Le script generate_contenus.py reconstruit l'accueil et toutes-les-actus.html. Les duels marqués \"manuel\": true ont une page faite à la main (pas générée par generate_comparatifs.py) : ils restent dans les listes mais ne sont pas régénérés.",
   "articles": [
     {
+      "slug": "louer-ou-acheter-ses-skis-en-2026-2027-prix-formules-de-location-et",
+      "title": "Louer ou acheter ses skis en 2026-2027 : prix, formules de location et points à vérifier",
+      "category": "Conseils budget",
+      "excerpt": "Location ou achat ? À partir de combien de jours, prix relevés pour 2026-2027, location à la saison pour les enfants, garantie casse et vol : l'essentiel pour s'équiper sans trop dépenser.",
+      "img": "/img/valthorens1.jpg",
+      "date": "2026-11-30",
+      "read_min": 6
+    },
+    {
       "slug": "alpes-neige-abondante-et-risque-d-avalanche-avant-les-ouvertures-du-novembre-2026",
       "title": "Alpes : neige abondante et risque d'avalanche avant les ouvertures du samedi 28 novembre",
       "category": "Météo",
