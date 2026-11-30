@@ -25,22 +25,30 @@
   if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   sessionStorage.setItem("sf_intro","1");
   var st=document.createElement("style");
-  st.textContent="#sfIntro{position:fixed;inset:0;z-index:2147483000;background:#000;display:flex;align-items:center;justify-content:center;overflow:hidden;pointer-events:none;animation:sfiBg .5s ease 1.2s forwards}"+
-   "#sfIntro img{width:min(38vw,170px);height:auto;opacity:0;transform:scale(.55);animation:sfiLogo 1.7s linear forwards}"+
+  var K1="0%{--s:1}22%{--s:.86;animation-timing-function:cubic-bezier(.5,0,.85,.5)}100%{--s:30}";
+  st.textContent="#sfIntro{position:fixed;inset:0;z-index:2147483000;overflow:hidden;pointer-events:none;--w:min(38vw,170px)}"+
+   "#sfIntro .sfi-bg{position:absolute;inset:0;background:#000;"+
+     "-webkit-mask-image:url(/logo-intro.png),linear-gradient(#000,#000);mask-image:url(/logo-intro.png),linear-gradient(#000,#000);"+
+     "-webkit-mask-position:center,center;mask-position:center,center;-webkit-mask-repeat:no-repeat,no-repeat;mask-repeat:no-repeat,no-repeat;"+
+     "-webkit-mask-size:var(--w) auto,100% 100%;mask-size:var(--w) auto,100% 100%;-webkit-mask-composite:xor;mask-composite:exclude;"+
+     "animation:sfiHole 1.6s linear forwards}"+
+   "#sfIntro img{position:absolute;left:50%;top:50%;width:var(--w);height:auto;margin:0;transform:translate(-50%,-50%) scale(1);animation:sfiPin 1.6s linear forwards}"+
    "#sfIntro i{position:absolute;top:-6%;color:#fff;font-style:normal;line-height:1;opacity:0;animation:sfiFall linear forwards}"+
-   "@keyframes sfiLogo{0%{opacity:0;transform:scale(.04);animation-timing-function:cubic-bezier(.3,.15,.35,1)}6%{opacity:1}44%{opacity:1;transform:scale(1)}54%{opacity:1;transform:scale(1);animation-timing-function:cubic-bezier(.45,0,.75,1)}100%{opacity:0;transform:scale(11)}}"+
-   "@keyframes sfiBg{to{opacity:0;visibility:hidden}}"+
-   "@keyframes sfiFall{0%{opacity:0;transform:translateY(0) rotate(0)}15%{opacity:.9}100%{opacity:0;transform:translateY(115vh) rotate(220deg)}}";
+   "@keyframes sfiPin{0%{transform:translate(-50%,-50%) scale(1);opacity:1}22%{transform:translate(-50%,-50%) scale(.86);opacity:1;animation-timing-function:cubic-bezier(.5,0,.85,.5)}48%{opacity:1}68%{opacity:0}100%{transform:translate(-50%,-50%) scale(30);opacity:0}}"+
+   "@keyframes sfiHole{0%{-webkit-mask-size:var(--w) auto,100% 100%;mask-size:var(--w) auto,100% 100%}"+
+     "22%{-webkit-mask-size:calc(var(--w)*.86) auto,100% 100%;mask-size:calc(var(--w)*.86) auto,100% 100%;animation-timing-function:cubic-bezier(.5,0,.85,.5)}"+
+     "100%{-webkit-mask-size:calc(var(--w)*30) auto,100% 100%;mask-size:calc(var(--w)*30) auto,100% 100%}}"+
+   "@keyframes sfiFall{0%{opacity:0;transform:translateY(0) rotate(0)}20%{opacity:.75}100%{opacity:0;transform:translateY(60vh) rotate(160deg)}}";
   document.documentElement.appendChild(st);
   var o=document.createElement("div"); o.id="sfIntro"; o.setAttribute("aria-hidden","true");
-  var h="";
-  for(var k=0;k<26;k++){
-    var sz=10+Math.round(Math.random()*16), x=Math.round(Math.random()*100), d=(Math.random()*.35).toFixed(2), t=(.8+Math.random()*.7).toFixed(2);
+  var h='<b class="sfi-bg"></b>';
+  for(var k=0;k<12;k++){
+    var sz=9+Math.round(Math.random()*9), x=Math.round(Math.random()*100), d=(Math.random()*.5).toFixed(2), t=(1.5+Math.random()*.8).toFixed(2);
     h+='<i style="left:'+x+'%;font-size:'+sz+'px;animation-duration:'+t+'s;animation-delay:'+d+'s">&#10052;</i>';
   }
   o.innerHTML=h+'<img src="/logo-intro.png" alt="">';
   document.documentElement.appendChild(o);
-  setTimeout(function(){try{o.remove();st.remove();}catch(e){}},1900);
+  setTimeout(function(){try{o.remove();st.remove();}catch(e){}},1800);
 }catch(e){}})();</script>
   <title>SnowFinder — Comparateur de stations de ski en France et en Europe</title>
   <meta name="description" content="SnowFinder - Comparez - Trouvez - Skiez. + de 700 stations de ski dans 9 pays d'Europe, dont + de 200 en France : enneigement, pistes, forfaits, hébergements. Trouvez la station idéale pour votre niveau et budget.">
