@@ -26,10 +26,10 @@
   if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   sessionStorage.setItem("sf_intro","1");
   var st=document.createElement("style");
-  st.textContent="#sfIntro{position:fixed;inset:0;z-index:2147483000;background:#000;display:flex;align-items:center;justify-content:center;overflow:hidden;pointer-events:none;animation:sfiBg .4s ease .88s forwards}"+
-   "#sfIntro img{width:min(38vw,170px);height:auto;opacity:0;transform:scale(.55);animation:sfiLogo 1.3s linear forwards}"+
+  st.textContent="#sfIntro{position:fixed;inset:0;z-index:2147483000;background:#000;display:flex;align-items:center;justify-content:center;overflow:hidden;pointer-events:none;animation:sfiBg .5s ease 1.2s forwards}"+
+   "#sfIntro img{width:min(38vw,170px);height:auto;opacity:0;transform:scale(.55);animation:sfiLogo 1.7s linear forwards}"+
    "#sfIntro i{position:absolute;top:-6%;color:#fff;font-style:normal;line-height:1;opacity:0;animation:sfiFall linear forwards}"+
-   "@keyframes sfiLogo{0%{opacity:0;transform:scale(.04);animation-timing-function:cubic-bezier(.3,.15,.35,1)}8%{opacity:1}42%{opacity:1;transform:scale(1)}60%{opacity:1;transform:scale(1);animation-timing-function:cubic-bezier(.6,0,.9,.4)}100%{opacity:0;transform:scale(16)}}"+
+   "@keyframes sfiLogo{0%{opacity:0;transform:scale(.04);animation-timing-function:cubic-bezier(.3,.15,.35,1)}6%{opacity:1}44%{opacity:1;transform:scale(1)}54%{opacity:1;transform:scale(1);animation-timing-function:cubic-bezier(.45,0,.75,1)}100%{opacity:0;transform:scale(11)}}"+
    "@keyframes sfiBg{to{opacity:0;visibility:hidden}}"+
    "@keyframes sfiFall{0%{opacity:0;transform:translateY(0) rotate(0)}15%{opacity:.9}100%{opacity:0;transform:translateY(115vh) rotate(220deg)}}";
   document.documentElement.appendChild(st);
@@ -41,7 +41,7 @@
   }
   o.innerHTML=h+'<img src="/logo-intro.png" alt="">';
   document.documentElement.appendChild(o);
-  setTimeout(function(){try{o.remove();st.remove();}catch(e){}},1500);
+  setTimeout(function(){try{o.remove();st.remove();}catch(e){}},1900);
 }catch(e){}})();</script>
 <title>SnowFinder — Ski resort comparison tool for France and Europe</title>
 <meta content="SnowFinder - Compare - Discover - Ski. 700+ ski resorts across 9 European countries, including 200+ in France: snow reliability, runs, lift passes, accommodation. Find the ideal resort for your level and budget." name="description"/>
