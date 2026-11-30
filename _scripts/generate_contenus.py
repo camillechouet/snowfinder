@@ -43,6 +43,7 @@ MONTHS_SHORT = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.",
 ANCHOR_ARTICLES = "<!-- NOS DERNIERS ARTICLES -->"
 ANCHOR_DUELS = "<!-- DUEL DE STATIONS -->"
 ANCHOR_FOOTER = "<footer"
+ANCHOR_HEB = "<!-- HÉBERGEMENT CTA -->"   # le bloc duels s'arrête ici (l'hébergement est placé sous les duels)
 
 REQUIRED_ARTICLE = ("slug", "title", "category", "excerpt", "img", "date", "read_min")
 REQUIRED_DUEL = ("a", "b", "img")
@@ -354,7 +355,7 @@ def build_index(page: str, articles: list[dict], duels: list[dict]) -> tuple[str
     if err:
         return None, err
     badge = old_duel_badge(out)
-    return replace_block(out, ANCHOR_DUELS, ANCHOR_FOOTER, build_duels_block(duels, badge))
+    return replace_block(out, ANCHOR_DUELS, ANCHOR_HEB if ANCHOR_HEB in out else ANCHOR_FOOTER, build_duels_block(duels, badge))
 
 
 # ── Main ─────────────────────────────────────────────────────────────────────
