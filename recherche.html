@@ -1975,7 +1975,7 @@ function closeFilterPanel(){
       <span class="dl-ico">🏔️</span>
       <span class="dl-txt">
         <span class="dl-t">Voir les domaines</span>
-        <span class="dl-s">Les 50 grands domaines reliés</span>
+        <span class="dl-s" id="sfDomCount">Les 58 grands domaines reliés</span>
       </span>
       <span class="dl-go">→</span>
     </a>
@@ -3066,6 +3066,7 @@ function cardHook(s){
   if(score >= 4.5)         return `L'une des stations les mieux notées de SnowFinder. Skieurs conquis.`;
   return s.desc ? s.desc.split('.')[0] + '.' : `${km} km de pistes dans un cadre exceptionnel.`;
 }
+try{var _n={};Object.keys(GRAND_DOMAINS).forEach(function(k){_n[GRAND_DOMAINS[k].slug]=1;});var _c=Object.keys(_n).length,_e=document.getElementById('sfDomCount');if(_e&&_c>0)_e.textContent=_e.textContent.replace(/\d+/,_c);}catch(e){}
 
 function renderGrid(stations){
   const g=document.getElementById("grid"),e=document.getElementById("emptyState");
