@@ -6121,7 +6121,7 @@ def render_partenaires():
 
 
 def render_domaines_index():
-    """Page racine listant les 50 grands domaines skiables reliés."""
+    """Page racine listant les grands domaines skiables reliés."""
     massifs = sorted({d['massif'] for d in DOMAINES.values()})
     filtres = "".join(
         f'<button class="di-f" data-m="{m}">{m}</button>' for m in massifs
