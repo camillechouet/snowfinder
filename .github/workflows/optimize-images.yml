@@ -1,0 +1,79 @@
+name: Alléger les photos lourdes
+
+# Redimensionne et recompresse les photos trop lourdes de img/ (hero*, chalet-*, plans de pistes, photos de stations)
+# SANS changer leur nom ni leur format : aucune page n'est modifiée, seul le poids des fichiers baisse.
+# Chaque photo n'est traitée qu'une fois (poids noté dans img/optimized.json). Les épingles Pinterest (img/pins*) sont ignorées.
+#
+# Utilisation : Actions > « Alléger les photos lourdes » > Run workflow.
+#   · Essai d'abord : « essai » = oui (liste ce qui serait fait et le gain, sans rien modifier).
+#   · À relancer après l'envoi de nouvelles grosses photos.
+# Les originaux restent dans l'historique GitHub (retour en arrière possible).
+
+on:
+  workflow_dispatch:
+    inputs:
+      min_kb:
+        description: "Poids minimum (en Ko) à partir duquel une photo est traitée"
+        required: false
+        default: "200"
+      names:
+        description: "Ou noms précis, séparés par des virgules (ex. hero4.jpg,chalet-expedia.jpg) — facultatif"
+        required: false
+        default: ""
+      dry_run:
+        description: "Essai : lister sans modifier ?"
+        required: false
+        default: "oui"
+        type: choice
+        options:
+          - oui
+          - non
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pinterest-feed        # jamais en même temps que les flux Pinterest ni l'amélioration des photos
+
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Installer Pillow
+        run: pip install pillow
+
+      - name: Alléger les photos
+        env:
+          MIN_KB: ${{ github.event.inputs.min_kb }}
+          NAMES: ${{ github.event.inputs.names }}
+          DRY: ${{ github.event.inputs.dry_run }}
+        run: |
+          ARGS=""
+          if [ "$DRY" != "non" ]; then ARGS="--dry-run"; fi
+          python3 _scripts/optimize_images.py --min-kb "${MIN_KB:-200}" --names "$NAMES" $ARGS | tee /tmp/opt.log
+          { echo '### Photos allégées'; tail -n 1 /tmp/opt.log; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publier
+        if: ${{ github.event.inputs.dry_run == 'non' }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Aucun changement."
+            exit 0
+          fi
+          git config user.name "SnowFinder Bot"
+          git config user.email "bot@snowfinder.fr"
+          git add img
+          git commit -m "🗜️ Photos lourdes allégées"
+          for i in 1 2 3 4; do
+            git pull --rebase --autostash origin main && git push origin HEAD:main && exit 0
+            echo "Push refusé (tentative $i), nouvel essai dans 15 s…"; sleep 15
+          done
+          echo "Échec du push après 4 essais"; exit 1
