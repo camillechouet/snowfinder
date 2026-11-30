@@ -566,6 +566,7 @@ function expediaUrl(station, sid) {
 <!-- ══ FIN FILTRE PAYS ══ -->
 
 <script src="/stations-data.js"></script>
+<script>function sfThumb(u){return(typeof u==="string"&&/^\/img\/[^\/]+\.jpe?g$/i.test(u)&&!/^\/img\/(hero|chalet-|plan-|logo)/i.test(u))?u.replace("/img/","/img/thumbs/"):u}</script>
 <style id="sfTinderBg">body{background:linear-gradient(180deg,rgba(26,63,110,.93) 0%,rgba(42,96,152,.88) 30%,rgba(197,223,245,.93) 70%,rgba(222,238,249,.96) 100%),url('/img/laplagne1.jpg') center top/cover fixed no-repeat}</style>
 <!--sf-i18n--><link rel="alternate" hreflang="fr" href="https://snowfinder.fr/tinder.html"><link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/tinder.html"><link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/tinder.html"><!--/sf-i18n--></head>
 <body>
@@ -1735,9 +1736,14 @@ function showEnd(){
     var img = card.querySelector('.card-photo');
     if(!img) return;
     if(s.photo && s.photo.startsWith('/img/')){
+      // miniature légère d'abord ; si elle n'existe pas encore, photo d'origine
+      var tp = sfThumb(s.photo);
       var t = new Image();
-      t.onload = function(){ img.src = s.photo; };
-      t.src = s.photo;
+      t.onload = function(){ img.src = tp; };
+      if (tp !== s.photo) {
+        t.onerror = function(){ var t2 = new Image(); t2.onload = function(){ img.src = s.photo; }; t2.src = s.photo; };
+      }
+      t.src = tp;
     }
   });
 }

@@ -1570,6 +1570,7 @@ function expediaUrl(station, sid) {
 <!-- ══ FIN FILTRE PAYS ══ -->
 
 <script src="/stations-data.js"></script>
+<script>function sfThumb(u){return(typeof u==="string"&&/^\/img\/[^\/]+\.jpe?g$/i.test(u)&&!/^\/img\/(hero|chalet-|plan-|logo)/i.test(u))?u.replace("/img/","/img/thumbs/"):u}</script>
 <!--sf-i18n--><link rel="alternate" hreflang="fr" href="https://snowfinder.fr/recherche.html"><link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/recherche.html"><link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/recherche.html"><!--/sf-i18n--></head>
 <body>
 
@@ -3152,9 +3153,14 @@ function renderGrid(stations){
     // Niveau 1 : photo perso uploadée sur GitHub (/img/...)
     // Niveau 2 : une des 20 photos de secours choisies par Camille — rien d'autre.
     if (s.photo && s.photo.startsWith('/img/')) {
+      // Miniature légère (img/thumbs/) pour la carte ; si elle n'existe pas encore → photo d'origine → photo de secours
+      var thumb = sfThumb(s.photo), triedOrig = (thumb === s.photo);
       img.onload = function(){ this.style.opacity='1'; };
-      img.onerror = function(){ img.onerror=null; img.src = fallback; img.style.opacity='1'; };
-      img.src = s.photo;
+      img.onerror = function(){
+        if (!triedOrig) { triedOrig = true; img.src = s.photo; return; }
+        img.onerror=null; img.src = fallback; img.style.opacity='1';
+      };
+      img.src = thumb;
     } else {
       img.src = fallback;
       img.style.opacity = '1';
@@ -3274,6 +3280,13 @@ function checkImg(url){
   });
 }
 
+// Sonde l'existence d'une photo via sa miniature (légère) ; si la miniature n'existe pas encore, via l'original.
+// Renvoie toujours l'URL de l'ORIGINAL (galerie en grand), ou null si la photo n'existe pas.
+function probePhoto(slug,n){
+  const orig='/img/'+slug+n+'.jpg';
+  return checkImg(sfThumb(orig)).then(()=>orig).catch(()=>checkImg(orig).catch(()=>null));
+}
+
 // Retourne les URLs des photos perso disponibles pour une station.
 // Cherche /img/{photoSlug}1.jpg, /img/{photoSlug}2.jpg, ... (jusqu'au premier trou).
 // Convention de nommage : chamonix1.jpg, valthorens1.jpg, alpedhuez1.jpg, saintlarysoulan1.jpg.
@@ -3317,7 +3330,7 @@ async function getCustomPhotos(s, maxProbe){
 
   // Vérification en PARALLÈLE (jusqu'à maxProbe photos) pour accélérer vs séquentiel
   const promises=[];
-  for(let n=1;n<=maxProbe;n++) promises.push(checkImg('/img/'+slug+n+'.jpg').catch(()=>null));
+  for(let n=1;n<=maxProbe;n++) promises.push(probePhoto(slug,n));
   const raw=await Promise.all(promises);
   // Stopper au premier trou (convention : pas de gap)
   const results=[];
@@ -4545,8 +4558,8 @@ async function loadWikimediaCardPhoto(s, imgEl, maxProbe) {
     // Photo perso trouvée : l'appliquer (ou la laisser si déjà là)
     if(imgEl.src && imgEl.src.includes('/img/')) return; // déjà bonne
     imgEl.onload = function(){ this.style.opacity='1'; };
-    imgEl.onerror = function(){ this.onerror=null; };
-    imgEl.src = custom[0];
+    imgEl.onerror = function(){ this.onerror=null; this.src = custom[0]; };   // miniature absente → original
+    imgEl.src = sfThumb(custom[0]);
     return;
   }
   // Pas de photo perso → Wikimedia
