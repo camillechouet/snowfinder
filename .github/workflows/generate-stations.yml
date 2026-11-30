@@ -3,7 +3,7 @@ name: Generate Station Pages
 on:
   push:
     paths:
-      - 'recherche.html'
+      - 'index.html'
       - 'stations-data.js'
       - '_scripts/generate_stations.py'
   workflow_dispatch:   # permet de relancer manuellement

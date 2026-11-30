@@ -98,6 +98,9 @@ jobs:
       - name: Encart « Offres & bons plans » sur les pages (idempotent)
         run: python3 _scripts/add_offres.py
 
+      - name: Menu du bas — nouvel ordre des onglets (idempotent)
+        run: python3 _scripts/nav_actus.py
+
       - name: Menu PC sur les pages (idempotent)
         run: python3 _scripts/add_pcnav.py
 
@@ -121,6 +124,10 @@ jobs:
           if [ -n "$PIN" ]; then export PRICE_IN_PER_MTOK="$PIN"; fi
           if [ -n "$POUT" ]; then export PRICE_OUT_PER_MTOK="$POUT"; fi
           python3 _scripts/translate_site.py $ARGS
+
+      - name: Menu du bas sur les pages traduites (idempotent)
+        if: github.event.inputs.dry_run != 'true'
+        run: python3 _scripts/nav_actus.py
 
       - name: Menu PC sur les pages traduites (idempotent)
         if: github.event.inputs.dry_run != 'true'

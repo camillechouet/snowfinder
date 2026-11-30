@@ -6,7 +6,7 @@ on:
     branches: [main]
     paths:
       - '_scripts/generate_comparatifs.py'
-      - 'recherche.html'
+      - 'index.html'
       - 'stations-data.js'
       - 'duels_hebdo.json'
       - 'contenus.json'
