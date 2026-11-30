@@ -2143,12 +2143,6 @@ function closeFilterPanel(){
   </aside>
 
   <main class="main">
-    <div class="results-bar">
-      <div class="results-title"><span id="resultsCount">+200</span> stations trouvées<button type="button" class="sf-pays-sum" hidden></button></div>
-      <button class="results-filter-btn" id="btnFilters">🔍 <span>Filtres</span></button>
-    </div>
-    <div class="sf-pays-banner-slot"></div>
-    <div class="sf-pays-hidden" id="sfPaysHidden" hidden></div>
     <!-- STATION DU MOMENT — carte mise en avant en tête des résultats (à mettre à jour chaque mois) -->
     <div class="sf-sotm">
       <a class="sf-sotm-card" href="/station-du-moment/saint-francois-longchamp-ouverture-hiver-2026.html">
@@ -2186,6 +2180,12 @@ function closeFilterPanel(){
       .sf-sotm-sub{font-size:.74rem}
     }
     </style>
+    <div class="results-bar">
+      <div class="results-title"><span id="resultsCount">+200</span> stations trouvées<button type="button" class="sf-pays-sum" hidden></button></div>
+      <button class="results-filter-btn" id="btnFilters">🔍 <span>Filtres</span></button>
+    </div>
+    <div class="sf-pays-banner-slot"></div>
+    <div class="sf-pays-hidden" id="sfPaysHidden" hidden></div>
     <div class="grid" id="grid"></div>
     <div class="empty" id="emptyState" style="display:none">
       <h3>Aucune station trouvée</h3>
