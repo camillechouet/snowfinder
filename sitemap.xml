@@ -46,15 +46,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/enneigement.html"/>
   </url>
   <url>
-    <loc>https://snowfinder.fr/en/recherche.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/recherche.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/recherche.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/recherche.html"/>
-  </url>
-  <url>
     <loc>https://snowfinder.fr/enneigement.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
@@ -62,15 +53,6 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/enneigement.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/enneigement.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/enneigement.html"/>
-  </url>
-  <url>
-    <loc>https://snowfinder.fr/recherche.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/recherche.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/recherche.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/recherche.html"/>
   </url>
   <url>
     <loc>https://snowfinder.fr/comparateur.html</loc>
@@ -15094,6 +15076,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/favoris.html"/>
   </url>
   <url>
+    <loc>https://snowfinder.fr/en/recherche.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/recherche.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/recherche.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/recherche.html"/>
+  </url>
+  <url>
     <loc>https://snowfinder.fr/en/station-du-moment/le-lioran-tour-de-france-2026.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -15134,6 +15125,15 @@
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://snowfinder.fr/recherche.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/recherche.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/recherche.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/recherche.html"/>
   </url>
   <url>
     <loc>https://snowfinder.fr/station-du-moment/le-lioran-tour-de-france-2026.html</loc>
