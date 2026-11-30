@@ -25,7 +25,7 @@ from pathlib import Path
 
 BASE_URL = "https://snowfinder.fr"
 REPO_ROOT = Path(__file__).resolve().parent.parent
-RECHERCHE_HTML = REPO_ROOT / "recherche.html"
+RECHERCHE_HTML = REPO_ROOT / "index.html"   # la recherche est la page d'arrivée
 STATIONS_JS = REPO_ROOT / "stations-data.js"
 COMPARATIFS_DIR = REPO_ROOT / "comparatifs"
 SNIPPET_OUT = REPO_ROOT / "_scripts" / "_index_snippet.html"

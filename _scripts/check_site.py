@@ -25,7 +25,7 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parent.parent
 DOSSIERS_PAGES = ["stations", "domaines", "comparatifs", "articles"]
-PAGES_RACINE = ["index.html", "recherche.html", "comparateur.html", "enneigement.html",
+PAGES_RACINE = ["index.html", "actus-bons-plans.html", "comparateur.html", "enneigement.html",
                 "hebergement.html", "tinder.html", "favoris.html", "domaines.html"]
 EXT_IMAGES = (".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg", ".avif", ".ico")
 
@@ -114,11 +114,11 @@ def main() -> int:
             err("Page station manquante", n)
 
     # ── 4. Coordonnées ───────────────────────────────────────────────────────
-    rech = (ROOT / "recherche.html").read_text(encoding="utf-8")
+    rech = (ROOT / "index.html").read_text(encoding="utf-8")
     m = re.search(r"const COORDS_MAP\s*=\s*(\{.*?\});", rech, re.S)
     coords = json.loads(m.group(1)) if m else {}
     if not coords:
-        err("Coordonnées", "tableau COORDS_MAP introuvable dans recherche.html")
+        err("Coordonnées", "tableau COORDS_MAP introuvable dans index.html")
     for n in noms:
         c = coords.get(n)
         if not c:

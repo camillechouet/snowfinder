@@ -3,7 +3,7 @@
 generate_contenus.py — SnowFinder
 ─────────────────────────────────
 Lit le manifeste contenus.json et reconstruit, sans toucher au reste du site :
-  1. index.html            : bloc « Nos derniers articles » (1 héros + 2 bandeaux)
+  1. actus-bons-plans.html : bloc « Nos derniers articles » (1 héros + 2 bandeaux)
                              bloc « Duel de stations »      (1 héros + 2 bandeaux)
   2. toutes-les-actus.html : grille complète des articles (articles/ ou racine)
 
@@ -397,11 +397,11 @@ def main() -> None:
             path.write_text(new, encoding="utf-8")
             print(f"✏️  {path.relative_to(root)} : mis à jour")
 
-    index = root / "index.html"
+    index = root / "actus-bons-plans.html"   # ex-accueil : actus, bons plans, duels
     if index.exists():
         apply(index, lambda t: build_index(t, articles, duels))
     else:
-        print("⚠️  index.html introuvable")
+        print("⚠️  actus-bons-plans.html introuvable")
 
     actus_candidates = [root / "articles" / "toutes-les-actus.html", root / "toutes-les-actus.html"]
     found = [p for p in actus_candidates if p.exists()]

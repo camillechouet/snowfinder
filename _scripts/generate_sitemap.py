@@ -54,7 +54,7 @@ EXCLUDED_PATTERNS = (
 # (motif de chemin, priorité, changefreq)
 RULES = [
     ("index.html",            "1.0", "daily"),
-    ("recherche.html",        "0.9", "daily"),
+    ("actus-bons-plans.html", "0.8", "daily"),
     ("enneigement.html",      "0.9", "daily"),
     ("domaines.html",         "0.9", "weekly"),
     ("station-du-moment.html","0.8", "weekly"),

@@ -5,7 +5,7 @@ SnowFinder — Générateur de pages statiques par station
 Modifiez la fonction render_page() pour changer le design
 de toutes les pages stations d'un coup.
 
-Déclenchement automatique via GitHub Actions quand recherche.html ou stations-data.js change.
+Déclenchement automatique via GitHub Actions quand index.html (recherche) ou stations-data.js change.
 Ou manuellement : python3 _scripts/generate_stations.py
 """
 import re, json, unicodedata, os, sys, hashlib, math
@@ -1911,10 +1911,10 @@ def render_expo_html(s):
           </div>
         </div>'''
 
-# Charger les données depuis recherche.html
+# Charger les données depuis index.html (page de recherche)
 script_dir = os.path.dirname(os.path.abspath(__file__))
 root_dir = os.path.dirname(script_dir)
-recherche_path = os.path.join(root_dir, 'recherche.html')
+recherche_path = os.path.join(root_dir, 'index.html')   # la recherche est la page d'arrivée (index.html)
 
 with open(recherche_path, 'r', encoding='utf-8') as f:
     content = f.read()
@@ -2165,7 +2165,7 @@ if m_coords:
     except Exception as e:
         print(f"⚠ Erreur parsing COORDS: {e}")
 else:
-    print("⚠ const COORDS non trouvé dans recherche.html — la météo sera désactivée")
+    print("⚠ const COORDS non trouvé dans index.html — la météo sera désactivée")
 
 # Index par massif pour les liens internes (repli si pas de coordonnées GPS)
 by_massif = {}
