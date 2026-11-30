@@ -13,6 +13,36 @@
   var l=String(navigator.language||"fr").toLowerCase();
   if(l.indexOf("fr")!==0 && !/[?&]nolang/.test(location.search)) location.replace("/en/index.html");
 }catch(e){}})();</script>
+<!-- ANIMATION D'OUVERTURE (app uniquement) : fond noir, flocons, le logo grossit vers l'écran (~1 s) puis la page apparaît.
+     Ne bloque rien (la page se charge dessous), une seule fois par ouverture de l'app. Aperçu dans un navigateur : ajouter ?intro=1 à l'adresse. -->
+<link as="image" href="/logo-intro.png" rel="preload"/>
+<script>(function(){try{
+  var force=/[?&]intro=1/.test(location.search);
+  var inApp=(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||(document.referrer||"").indexOf("android-app://")===0;
+  if(!inApp&&!force) return;
+  if(!force&&sessionStorage.getItem("sf_intro")) return;
+  var l=String(navigator.language||"fr").toLowerCase();
+  if(!force&&l.indexOf("fr")!==0&&location.pathname.indexOf("/en/")!==0&&!/[?&]nolang/.test(location.search)) return; // va être redirigé vers /en/ : l'animation se jouera là-bas
+  if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  sessionStorage.setItem("sf_intro","1");
+  var st=document.createElement("style");
+  st.textContent="#sfIntro{position:fixed;inset:0;z-index:2147483000;background:#000;display:flex;align-items:center;justify-content:center;overflow:hidden;pointer-events:none;animation:sfiBg .4s ease .62s forwards}"+
+   "#sfIntro img{width:min(46vw,200px);height:auto;border-radius:50%;opacity:0;transform:scale(.55);animation:sfiLogo 1s cubic-bezier(.4,0,.2,1) forwards}"+
+   "#sfIntro i{position:absolute;top:-6%;color:#fff;font-style:normal;line-height:1;opacity:0;animation:sfiFall linear forwards}"+
+   "@keyframes sfiLogo{0%{opacity:0;transform:scale(.55)}28%{opacity:1;transform:scale(1)}55%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(14)}}"+
+   "@keyframes sfiBg{to{opacity:0;visibility:hidden}}"+
+   "@keyframes sfiFall{0%{opacity:0;transform:translateY(0) rotate(0)}15%{opacity:.9}100%{opacity:0;transform:translateY(115vh) rotate(220deg)}}";
+  document.documentElement.appendChild(st);
+  var o=document.createElement("div"); o.id="sfIntro"; o.setAttribute("aria-hidden","true");
+  var h="";
+  for(var k=0;k<26;k++){
+    var sz=10+Math.round(Math.random()*16), x=Math.round(Math.random()*100), d=(Math.random()*.35).toFixed(2), t=(.8+Math.random()*.7).toFixed(2);
+    h+='<i style="left:'+x+'%;font-size:'+sz+'px;animation-duration:'+t+'s;animation-delay:'+d+'s">&#10052;</i>';
+  }
+  o.innerHTML=h+'<img src="/logo-intro.png" alt="">';
+  document.documentElement.appendChild(o);
+  setTimeout(function(){try{o.remove();st.remove();}catch(e){}},1200);
+}catch(e){}})();</script>
 <title>SnowFinder — Ski resort comparison tool for France and Europe</title>
 <meta content="SnowFinder - Compare - Discover - Ski. 700+ ski resorts across 9 European countries, including 200+ in France: snow reliability, runs, lift passes, accommodation. Find the ideal resort for your level and budget." name="description"/>
 
