@@ -98,6 +98,9 @@ jobs:
       - name: Encart « Offres & bons plans » sur les pages (idempotent)
         run: python3 _scripts/add_offres.py
 
+      - name: Menu PC sur les pages (idempotent)
+        run: python3 _scripts/add_pcnav.py
+
       - name: Traduire
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -118,6 +121,10 @@ jobs:
           if [ -n "$PIN" ]; then export PRICE_IN_PER_MTOK="$PIN"; fi
           if [ -n "$POUT" ]; then export PRICE_OUT_PER_MTOK="$POUT"; fi
           python3 _scripts/translate_site.py $ARGS
+
+      - name: Menu PC sur les pages traduites (idempotent)
+        if: github.event.inputs.dry_run != 'true'
+        run: python3 _scripts/add_pcnav.py
 
       - name: Sitemap (avec hreflang fr/en)
         if: github.event.inputs.dry_run != 'true'
