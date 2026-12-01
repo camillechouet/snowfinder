@@ -216,10 +216,22 @@
       var I = document.createElement('aside'); I.id = 'sfc-inline'; I.className = 'sfc-inl';
       I.setAttribute('aria-label', EN ? 'Partner' : 'Partenaire');
       var one = sel.left || sel.right; I.innerHTML = cardHtml(one);
-      var snow = PAGE.noInline ? null : document.querySelector('.snow-strip'); /* encart téléphone : juste sous le bandeau Enneigement */
-      if (snow && snow.parentNode) snow.parentNode.insertBefore(I, snow.nextSibling);
+      var snow = (PAGE.noInline || PAGE.key === 'recherche') ? null : document.querySelector('.snow-strip'); /* encart téléphone : juste sous le bandeau Enneigement */
+      if (PAGE.key === 'recherche') {
+        /* recherche, téléphone : l'encart s'insère dans la liste, après la 4e station (la grille est reconstruite à chaque filtre) */
+        I.style.gridColumn = '1 / -1';
+        var G = document.getElementById('grid'), busy = false;
+        var place = function () {
+          if (!G || busy) return; busy = true;
+          var cards = G.querySelectorAll(':scope > .card');
+          if (cards.length >= 4) { if (I.previousElementSibling !== cards[3]) G.insertBefore(I, cards[3].nextSibling); }
+          else if (I.parentNode === G) G.removeChild(I);
+          busy = false;
+        };
+        if (G) { new MutationObserver(place).observe(G, { childList: true }); place(); }
+      } else if (snow && snow.parentNode) snow.parentNode.insertBefore(I, snow.nextSibling);
       else if (PAGE.inlineFirst && sep) sep.insertBefore(I, sep.firstChild); /* en tête du contenu, sous la barre fixe du téléphone */
-      else if (sep.parentNode && !PAGE.noInline) sep.parentNode.insertBefore(I, sep);
+      else if (sep.parentNode && !PAGE.noInline && PAGE.key !== 'recherche') sep.parentNode.insertBefore(I, sep);
 
       document.addEventListener('click', function (ev) {
         var a = ev.target && ev.target.closest ? ev.target.closest('.sfc-link') : null;
