@@ -14,7 +14,7 @@
 }catch(e){}})();</script>
 <!-- ANIMATION D'OUVERTURE (app uniquement) : fond noir, le pin (même taille que l'écran de démarrage Android) reste un instant au milieu pendant que quelques flocons flottent,
      recule très légèrement, puis fonce vers le visiteur (la page n'est jamais visible pendant l'avancée). Une seule fois par ouverture de l'app.
-     Aperçu dans un navigateur : ajouter ?intro=1 à l'adresse. Réglage de la taille du pin : variable --w (33.7vw = taille de l'écran de démarrage de l'app). -->
+     Aperçu dans un navigateur : ajouter ?intro=1 à l'adresse. Réglage de la taille du pin : variable --w (141px = taille du pin sur l écran de démarrage de l app). -->
 <link rel="preload" as="image" href="/logo-intro.png">
 <script>(function(){try{
   var force=/[?&]intro=1/.test(location.search);
@@ -27,7 +27,7 @@
   sessionStorage.setItem("sf_intro","1");
   var T=1.35; // durée totale (s)
   var st=document.createElement("style");
-  st.textContent="#sfIntro{position:fixed;inset:0;z-index:2147483000;overflow:hidden;pointer-events:none;background:#000;--w:33.7vw;animation:sfiOut "+T+"s linear forwards}"+
+  st.textContent="#sfIntro{position:fixed;inset:0;z-index:2147483000;overflow:hidden;pointer-events:none;background:#000;--w:141px;animation:sfiOut "+T+"s linear forwards}"+
    "#sfIntro img{position:absolute;left:50%;top:50%;width:var(--w);height:auto;margin:0;transform:translate(-50%,-50%) scale(1);will-change:transform;animation:sfiPin "+T+"s linear forwards}"+
    "#sfIntro i{position:absolute;color:#fff;font-style:normal;line-height:1;opacity:0;animation:sfiDrift linear forwards}"+
    "@keyframes sfiOut{0%,85.2%{opacity:1}100%{opacity:0}}"+
