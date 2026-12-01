@@ -94,7 +94,7 @@
   try {
     var EN = String(document.documentElement.getAttribute('lang') || 'fr').toLowerCase().indexOf('en') === 0;
     var forced = /[?&]colonnes=1/.test(location.search);
-    var GAP = 14, MIN_W = 128, MAX_W = 190;
+    var GAP = 14, MIN_W = 128, MAX_W = 165;
 
     function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
     function safeUrl(u) { return /^https?:\/\//i.test(String(u || '')) ? u : ''; }
@@ -109,11 +109,12 @@
       { re: /^\/comparatifs\/tous-les-comparatifs\.html$/, key: 'duels', top: '.page', box: '.page' },
       { re: /^\/articles\/toutes-les-actus\.html$/, key: 'actus', top: '.wrap', box: '.wrap' },
       { re: /^\/station-du-moment\/toutes-les-stations-du-moment\.html$/, key: 'moment', top: '.wrap', box: '.wrap' },
-      { re: /^\/enneigement\.html$/, key: 'meteo', top: '.snow-hero', box: '.snow-hero-inner', fixed: 900, maxw: 190, edge: true, end: '.snow-hero' },
-      { re: /^\/hebergement\.html$/, key: 'hebergement', top: '.page-wrap', box: '.heb-hero-inner', fixed: 900, offset: 70, maxw: 190, edge: true, inlineFirst: true, end: '.heb-hero' },
-      { re: /^\/tinder\.html$/, key: 'tinder', top: '.page-wrap', box: '.quiz-content-wrap', fixed: 1000, offset: 70, inlineFirst: true },
-      { re: /^\/comparateur\.html$/, key: 'comparateur', top: '.hero', box: '.container', fixed: 900 }
+      { re: /^\/enneigement\.html$/, key: 'meteo', top: '.snow-hero', box: '.snow-hero-inner', fixed: 900, edge: true, end: '.snow-hero' },
+      { re: /^\/hebergement\.html$/, key: 'hebergement', top: '.page-wrap', box: '.heb-hero-inner', fixed: 900, offset: 70, edge: true, inlineFirst: true, end: '.heb-hero' },
+      { re: /^\/tinder\.html$/, key: 'tinder', top: '.page-wrap', box: '.quiz-content-wrap', fixed: 1000, offset: 70, edge: true, inlineFirst: true },
+      { re: /^\/comparateur\.html$/, key: 'comparateur', top: '.hero', box: '.container', fixed: 900, edge: true }
     ];
+    PAGES.forEach(function (p) { p.edge = true; }); /* emplacement uniforme : colonnes au bord de l'écran, même largeur */
     var PAGE = null;
     PAGES.forEach(function (p) { if (!PAGE && p.re.test(PATH)) PAGE = p; });
     if (!PAGE) return;
