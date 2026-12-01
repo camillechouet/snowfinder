@@ -1846,6 +1846,66 @@ document.getElementById("eteOverlay").addEventListener("click", e => {
 @keyframes sotwPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(1.6)}}
 @media(min-width:1024px){.sf-sotm{padding:12px 24px;min-height:88px}.sf-sotm-name{font-size:1.8rem}.sf-sotm-badge{font-size:.66rem}.sf-sotm-all{font-size:.7rem}}
 </style>
+<style>
+.snow-strip{background:var(--blue-dark);color:white;padding:10px 24px;overflow:hidden}
+.snow-strip-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:16px}
+.snow-strip-label{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--wood-light);white-space:nowrap;flex-shrink:0}
+.snow-items{display:flex;gap:0;overflow:hidden;flex:1}
+.snow-track{display:flex;gap:20px;animation:snowMarquee 40s linear infinite;padding-right:20px}
+.snow-track:hover{animation-play-state:paused}
+@keyframes snowMarquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.snow-item{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:.82rem;padding:4px 12px;background:rgba(255,255,255,.1);border-radius:20px;flex-shrink:0}
+.snow-item .sn{font-weight:600}
+.snow-item .sv{color:var(--wood-light);font-size:.78rem}
+</style>
+<!-- SNOW CONDITIONS TICKER -->
+<div class="snow-strip">
+<div class="snow-strip-inner">
+<span class="snow-strip-label">❄ Snow depth</span>
+<div class="snow-items" id="snowTickerItems">
+<div class="snow-track"><div class="snow-item"><span class="sn" style="opacity:.6">Loading…</span></div></div>
+</div>
+</div>
+</div>
+<script>
+(function(){
+  // Hauteurs de neige RÉELLES (relevés officiels des stations), lues dans neige.json
+  // (mis à jour 2 fois par jour par le workflow « Relevés de neige »).
+  // Format : {"stations":{"Tignes":{"haut":120,"bas":60,"alt_haut":3450,"alt_bas":1550,"date":"2026-11-02"}, ...}}
+  // Règle : aucune valeur estimée. Un domaine n'apparaît que s'il a un relevé haut ET bas de moins de 4 jours.
+  async function loadTicker() {
+    const wrap = document.getElementById('snowTickerItems');
+    if(!wrap) return;
+    let src = {};
+    try {
+      const r = await fetch('/neige.json?v=' + Date.now(), {cache:'no-store'});
+      if(r.ok) src = (await r.json()).stations || {};
+    } catch(e) {}
+
+    const now = Date.now();
+    const data = Object.entries(src)
+      .map(([name, d]) => ({name, d}))
+      .filter(x => x.d && Number.isFinite(x.d.haut) && Number.isFinite(x.d.bas)
+                   && x.d.date && (now - new Date(x.d.date + 'T12:00:00').getTime()) < 4.5 * 86400000)
+      .sort((a,b) => b.d.haut - a.d.haut);
+
+    if(!data.length){
+      wrap.innerHTML = '<div class="snow-track"><div class="snow-item"><span class="sn" style="opacity:.8">Official upper / lower slope snow readings from the opening of the resorts</span></div></div>';
+      return;
+    }
+
+    const itemsHTML = data.map(x =>
+      `<div class="snow-item"><span class="sn">${x.name}</span><span class="sv"><strong>${x.d.haut}</strong><span style="opacity:.6">/</span>${x.d.bas} cm</span></div>`
+    ).join('');
+
+    wrap.innerHTML = `<div class="snow-track" id="snowTrack">${itemsHTML}${itemsHTML}</div>`;
+    const track = document.getElementById('snowTrack');
+    if(track) track.style.animationDuration = (data.length * 3.2) + 's';
+  }
+
+  loadTicker();
+})();
+</script>
 <!-- CARTE INTERACTIVE -->
 <div class="map-section">
 <button class="map-toggle-btn" id="mapToggleBtn" onclick="toggleMap()">🗺 See the resort map <span class="arrow">▼</span></button>
@@ -1921,8 +1981,9 @@ function closeFilterPanel(){
 /* Raccourcis « Trouver rapidement » intégrés au hero de la recherche */
 .search-hero-inner{max-width:700px!important}
 .search-hero h1{text-wrap:balance}
-.sf-hq{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-top:14px}
-.sf-hq a{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;background:rgba(255,255,255,.95);border:1.5px solid #fff;box-shadow:0 3px 12px rgba(8,25,50,.28);border-radius:30px;font-size:.82rem;font-weight:700;color:#12355b;text-decoration:none;transition:background .18s,transform .18s}
+.sf-hq-wrap{max-width:700px;margin:0 auto;padding:12px 12px 2px}
+.sf-hq{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-top:0}
+.sf-hq a{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;background:rgba(255,255,255,.95);border:1.5px solid #cfe3f2;box-shadow:0 2px 8px rgba(8,25,50,.12);border-radius:30px;font-size:.82rem;font-weight:700;color:#12355b;text-decoration:none;transition:background .18s,transform .18s}
 .sf-hq a:hover{background:#fff;transform:translateY(-2px);box-shadow:0 6px 16px rgba(8,25,50,.35)}
 .sf-hq .qs{display:none}
 @media(max-width:600px){
@@ -1941,10 +2002,12 @@ function closeFilterPanel(){
 <input autocomplete="off" class="search-hero-input" id="heroSearchInput" oninput="heroSearch(false)" onkeydown="if(event.key==='Enter') heroSearch(true)" placeholder="Resort, mountain range, region…" type="text"/>
 <button class="search-hero-btn" onclick="heroSearch(true)">Search →</button>
 </div>
-<div aria-label="Find quickly" class="sf-hq"><a href="/en/index.html?budget=eco"><span class="qe">💰</span><span class="ql">Small budget</span><span class="qs">Budget</span></a> <a href="/en/index.html?amb=famille"><span class="qe">👨‍👩‍👧</span><span class="ql">With the family</span><span class="qs">Family</span></a> <a href="/en/index.html?niv=avance,expert"><span class="qe">🎿</span><span class="ql">Expert skiing</span><span class="qs">Expert</span></a> <a href="/en/index.html?alt_sommet=high,vhigh"><span class="qe">❄️</span><span class="ql">Guaranteed snow</span><span class="qs">Snow</span></a> <a href="/en/index.html?amb=luxe"><span class="qe">💎</span><span class="ql">Luxury resort</span><span class="qs">Luxury</span></a></div>
 <a href="javascript:void(0)" onclick="openIaPanel()" onmouseout="this.style.background='rgba(255,255,255,.15)'" onmouseover="this.style.background='rgba(255,255,255,.25)'" style="display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:10px 20px;background:rgba(255,255,255,.15);backdrop-filter:blur(8px);border:1.5px solid rgba(255,255,255,.4);border-radius:30px;color:white;font-size:.85rem;font-weight:600;text-decoration:none;transition:background .2s">✨ Have something specific in mind? Ask the AI Advisor</a>
 <div id="sfPartnersSlot"></div>
 </div>
+</div>
+<div class="sf-hq-wrap">
+<div aria-label="Find quickly" class="sf-hq"><a href="/en/index.html?budget=eco"><span class="qe">💰</span><span class="ql">Small budget</span><span class="qs">Budget</span></a> <a href="/en/index.html?amb=famille"><span class="qe">👨‍👩‍👧</span><span class="ql">With the family</span><span class="qs">Family</span></a> <a href="/en/index.html?niv=avance,expert"><span class="qe">🎿</span><span class="ql">Expert skiing</span><span class="qs">Expert</span></a> <a href="/en/index.html?alt_sommet=high,vhigh"><span class="qe">❄️</span><span class="ql">Guaranteed snow</span><span class="qs">Snow</span></a> <a href="/en/index.html?amb=luxe"><span class="qe">💎</span><span class="ql">Luxury resort</span><span class="qs">Luxury</span></a></div>
 </div>
 <div class="layout">
 <aside class="sidebar" id="filterSidebar">
@@ -4083,7 +4146,7 @@ function updateSaisonUI(saison) {
   // Snow strip / ticker
   const stripLabel = document.querySelector('.snow-strip-label');
   if(stripLabel) {
-    stripLabel.textContent = saison === 'winter' ? '❄ Conditions' : '🌿 Activities';
+    stripLabel.textContent = saison === 'winter' ? '❄ Snow depth' : '🌿 Activities';
   }
   
   // Hero
