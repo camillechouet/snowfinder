@@ -14144,6 +14144,9 @@
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/comparatifs/combloux-vs-les-contamines-montjoie.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/comparatifs/combloux-vs-les-contamines-montjoie.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/comparatifs/combloux-vs-les-contamines-montjoie.html"/>
   </url>
   <url>
     <loc>https://snowfinder.fr/comparatifs/courchevel-vs-meribel.html</loc>
@@ -14369,6 +14372,15 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/comparatifs/chatel-vs-morillon.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/comparatifs/chatel-vs-morillon.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/comparatifs/chatel-vs-morillon.html"/>
+  </url>
+  <url>
+    <loc>https://snowfinder.fr/en/comparatifs/combloux-vs-les-contamines-montjoie.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/comparatifs/combloux-vs-les-contamines-montjoie.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/comparatifs/combloux-vs-les-contamines-montjoie.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/comparatifs/combloux-vs-les-contamines-montjoie.html"/>
   </url>
   <url>
     <loc>https://snowfinder.fr/en/comparatifs/courchevel-vs-meribel.html</loc>
@@ -14636,6 +14648,9 @@
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/articles/louer-ou-acheter-ses-skis-en-2026-2027-prix-formules-de-location-et.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/articles/louer-ou-acheter-ses-skis-en-2026-2027-prix-formules-de-location-et.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/articles/louer-ou-acheter-ses-skis-en-2026-2027-prix-formules-de-location-et.html"/>
   </url>
   <url>
     <loc>https://snowfinder.fr/articles/meilleures-stations-ski-debutants-france.html</loc>
@@ -14906,6 +14921,15 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/articles/la-clusaz-usine-a-champions-freestyle.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/articles/la-clusaz-usine-a-champions-freestyle.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/articles/la-clusaz-usine-a-champions-freestyle.html"/>
+  </url>
+  <url>
+    <loc>https://snowfinder.fr/en/articles/louer-ou-acheter-ses-skis-en-2026-2027-prix-formules-de-location-et.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/articles/louer-ou-acheter-ses-skis-en-2026-2027-prix-formules-de-location-et.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/articles/louer-ou-acheter-ses-skis-en-2026-2027-prix-formules-de-location-et.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/articles/louer-ou-acheter-ses-skis-en-2026-2027-prix-formules-de-location-et.html"/>
   </url>
   <url>
     <loc>https://snowfinder.fr/en/articles/meilleures-stations-ski-debutants-france.html</loc>
