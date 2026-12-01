@@ -1943,37 +1943,17 @@ document.getElementById("eteOverlay").addEventListener("click", e => {
 <style>
 .sf-sotm{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:92px;padding:12px 14px;overflow:hidden;border-bottom:2px solid #e8b64f;background:#1f4d3a}
 .sf-sotm-img{position:absolute;inset:0;background:center 45%/cover no-repeat}
-.sf-sotm-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,28,16,.9) 0%,rgba(10,28,16,.62) 55%,rgba(10,28,16,.4) 100%)}
+.sf-sotm-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,28,16,.68) 0%,rgba(10,28,16,.36) 55%,rgba(10,28,16,.1) 100%)}
 .sf-sotm-main{position:relative;z-index:1;display:flex;flex-direction:column;gap:5px;min-width:0;flex:1;text-decoration:none}
 .sf-sotm-badge{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;font-size:.6rem;font-weight:800;color:#e8b64f;text-transform:uppercase;letter-spacing:.07em;white-space:nowrap}
 .sf-sotm-badge i{width:6px;height:6px;background:#e8b64f;border-radius:50%;display:inline-block;animation:sotwPulse 2s infinite}
-.sf-sotm-name{font-family:'DM Serif Display',serif;font-style:italic;font-size:1.3rem;line-height:1.05;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sf-sotm-name{font-family:'DM Serif Display',serif;font-style:italic;text-shadow:0 1px 8px rgba(0,0,0,.55);font-size:1.3rem;line-height:1.05;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sf-sotm-side{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0}
 .sf-sotm-cta{background:#fff;color:#0d2240;padding:8px 16px;border-radius:18px;font-size:.82rem;font-weight:800;text-decoration:none;white-space:nowrap}
 .sf-sotm-all{font-size:.62rem;font-weight:700;color:#e8b64f;text-decoration:none;white-space:nowrap}
 @keyframes sotwPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(1.6)}}
 @media(min-width:1024px){.sf-sotm{padding:12px 24px;min-height:88px}.sf-sotm-name{font-size:1.8rem}.sf-sotm-badge{font-size:.66rem}.sf-sotm-all{font-size:.7rem}}
 </style>
-
-<!-- CARTE INTERACTIVE -->
-<div class="map-section">
-  <button class="map-toggle-btn" id="mapToggleBtn" onclick="toggleMap()">
-    🗺 Voir la carte des stations <span class="arrow">▼</span>
-  </button>
-  <div id="mapContainer">
-    <div id="map"></div>
-    <div class="map-legend">
-      <div class="map-legend-item"><div class="map-dot" style="background:#1a5a8a"></div> Alpes du Nord</div>
-      <div class="map-legend-item"><div class="map-dot" style="background:#c49a6c"></div> Alpes du Sud</div>
-      <div class="map-legend-item"><div class="map-dot" style="background:#4aaa5a"></div> Pyrénées</div>
-      <div class="map-legend-item"><div class="map-dot" style="background:#5a9848"></div> Vosges</div>
-      <div class="map-legend-item"><div class="map-dot" style="background:#6888a8"></div> Jura</div>
-      <div class="map-legend-item"><div class="map-dot" style="background:#a87840"></div> Massif Central</div>
-      <div class="map-legend-item"><div class="map-dot" style="background:#3aa868"></div> Corse</div>
-    </div>
-  </div>
-</div>
-
 
 <!-- PANNEAU FILTRES MOBILE -->
 <div class="fp-overlay" id="fpOverlay" onclick="closeFilterPanel()"></div>
@@ -2041,14 +2021,14 @@ function closeFilterPanel(){
 .search-hero-inner{max-width:700px!important}
 .search-hero h1{text-wrap:balance}
 .search-hero h1{margin-bottom:20px}
-@media(min-width:900px){.search-hero{min-height:clamp(540px,46vw,760px);background-position:center 58%!important;align-items:flex-start!important;padding-top:44px!important}}
+@media(min-width:900px){.search-hero{min-height:clamp(430px,31vw,520px);background-position:center 40%!important;align-items:flex-start!important;padding-top:40px!important}}
 .search-hero{padding-bottom:64px!important}
 .sf-hq{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-top:14px}
 .sf-hq a{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;background:rgba(12,45,100,.42);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1.5px solid rgba(255,255,255,.5);box-shadow:none;border-radius:30px;font-size:.82rem;font-weight:700;color:#fff;text-decoration:none;transition:background .18s,transform .18s}
 .sf-hq a:hover{background:rgba(12,45,100,.6);transform:translateY(-2px)}
 .sf-hq .qs{display:none}
 @media(max-width:600px){
-  .search-hero{padding-bottom:140px!important}
+  .search-hero{padding-bottom:180px!important}
   .sf-hq{flex-wrap:nowrap;gap:5px}
   .sf-hq a{flex:1 1 0;min-width:0;flex-direction:column;justify-content:center;gap:3px;padding:8px 2px;border-radius:14px;font-size:.7rem;text-align:center}
   .sf-hq .qe{font-size:1.15rem;line-height:1}
@@ -2139,6 +2119,25 @@ function closeFilterPanel(){
   loadTicker();
 })();
 </script>
+
+<!-- CARTE INTERACTIVE -->
+<div class="map-section">
+  <button class="map-toggle-btn" id="mapToggleBtn" onclick="toggleMap()">
+    🗺 Voir la carte des stations <span class="arrow">▼</span>
+  </button>
+  <div id="mapContainer">
+    <div id="map"></div>
+    <div class="map-legend">
+      <div class="map-legend-item"><div class="map-dot" style="background:#1a5a8a"></div> Alpes du Nord</div>
+      <div class="map-legend-item"><div class="map-dot" style="background:#c49a6c"></div> Alpes du Sud</div>
+      <div class="map-legend-item"><div class="map-dot" style="background:#4aaa5a"></div> Pyrénées</div>
+      <div class="map-legend-item"><div class="map-dot" style="background:#5a9848"></div> Vosges</div>
+      <div class="map-legend-item"><div class="map-dot" style="background:#6888a8"></div> Jura</div>
+      <div class="map-legend-item"><div class="map-dot" style="background:#a87840"></div> Massif Central</div>
+      <div class="map-legend-item"><div class="map-dot" style="background:#3aa868"></div> Corse</div>
+    </div>
+  </div>
+</div>
 
 <div class="layout">
 
