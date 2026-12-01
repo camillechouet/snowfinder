@@ -1981,9 +1981,8 @@ function closeFilterPanel(){
 /* Raccourcis « Trouver rapidement » intégrés au hero de la recherche */
 .search-hero-inner{max-width:700px!important}
 .search-hero h1{text-wrap:balance}
-.sf-hq-wrap{max-width:700px;margin:0 auto;padding:12px 12px 2px}
-.sf-hq{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-top:0}
-.sf-hq a{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;background:rgba(255,255,255,.95);border:1.5px solid #cfe3f2;box-shadow:0 2px 8px rgba(8,25,50,.12);border-radius:30px;font-size:.82rem;font-weight:700;color:#12355b;text-decoration:none;transition:background .18s,transform .18s}
+.sf-hq{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.sf-hq a{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;background:rgba(255,255,255,.95);border:1.5px solid #fff;box-shadow:0 3px 12px rgba(8,25,50,.28);border-radius:30px;font-size:.82rem;font-weight:700;color:#12355b;text-decoration:none;transition:background .18s,transform .18s}
 .sf-hq a:hover{background:#fff;transform:translateY(-2px);box-shadow:0 6px 16px rgba(8,25,50,.35)}
 .sf-hq .qs{display:none}
 @media(max-width:600px){
@@ -2002,12 +2001,10 @@ function closeFilterPanel(){
 <input autocomplete="off" class="search-hero-input" id="heroSearchInput" oninput="heroSearch(false)" onkeydown="if(event.key==='Enter') heroSearch(true)" placeholder="Resort, mountain range, region…" type="text"/>
 <button class="search-hero-btn" onclick="heroSearch(true)">Search →</button>
 </div>
+<div aria-label="Find quickly" class="sf-hq"><a href="/en/index.html?budget=eco"><span class="qe">💰</span><span class="ql">Small budget</span><span class="qs">Budget</span></a> <a href="/en/index.html?amb=famille"><span class="qe">👨‍👩‍👧</span><span class="ql">With the family</span><span class="qs">Family</span></a> <a href="/en/index.html?niv=avance,expert"><span class="qe">🎿</span><span class="ql">Expert skiing</span><span class="qs">Expert</span></a> <a href="/en/index.html?alt_sommet=high,vhigh"><span class="qe">❄️</span><span class="ql">Guaranteed snow</span><span class="qs">Snow</span></a> <a href="/en/index.html?amb=luxe"><span class="qe">💎</span><span class="ql">Luxury resort</span><span class="qs">Luxury</span></a></div>
 <a href="javascript:void(0)" onclick="openIaPanel()" onmouseout="this.style.background='rgba(255,255,255,.15)'" onmouseover="this.style.background='rgba(255,255,255,.25)'" style="display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:10px 20px;background:rgba(255,255,255,.15);backdrop-filter:blur(8px);border:1.5px solid rgba(255,255,255,.4);border-radius:30px;color:white;font-size:.85rem;font-weight:600;text-decoration:none;transition:background .2s">✨ Have something specific in mind? Ask the AI Advisor</a>
 <div id="sfPartnersSlot"></div>
 </div>
-</div>
-<div class="sf-hq-wrap">
-<div aria-label="Find quickly" class="sf-hq"><a href="/en/index.html?budget=eco"><span class="qe">💰</span><span class="ql">Small budget</span><span class="qs">Budget</span></a> <a href="/en/index.html?amb=famille"><span class="qe">👨‍👩‍👧</span><span class="ql">With the family</span><span class="qs">Family</span></a> <a href="/en/index.html?niv=avance,expert"><span class="qe">🎿</span><span class="ql">Expert skiing</span><span class="qs">Expert</span></a> <a href="/en/index.html?alt_sommet=high,vhigh"><span class="qe">❄️</span><span class="ql">Guaranteed snow</span><span class="qs">Snow</span></a> <a href="/en/index.html?amb=luxe"><span class="qe">💎</span><span class="ql">Luxury resort</span><span class="qs">Luxury</span></a></div>
 </div>
 <div class="layout">
 <aside class="sidebar" id="filterSidebar">
