@@ -220,6 +220,7 @@
       if (PAGE.key === 'recherche') {
         /* recherche, téléphone : l'encart s'insère dans la liste, après la 4e station (la grille est reconstruite à chaque filtre) */
         I.style.gridColumn = '1 / -1';
+        I.style.margin = '0'; I.style.background = 'transparent'; I.style.border = '0'; I.style.boxShadow = 'none'; /* même largeur que les cartes stations, sans cadre bleu foncé */
         var G = document.getElementById('grid'), busy = false;
         var place = function () {
           if (!G || busy) return; busy = true;

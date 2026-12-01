@@ -1926,33 +1926,6 @@ document.getElementById("eteOverlay").addEventListener("click", e => {
   <div class="powder-alert-list" id="powderList"></div>
 </div>
 
-<!-- STATION DU MOMENT — bandeau fin tout en haut (à mettre à jour chaque mois : nom, lieu, lien, photo, mois) -->
-<div class="sf-sotm">
-  <span class="sf-sotm-img" style="background-image:url('/img/thumbs/saintfrancoislongchamp1.jpg')"></span>
-  <span class="sf-sotm-shade"></span>
-  <a class="sf-sotm-main" href="/station-du-moment/saint-francois-longchamp-ouverture-hiver-2026.html">
-    <span class="sf-sotm-badge"><i></i>⭐ Station du moment · Novembre 2026</span>
-    <span class="sf-sotm-name">Saint-François-Longchamp</span>
-  </a>
-  <span class="sf-sotm-side">
-    <a class="sf-sotm-cta" href="/station-du-moment/saint-francois-longchamp-ouverture-hiver-2026.html">Découvrir →</a>
-    <a class="sf-sotm-all" href="/station-du-moment/toutes-les-stations-du-moment.html">Toutes les stations →</a>
-  </span>
-</div>
-<style>
-.sf-sotm{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:92px;padding:12px 14px;overflow:hidden;border-bottom:2px solid #e8b64f;background:#1f4d3a}
-.sf-sotm-img{position:absolute;inset:0;background:center 45%/cover no-repeat}
-.sf-sotm-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,28,16,.9) 0%,rgba(10,28,16,.62) 55%,rgba(10,28,16,.4) 100%)}
-.sf-sotm-main{position:relative;z-index:1;display:flex;flex-direction:column;gap:5px;min-width:0;flex:1;text-decoration:none}
-.sf-sotm-badge{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;font-size:.6rem;font-weight:800;color:#e8b64f;text-transform:uppercase;letter-spacing:.07em;white-space:nowrap}
-.sf-sotm-badge i{width:6px;height:6px;background:#e8b64f;border-radius:50%;display:inline-block;animation:sotwPulse 2s infinite}
-.sf-sotm-name{font-family:'DM Serif Display',serif;font-style:italic;font-size:1.3rem;line-height:1.05;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.sf-sotm-side{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0}
-.sf-sotm-cta{background:#fff;color:#0d2240;padding:8px 16px;border-radius:18px;font-size:.82rem;font-weight:800;text-decoration:none;white-space:nowrap}
-.sf-sotm-all{font-size:.62rem;font-weight:700;color:#e8b64f;text-decoration:none;white-space:nowrap}
-@keyframes sotwPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(1.6)}}
-@media(min-width:1024px){.sf-sotm{padding:12px 24px;min-height:88px}.sf-sotm-name{font-size:1.8rem}.sf-sotm-badge{font-size:.66rem}.sf-sotm-all{font-size:.7rem}}
-</style>
 <style>
 .snow-strip{background:var(--blue-dark);color:white;padding:10px 24px;overflow:hidden}
 .snow-strip-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:16px}
@@ -2013,6 +1986,33 @@ document.getElementById("eteOverlay").addEventListener("click", e => {
   loadTicker();
 })();
 </script>
+<!-- STATION DU MOMENT — bandeau fin tout en haut (à mettre à jour chaque mois : nom, lieu, lien, photo, mois) -->
+<div class="sf-sotm">
+  <span class="sf-sotm-img" style="background-image:url('/img/thumbs/saintfrancoislongchamp1.jpg')"></span>
+  <span class="sf-sotm-shade"></span>
+  <a class="sf-sotm-main" href="/station-du-moment/saint-francois-longchamp-ouverture-hiver-2026.html">
+    <span class="sf-sotm-badge"><i></i>⭐ Station du moment · Novembre 2026</span>
+    <span class="sf-sotm-name">Saint-François-Longchamp</span>
+  </a>
+  <span class="sf-sotm-side">
+    <a class="sf-sotm-cta" href="/station-du-moment/saint-francois-longchamp-ouverture-hiver-2026.html">Découvrir →</a>
+    <a class="sf-sotm-all" href="/station-du-moment/toutes-les-stations-du-moment.html">Toutes les stations →</a>
+  </span>
+</div>
+<style>
+.sf-sotm{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:92px;padding:12px 14px;overflow:hidden;border-bottom:2px solid #e8b64f;background:#1f4d3a}
+.sf-sotm-img{position:absolute;inset:0;background:center 45%/cover no-repeat}
+.sf-sotm-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,28,16,.9) 0%,rgba(10,28,16,.62) 55%,rgba(10,28,16,.4) 100%)}
+.sf-sotm-main{position:relative;z-index:1;display:flex;flex-direction:column;gap:5px;min-width:0;flex:1;text-decoration:none}
+.sf-sotm-badge{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;font-size:.6rem;font-weight:800;color:#e8b64f;text-transform:uppercase;letter-spacing:.07em;white-space:nowrap}
+.sf-sotm-badge i{width:6px;height:6px;background:#e8b64f;border-radius:50%;display:inline-block;animation:sotwPulse 2s infinite}
+.sf-sotm-name{font-family:'DM Serif Display',serif;font-style:italic;font-size:1.3rem;line-height:1.05;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sf-sotm-side{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0}
+.sf-sotm-cta{background:#fff;color:#0d2240;padding:8px 16px;border-radius:18px;font-size:.82rem;font-weight:800;text-decoration:none;white-space:nowrap}
+.sf-sotm-all{font-size:.62rem;font-weight:700;color:#e8b64f;text-decoration:none;white-space:nowrap}
+@keyframes sotwPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(1.6)}}
+@media(min-width:1024px){.sf-sotm{padding:12px 24px;min-height:88px}.sf-sotm-name{font-size:1.8rem}.sf-sotm-badge{font-size:.66rem}.sf-sotm-all{font-size:.7rem}}
+</style>
 
 <!-- CARTE INTERACTIVE -->
 <div class="map-section">
