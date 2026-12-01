@@ -1211,6 +1211,7 @@ body.ete .fr.active .dot { border-color: #4aaa5a; background: #4aaa5a; }
 .cookie-refused .ia-fab {
   bottom: 76px !important;
 }
+.ia-fab{border:2px solid #e8b64f!important;box-shadow:0 6px 24px rgba(58,125,184,.45),0 0 0 3px rgba(232,182,79,.22)!important}
 /* Sur mobile, bouton plus petit */
 @media(max-width:600px) {
   .ia-fab {
@@ -1921,13 +1922,14 @@ function closeFilterPanel(){
 /* Raccourcis « Trouver rapidement » intégrés au hero de la recherche */
 .search-hero-inner{max-width:700px!important}
 .search-hero h1{text-wrap:balance}
+.search-hero h1{margin-bottom:20px}
+.search-hero{padding-bottom:64px!important}
 .sf-hq{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-top:14px}
 .sf-hq a{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1.5px solid rgba(255,255,255,.4);box-shadow:none;border-radius:30px;font-size:.82rem;font-weight:700;color:#fff;text-decoration:none;transition:background .18s,transform .18s}
 .sf-hq a:hover{background:rgba(255,255,255,.28);transform:translateY(-2px)}
 .sf-hq .qs{display:none}
 @media(max-width:600px){
-  .search-hero{padding-bottom:64px!important}
-  .sf-ia{white-space:nowrap;font-size:.74rem!important;padding:10px 8px!important;width:100%;justify-content:center;box-sizing:border-box}
+  .search-hero{padding-bottom:84px!important}
   .sf-hq{flex-wrap:nowrap;gap:5px}
   .sf-hq a{flex:1 1 0;min-width:0;flex-direction:column;justify-content:center;gap:3px;padding:8px 2px;border-radius:14px;font-size:.7rem;text-align:center}
   .sf-hq .qe{font-size:1.15rem;line-height:1}
@@ -1938,13 +1940,11 @@ function closeFilterPanel(){
 <div class="search-hero">
 <div class="search-hero-inner">
 <h1>Which ski resort is made for you?</h1>
-<p>Level · Budget · Atmosphere · <span class="live-dot"></span>Live weather</p>
 <div class="search-hero-bar">
 <input autocomplete="off" class="search-hero-input" id="heroSearchInput" oninput="heroSearch(false)" onkeydown="if(event.key==='Enter') heroSearch(true)" placeholder="Resort, mountain range, region…" type="text"/>
 <button class="search-hero-btn" onclick="heroSearch(true)">Search →</button>
 </div>
 <div aria-label="Find quickly" class="sf-hq"><a href="/en/index.html?budget=eco"><span class="qe">💰</span><span class="ql">Small budget</span><span class="qs">Budget</span></a> <a href="/en/index.html?amb=famille"><span class="qe">👨‍👩‍👧</span><span class="ql">With the family</span><span class="qs">Family</span></a> <a href="/en/index.html?niv=avance,expert"><span class="qe">🎿</span><span class="ql">Expert skiing</span><span class="qs">Expert</span></a> <a href="/en/index.html?alt_sommet=high,vhigh"><span class="qe">❄️</span><span class="ql">Guaranteed snow</span><span class="qs">Snow</span></a> <a href="/en/index.html?amb=luxe"><span class="qe">💎</span><span class="ql">Luxury resort</span><span class="qs">Luxury</span></a></div>
-<a class="sf-ia" href="javascript:void(0)" onclick="openIaPanel()" onmouseout="this.style.background='rgba(255,255,255,.15)'" onmouseover="this.style.background='rgba(255,255,255,.25)'" style="display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:10px 20px;background:rgba(255,255,255,.15);backdrop-filter:blur(8px);border:1.5px solid rgba(255,255,255,.4);border-radius:30px;color:white;font-size:.85rem;font-weight:600;text-decoration:none;transition:background .2s">✨ A specific wish? Ask the AI Advisor</a>
 <div id="sfPartnersSlot"></div>
 </div>
 </div>
