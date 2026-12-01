@@ -6,7 +6,8 @@
       "top_station": "Les Deux Alpes",
       "snow_cm": 23,
       "stages_sent": [
-        "j10"
+        "j10",
+        "j7"
       ]
     },
     "Massif Central_2026-W50": {
@@ -17,6 +18,13 @@
       "stages_sent": [
         "j10"
       ]
+    },
+    "Alpes du Nord_2026-W51": {
+      "massif": "Alpes du Nord",
+      "target_date": "2026-12-15",
+      "top_station": "Val Thorens",
+      "snow_cm": 66,
+      "stages_sent": []
     }
   }
 }
