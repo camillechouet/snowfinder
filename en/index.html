@@ -1830,66 +1830,6 @@ document.getElementById("eteOverlay").addEventListener("click", e => {
 <div style="font-size:.85rem;opacity:.9">Snowfall is forecast in these resorts:</div>
 <div class="powder-alert-list" id="powderList"></div>
 </div>
-<style>
-.snow-strip{background:var(--blue-dark);color:white;padding:10px 24px;overflow:hidden}
-.snow-strip-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:16px}
-.snow-strip-label{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--wood-light);white-space:nowrap;flex-shrink:0}
-.snow-items{display:flex;gap:0;overflow:hidden;flex:1}
-.snow-track{display:flex;gap:20px;animation:snowMarquee 40s linear infinite;padding-right:20px}
-.snow-track:hover{animation-play-state:paused}
-@keyframes snowMarquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-.snow-item{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:.82rem;padding:4px 12px;background:rgba(255,255,255,.1);border-radius:20px;flex-shrink:0}
-.snow-item .sn{font-weight:600}
-.snow-item .sv{color:var(--wood-light);font-size:.78rem}
-</style>
-<!-- SNOW CONDITIONS TICKER -->
-<div class="snow-strip">
-<div class="snow-strip-inner">
-<span class="snow-strip-label">❄ Snow depth</span>
-<div class="snow-items" id="snowTickerItems">
-<div class="snow-track"><div class="snow-item"><span class="sn" style="opacity:.6">Loading…</span></div></div>
-</div>
-</div>
-</div>
-<script>
-(function(){
-  // Hauteurs de neige RÉELLES (relevés officiels des stations), lues dans neige.json
-  // (mis à jour 2 fois par jour par le workflow « Relevés de neige »).
-  // Format : {"stations":{"Tignes":{"haut":120,"bas":60,"alt_haut":3450,"alt_bas":1550,"date":"2026-11-02"}, ...}}
-  // Règle : aucune valeur estimée. Un domaine n'apparaît que s'il a un relevé haut ET bas de moins de 4 jours.
-  async function loadTicker() {
-    const wrap = document.getElementById('snowTickerItems');
-    if(!wrap) return;
-    let src = {};
-    try {
-      const r = await fetch('/neige.json?v=' + Date.now(), {cache:'no-store'});
-      if(r.ok) src = (await r.json()).stations || {};
-    } catch(e) {}
-
-    const now = Date.now();
-    const data = Object.entries(src)
-      .map(([name, d]) => ({name, d}))
-      .filter(x => x.d && Number.isFinite(x.d.haut) && Number.isFinite(x.d.bas)
-                   && x.d.date && (now - new Date(x.d.date + 'T12:00:00').getTime()) < 4.5 * 86400000)
-      .sort((a,b) => b.d.haut - a.d.haut);
-
-    if(!data.length){
-      wrap.innerHTML = '<div class="snow-track"><div class="snow-item"><span class="sn" style="opacity:.8">Official upper / lower slope snow readings from the opening of the resorts</span></div></div>';
-      return;
-    }
-
-    const itemsHTML = data.map(x =>
-      `<div class="snow-item"><span class="sn">${x.name}</span><span class="sv"><strong>${x.d.haut}</strong><span style="opacity:.6">/</span>${x.d.bas} cm</span></div>`
-    ).join('');
-
-    wrap.innerHTML = `<div class="snow-track" id="snowTrack">${itemsHTML}${itemsHTML}</div>`;
-    const track = document.getElementById('snowTrack');
-    if(track) track.style.animationDuration = (data.length * 3.2) + 's';
-  }
-
-  loadTicker();
-})();
-</script>
 <!-- STATION DU MOMENT — bandeau fin tout en haut (à mettre à jour chaque mois : nom, lieu, lien, photo, mois) -->
 <div class="sf-sotm"><span class="sf-sotm-img" style="background-image:url('/img/thumbs/saintfrancoislongchamp1.jpg')"></span> <span class="sf-sotm-shade"></span> <a class="sf-sotm-main" href="/en/station-du-moment/saint-francois-longchamp-ouverture-hiver-2026.html"> <span class="sf-sotm-badge"><i></i>⭐ Resort of the moment · November 2026</span> <span class="sf-sotm-name">Saint-François-Longchamp</span> </a> <span class="sf-sotm-side"> <a class="sf-sotm-cta" href="/en/station-du-moment/saint-francois-longchamp-ouverture-hiver-2026.html">Discover →</a> <a class="sf-sotm-all" href="/en/station-du-moment/toutes-les-stations-du-moment.html">All resorts →</a> </span></div>
 <style>
@@ -2006,6 +1946,69 @@ function closeFilterPanel(){
 <div id="sfPartnersSlot"></div>
 </div>
 </div>
+<style>
+.snow-strip{background:var(--blue-dark);color:white;padding:10px 24px;overflow:hidden}
+.snow-strip-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:16px}
+.snow-strip-label{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--wood-light);white-space:nowrap;flex-shrink:0}
+.snow-items{display:flex;gap:0;overflow:hidden;flex:1}
+.snow-track{display:flex;gap:20px;animation:snowMarquee 40s linear infinite;padding-right:20px}
+.snow-track:hover{animation-play-state:paused}
+@keyframes snowMarquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.snow-item{text-decoration:none;color:inherit;display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:.82rem;padding:4px 12px;background:rgba(255,255,255,.1);border-radius:20px;flex-shrink:0}
+.snow-item .sn{font-weight:600}
+.snow-item .sv{color:var(--wood-light);font-size:.78rem}
+</style>
+<!-- SNOW CONDITIONS TICKER -->
+<div class="snow-strip">
+<div class="snow-strip-inner">
+<span class="snow-strip-label">❄ Snow depth</span>
+<div class="snow-items" id="snowTickerItems">
+<div class="snow-track"><div class="snow-item"><span class="sn" style="opacity:.6">Loading…</span></div></div>
+</div>
+</div>
+</div>
+<script>
+(function(){
+  // Hauteurs de neige RÉELLES (relevés officiels des stations), lues dans neige.json
+  // (mis à jour 2 fois par jour par le workflow « Relevés de neige »).
+  // Format : {"stations":{"Tignes":{"haut":120,"bas":60,"alt_haut":3450,"alt_bas":1550,"date":"2026-11-02"}, ...}}
+  // Règle : aucune valeur estimée. Un domaine n'apparaît que s'il a un relevé haut ET bas de moins de 4 jours.
+  // Lien vers la fiche station (mêmes règles que slugifyStation, avec 2 exceptions de nom)
+  const SLUG_X = {'Les 2 Alpes':'les-deux-alpes','La Grave':'la-grave-la-meije'};
+  const slug = n => SLUG_X[n] || n.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+  async function loadTicker() {
+    const wrap = document.getElementById('snowTickerItems');
+    if(!wrap) return;
+    let src = {};
+    try {
+      const r = await fetch('/neige.json?v=' + Date.now(), {cache:'no-store'});
+      if(r.ok) src = (await r.json()).stations || {};
+    } catch(e) {}
+
+    const now = Date.now();
+    const data = Object.entries(src)
+      .map(([name, d]) => ({name, d}))
+      .filter(x => x.d && Number.isFinite(x.d.haut) && Number.isFinite(x.d.bas)
+                   && x.d.date && (now - new Date(x.d.date + 'T12:00:00').getTime()) < 4.5 * 86400000)
+      .sort((a,b) => b.d.haut - a.d.haut);
+
+    if(!data.length){
+      wrap.innerHTML = '<div class="snow-track"><div class="snow-item"><span class="sn" style="opacity:.8">Official upper / lower slope snow readings from the opening of the resorts</span></div></div>';
+      return;
+    }
+
+    const itemsHTML = data.map(x =>
+      `<a class="snow-item" href="/en/stations/${slug(x.name)}.html"><span class="sn">${x.name}</span><span class="sv"><strong>${x.d.haut}</strong><span style="opacity:.6">/</span>${x.d.bas} cm</span></a>`
+    ).join('');
+
+    wrap.innerHTML = `<div class="snow-track" id="snowTrack">${itemsHTML}${itemsHTML}</div>`;
+    const track = document.getElementById('snowTrack');
+    if(track) track.style.animationDuration = (data.length * 3.2) + 's';
+  }
+
+  loadTicker();
+})();
+</script>
 <div class="layout">
 <aside class="sidebar" id="filterSidebar">
 <button class="clear-btn" id="clearFilters">✕ Reset filters</button>
