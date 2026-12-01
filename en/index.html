@@ -779,13 +779,13 @@ body.ete .fr.active .dot { border-color: #4aaa5a; background: #4aaa5a; }
 
 /* ── HERO RECHERCHE ── */
 .search-hero {
-  background: url(/img/Avoriazsunset.jpg) center/cover no-repeat;
+  background: url(/img/hero-ciel-bleu.jpg) center 42%/cover no-repeat;
   position:relative; padding:40px 20px;
   display:flex; align-items:center; justify-content:center;
 }
 .search-hero::before {
   content:""; position:absolute; inset:0;
-  background:linear-gradient(160deg,rgba(26,90,138,.45) 0%,rgba(0,0,0,.22) 100%);
+  background:linear-gradient(160deg,rgba(10,40,95,.18) 0%,rgba(0,0,0,.06) 100%);
 }
 .search-hero-inner { position:relative; z-index:1; text-align:center; max-width:600px; }
 .search-hero h1 {
@@ -1925,8 +1925,8 @@ function closeFilterPanel(){
 .search-hero h1{margin-bottom:20px}
 .search-hero{padding-bottom:64px!important}
 .sf-hq{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-top:14px}
-.sf-hq a{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1.5px solid rgba(255,255,255,.4);box-shadow:none;border-radius:30px;font-size:.82rem;font-weight:700;color:#fff;text-decoration:none;transition:background .18s,transform .18s}
-.sf-hq a:hover{background:rgba(255,255,255,.28);transform:translateY(-2px)}
+.sf-hq a{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;background:rgba(12,45,100,.42);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1.5px solid rgba(255,255,255,.5);box-shadow:none;border-radius:30px;font-size:.82rem;font-weight:700;color:#fff;text-decoration:none;transition:background .18s,transform .18s}
+.sf-hq a:hover{background:rgba(12,45,100,.6);transform:translateY(-2px)}
 .sf-hq .qs{display:none}
 @media(max-width:600px){
   .search-hero{padding-bottom:84px!important}
@@ -4162,7 +4162,8 @@ function updateSaisonUI(saison) {
       const p = searchHero.querySelector('p');
       if(p) p.innerHTML = 'Hiking · MTB · Lakes · <span class=\"live-dot\"></span>Real-time weather';
     } else {
-      searchHero.style.backgroundImage = "url(/img/Avoriazsunset.jpg)";
+      searchHero.style.backgroundImage = "url(/img/hero-ciel-bleu.jpg)";
+      searchHero.style.backgroundPosition = "centre 42%";
       const h1 = searchHero.querySelector('h1');
       if(h1) h1.innerHTML = 'Which ski resort is made for you?';
       const p = searchHero.querySelector('p');
