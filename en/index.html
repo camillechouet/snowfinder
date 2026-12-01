@@ -1907,14 +1907,19 @@ function closeFilterPanel(){
 .search-hero-inner{max-width:700px!important}
 .search-hero h1{text-wrap:balance}
 .search-hero h1{margin-bottom:20px}
-@media(min-width:900px){.search-hero{min-height:clamp(430px,31vw,520px);background-position:center 40%!important;align-items:flex-start!important;padding-top:40px!important}}
+.sf-rb-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.sf-map-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:20px;border:1.5px solid var(--blue-mid);background:#fff;color:var(--blue-dark);font-family:"DM Sans",sans-serif;font-size:.85rem;font-weight:700;cursor:pointer;transition:background .2s}
+.sf-map-btn:hover,.sf-map-btn.open{background:var(--blue-light)}
+.map-section{border-bottom:0!important}
+.map-section:has(#mapContainer.open){border-bottom:2px solid var(--border)!important}
+@media(min-width:900px){.search-hero{min-height:clamp(400px,27vw,470px);background-position:center 45%!important;align-items:flex-start!important;padding-top:40px!important}}
 .search-hero{padding-bottom:64px!important}
 .sf-hq{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-top:14px}
 .sf-hq a{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;background:rgba(12,45,100,.42);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1.5px solid rgba(255,255,255,.5);box-shadow:none;border-radius:30px;font-size:.82rem;font-weight:700;color:#fff;text-decoration:none;transition:background .18s,transform .18s}
 .sf-hq a:hover{background:rgba(12,45,100,.6);transform:translateY(-2px)}
 .sf-hq .qs{display:none}
 @media(max-width:600px){
-  .search-hero{padding-bottom:180px!important}
+  .search-hero{min-height:calc(140px + 75vw)!important;padding:40px 20px 24px!important;align-items:flex-start!important;background-color:#165ac8!important;background-size:100% auto!important;background-position:center bottom!important;background-repeat:no-repeat!important}
   .sf-hq{flex-wrap:nowrap;gap:5px}
   .sf-hq a{flex:1 1 0;min-width:0;flex-direction:column;justify-content:center;gap:3px;padding:8px 2px;border-radius:14px;font-size:.7rem;text-align:center}
   .sf-hq .qe{font-size:1.15rem;line-height:1}
@@ -1998,7 +2003,6 @@ function closeFilterPanel(){
 </script>
 <!-- CARTE INTERACTIVE -->
 <div class="map-section">
-<button class="map-toggle-btn" id="mapToggleBtn" onclick="toggleMap()">🗺 See the resort map <span class="arrow">▼</span></button>
 <div id="mapContainer">
 <div id="map"></div>
 <div class="map-legend">
@@ -2156,7 +2160,7 @@ function closeFilterPanel(){
 <main class="main">
 <div class="results-bar">
 <div class="results-title"><span id="resultsCount">+200</span> resorts found<button class="sf-pays-sum" hidden="" type="button"></button></div>
-<button class="results-filter-btn" id="btnFilters">🔍 <span>Filters</span></button>
+<div class="sf-rb-actions"><button class="sf-map-btn" id="mapToggleBtn" onclick="toggleMap();var c=document.getElementById('mapContainer');if(c&amp;&amp;c.classList.contains('open'))setTimeout(function(){c.scrollIntoView({behavior:'smooth',block:'start'})},200)" type="button">🗺 <span>Map</span></button> <button class="results-filter-btn" id="btnFilters">🔍 <span>Filters</span></button></div>
 </div>
 <div class="sf-pays-banner-slot"></div>
 <div class="sf-pays-hidden" hidden="" id="sfPaysHidden"></div>
