@@ -83,7 +83,7 @@
       '.sf-topbar{display:flex!important;align-items:center;gap:14px;padding:0 24px!important}' +
       '.sf-topbar-logo img{width:46px!important;height:46px!important}' +
       '.sf-topbar-title{font-size:1.08rem!important}' +
-      '.sf-topbar-slogan{font-size:.52rem!important}' +
+      '.sf-topbar-slogan{font-size:.7rem!important;font-weight:700!important;opacity:1!important;letter-spacing:.06em!important}' +
       /* liens du menu */
       '.sf-pcnav{display:flex!important;align-items:center;gap:2px;margin-left:12px}' +
       '.sf-pcnav-link{position:relative;display:inline-flex;align-items:center;gap:8px;padding:10px 13px;border-radius:10px;text-decoration:none;font-family:"Inter","DM Sans",system-ui,sans-serif;font-size:.88rem;font-weight:500;letter-spacing:-.006em;color:#3d566e;white-space:nowrap;transition:color .15s,background .15s}' +
