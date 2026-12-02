@@ -122,8 +122,10 @@
 "grille-tarifaire.html",
 "hebergement.html",
 "index.html",
+"le-lioran-tour-de-france-2026.html",
 "mentions-legales.html",
 "recherche.html",
+"saint-francois-longchamp-ouverture-hiver-2026.html",
 "station-du-moment/le-lioran-tour-de-france-2026.html",
 "station-du-moment/saint-francois-longchamp-ouverture-hiver-2026.html",
 "station-du-moment/toutes-les-stations-du-moment.html",
@@ -845,5 +847,6 @@
 "stations/zugspitze.html",
 "stations/zuoz.html",
 "stations/zurs.html",
-"tinder.html"
+"tinder.html",
+"toutes-les-stations-du-moment.html"
 ]

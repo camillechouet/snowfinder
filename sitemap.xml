@@ -15130,6 +15130,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/favoris.html"/>
   </url>
   <url>
+    <loc>https://snowfinder.fr/en/le-lioran-tour-de-france-2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/le-lioran-tour-de-france-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/le-lioran-tour-de-france-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/le-lioran-tour-de-france-2026.html"/>
+  </url>
+  <url>
     <loc>https://snowfinder.fr/en/recherche.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -15137,6 +15146,15 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/recherche.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/recherche.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/recherche.html"/>
+  </url>
+  <url>
+    <loc>https://snowfinder.fr/en/saint-francois-longchamp-ouverture-hiver-2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/saint-francois-longchamp-ouverture-hiver-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/saint-francois-longchamp-ouverture-hiver-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/saint-francois-longchamp-ouverture-hiver-2026.html"/>
   </url>
   <url>
     <loc>https://snowfinder.fr/en/station-du-moment/le-lioran-tour-de-france-2026.html</loc>
@@ -15166,6 +15184,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/station-du-moment/toutes-les-stations-du-moment.html"/>
   </url>
   <url>
+    <loc>https://snowfinder.fr/en/toutes-les-stations-du-moment.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/toutes-les-stations-du-moment.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/toutes-les-stations-du-moment.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/toutes-les-stations-du-moment.html"/>
+  </url>
+  <url>
     <loc>https://snowfinder.fr/favoris.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -15179,6 +15206,9 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/le-lioran-tour-de-france-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/le-lioran-tour-de-france-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/le-lioran-tour-de-france-2026.html"/>
   </url>
   <url>
     <loc>https://snowfinder.fr/partenaires.html</loc>
@@ -15200,6 +15230,9 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/saint-francois-longchamp-ouverture-hiver-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/saint-francois-longchamp-ouverture-hiver-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/saint-francois-longchamp-ouverture-hiver-2026.html"/>
   </url>
   <url>
     <loc>https://snowfinder.fr/station-du-moment/le-lioran-tour-de-france-2026.html</loc>
@@ -15233,5 +15266,8 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/toutes-les-stations-du-moment.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/toutes-les-stations-du-moment.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/toutes-les-stations-du-moment.html"/>
   </url>
 </urlset>
