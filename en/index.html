@@ -1763,9 +1763,13 @@ function goToMap() {
 
 // ── CONTACT ──
 function openContact() {
-  // Comme sur toutes les autres pages : renvoie vers l'accueil, où la fenêtre de contact s'ouvre automatiquement
-  window.location.href = 'index.html#contact';
+  // Ouvre la fenêtre de contact ici même (les autres pages renvoient vers index.html#contact)
+  try { if (typeof closeSidebar === "function") closeSidebar(); } catch(e) {}
+  document.getElementById("contactOverlay").classList.add("open");
+  document.body.style.overflow = "hidden";
 }
+if (location.hash === "#contact") { openContact(); }
+window.addEventListener("hashchange", function(){ if (location.hash === "#contact") openContact(); });
 function closeContact() {
   document.getElementById("contactOverlay").classList.remove("open");
   document.getElementById("contactForm").style.display = "block";
