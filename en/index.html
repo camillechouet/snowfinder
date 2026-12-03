@@ -2235,7 +2235,7 @@ const FOLIES_DOUCES = new Set([1,3,5,6,7,8,9,14,72]);
 // 1=Val d'Isère | 3=Les Arcs | 5=Chamonix (FD Hôtel)
 // 6=Avoriaz | 7=Courchevel | 8=Méribel | 9=Val Thorens
 // 14=Megève | 72=Alpe d'Huez
-// ── Les 20 photos de secours choisies par Camille — LA seule liste de fallback autorisée ──
+// ── Les 20 photos de secours choisies par l'équipe — LA seule liste de fallback autorisée ──
 const FALLBACK_PHOTOS = [
   "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=800&q=80",
   "https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?w=800&q=80",
@@ -3190,7 +3190,7 @@ function renderGrid(stations){
     const fallback = fallbackPhotoFor(s);
 
     // Niveau 1 : photo perso uploadée sur GitHub (/img/...)
-    // Niveau 2 : une des 20 photos de secours choisies par Camille — rien d'autre.
+    // Niveau 2 : une des 20 photos de secours choisies par l'équipe — rien d'autre.
     if (s.photo && s.photo.startsWith('/img/')) {
       // Miniature légère (img/thumbs/) pour la carte ; si elle n'existe pas encore → photo d'origine → photo de secours
       var thumb = sfThumb(s.photo), triedOrig = (thumb === s.photo);
@@ -4794,7 +4794,7 @@ function refuseCookies() {
 <script>
 // ── PHOTOS STATIONS ──
 function getStationPhoto(s, saison) {
-  // Règle stricte à 2 niveaux, sans exception : photo perso /img/ uploadée par Camille,
+  // Règle stricte à 2 niveaux, sans exception : photo perso /img/ uploadée par l'éditeur,
   // sinon une des 20 photos de secours choisies par elle. Rien d'autre (pas de Wikimedia,
   // pas de photo arbitraire par massif).
   if(s.photo && s.photo.startsWith('/img/')) return s.photo;
@@ -5699,7 +5699,7 @@ const STATION_TEMOIGNAGES = {
   ],
   "Val d'Isère": [
     { stars: 5, text: "The Espace Killy with Tignes is truly huge. We skied for 6 days without ever doing the same run twice. The Face de Bellevarde is really worth the detour.", auteur: "Guillaume H.", profil: "Advanced skier · Lille" },
-    { stars: 5, text: "Val d'Isère is lovely and the village has character. Après-ski at the Folie Douce is an institution. Expensive, but we expected that.", auteur: "Camille N.", profil: "Group of friends · Paris" },
+    { stars: 5, text: "Val d'Isère is lovely and the village has character. Après-ski at the Folie Douce is an institution. Expensive, but we expected that.", auteur: "Un visiteur", profil: "Group of friends · Paris" },
     { stars: 4, text: "We went at the end of March, with snow still excellent at 3,000m. The lower part of the ski area was a bit soft in the afternoon, but nothing dramatic. Recommended for end-of-season trips.", auteur: "Patrick M.", profil: "With family · Rennes" }
   ],
   "Méribel": [

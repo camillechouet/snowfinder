@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 SnowFinder — Envoi manuel d'une notification push.
-Déclenché depuis GitHub Actions (workflow_dispatch) : Camille remplit un
+Déclenché depuis GitHub Actions (workflow_dispatch) : l'éditeur remplit un
 formulaire (titre, texte, lien, type) et cette notif part à tous les abonnés.
 
 Types prédéfinis (juste pour le topic OneSignal, aucun changement de contenu) :

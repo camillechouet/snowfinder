@@ -1255,7 +1255,7 @@ def expedia_url(station_name: str, slug: str) -> str:
 
 # ── Bannière de station (photo réelle, sinon « Photo d'illustration ») ───────
 
-# Les 20 « photos de secours » choisies par Camille (identiques à FALLBACK_PHOTOS de recherche.html).
+# Les 20 « photos de secours » choisies par l'équipe (identiques à FALLBACK_PHOTOS de recherche.html).
 # Même règle que le site : photo n° (id de la station % 20).
 RESCUE_PHOTOS = [
     "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=800&q=80",

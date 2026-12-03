@@ -983,7 +983,7 @@ function renderGrid(stations){
     const fallback = fallbackPhotoFor(s);
 
     // Niveau 1 : photo perso uploadée sur GitHub (/img/...)
-    // Niveau 2 : une des 20 photos de secours choisies par Camille — rien d'autre.
+    // Niveau 2 : une des 20 photos de secours choisies par l'équipe — rien d'autre.
     if (s.photo && s.photo.startsWith('/img/')) {
       // Miniature légère (img/thumbs/) pour la carte ; si elle n'existe pas encore → photo d'origine → photo de secours
       var thumb = sfThumb(s.photo), triedOrig = (thumb === s.photo);
@@ -2494,7 +2494,7 @@ function refuseCookies() {
 <script>
 // ── PHOTOS STATIONS ──
 function getStationPhoto(s, saison) {
-  // Règle stricte à 2 niveaux, sans exception : photo perso /img/ uploadée par Camille,
+  // Règle stricte à 2 niveaux, sans exception : photo perso /img/ uploadée par l'éditeur,
   // sinon une des 20 photos de secours choisies par elle. Rien d'autre (pas de Wikimedia,
   // pas de photo arbitraire par massif).
   if(s.photo && s.photo.startsWith('/img/')) return s.photo;

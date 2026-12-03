@@ -916,7 +916,7 @@ const MASSIF_COLORS = {
   "Massif Central":"linear-gradient(135deg,#784820,#a87840)",
   "Corse":"linear-gradient(135deg,#1a7848,#3aa868)"
 };
-// ── Les 20 photos de secours choisies par Camille — mêmes que sur recherche.html, rien d'autre ──
+// ── Les 20 photos de secours choisies par l'équipe — mêmes que sur recherche.html, rien d'autre ──
 const FALLBACK_PHOTOS = [
   "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=800&q=80",
   "https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?w=800&q=80",
@@ -1447,7 +1447,7 @@ function createCard(s, isTop){
   div.className = "tinder-card" + (isTop ? " top" : "");
   div.dataset.id = s.id;
 
-  // Photo : custom /img/ uploadée par Camille en priorité, sinon une des 20 photos de secours.
+  // Photo : custom /img/ uploadée par l'éditeur en priorité, sinon une des 20 photos de secours.
   // Rien d'autre (plus de champ photo du JSON, plus de Wikimedia).
   var slug = slugifyStation(s.name);
   var customUrl = '/img/' + slug + '1.jpg';

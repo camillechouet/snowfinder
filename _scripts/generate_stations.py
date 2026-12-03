@@ -6104,7 +6104,7 @@ def render_partenaires():
       <div class="pt-perk"><b>✅ Fiche relue avec vous</b>Chiffres, forfaits, textes et photos validés par votre office du tourisme.</div>
       <div class="pt-perk"><b>🤝 Page partenaires</b>Votre station présentée sur cette page et sur l'accueil de SnowFinder.</div>
     </div>
-    <a class="pt-cta" href="mailto:contact.snowfinder@gmail.com?subject=Devenir%20partenaire%20SnowFinder">Devenir partenaire</a>
+    <a class="pt-cta" href="index.html#contact">Devenir partenaire</a>
   </div>
 </div>
 <footer class="footer">
