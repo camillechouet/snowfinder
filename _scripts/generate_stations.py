@@ -2028,6 +2028,7 @@ PLAN_CREDIT_NOM = {"Les Rousses": "Station des Rousses",
                    "La Rosière": "Office de tourisme de La Rosière",
                    "Le Grand-Bornand": "Le Grand-Bornand Tourisme",
                    "Le Champ du Feu": "Mont Champ du Feu",
+                   "Ascou-Pailhères": "Station d'Ascou-Pailhères",
                    "Le Bleymard-Mont Lozère": "Station Le Bleymard – Les Monts Lozère",
                    "Avoriaz": "Avoriaz Domaine de montagne (plan transmis par Vallée d'Aulps Tourisme)"}
 
@@ -2853,7 +2854,7 @@ OFFICIAL_URLS = {
     "Montclar-les-2-Vallées":       "https://provence-alpes-cotedazur.com/decouvrir/les-stations-des-alpes/montclar-2-vallees/",
     "L'Audibergue":                 "https://provence-alpes-cotedazur.com/decouvrir/les-stations-des-alpes/audibergue-mouiliere/",
     "Gréolières-les-Neiges":        "https://cotedazurfrance.fr/a-faire/activites-neige-ski/greolieres-les-neiges/",
-    "Ascou-Pailhères":              "https://www.ariegepyrenees.com/en/preparer/go-to-the-snow/ski-resorts/ascou/",
+    "Ascou-Pailhères":              "https://www.ascou.ski",
     "Porte-Puymorens":              "https://www.tourisme-occitanie.com/station-de-ski-de-porte-puymorens/porte-puymorens",
     "Camurac":                      "https://www.tourisme-occitanie.com/domaine-skiable-de-camurac/camurac",
     "Artouste":                     "https://www.tourisme64.com/activites/artouste/LOIAQU064FS0006J-station-de-ski-dartouste/",
@@ -3374,6 +3375,7 @@ POUR_QUI_OVERRIDE = {
     ],
 }
 INFOS_PRATIQUES_EXTRA = {
+    "Ascou-Pailhères": " Le domaine compte <strong>18 pistes</strong> (dont 7 rouges et 5 bleues) sur 15 km. Services sur place : location de ski, snacking et salle hors-sacs. Forfait demi-journée <strong>26€</strong> ; tarif réduit (juniors, étudiants, seniors) <strong>25€</strong> ; tarif famille (4 personnes minimum) <strong>27€</strong>.",
     "Le Champ du Feu": " Forfait adulte à la journée : <strong>27€</strong> pendant les vacances scolaires, <strong>22€</strong> hors vacances. Un tarif réduit est proposé aux débutants avec accès aux pistes dédiées.",
     "Le Grand-Bornand": " Tarification dynamique : achetez tôt, payez moins ! Jusqu'à <strong>50 %</strong> de remise sur le forfait en l'achetant à l'avance ; forfait 6 jours adulte à partir de <strong>129€</strong>. Pré-ouverture les 5 et 6 décembre 2026, ouverture en continu du 12 décembre 2026 au 11 avril 2027.",
     "Pralognan-la-Vanoise": " Tarif réduit : <strong>35€</strong>.",
