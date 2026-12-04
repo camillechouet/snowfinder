@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T08:21Z",
+ "maj": "2026-12-04T21:33Z",
  "source": "bulletins des stations (ANMSM) via Skipass",
  "stations": {
   "Les 2 Alpes": {
@@ -7,7 +7,7 @@
    "bas": 20,
    "alt_haut": 3600,
    "alt_bas": 1300,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "Les Deux Alpes"
    ]
@@ -17,47 +17,47 @@
    "bas": 0,
    "alt_haut": 3550,
    "alt_bas": 1400,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "La Grave - La Meije"
    ]
   },
   "Val d'Isère": {
-   "haut": 118,
-   "bas": 49,
+   "haut": 115,
+   "bas": 48,
    "alt_haut": 3500,
    "alt_bas": 1850,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "Val d'Isère"
    ]
   },
   "Tignes": {
    "haut": 180,
-   "bas": 80,
+   "bas": 79,
    "alt_haut": 3450,
    "alt_bas": 1550,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "Tignes"
    ]
   },
   "Alpe d'Huez": {
    "haut": 175,
-   "bas": 80,
+   "bas": 75,
    "alt_haut": 3330,
    "alt_bas": 1120,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "Alpe d'Huez"
    ]
   },
   "La Plagne": {
-   "haut": 148,
+   "haut": 140,
    "bas": 20,
    "alt_haut": 3250,
    "alt_bas": 1250,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "La Plagne",
     "Champagny-en-Vanoise",
@@ -65,11 +65,11 @@
    ]
   },
   "Val Thorens": {
-   "haut": 150,
-   "bas": 80,
+   "haut": 140,
+   "bas": 70,
    "alt_haut": 3230,
    "alt_bas": 1800,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "Val Thorens",
     "Orelle"
@@ -80,15 +80,15 @@
    "bas": 0,
    "alt_haut": 3226,
    "alt_bas": 1200,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "Les Arcs",
     "Peisey-Vallandry"
    ]
   },
   "Méribel": {
-   "haut": 100,
-   "bas": 15,
+   "haut": 80,
+   "bas": 30,
    "alt_haut": 2952,
    "alt_bas": 1100,
    "date": "2026-12-04",
@@ -102,7 +102,7 @@
    "bas": 15,
    "alt_haut": 2850,
    "alt_bas": 1450,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "Les Menuires"
    ]
@@ -142,7 +142,7 @@
    "bas": 5,
    "alt_haut": 2750,
    "alt_bas": 1500,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "Aussois"
    ]
