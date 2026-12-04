@@ -1436,16 +1436,21 @@ function toggleCompareStation(id){
 <!-- EN-TÊTE ACTUS & BONS PLANS -->
 <style>
 .sf-actus-head{position:relative;overflow:hidden;text-align:center;padding:76px 24px 70px;background:linear-gradient(165deg,rgba(13,34,64,.93) 0%,rgba(26,90,138,.86) 55%,rgba(42,154,205,.88) 100%),url('/img/chamonix1.jpg') center/cover no-repeat}
-.sf-actus-head-in{position:relative;max-width:640px;margin:0 auto}
+.sf-actus-head-in{position:relative;max-width:860px;width:100%;margin:0 auto}
+.sf-actus-head-in h1,.sf-actus-head-in>p{text-align:center}
+.sf-actus-head .sfbp-grid{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.sf-actus-head .sfbp-card{min-height:230px;text-align:left}
+.sf-actus-head .sfbp-by{color:#F0D78C}
 .sf-actus-head h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(2rem,4.8vw,3.1rem);line-height:1.15;color:#fff;margin:0 0 12px;text-shadow:0 3px 18px rgba(0,0,0,.5)}
 .sf-actus-head h1::after{content:'';display:block;width:70px;height:3px;border-radius:3px;margin:16px auto 0;background:linear-gradient(90deg,#F0D78C,#C9982F)}
 .sf-actus-head p{margin:16px 0 0;font-size:1.02rem;color:rgba(255,255,255,.94);text-shadow:0 1px 8px rgba(0,0,0,.45)}
-@media(min-width:741px){.sf-actus-head{min-height:527px;display:flex;align-items:center;justify-content:center}}
+@media(min-width:741px){.sf-actus-head{padding-top:56px;padding-bottom:56px;min-height:527px;display:flex;align-items:center;justify-content:center}}
 @media(max-width:700px){.sf-actus-head{padding:54px 16px 48px}}
 </style>
 <div class="sf-actus-head"><div class="sf-actus-head-in">
   <h1>Actus &amp; bons plans</h1>
   <p>Les bons plans hébergement, les duels et nos derniers articles.</p>
+  <div id="sfBonsPlans" style="margin-top:30px"></div>
 </div></div>
 
 <!-- Séparateur À la une -->
@@ -1456,7 +1461,6 @@ function toggleCompareStation(id){
 </div>
 
 <!-- BONS PLANS DU MOMENT — rempli automatiquement depuis partenaires.json (liste « offres ») -->
-<div id="sfBonsPlans" style="margin-bottom:30px"></div>
 
 <!-- NOS DERNIERS ARTICLES -->
 <div class="section" style="padding-bottom:8px">

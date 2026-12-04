@@ -337,21 +337,23 @@
           '.sfbp-body{position:absolute;left:0;right:0;bottom:0;padding:0 18px 18px}' +
           '.sfbp-h{display:block;font-family:"DM Serif Display",serif;font-size:1.35rem;line-height:1.15;color:#fff;margin-bottom:7px;text-shadow:0 2px 10px rgba(0,0,0,.6)}' +
           '.sfbp-p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.88rem;line-height:1.45;color:#fff;margin-bottom:12px;text-shadow:0 1px 6px rgba(0,0,0,.6)}' +
+          '.sfbp-by{display:block;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#F0D78C;margin-bottom:5px;text-shadow:0 1px 6px rgba(0,0,0,.6)}' +
+          '.sfbp-hero-t{font-family:"DM Serif Display",serif;font-size:1.3rem;color:#fff;margin:0 0 14px;text-align:left;text-shadow:0 2px 10px rgba(0,0,0,.5)}' +
           '.sfbp-cta{display:inline-block;background:linear-gradient(135deg,#F0D78C,#C9982F);color:#0B2942;font-weight:800;font-size:.8rem;padding:8px 16px;border-radius:20px}';
         document.head.appendChild(css);
-        var html = '<div class="section" style="padding-top:8px;padding-bottom:4px"><div class="section-header"><div class="section-title">' +
-          (EN ? '🔥 Deals right now' : '🔥 Bons plans du moment') + '</div></div><div class="sfbp-grid">';
+        var html = '<div class="sfbp-hero-t">' + (EN ? '🔥 Deals right now' : '🔥 Bons plans du moment') + '</div><div class="sfbp-grid">';
         list.forEach(function (o) {
           var e = (EN && o.en) || {};
           var img = imgUrl(o.image);
           html += '<a class="sfbp-card" href="' + esc(safeUrl(o.lien)) + '" target="_blank" rel="sponsored nofollow noopener" data-sfc="' + esc(o.id || o.titre) + '">' +
             (img ? '<img class="sfbp-img" src="' + esc(img) + '" alt="" loading="lazy">' : '') +
             '<span class="sfbp-shade"></span><span class="sfbp-body">' +
+            (o.partenaire ? '<span class="sfbp-by">' + (EN ? 'By ' : 'Proposé par ') + esc(o.partenaire) + '</span>' : '') +
             '<span class="sfbp-h">' + esc(e.titre || o.titre) + '</span>' +
             ((e.texte || o.texte) ? '<span class="sfbp-p">' + esc(e.texte || o.texte) + '</span>' : '') +
             '<span class="sfbp-cta">' + esc(e.cta || o.cta || (EN ? 'See the offer' : "Voir l'offre")) + ' →</span></span></a>';
         });
-        host.innerHTML = html + '</div></div>';
+        host.innerHTML = html + '</div>';
       });
   } catch (e) { }
 })();

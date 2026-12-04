@@ -1,256 +1,256 @@
 {
-  "_aide": [
-    "Fichier des offres affichées dans la colonne « Offres & bons plans » (fiches stations, articles, duels, en français et en anglais).",
-    "Pour ajouter une offre : copie un bloc { ... } de la liste « offres », colle-le à la suite (sépare les blocs par une virgule) et change les textes.",
-    "actif : true = affichée, false = cachée. debut / fin : dates AAAA-MM-JJ (facultatif, vide = sans limite).",
-    "stations : noms des stations concernées, exactement comme sur le site (ex. [\"Tignes\", \"Val d'Isère\"]). Liste vide [] = affichée partout.",
-    "pages : où l'afficher, parmi \"station\", \"article\", \"duel\" (facultatif, vide = partout).",
-    "type : location-ski | forfait | hebergement | bon-plan | station  (choisit l'icône).",
-    "label : mention affichée en haut de l'encart. Obligatoire d'être honnête : « Partenaire », « Bon plan » ou « Publicité ».",
-    "priorite : plus le nombre est grand, plus l'offre passe en premier. Maximum 2 offres affichées par page.",
-    "lien : adresse de l'offre (lien d'affiliation CJ ou lien du partenaire). Il s'ouvre dans un nouvel onglet, marqué « sponsored ».",
-    "image : adresse d'une image (facultatif). en : version anglaise du titre, du texte et du bouton (facultatif ; sans elle, le français s'affiche).",
-    "bulle : petite fenêtre « offre du moment » en bas de l'écran (fiches stations, articles, duels). actif : true/false. fin : date AAAA-MM-JJ (ex. \"2026-12-15\") = affiche « Jusqu'au 15 décembre » et disparaît toute seule après cette date ; vide = affiche « Offre du moment ». delai : secondes avant l'apparition. masquer_jours : nombre de jours sans la réafficher si le visiteur la ferme. Ne mettre une date que si l'offre a vraiment une date de fin.",
-    "bandeau : bandeau déroulant « bons plans » entre la photo et le menu des fiches stations. Il liste automatiquement les offres actives (max 4, les plus prioritaires). titre / resume : texte de la barre fermée. fin : date AAAA-MM-JJ facultative (affiche « Jusqu'au … » et disparaît après)."
-  ],
-  "_aide_colonnes": [
-    "Colonnes verticales affichées à gauche et à droite, sur grands écrans seulement (masquées sur téléphone et petits écrans) : accueil (de « À la une » au pied de page), recherche, tous les duels, météo/enneigement, hébergements, comparateur.",
-    "Pour ajouter une colonne : copie le bloc { ... } de la liste « colonnes », change les textes. actif : true = affichée, false = cachée.",
-    "cote : \"gauche\", \"droite\" ou \"les-deux\" (la même colonne des deux côtés). Une seule colonne par côté ; si plusieurs, la plus haute priorité passe.",
-    "label : « Partenaire », « Bon plan » ou « Publicité » (mention obligatoire). image : adresse d'une photo (idéalement verticale). lien : site du partenaire.",
-    "debut / fin : dates AAAA-MM-JJ (facultatif). en : version anglaise (facultatif). Aperçu sans colonne active : ajouter ?colonnes=1 à l'adresse de l'accueil.",
-    "pages : (facultatif) liste des pages où la colonne s'affiche, parmi \"accueil\", \"recherche\", \"duels\", \"meteo\", \"hebergement\", \"comparateur\". Absent = toutes ces pages. Exemple : \"pages\": [\"accueil\", \"hebergement\"]."
-  ],
-  "offres": [
-    {
-      "id": "snowtrex-forfait-inclus",
-      "actif": true,
-      "type": "forfait",
-      "label": "Bon plan",
-      "partenaire": "",
-      "titre": "Séjour au ski avec forfait inclus",
-      "texte": "Hébergement + forfait de remontées réservés ensemble : pas d'attente aux caisses et un prix packagé avantageux.",
-      "cta": "Voir les séjours",
-      "lien": "https://www.awin1.com/cread.php?awinmid=127965&awinaffid=3158316&ued=https%3A%2F%2Fwww.snowtrex.fr",
-      "image": "/img/alpedhuez1.jpg",
-      "stations": [],
-      "pages": [],
-      "debut": "",
-      "fin": "",
-      "priorite": 4,
-      "en": {
-        "titre": "Ski holiday with lift pass included",
-        "texte": "Accommodation and lift pass booked together: no queue at the ticket office and a great package price.",
-        "cta": "See the stays"
-      }
-    },
-    {
-      "id": "exemple-location-ski",
-      "actif": false,
-      "type": "location-ski",
-      "label": "Partenaire",
-      "partenaire": "Nom du loueur",
-      "titre": "Location de skis à -20 % avec SnowFinder",
-      "texte": "Réservez en ligne votre matériel avant le départ et récupérez-le en station.",
-      "cta": "Voir l'offre",
-      "lien": "https://www.exemple.fr/",
-      "image": "",
-      "stations": [
-        "Tignes",
-        "Val d'Isère"
-      ],
-      "pages": [],
-      "debut": "2026-11-01",
-      "fin": "2027-04-30",
-      "priorite": 5,
-      "en": {
-        "titre": "Ski rental 20% off with SnowFinder",
-        "texte": "Book your equipment online before you leave and pick it up in resort.",
-        "cta": "See the offer"
-      }
-    },
-    {
-      "id": "exemple-bon-plan",
-      "actif": false,
-      "type": "bon-plan",
-      "label": "Bon plan",
-      "partenaire": "",
-      "titre": "Bon plan du moment",
-      "texte": "Décris ici l'offre en une ou deux phrases courtes.",
-      "cta": "J'en profite",
-      "lien": "https://www.exemple.fr/",
-      "image": "",
-      "stations": [],
-      "pages": [
-        "article",
-        "duel"
-      ],
-      "debut": "",
-      "fin": "",
-      "priorite": 1,
-      "en": {
-        "titre": "Deal of the moment",
-        "texte": "Describe the offer here in one or two short sentences.",
-        "cta": "Get the deal"
-      }
-    },
-    {
-      "id": "expedia-25",
-      "actif": true,
-      "type": "hebergement",
-      "label": "Bon plan",
-      "partenaire": "",
-      "titre": "Expedia : -25 % en ce moment",
-      "texte": "Séjours et hôtels à prix réduit pour la saison de ski.",
-      "cta": "Voir l'offre",
-      "lien": "https://www.tkqlhce.com/click-101709262-15606970",
-      "image": "/img/courchevel1.jpg",
-      "stations": [],
-      "pages": [],
-      "debut": "",
-      "fin": "",
-      "priorite": 3,
-      "en": {
-        "titre": "Expedia: 25% off right now",
-        "texte": "Discounted stays and hotels for the ski season.",
-        "cta": "See the offer"
-      }
-    },
-    {
-      "id": "booking-late-escape",
-      "actif": true,
-      "type": "hebergement",
-      "label": "Bon plan",
-      "partenaire": "",
-      "titre": "Booking : Late Escape Deals",
-      "texte": "Escapades de dernière minute au ski, jusqu'au 7 janvier.",
-      "cta": "Voir l'offre",
-      "lien": "https://www.dpbolvw.net/click-101709262-17344158",
-      "image": "/img/lesdeuxalpes1.jpg",
-      "stations": [],
-      "pages": [],
-      "debut": "",
-      "fin": "2027-01-07",
-      "priorite": 2,
-      "en": {
-        "titre": "Booking: Late Escape Deals",
-        "texte": "Last-minute ski getaways, until 7 January.",
-        "cta": "See the offer"
-      }
-    }
-  ],
-  "bulle": {
-    "id": "snowtrex-bulle",
-    "actif": true,
-    "emoji": "🎿",
-    "titre": "Réductions ski en ce moment",
-    "texte": "Séjour + forfait de ski inclus chez SnowTrex, hôtels à -25 % sur Expedia.",
-    "cta": "🎿 Séjour + forfait SnowTrex",
-    "lien": "https://www.awin1.com/cread.php?awinmid=127965&awinaffid=3158316&ued=https%3A%2F%2Fwww.snowtrex.fr",
-    "debut": "",
-    "fin": "",
-    "delai": 12,
-    "masquer_jours": 3,
-    "en": {
-      "tag": "Ski deals right now",
-      "gros": "-25%",
-      "gros_legende": "on Expedia",
-      "titre": "Ski discounts right now",
-      "texte": "Stay + lift pass included with SnowTrex, hotels 25% off on Expedia.",
-      "puces": [
-        "🎟️ Lift pass included",
-        "🏨 2,500+ stays",
-        "🏆 Best price guarantee"
-      ],
-      "cta": "🎿 Stay + pass SnowTrex",
-      "cta2": "-25% Expedia",
-      "urgence": "Hurry: the best places go fast for the holidays."
-    },
-    "tag": "Bons plans ski en ce moment",
-    "gros": "-25 %",
-    "gros_legende": "sur Expedia",
-    "puces": [
-      "🎟️ Forfait de ski inclus",
-      "🏨 +2 500 hébergements",
-      "🏆 Meilleur prix garanti"
-    ],
-    "lien2": "https://www.tkqlhce.com/click-101709262-15606970",
-    "cta2": "-25 % Expedia",
-    "urgence": "Dépêche-toi : les meilleures places partent vite pour les vacances."
+ "_aide": [
+  "Fichier des offres affichées dans la colonne « Offres & bons plans » (fiches stations, articles, duels, en français et en anglais).",
+  "Pour ajouter une offre : copie un bloc { ... } de la liste « offres », colle-le à la suite (sépare les blocs par une virgule) et change les textes.",
+  "actif : true = affichée, false = cachée. debut / fin : dates AAAA-MM-JJ (facultatif, vide = sans limite).",
+  "stations : noms des stations concernées, exactement comme sur le site (ex. [\"Tignes\", \"Val d'Isère\"]). Liste vide [] = affichée partout.",
+  "pages : où l'afficher, parmi \"station\", \"article\", \"duel\" (facultatif, vide = partout).",
+  "type : location-ski | forfait | hebergement | bon-plan | station  (choisit l'icône).",
+  "label : mention affichée en haut de l'encart. Obligatoire d'être honnête : « Partenaire », « Bon plan » ou « Publicité ».",
+  "priorite : plus le nombre est grand, plus l'offre passe en premier. Maximum 2 offres affichées par page.",
+  "lien : adresse de l'offre (lien d'affiliation CJ ou lien du partenaire). Il s'ouvre dans un nouvel onglet, marqué « sponsored ».",
+  "image : adresse d'une image (facultatif). en : version anglaise du titre, du texte et du bouton (facultatif ; sans elle, le français s'affiche).",
+  "bulle : petite fenêtre « offre du moment » en bas de l'écran (fiches stations, articles, duels). actif : true/false. fin : date AAAA-MM-JJ (ex. \"2026-12-15\") = affiche « Jusqu'au 15 décembre » et disparaît toute seule après cette date ; vide = affiche « Offre du moment ». delai : secondes avant l'apparition. masquer_jours : nombre de jours sans la réafficher si le visiteur la ferme. Ne mettre une date que si l'offre a vraiment une date de fin.",
+  "bandeau : bandeau déroulant « bons plans » entre la photo et le menu des fiches stations. Il liste automatiquement les offres actives (max 4, les plus prioritaires). titre / resume : texte de la barre fermée. fin : date AAAA-MM-JJ facultative (affiche « Jusqu'au … » et disparaît après)."
+ ],
+ "_aide_colonnes": [
+  "Colonnes verticales affichées à gauche et à droite, sur grands écrans seulement (masquées sur téléphone et petits écrans) : accueil (de « À la une » au pied de page), recherche, tous les duels, météo/enneigement, hébergements, comparateur.",
+  "Pour ajouter une colonne : copie le bloc { ... } de la liste « colonnes », change les textes. actif : true = affichée, false = cachée.",
+  "cote : \"gauche\", \"droite\" ou \"les-deux\" (la même colonne des deux côtés). Une seule colonne par côté ; si plusieurs, la plus haute priorité passe.",
+  "label : « Partenaire », « Bon plan » ou « Publicité » (mention obligatoire). image : adresse d'une photo (idéalement verticale). lien : site du partenaire.",
+  "debut / fin : dates AAAA-MM-JJ (facultatif). en : version anglaise (facultatif). Aperçu sans colonne active : ajouter ?colonnes=1 à l'adresse de l'accueil.",
+  "pages : (facultatif) liste des pages où la colonne s'affiche, parmi \"accueil\", \"recherche\", \"duels\", \"meteo\", \"hebergement\", \"comparateur\". Absent = toutes ces pages. Exemple : \"pages\": [\"accueil\", \"hebergement\"]."
+ ],
+ "offres": [
+  {
+   "id": "snowtrex-forfait-inclus",
+   "actif": true,
+   "type": "forfait",
+   "label": "Bon plan",
+   "partenaire": "Snowtrex",
+   "titre": "Séjour au ski avec forfait inclus",
+   "texte": "Hébergement + forfait de remontées réservés ensemble : pas d'attente aux caisses et un prix packagé avantageux.",
+   "cta": "Voir les séjours",
+   "lien": "https://www.awin1.com/cread.php?awinmid=127965&awinaffid=3158316&ued=https%3A%2F%2Fwww.snowtrex.fr",
+   "image": "/img/alpedhuez1.jpg",
+   "stations": [],
+   "pages": [],
+   "debut": "",
+   "fin": "",
+   "priorite": 4,
+   "en": {
+    "titre": "Ski holiday with lift pass included",
+    "texte": "Accommodation and lift pass booked together: no queue at the ticket office and a great package price.",
+    "cta": "See the stays"
+   }
   },
-  "bandeau": {
-    "actif": true,
-    "titre": "Bons plans ski du moment",
-    "resume": "-25 % sur Expedia · Séjour + forfait de ski inclus chez SnowTrex",
-    "debut": "",
-    "fin": "",
-    "en": {
-      "titre": "Ski deals right now",
-      "resume": "25% off on Expedia · Stay + lift pass included with SnowTrex"
-    }
+  {
+   "id": "exemple-location-ski",
+   "actif": false,
+   "type": "location-ski",
+   "label": "Partenaire",
+   "partenaire": "Nom du loueur",
+   "titre": "Location de skis à -20 % avec SnowFinder",
+   "texte": "Réservez en ligne votre matériel avant le départ et récupérez-le en station.",
+   "cta": "Voir l'offre",
+   "lien": "https://www.exemple.fr/",
+   "image": "",
+   "stations": [
+    "Tignes",
+    "Val d'Isère"
+   ],
+   "pages": [],
+   "debut": "2026-11-01",
+   "fin": "2027-04-30",
+   "priorite": 5,
+   "en": {
+    "titre": "Ski rental 20% off with SnowFinder",
+    "texte": "Book your equipment online before you leave and pick it up in resort.",
+    "cta": "See the offer"
+   }
   },
-  "colonnes": [
-    {
-      "id": "exemple-morillon",
-      "actif": false,
-      "cote": "les-deux",
-      "label": "Partenaire",
-      "partenaire": "Haut-Giffre Tourisme",
-      "titre": "Morillon, au cœur du Grand Massif",
-      "texte": "Dans la vallée du Haut-Giffre, découvrez la station et préparez votre séjour.",
-      "cta": "Découvrir Morillon",
-      "lien": "https://www.haut-giffre.fr/",
-      "image": "/img/morillon1.jpg",
-      "debut": "",
-      "fin": "",
-      "priorite": 5,
-      "en": {
-        "titre": "Morillon, in the heart of the Grand Massif",
-        "texte": "In the Haut-Giffre valley, discover the resort and plan your stay.",
-        "cta": "Discover Morillon"
-      }
-    },
-    {
-      "id": "col-expedia-25",
-      "actif": true,
-      "cote": "gauche",
-      "label": "Bon plan",
-      "partenaire": "",
-      "titre": "Expedia : -25 % en ce moment",
-      "texte": "Séjours et hôtels à prix réduit.",
-      "cta": "Voir l'offre",
-      "lien": "https://www.tkqlhce.com/click-101709262-15606970",
-      "image": "/img/valthorens1.jpg",
-      "pages": [],
-      "debut": "",
-      "fin": "",
-      "priorite": 3,
-      "en": {
-        "titre": "Expedia: 25% off right now",
-        "texte": "Discounted stays and hotels.",
-        "cta": "See the offer"
-      }
-    },
-    {
-      "id": "col-booking-late-escape",
-      "actif": true,
-      "cote": "droite",
-      "label": "Bon plan",
-      "partenaire": "",
-      "titre": "Booking : Late Escape Deals",
-      "texte": "Last minute, jusqu'au 7 janvier.",
-      "cta": "Voir l'offre",
-      "lien": "https://www.dpbolvw.net/click-101709262-17344158",
-      "image": "/img/lesarcs1.jpg",
-      "pages": [],
-      "debut": "",
-      "fin": "2027-01-07",
-      "priorite": 3,
-      "en": {
-        "titre": "Booking: Late Escape Deals",
-        "texte": "Last minute, until 7 January.",
-        "cta": "See the offer"
-      }
-    }
-  ]
+  {
+   "id": "exemple-bon-plan",
+   "actif": false,
+   "type": "bon-plan",
+   "label": "Bon plan",
+   "partenaire": "",
+   "titre": "Bon plan du moment",
+   "texte": "Décris ici l'offre en une ou deux phrases courtes.",
+   "cta": "J'en profite",
+   "lien": "https://www.exemple.fr/",
+   "image": "",
+   "stations": [],
+   "pages": [
+    "article",
+    "duel"
+   ],
+   "debut": "",
+   "fin": "",
+   "priorite": 1,
+   "en": {
+    "titre": "Deal of the moment",
+    "texte": "Describe the offer here in one or two short sentences.",
+    "cta": "Get the deal"
+   }
+  },
+  {
+   "id": "expedia-25",
+   "actif": true,
+   "type": "hebergement",
+   "label": "Bon plan",
+   "partenaire": "Expedia",
+   "titre": "Expedia : -25 % en ce moment",
+   "texte": "Séjours et hôtels à prix réduit pour la saison de ski.",
+   "cta": "Voir l'offre",
+   "lien": "https://www.tkqlhce.com/click-101709262-15606970",
+   "image": "/img/courchevel1.jpg",
+   "stations": [],
+   "pages": [],
+   "debut": "",
+   "fin": "",
+   "priorite": 3,
+   "en": {
+    "titre": "Expedia: 25% off right now",
+    "texte": "Discounted stays and hotels for the ski season.",
+    "cta": "See the offer"
+   }
+  },
+  {
+   "id": "booking-late-escape",
+   "actif": true,
+   "type": "hebergement",
+   "label": "Bon plan",
+   "partenaire": "Booking.com",
+   "titre": "Booking : Late Escape Deals",
+   "texte": "Escapades de dernière minute au ski, jusqu'au 7 janvier.",
+   "cta": "Voir l'offre",
+   "lien": "https://www.dpbolvw.net/click-101709262-17344158",
+   "image": "/img/lesdeuxalpes1.jpg",
+   "stations": [],
+   "pages": [],
+   "debut": "",
+   "fin": "2027-01-07",
+   "priorite": 2,
+   "en": {
+    "titre": "Booking: Late Escape Deals",
+    "texte": "Last-minute ski getaways, until 7 January.",
+    "cta": "See the offer"
+   }
+  }
+ ],
+ "bulle": {
+  "id": "snowtrex-bulle",
+  "actif": true,
+  "emoji": "🎿",
+  "titre": "Réductions ski en ce moment",
+  "texte": "Séjour + forfait de ski inclus chez SnowTrex, hôtels à -25 % sur Expedia.",
+  "cta": "🎿 Séjour + forfait SnowTrex",
+  "lien": "https://www.awin1.com/cread.php?awinmid=127965&awinaffid=3158316&ued=https%3A%2F%2Fwww.snowtrex.fr",
+  "debut": "",
+  "fin": "",
+  "delai": 12,
+  "masquer_jours": 3,
+  "en": {
+   "tag": "Ski deals right now",
+   "gros": "-25%",
+   "gros_legende": "on Expedia",
+   "titre": "Ski discounts right now",
+   "texte": "Stay + lift pass included with SnowTrex, hotels 25% off on Expedia.",
+   "puces": [
+    "🎟️ Lift pass included",
+    "🏨 2,500+ stays",
+    "🏆 Best price guarantee"
+   ],
+   "cta": "🎿 Stay + pass SnowTrex",
+   "cta2": "-25% Expedia",
+   "urgence": "Hurry: the best places go fast for the holidays."
+  },
+  "tag": "Bons plans ski en ce moment",
+  "gros": "-25 %",
+  "gros_legende": "sur Expedia",
+  "puces": [
+   "🎟️ Forfait de ski inclus",
+   "🏨 +2 500 hébergements",
+   "🏆 Meilleur prix garanti"
+  ],
+  "lien2": "https://www.tkqlhce.com/click-101709262-15606970",
+  "cta2": "-25 % Expedia",
+  "urgence": "Dépêche-toi : les meilleures places partent vite pour les vacances."
+ },
+ "bandeau": {
+  "actif": true,
+  "titre": "Bons plans ski du moment",
+  "resume": "-25 % sur Expedia · Séjour + forfait de ski inclus chez SnowTrex",
+  "debut": "",
+  "fin": "",
+  "en": {
+   "titre": "Ski deals right now",
+   "resume": "25% off on Expedia · Stay + lift pass included with SnowTrex"
+  }
+ },
+ "colonnes": [
+  {
+   "id": "exemple-morillon",
+   "actif": false,
+   "cote": "les-deux",
+   "label": "Partenaire",
+   "partenaire": "Haut-Giffre Tourisme",
+   "titre": "Morillon, au cœur du Grand Massif",
+   "texte": "Dans la vallée du Haut-Giffre, découvrez la station et préparez votre séjour.",
+   "cta": "Découvrir Morillon",
+   "lien": "https://www.haut-giffre.fr/",
+   "image": "/img/morillon1.jpg",
+   "debut": "",
+   "fin": "",
+   "priorite": 5,
+   "en": {
+    "titre": "Morillon, in the heart of the Grand Massif",
+    "texte": "In the Haut-Giffre valley, discover the resort and plan your stay.",
+    "cta": "Discover Morillon"
+   }
+  },
+  {
+   "id": "col-expedia-25",
+   "actif": true,
+   "cote": "gauche",
+   "label": "Bon plan",
+   "partenaire": "",
+   "titre": "Expedia : -25 % en ce moment",
+   "texte": "Séjours et hôtels à prix réduit.",
+   "cta": "Voir l'offre",
+   "lien": "https://www.tkqlhce.com/click-101709262-15606970",
+   "image": "/img/valthorens1.jpg",
+   "pages": [],
+   "debut": "",
+   "fin": "",
+   "priorite": 3,
+   "en": {
+    "titre": "Expedia: 25% off right now",
+    "texte": "Discounted stays and hotels.",
+    "cta": "See the offer"
+   }
+  },
+  {
+   "id": "col-booking-late-escape",
+   "actif": true,
+   "cote": "droite",
+   "label": "Bon plan",
+   "partenaire": "",
+   "titre": "Booking : Late Escape Deals",
+   "texte": "Last minute, jusqu'au 7 janvier.",
+   "cta": "Voir l'offre",
+   "lien": "https://www.dpbolvw.net/click-101709262-17344158",
+   "image": "/img/lesarcs1.jpg",
+   "pages": [],
+   "debut": "",
+   "fin": "2027-01-07",
+   "priorite": 3,
+   "en": {
+    "titre": "Booking: Late Escape Deals",
+    "texte": "Last minute, until 7 January.",
+    "cta": "See the offer"
+   }
+  }
+ ]
 }
