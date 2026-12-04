@@ -104,7 +104,7 @@
     // bloc de contenu qui sert à mesurer les marges, et largeur imposée éventuelle (recherche).
     var PATH = location.pathname.replace(/^\/en\//, '/').replace(/\/index\.html$/, '/');
     var PAGES = [
-      { re: /^\/actus-bons-plans\.html$/, key: 'accueil' },
+      { re: /^\/actus-bons-plans\.html$/, key: 'accueil', top: '.sf-actus-head', box: '.sf-actus-head-in', fixed: 900, edge: true, end: '.sf-actus-head' },
       { re: /^\/$/, key: 'recherche', top: '.layout', box: '.layout', fixed: 1240 },
       { re: /^\/comparatifs\/tous-les-comparatifs\.html$/, key: 'duels', top: '.page', box: '.page' },
       { re: /^\/articles\/toutes-les-actus\.html$/, key: 'actus', top: '.wrap', box: '.wrap' },
