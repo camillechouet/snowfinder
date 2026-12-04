@@ -725,6 +725,24 @@ function toggleCompareStation(id){
 .tag-niv{background:var(--blue-light,#e8f3fb);color:var(--blue-dark,#1a5a8a)}
 .tag-amb{background:var(--wood-pale,#f7efe2);color:var(--wood-dark,#8b5e3c)}
 </style>
+<style id="sfTinderV3">
+@media(min-width:741px){
+  .page-wrap{padding-bottom:0!important}
+  .stack-wrap{height:min(66vh,560px);margin-bottom:10px}
+  .end-screen .cdb-km-lbl{display:none}
+  .end-screen .cdb-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;display:block}
+  .end-screen .cdb-row{gap:6px;min-width:0}
+  .end-screen{max-width:1060px!important;padding-top:14px}
+  .end-screen .end-emoji{display:none}
+  .end-screen .end-title{font-size:1.6rem;margin-bottom:4px}
+  .end-screen .end-sub{margin-bottom:12px}
+  .end-screen .results-title{margin-bottom:10px;font-size:1.3rem}
+  .end-actions{margin-bottom:16px}
+  .end-screen .rgrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+}
+@media(min-width:741px) and (max-width:1000px){.end-screen .rgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.end-screen .reco-title{margin:22px 0 12px;font-family:"DM Serif Display",serif;font-size:1.15rem;color:#fff;text-align:left;text-shadow:0 2px 8px rgba(0,0,0,.4);padding-bottom:8px;border-bottom:2px solid rgba(255,255,255,.35)}
+</style>
 <style id="sfTinderV2">
 /* ══ TINDER V2 — colonne centrale alignée avec les bandeaux partenaires (1000 px, comme partenaires-bandeau.js) ══ */
 @media(min-width:741px){
@@ -927,7 +945,7 @@ function toggleCompareStation(id){
 <!-- Cartes générées par JS -->
 </div>
 <!-- Bulle de commentaire SnowFinder — hauteur toujours réservée, les boutons ne bougent jamais -->
-<div id="swipeComment" style="visibility:hidden;opacity:0;position:relative;margin:0 auto;height:44px;max-width:320px;padding:0 20px;transition:opacity .3s">
+<div id="swipeComment" style="display:none;visibility:hidden;opacity:0;position:relative;margin:0 auto;height:44px;max-width:320px;padding:0 20px;transition:opacity .3s">
 <div id="swipeCommentBubble" style="background:white;border-radius:14px;padding:8px 14px;font-size:.74rem;font-weight:600;color:#2a1f14;box-shadow:0 3px 14px rgba(0,0,0,.1);text-align:center;border:1.5px solid #eddcbf;position:relative">
 <span id="swipeCommentText"></span>
 <div style="position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-top:6px solid white"></div>
@@ -1231,27 +1249,43 @@ function quizUpdatePreview(){
     });
   }
 
-  // Chaque catégorie cochée doit être satisfaite (ET entre catégories),
-  // en acceptant n'importe laquelle des valeurs cochées dans une même catégorie (OU dans la catégorie).
-  var pool = RAW_DATA;
-  if(groupes.length)     pool = pool.filter(matchesGroupe);
-  if(niveaux.length)     pool = pool.filter(function(s){ return s.niv && niveaux.some(function(n){ return s.niv.indexOf(n)>-1; }); });
-  if(budgets.length)     pool = pool.filter(matchesBudget);
-  if(massifNames.length) pool = pool.filter(function(s){ return massifNames.indexOf(s.massif)>-1; });
-  if(priorites.length)   pool = pool.filter(matchesPriorite);
+  // Chaque catégorie cochée est un critère. On compte combien de critères chaque station remplit ;
+  // s'il n'existe aucune station qui les remplit tous, on montre les plus proches (jamais de liste vide).
+  var checks = [];
+  if(groupes.length)     checks.push(matchesGroupe);
+  if(niveaux.length)     checks.push(function(s){ return !!(s.niv && niveaux.some(function(n){ return s.niv.indexOf(n)>-1; })); });
+  if(budgets.length)     checks.push(matchesBudget);
+  if(massifNames.length) checks.push(function(s){ return massifNames.indexOf(s.massif)>-1; });
+  if(priorites.length)   checks.push(matchesPriorite);
+  var scoredP = RAW_DATA.map(function(s){
+    var n = 0; checks.forEach(function(f){ if(f(s)) n++; });
+    return {s:s, n:n};
+  });
+  var best = 0; scoredP.forEach(function(x){ if(x.n>best) best=x.n; });
+  var exact = (best === checks.length);
+  var pool = scoredP.filter(function(x){ return x.n===best; }).map(function(x){ return x.s; });
+  if(!pool.length){ countEl.innerHTML = ""; listEl.innerHTML = ""; return; }
 
-  if(!pool.length){
-    countEl.innerHTML = "😕 No resort matches all these criteria — try unticking one";
-    listEl.innerHTML = "";
-    return;
+  if(exact){
+    countEl.innerHTML = "<strong>" + pool.length + "</strong> station" + (pool.length>1?"s":"") + " match your criteria";
+  } else {
+    countEl.innerHTML = "Aucune station ne coche tout — voici les plus proches (" + best + "/" + checks.length + " critères)";
   }
-
-  countEl.innerHTML = "<strong>" + pool.length + "</strong> station" + (pool.length>1?"s":"") + " match your criteria";
   var sample = pool.slice().sort(function(a,b){ return (b.score||0)-(a.score||0); }).slice(0,4);
   listEl.innerHTML = sample.map(function(s){
     var img = fallbackPhotoFor(s);
-    return '<div class="quiz-preview-card"><div class="quiz-preview-img" style="background-image:url(' + img + ')"></div><div style="min-width:0"><div class="quiz-preview-name">' + s.name + '</div><div class="quiz-preview-meta">' + s.massif + ' · ' + s.km + ' km</div></div></div>';
+    return '<div class="quiz-preview-card"><div class="quiz-preview-img" style="background-image:url(' + img + ')"></div><div style="min-width:0"><div class="quiz-preview-name">' + s.name + '</div><div class="quiz-preview-meta">' + s.massif + ' · ' + localKm(s) + ' km · ' + s.forfait + '€/j</div></div></div>';
   }).join('');
+}
+
+function quizFilterMassifs(){
+  var avail = {};
+  RAW_DATA.forEach(function(s){ avail[s.massif] = 1; });
+  document.querySelectorAll('#qstep3 .quiz-choice').forEach(function(el){
+    var m = /quizToggleMulti\(3,'([a-z_]+)'/.exec(el.getAttribute('onclick')||'');
+    var name = m && MASSIF_CODE_MAP[m[1]];
+    el.style.display = (name && !avail[name]) ? 'none' : '';
+  });
 }
 
 function quizGoStep(n){
@@ -1370,6 +1404,7 @@ function showQuizUI(){
     var d = document.getElementById("qpdot"+i);
     if(d) d.className = "qp-dot" + (i===0?" active":"");
   }
+  quizFilterMassifs();
   quizUpdatePreview();
   window.scrollTo({top:0, behavior:"smooth"});
 }
@@ -1440,7 +1475,7 @@ function generateComment(s, liked){
   return pool[Math.floor(Math.random() * pool.length)];
 }
 
-function showComment(text){
+function showComment(text){ return; /* bulle supprimée */
   if(commentTimer) clearTimeout(commentTimer);
   var wrap = document.getElementById('swipeComment');
   var bubble = document.getElementById('swipeCommentText');
@@ -1788,7 +1823,7 @@ function showEnd(){
   var html = '<div class="end-actions"><button type="button" class="ea-cmp" onclick="endCompareLikes()">⚖️ Compare my '+Math.min(likes.length,3)+' first resorts</button><button type="button" class="ea-redo" onclick="showQuizUI()">🔄 Retake the questionnaire</button></div>' + '<div class="rgrid">' + likes.map(function(s){ return buildRealStationCard(s); }).join('') + '</div>';
   var recos = getRecommendations();
   if(recos.length){
-    html += '<div style="margin:22px 0 10px;font-family:\'DM Serif Display\',serif;font-size:.95rem;color:var(--text-mid);padding-bottom:8px;border-bottom:2px solid #f0e8dc">💡 SnowFinder also thinks of you...</div>';
+    html += '<div class="reco-title">💡 SnowFinder also thinks of you...</div>';
     html += '<div class="rgrid">' + recos.map(function(s){ return buildRealStationCard(s); }).join('') + '</div>';
   }
   list.innerHTML = html;
@@ -1832,13 +1867,14 @@ function restart(){
 window.addEventListener("sfpays:change", function(){
   RAW_DATA = RAW_DATA_ALL.filter(function(s){ return SFPays.ok(s); });
   if(quizPickedDeck) quizPickedDeck = quizPickedDeck.filter(function(s){ return SFPays.ok(s); });
+  try{ quizFilterMassifs(); }catch(e){}
   var qs = document.getElementById("quizScreen");
   if(qs && qs.classList.contains("show")){ if(typeof quizUpdatePreview==="function") quizUpdatePreview(); }
   else { deck = buildDeck(); currentIdx = 0; renderStack(); }
 });
 
 restart();
-try{ quizUpdatePreview(); }catch(e){}
+try{ quizFilterMassifs(); quizUpdatePreview(); }catch(e){}
 
 </script>
 <script>
