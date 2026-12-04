@@ -735,6 +735,98 @@ function toggleCompareStation(id){
 .tag-niv{background:var(--blue-light,#e8f3fb);color:var(--blue-dark,#1a5a8a)}
 .tag-amb{background:var(--wood-pale,#f7efe2);color:var(--wood-dark,#8b5e3c)}
 </style>
+<style id="sfTinderV2">
+/* ══ TINDER V2 — colonne centrale alignée avec les bandeaux partenaires (1000 px, comme partenaires-bandeau.js) ══ */
+@media(min-width:741px){
+  #mainContent,.end-screen{max-width:1000px;width:100%;margin-left:auto;margin-right:auto;box-sizing:border-box}
+  .quiz-content-wrap{max-width:1000px}
+  #swipeZone{gap:22px}
+  #swipeZone > div:first-child{flex:0 0 64%;max-width:64%}
+  #liveLikesWrap{flex:1 1 0;max-width:none;min-width:0}
+}
+.results{max-width:1000px}
+@media(min-width:760px){.results{max-width:1000px}}
+
+/* ── Carte swipe : même trame que les vignettes de recherche, en plus grand ── */
+.tinder-card{border-radius:22px;border:1px solid rgba(200,220,240,.7);box-shadow:0 20px 56px rgba(8,28,58,.30)}
+.sw-top{position:relative;flex:0 0 clamp(150px,36%,270px);background:center/cover no-repeat;display:flex;align-items:flex-end;padding:18px 22px}
+.sw-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(8,28,58,.88) 0%,rgba(10,30,60,.28) 52%,transparent 100%)}
+.sw-massif{position:absolute;top:14px;left:14px;z-index:3;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);color:#fff;font-size:.68rem;font-weight:700;padding:4px 11px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em}
+.sw-domain{position:absolute;top:46px;left:14px;z-index:3;background:#d4a017;color:#2a1f14;font-size:.66rem;font-weight:800;padding:3px 10px;border-radius:20px}
+.sw-tools{position:absolute;top:12px;right:12px;z-index:6;display:flex;gap:8px}
+.sw-tool,.sw-tools .card-fav-btn{position:static;width:auto;height:auto;border:none;border-radius:20px;background:rgba(0,0,0,.5);backdrop-filter:blur(6px);color:#fff;font-size:1.15rem;line-height:1;padding:6px 10px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .15s,opacity .15s,background .15s}
+.sw-tool{opacity:.6}
+.sw-tool.on{opacity:1;background:#d4a017}
+.sw-tools .card-fav-btn.active{background:#d4a017;border:none}
+.sw-tool:active,.sw-tools .card-fav-btn:active{transform:scale(.9)}
+.sw-id{position:relative;z-index:2;width:100%;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.sw-name{font-family:"DM Serif Display",serif;font-size:2rem;color:#fff;line-height:1.1;text-shadow:0 2px 10px rgba(0,0,0,.7);letter-spacing:-.01em}
+.sw-region{font-size:.8rem;color:rgba(255,255,255,.82);margin-top:3px}
+.sw-score{flex:0 0 auto;background:linear-gradient(135deg,#d4a017,#b8860b);color:#fff;border-radius:20px;padding:5px 13px;font-size:.9rem;font-weight:800;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.3)}
+.sw-body{flex:1 1 auto;min-height:0;overflow-y:auto;padding:15px 22px 14px;display:flex;flex-direction:column;gap:11px;scrollbar-width:thin}
+.sw-body .card-hook{font-size:.98rem;line-height:1.45;padding:9px 14px;margin:0}
+.sw-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.sw-tile{background:linear-gradient(135deg,#f4f9fe,#eaf3fb);border:1px solid #dbe8f4;border-radius:12px;padding:8px 11px;min-width:0}
+.sw-tile-l{font-size:.58rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#6b8aa8}
+.sw-tile-v{font-size:1.08rem;font-weight:800;color:var(--blue-dark,#1a5a8a);line-height:1.2;margin-top:1px;white-space:nowrap}
+.sw-tile-v small{font-size:.7rem;font-weight:700;opacity:.75}
+.sw-tile.km .sw-tile-v{font-size:1.25rem}
+.sw-tile.pr{background:linear-gradient(135deg,#f3faf4,#e6f4e9);border-color:#cfe6d4}
+.sw-tile.pr .sw-tile-l{color:#4e8a5c}.sw-tile.pr .sw-tile-v{color:#1a7a38}
+.sw-body .card-pistes{gap:8px}
+.sw-body .pd{font-size:.88rem;padding:5px 11px;border-radius:9px}
+.sw-body .pd-dot{width:11px;height:11px}
+.sw-body .card-domain-band{margin:0;padding:11px 15px;border-radius:13px}
+.sw-body .cdb-name{font-size:.95rem}
+.sw-body .cdb-km-val{font-size:1.15rem}
+.sw-body .cdb-pistes{font-size:.86rem}
+.sw-body .cdbp{width:10px;height:10px}
+.sw-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.sw-body .tag{font-size:.8rem;padding:5px 12px}
+.sw-snow{font-size:.8rem;font-weight:700;color:var(--blue-dark,#1a5a8a);background:rgba(58,125,184,.1);border-radius:20px;padding:5px 12px}
+.sw-indep{display:flex;align-items:center;justify-content:space-between;gap:10px;border-radius:13px;padding:10px 15px;background:#f7efe2;border:1.5px dashed #e0cfae;color:#8b5e3c;font-size:.86rem;font-weight:700}
+.sw-indep b{font-family:"DM Serif Display",serif;font-size:1.15rem;font-weight:400}
+.tinder-card:not(.top) .sw-tools{display:none}
+@media(max-width:740px){
+  .sw-top{flex-basis:32%;padding:14px 16px}.sw-name{font-size:1.45rem}.sw-body{padding:12px 14px}
+  .sw-tiles{grid-template-columns:repeat(2,1fr)}.sw-score{font-size:.78rem;padding:4px 10px}
+}
+
+/* ── Panneau « coups de cœur » : jamais vide ── */
+#liveLikesWrap{color:#fff}
+#liveLikesTitle{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.35);font-size:1.15rem}
+#liveLikesHint{background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.3);border-radius:18px;padding:18px;backdrop-filter:blur(6px)}
+#liveLikesHint h3{font-family:"DM Serif Display",serif;font-weight:400;font-size:1.15rem;margin:0 0 10px;text-shadow:0 1px 6px rgba(0,0,0,.3)}
+#liveLikesHint ul{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-direction:column;gap:9px;font-size:.84rem;line-height:1.35}
+#liveLikesHint li{display:flex;gap:10px;align-items:flex-start}
+#liveLikesHint li i{font-style:normal;flex:0 0 28px;height:28px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:.95rem;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+#liveLikesHint p{margin:0;font-size:.74rem;opacity:.85}
+.live-like-card .live-cmp{border:none;background:var(--wood-pale,#f7efe2);border-radius:20px;padding:4px 8px;font-size:.95rem;line-height:1;cursor:pointer;opacity:.6}
+.live-like-card .live-cmp.on{opacity:1;background:#f5d77a}
+
+/* ── Écran de fin ── */
+.end-screen .end-title{color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.end-screen .end-sub{color:rgba(255,255,255,.92)}
+.end-screen .results-title{color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.3)}
+.end-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 22px}
+.end-actions button{border:none;border-radius:24px;padding:11px 22px;font-family:"DM Sans",sans-serif;font-size:.88rem;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.end-actions .ea-cmp{background:linear-gradient(135deg,#f0d78c,#c9982f);color:#2a1f14}
+.end-actions .ea-redo{background:#fff;color:var(--blue-dark,#1a5a8a)}
+
+/* ── Accueil du quiz : aperçu toujours rempli ── */
+@media(min-width:901px){
+  .quiz-preview{width:300px}
+}
+.quiz-preview-num{font-family:"DM Serif Display",serif;font-size:2.3rem;line-height:1;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.3)}
+.quiz-preview-kick{font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.8);margin:12px 0 8px}
+.quiz-preview-tip{margin-top:12px;font-size:.72rem;color:rgba(255,255,255,.85);line-height:1.4}
+
+/* ── Toast comparateur ── */
+#swToast{position:fixed;left:50%;top:76px;transform:translate(-50%,-14px);background:#0d3a6e;color:#fff;padding:10px 16px;border-radius:24px;font-size:.84rem;font-weight:600;box-shadow:0 8px 28px rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:all .25s;z-index:900;display:flex;gap:12px;align-items:center;white-space:nowrap}
+#swToast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+#swToast a{color:#f0d78c;font-weight:800;text-decoration:none}
+</style>
+
 <canvas id="snowCanvas"></canvas>
 
   <!-- barre de critères retirée -->
@@ -889,6 +981,15 @@ function toggleCompareStation(id){
     <!-- LIKES EN TEMPS RÉEL à droite -->
     <div id="liveLikesWrap">
       <div id="liveLikesTitle">❤️ Tes coups de cœur</div>
+      <div id="liveLikesHint">
+        <h3>❤️ Tes coups de cœur</h3>
+        <ul>
+          <li><i>❤</i><span>Swipe à droite (ou ❤) pour garder une station ici</span></li>
+          <li><i>✕</i><span>Swipe à gauche pour l'écarter</span></li>
+          <li><i>⚖️</i><span>Clique sur la balance d'une carte pour l'ajouter au comparateur (3 max)</span></li>
+        </ul>
+        <p>Tes stations s'affichent ici au fur et à mesure.</p>
+      </div>
       <div id="liveLikesList"></div>
     </div>
   </div>
@@ -1134,8 +1235,12 @@ function quizUpdatePreview(){
 
   var anySelected = groupes.length || niveaux.length || budgets.length || massifNames.length || priorites.length;
   if(!anySelected){
-    countEl.innerHTML = "Toutes les stations sont encore possibles";
-    listEl.innerHTML = "";
+    countEl.innerHTML = '<div class="quiz-preview-num">' + RAW_DATA.length + '</div>stations comparées — réponds aux questions pour affiner';
+    var top0 = RAW_DATA.slice().sort(function(a,b){ return (b.score||0)-(a.score||0); }).slice(0,5);
+    listEl.innerHTML = '<div class="quiz-preview-kick">⭐ Les mieux notées du moment</div>' + top0.map(function(s){
+      var img = fallbackPhotoFor(s);
+      return '<div class="quiz-preview-card"><div class="quiz-preview-img" style="background-image:url(' + img + ')"></div><div style="min-width:0"><div class="quiz-preview-name">' + s.name + '</div><div class="quiz-preview-meta">' + s.massif + ' · ' + s.km + ' km · ' + String(s.forfait).replace('.',',') + '€/j</div></div></div>';
+    }).join('') + '<div class="quiz-preview-tip">Cette liste se met à jour en direct à chaque réponse.</div>';
     return;
   }
 
@@ -1468,83 +1573,61 @@ function createCard(s, isTop){
   var p = s.pistes || {};
   var pistesTotal = p.pct ? 0 : (p.v||0)+(p.b||0)+(p.r||0)+(p.n||0);
 
+  var order=["debutant","intermediaire","avance","expert"];
+  var sortedNiv=(s.niv||[]).slice().sort((x,y)=>order.indexOf(x)-order.indexOf(y));
+  var nivTagsV2 = sortedNiv.map(n => '<span class="tag tag-niv">'+(nivLabels[n]||n)+'</span>').join('');
+  var ambTagsV2 = (s.amb||[]).map(a => '<span class="tag tag-amb">'+(ambLabels[a]||a)+'</span>').join('');
+  var pl = s.pistes || {v:0,b:0,r:0,n:0};
+  var pt = gd && gd.pistes ? gd.pistes : null;
+  var favNow = (JSON.parse(localStorage.getItem('sf_favorites')||'[]')).includes(s.id);
+  var cmpNow = isInCompare(s.id);
+  var forfaitTxt = (typeof s.forfait==='number' ? String(s.forfait).replace('.',',') : s.forfait) + '€';
+
   div.innerHTML = `
     <div class="stamp-like" id="stampLike${s.id}">❤ OUI</div>
     <div class="stamp-nope" id="stampNope${s.id}">✕ NON</div>
-    <div class="card-img" id="cardImg${s.id}" style="background:${bg}">
-      <div class="card-img-overlay"></div>
-      <div class="card-img-massif">${s.massif}</div>
-      <div class="card-img-score">${s.score} ⭐</div>
-      <button class="card-fav-btn" id="favBtn${s.id}" data-fav-id="${s.id}" title="Ajouter aux favoris" onmousedown="event.stopPropagation()" ontouchstart="event.stopPropagation()" onclick="event.stopPropagation();toggleFavFromTinder(${s.id},this)">☆</button>
-      ${gd ? `<div class="card-img-domain">🔗 Grand domaine</div>` : ''}
-      <div class="card-img-name">${s.name}</div>
-    </div>
-    <div class="card-body">
-      <div style="font-size:.68rem;color:var(--text-light)">📍 ${s.region}</div>
-      ${gd ? `<div class="tc-domain tc-domain-on">
-        <span class="tcd-ico">🔗</span>
-        <div class="tcd-txt">
-          <div class="tcd-kicker">Reliée au grand domaine</div>
-          <div class="tcd-name">${gd.short||gd.name}</div>
-          ${gd.pistes&&(gd.pistes.v||gd.pistes.b||gd.pistes.r||gd.pistes.n) ? `<div class="tcd-pistes">${[['#4ade80',gd.pistes.v],['#60a5fa',gd.pistes.b],['#f87171',gd.pistes.r],['#111',gd.pistes.n]].filter(function(r){return r[1];}).map(function(r){return '<span><i style="background:'+r[0]+(r[0]==='#111'?';box-shadow:0 0 0 1px rgba(255,255,255,.6)':'')+'"></i>'+r[1]+'</span>';}).join('')}</div>` : ''}
-        </div>
-        <div class="tcd-km"><b>${gd.km} km</b>${gd.nStations>1?gd.nStations+' stations':''}${gd.remontees?'<br>'+gd.remontees+' remontées':''}</div>
-      </div>` : `<div class="tc-domain tc-domain-off">
-        <span class="tcd-ico">🏔️</span>
-        <div class="tcd-txt">
-          <div class="tcd-kicker">Pas de grand domaine relié</div>
-          <div class="tcd-name">Station indépendante</div>
-        </div>
-        <div class="tcd-km"><b>${s.km} km</b>domaine propre</div>
-      </div>`}
-      ${s.desc ? `<div style="font-size:.7rem;color:var(--text-mid);line-height:1.35;background:var(--wood-pale);border-radius:8px;padding:5px 9px">${s.desc}</div>` : ''}
-      <div class="card-stats-grid">
-        <div class="stat-chip" style="background:var(--blue-light)">
-          <span style="font-size:1rem;flex-shrink:0">⛰</span>
-          <div style="min-width:0">
-            <div style="font-size:.52rem;color:var(--blue-dark);text-transform:uppercase;letter-spacing:.05em;font-weight:700">Altitude</div>
-            <div style="font-size:.82rem;font-weight:800;color:var(--blue-dark);line-height:1.1">${s.alt_min}–${s.alt_max}m</div>
-          </div>
-        </div>
-        <div class="stat-chip" style="background:#efe9f5">
-          <span style="font-size:1rem">🚡</span>
-          <div>
-            <div style="font-size:.52rem;color:#6a4a9a;text-transform:uppercase;font-weight:700">Remontées</div>
-            <div style="font-size:.82rem;font-weight:800;color:#6a4a9a">${s.remontees||'—'}</div>
-          </div>
-        </div>
-        <div class="stat-chip" style="background:#fdf6e3">
-          <span style="font-size:1rem">🛒</span>
-          <div style="min-width:0">
-            <div style="font-size:.52rem;color:#8a6410;text-transform:uppercase;font-weight:700">Coût sur place</div>
-            <div style="font-size:.9rem;margin-top:1px">${euroScaleHTML(calcCoutVie(s))}</div>
-          </div>
-        </div>
-        <div class="stat-chip" style="background:var(--green-light)">
-          <span style="font-size:1rem">💶</span>
-          <div>
-            <div style="font-size:.52rem;color:#1a7a38;text-transform:uppercase;font-weight:700">Forfait</div>
-            <div style="font-size:.82rem;font-weight:800;color:#1a7a38">${s.forfait}€/j</div>
-          </div>
-        </div>
+    <div class="sw-top card-img" id="cardImg${s.id}" style="background:${bg}">
+      <div class="sw-overlay"></div>
+      <div class="sw-massif">${s.massif}</div>
+      ${gd ? `<div class="sw-domain">🔗 Grand domaine</div>` : ''}
+      <div class="sw-tools" onmousedown="event.stopPropagation()" ontouchstart="event.stopPropagation()">
+        <button type="button" class="sw-tool${cmpNow?' on':''}" data-cmp-id="${s.id}" title="Ajouter au comparateur" onclick="event.stopPropagation();swToggleCompare(${s.id})">⚖️</button>
+        <button type="button" class="card-fav-btn${favNow?' active':''}" id="favBtn${s.id}" data-fav-id="${s.id}" title="Ajouter aux favoris" onclick="event.stopPropagation();toggleFavFromTinder(${s.id},this)">${favNow?'⭐':'☆'}</button>
       </div>
-      ${snowLabel ? `<div style="font-size:.68rem;color:var(--blue-dark);font-weight:600;padding:4px 9px;background:rgba(58,125,184,.1);border-radius:7px">${snowLabel} — enneigement moyen saison</div>` : ''}
-      ${pistesTotal ? `<div style="background:var(--wood-pale);border-radius:9px;padding:6px 10px">
-        <div style="font-size:.52rem;color:var(--wood-dark);text-transform:uppercase;font-weight:700;letter-spacing:.04em;margin-bottom:3px">${pistesTotal} pistes propres ${sfA(s.name)}</div>
-        <div style="display:flex;gap:10px;flex-wrap:wrap">
-          ${[['#4CAF50','V',p.v],['#2196F3','B',p.b],['#f44336','R',p.r],['#212121','N',p.n]].filter(function(r){return r[2];}).map(function(r){
-            return `<span style="font-size:.72rem;color:var(--text-mid);display:flex;align-items:center;gap:3px"><span style="width:8px;height:8px;border-radius:50%;background:${r[0]};display:inline-block"></span>${r[2]}${r[1]}</span>`;
-          }).join('')}
+      <div class="sw-id">
+        <div>
+          <div class="sw-name">${s.name}</div>
+          <div class="sw-region">📍 ${s.region}</div>
         </div>
-      </div>` : ''}
-      <div style="display:flex;gap:4px;flex-wrap:wrap">${nivTags}</div>
-      <div style="display:flex;gap:4px;flex-wrap:wrap">${tags}</div>
+        <div class="sw-score">⭐ ${s.score.toFixed(1)}/5</div>
+      </div>
+    </div>
+    <div class="sw-body card-body">
+      <div class="card-hook">${cardHook(s)}</div>
+      <div class="sw-tiles">
+        <div class="sw-tile km"><div class="sw-tile-l">Pistes</div><div class="sw-tile-v">${s.km} <small>km</small></div></div>
+        <div class="sw-tile"><div class="sw-tile-l">Altitude</div><div class="sw-tile-v">${villageAlt(s)}–${s.alt_max}<small> m</small></div></div>
+        <div class="sw-tile"><div class="sw-tile-l">Remontées</div><div class="sw-tile-v">${s.remontees||'—'}</div></div>
+        <div class="sw-tile pr"><div class="sw-tile-l">Forfait / jour</div><div class="sw-tile-v">${forfaitTxt}</div></div>
+      </div>
+      <div class="card-pistes">
+        <div class="pd pd-v"><div class="pd-dot"></div>${pl.v||0}${pl.pct?'%':''}</div>
+        <div class="pd pd-b"><div class="pd-dot"></div>${pl.b||0}${pl.pct?'%':''}</div>
+        <div class="pd pd-r"><div class="pd-dot"></div>${pl.r||0}${pl.pct?'%':''}</div>
+        <div class="pd pd-n"><div class="pd-dot"></div>${pl.n||0}${pl.pct?'%':''}</div>
+      </div>
+      ${gd ? `<div class="card-domain-band">
+        <div class="cdb-row"><span class="cdb-name">🏔️ ${gd.short||gd.name}<span class="cdb-sub"> · ${gd.nStations} stations</span></span><span class="cdb-km-val">${gd.km} km</span></div>
+        ${pt ? `<div class="cdb-row cdb-row2"><span class="cdb-pistes"><i class="cdbp cdbp-v"></i>${pt.v||0}${pt.pct?'%':''} <i class="cdbp cdbp-b"></i>${pt.b||0}${pt.pct?'%':''} <i class="cdbp cdbp-r"></i>${pt.r||0}${pt.pct?'%':''} <i class="cdbp cdbp-n"></i>${pt.n||0}${pt.pct?'%':''}</span><span class="cdb-km-lbl">au total</span></div>` : ''}
+      </div>` : `<div class="sw-indep"><span>🏔️ Station indépendante</span><b>${s.km} km de domaine propre</b></div>`}
+      <div class="sw-row">${nivTagsV2}${ambTagsV2}<span class="tag tag-cout">${euroScaleHTML(calcCoutVie(s))}</span></div>
+      ${snowLabel ? `<div class="sw-row"><span class="sw-snow">${snowLabel}</span></div>` : ''}
     </div>`;
 
   // Charger la photo custom en priorité, sinon une des 20 photos de secours. Rien d'autre.
   var fallback = fallbackPhotoFor(s);
   if(isTop) {
-    var imgDiv = div.querySelector('.card-img');
+    var imgDiv = div.querySelector('.sw-top');
     var tryImg = new Image();
     tryImg.onload = function(){
       imgDiv.style.backgroundImage = 'url(' + customUrl + ')';
@@ -1558,7 +1641,7 @@ function createCard(s, isTop){
     };
     tryImg.src = customUrl;
   } else {
-    var imgDiv2 = div.querySelector('.card-img');
+    var imgDiv2 = div.querySelector('.sw-top');
     imgDiv2.style.backgroundImage = 'url(' + fallback + ')';
     imgDiv2.style.backgroundSize = 'cover';
     imgDiv2.style.backgroundPosition = 'center';
@@ -1645,10 +1728,33 @@ function swipe(dir){
   setTimeout(renderStack, 350);
 }
 
+
+/* ── Comparateur depuis le swipe ── */
+function swToast(msg){
+  var el=document.getElementById('swToast');
+  if(!el){ el=document.createElement('div'); el.id='swToast'; document.body.appendChild(el); }
+  el.innerHTML='<span>'+msg+'</span><a href="comparateur.html">Voir le comparateur →</a>';
+  el.classList.add('show');
+  clearTimeout(el._t); el._t=setTimeout(function(){ el.classList.remove('show'); },3200);
+}
+function swToggleCompare(id){
+  var before=isInCompare(id);
+  var on=toggleCompareStation(id);
+  document.querySelectorAll('[data-cmp-id="'+id+'"]').forEach(function(b){ b.classList.toggle('on',on); });
+  if(on!==before) swToast(on ? '⚖️ Ajouté au comparateur ('+getCompareList().length+'/3)' : '⚖️ Retiré du comparateur');
+}
+function endCompareLikes(){
+  var ids=likes.slice(0,3).map(function(s){return s.id;});
+  if(!ids.length) return;
+  saveCompareList(ids);
+  window.location.href='comparateur.html';
+}
+
 function addLiveLike(s){
   var title = document.getElementById('liveLikesTitle');
   var list = document.getElementById('liveLikesList');
   title.style.display = 'block';
+  var hint = document.getElementById('liveLikesHint'); if(hint) hint.style.display = 'none';
   var slug = slugifyStation(s.name);
   var photo = fallbackPhotoFor(s);
   var snowTxt = s.snow ? '❄️ ~' + s.snow + 'cm' : '';
@@ -1662,6 +1768,7 @@ function addLiveLike(s){
         <div style="font-weight:700;font-size:.88rem;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${s.name}</div>
         <div style="font-size:.7rem;color:var(--text-light)">${s.km} km · ${s.forfait}€/j${snowTxt ? ' · ' + snowTxt : ''}</div>
       </div>
+      <button type="button" class="live-cmp${isInCompare(s.id)?' on':''}" data-cmp-id="${s.id}" title="Ajouter au comparateur" onclick="swToggleCompare(${s.id})">⚖️</button>
       <a class="live-like-link" href="stations/${slug}.html">Voir →</a>
     </div>`;
   list.insertBefore(item, list.firstChild);
@@ -1720,7 +1827,7 @@ function showEnd(){
   var list=document.getElementById("resultsList");
   if(!likes.length){ list.innerHTML='<p style="text-align:center;color:var(--text-light);font-size:.88rem">Tu n\'as aimé aucune station… Recommence !</p>'; return; }
 
-  var html = '<div class="rgrid">' + likes.map(function(s){ return buildRealStationCard(s); }).join('') + '</div>';
+  var html = '<div class="end-actions"><button type="button" class="ea-cmp" onclick="endCompareLikes()">⚖️ Comparer mes '+Math.min(likes.length,3)+' premières stations</button><button type="button" class="ea-redo" onclick="showQuizUI()">🔄 Refaire le questionnaire</button></div>' + '<div class="rgrid">' + likes.map(function(s){ return buildRealStationCard(s); }).join('') + '</div>';
   var recos = getRecommendations();
   if(recos.length){
     html += '<div style="margin:22px 0 10px;font-family:\'DM Serif Display\',serif;font-size:.95rem;color:var(--text-mid);padding-bottom:8px;border-bottom:2px solid #f0e8dc">💡 SnowFinder pense aussi à toi...</div>';
@@ -1759,6 +1866,7 @@ function restart(){
   swc.style.opacity = "0";
   document.getElementById("liveLikesTitle").style.display="none";
   document.getElementById("liveLikesList").innerHTML="";
+  var _h=document.getElementById("liveLikesHint"); if(_h) _h.style.display="";
   renderStack();
 }
 
@@ -1772,6 +1880,7 @@ window.addEventListener("sfpays:change", function(){
 });
 
 restart();
+try{ quizUpdatePreview(); }catch(e){}
 
 </script>
 <script>
