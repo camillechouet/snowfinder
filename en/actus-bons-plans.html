@@ -1397,15 +1397,18 @@ function toggleCompareStation(id){
 </script>
 <!-- EN-TÊTE ACTUS & BONS PLANS -->
 <style>
-.sf-actus-head{max-width:960px;margin:0 auto;padding:30px 20px 18px;text-align:center}
-.sf-actus-head h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:2.1rem;line-height:1.1;color:var(--blue-dark,#1a5a8a);margin:0 0 8px}
-.sf-actus-head p{margin:0;font-size:.95rem;color:var(--text-mid,#4a5d70)}
-@media(max-width:600px){.sf-actus-head{padding:22px 16px 14px}.sf-actus-head h1{font-size:1.7rem}.sf-actus-head p{font-size:.88rem}}
+.sf-actus-head{position:relative;overflow:hidden;text-align:center;padding:76px 24px 70px;background:linear-gradient(165deg,rgba(13,34,64,.93) 0%,rgba(26,90,138,.86) 55%,rgba(42,154,205,.88) 100%),url('/img/chamonix1.jpg') center/cover no-repeat}
+.sf-actus-head-in{position:relative;max-width:640px;margin:0 auto}
+.sf-actus-head h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(2rem,4.8vw,3.1rem);line-height:1.15;color:#fff;margin:0 0 12px;text-shadow:0 3px 18px rgba(0,0,0,.5)}
+.sf-actus-head h1::after{content:'';display:block;width:70px;height:3px;border-radius:3px;margin:16px auto 0;background:linear-gradient(90deg,#F0D78C,#C9982F)}
+.sf-actus-head p{margin:16px 0 0;font-size:1.02rem;color:rgba(255,255,255,.94);text-shadow:0 1px 8px rgba(0,0,0,.45)}
+@media(min-width:741px){.sf-actus-head{min-height:527px;display:flex;align-items:center;justify-content:center}}
+@media(max-width:700px){.sf-actus-head{padding:54px 16px 48px}}
 </style>
-<div class="sf-actus-head">
+<div class="sf-actus-head"><div class="sf-actus-head-in">
 <h1>News &amp; good deals</h1>
 <p>Great accommodation deals, head-to-head comparisons and our latest articles.</p>
-</div>
+</div></div>
 <!-- Séparateur À la une -->
 <div style="display:flex;align-items:center;gap:12px;margin:28px 0 16px">
 <div style="flex:1;height:1.5px;background:var(--border)"></div>
