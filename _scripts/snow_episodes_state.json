@@ -2,8 +2,8 @@
   "episodes": {
     "Alpes du Nord_2026-W50": {
       "massif": "Alpes du Nord",
-      "target_date": "2026-12-07",
-      "top_station": "Les Deux Alpes",
+      "target_date": "2026-12-10",
+      "top_station": "Les Arcs",
       "snow_cm": 23,
       "stages_sent": [
         "j10",
@@ -18,7 +18,8 @@
       "snow_cm": 22,
       "stages_sent": [
         "j10",
-        "j7"
+        "j7",
+        "j4"
       ]
     },
     "Alpes du Nord_2026-W51": {
