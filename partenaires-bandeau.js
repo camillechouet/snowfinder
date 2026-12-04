@@ -112,6 +112,7 @@
       { re: /^\/enneigement\.html$/, key: 'meteo', top: '.snow-hero', box: '.snow-hero-inner', fixed: 900, edge: true, end: '.snow-hero' },
       { re: /^\/hebergement\.html$/, key: 'hebergement', top: '.page-wrap', box: '.heb-hero-inner', fixed: 900, offset: 70, edge: true, inlineFirst: true, end: '.heb-hero' },
       { re: /^\/tinder\.html$/, key: 'tinder', top: '.page-wrap', box: '.quiz-content-wrap', fixed: 1000, offset: 70, edge: true, inlineFirst: true },
+      { re: /^\/favoris\.html$/, key: 'favoris', top: '.page', box: '.page', fixed: 900, edge: true },
       { re: /^\/comparateur\.html$/, key: 'comparateur', top: '.hero', box: '.container', fixed: 900, edge: true }
     ];
     PAGES.forEach(function (p) { p.edge = true; }); /* emplacement uniforme : colonnes au bord de l'écran, même largeur */
