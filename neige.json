@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T09:14Z",
+ "maj": "2026-12-04T08:21Z",
  "source": "bulletins des stations (ANMSM) via Skipass",
  "stations": {
   "Les 2 Alpes": {
@@ -91,7 +91,7 @@
    "bas": 15,
    "alt_haut": 2952,
    "alt_bas": 1100,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "Méribel",
     "Brides-les-Bains"
@@ -112,7 +112,7 @@
    "bas": 60,
    "alt_haut": 2700,
    "alt_bas": 1860,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "Montgenèvre"
    ]
@@ -122,7 +122,7 @@
    "bas": 90,
    "alt_haut": 2800,
    "alt_bas": 1190,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "La Rosière"
    ]
@@ -132,7 +132,7 @@
    "bas": 35,
    "alt_haut": 2800,
    "alt_bas": 1200,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "Serre Chevalier"
    ]
@@ -152,7 +152,7 @@
    "bas": 10,
    "alt_haut": 2750,
    "alt_bas": 1350,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "La Norma"
    ]
@@ -162,7 +162,7 @@
    "bas": 85,
    "alt_haut": 2277,
    "alt_bas": 1100,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "Avoriaz"
    ]
@@ -172,7 +172,7 @@
   "Val Cenis": {
    "alt_haut": 2800,
    "alt_bas": 1300,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "couvre": [
     "Val Cenis"
    ],
