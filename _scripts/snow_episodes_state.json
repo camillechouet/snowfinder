@@ -3,8 +3,8 @@
     "Alpes du Nord_2026-W50": {
       "massif": "Alpes du Nord",
       "target_date": "2026-12-10",
-      "top_station": "Les Arcs",
-      "snow_cm": 23,
+      "top_station": "Val Thorens",
+      "snow_cm": 31,
       "stages_sent": [
         "j10",
         "j7",
@@ -27,7 +27,9 @@
       "target_date": "2026-12-15",
       "top_station": "Val Thorens",
       "snow_cm": 66,
-      "stages_sent": []
+      "stages_sent": [
+        "j10"
+      ]
     }
   }
 }
