@@ -3,8 +3,8 @@
     "Alpes du Nord_2026-W50": {
       "massif": "Alpes du Nord",
       "target_date": "2026-12-10",
-      "top_station": "Val Thorens",
-      "snow_cm": 31,
+      "top_station": "Avoriaz",
+      "snow_cm": 24,
       "stages_sent": [
         "j10",
         "j7",
@@ -19,7 +19,8 @@
       "stages_sent": [
         "j10",
         "j7",
-        "j4"
+        "j4",
+        "j1"
       ]
     },
     "Alpes du Nord_2026-W51": {
