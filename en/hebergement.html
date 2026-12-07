@@ -448,12 +448,13 @@ p.heb-note{color:#3f4c5c!important;opacity:1!important;text-shadow:none!importan
 @media(prefers-reduced-motion:reduce){.heb-mq-t{animation:none}.heb-mq{overflow-x:auto}}
 .heb-vg{position:relative;flex:0 0 178px;height:78px;border-radius:12px;overflow:hidden;background:#12365a;border:1px solid rgba(255,255,255,.3);display:flex;flex-direction:column;justify-content:flex-end;padding:6px 8px;box-sizing:border-box}
 .heb-vg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
-.heb-vg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,20,40,.2) 10%,rgba(6,20,40,.9));z-index:1}
+.heb-vg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,20,40,.05) 20%,rgba(6,20,40,.85));z-index:1}
 .heb-vg>*{position:relative;z-index:2}
-.heb-vg b{color:#fff;font-size:.9rem;font-family:'DM Serif Display',serif;font-weight:400;line-height:1.1;text-shadow:0 1px 4px rgba(0,0,0,.9)}
+.heb-vg b{color:#fff;font-size:.82rem;font-family:'DM Serif Display',serif;font-weight:400;line-height:1.1}
 .heb-vg div{display:flex;gap:5px;margin-top:4px}
 .heb-vg a{flex:1;text-align:center;font-size:.68rem;font-weight:700;border-radius:7px;padding:3px 0;text-decoration:none}
 .heb-vg a.bk{background:#fff;color:#003580}.heb-vg a.ex{background:#ffd24a;color:#4a2f00}
+.heb-vg b{text-shadow:0 1px 4px rgba(0,0,0,.9);font-size:.9rem!important}.heb-vg::after{background:linear-gradient(180deg,rgba(6,20,40,.2) 10%,rgba(6,20,40,.9))!important}
 </style>
 <script>
 /* ══════════════════════════════════════════════════
@@ -1262,7 +1263,7 @@ function acceptSfNotif(){
     function fmtM(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g," "); }
     function renderDest(){
       var g = $("hebMqT"); if(!g) return;
-      var a=$("dateArrivee").value, d=$("dateDepart").value, ad=$("adultes").value||2, en=$("enfants").value||0, ch=$("chambres").value||1;
+      var a=$("dateArrivee").value, d=$("dateDepart").value, ad=$("adults").value||2, en=$("children").value||0, ch=$("rooms").value||1;
       var one = DEST.map(function(x){
         var bk = buildUrl("booking", x[0], a, d, ad, en, ch), ex = buildUrl("expedia", x[0], a, d, ad, en, ch);
         return '<div class="heb-vg"><img src="/img/'+x[1]+'" alt="" loading="lazy" onerror="this.style.display=\'none\'"><b>'+esc(x[0])+'</b><div>'+
