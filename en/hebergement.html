@@ -365,6 +365,66 @@ p.heb-note{color:#3f4c5c!important;opacity:1!important;text-shadow:none!importan
 .heb-flex{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 14px}
 .heb-flexbtn{border:1.5px dashed #9fb4c8;background:#f4f8fc;color:#12365a;border-radius:20px;padding:8px 14px;font-family:inherit;font-size:.8rem;font-weight:600;cursor:pointer}
 .heb-flexbtn.on{background:#ffd24a;border-color:#ffd24a;color:#4a2f00;border-style:solid}
+
+/* ══ COMPACT : tout tient sur un écran (ordinateur) ══ */
+.heb-note{display:none!important}
+.heb-fbtn span{display:none!important}
+.heb-fbtn{padding:9px 6px}
+@media(min-width:821px){
+  .heb-hero{padding:16px 24px 0!important}
+  .heb-hero h1{font-size:1.9rem!important;margin:0 0 4px!important;line-height:1.15!important}
+  .heb-hero h1::after{margin:8px auto 0!important;height:2px!important}
+  .heb-hero .heb-sub,.heb-hero>p,.heb-hero-in>p{font-size:.92rem!important;margin:6px 0 12px!important}
+  .search-card{padding:14px 20px 16px!important;max-width:880px;margin:0 auto}
+  .heb-fh{display:none}
+  .heb-form{margin:0 0 10px;gap:8px}
+  .heb-fbtn{padding:7px 6px}.heb-fbtn b{font-size:.84rem}
+  .search-card .search-row{gap:10px;margin-bottom:8px!important}
+  .search-card .field-label,.search-card label{margin-bottom:3px!important;font-size:.64rem!important}
+  .search-card .field-input{padding-top:8px!important;padding-bottom:8px!important;min-height:0!important;height:40px}
+  .heb-flex{margin:0 0 8px}.heb-flexbtn{padding:5px 12px;font-size:.76rem}
+  .heb-periods{margin:2px 0 8px!important}
+  .heb-periods-h{margin-bottom:4px!important;font-size:.62rem!important}
+  .heb-pchip{padding:5px 12px!important}
+  #hebPeriods{padding-bottom:2px!important;overflow-y:hidden}
+  #hebPeriods::-webkit-scrollbar{height:0}
+  .heb-more{margin:6px 0!important}.heb-more summary{padding:7px 12px!important}
+  .search-btn{padding:12px!important;margin-top:4px!important}
+}
+
+@media(min-width:821px){
+  .heb-hero-inner>p{display:none!important}
+  .heb-hero h1{font-size:1.7rem!important}
+  .search-card{display:grid!important;grid-template-columns:1.25fr 1fr 1fr;gap:6px 10px;align-items:end;max-width:900px}
+  .search-card>.search-row,.search-card>.search-row-3{display:contents!important}
+  .search-card>.heb-form{grid-column:1/-1;order:1;margin:0}
+  .search-card>.search-row.heb-one{order:2}
+  .search-card>.search-row:not(.heb-one){order:2}
+  .search-card>.heb-periods:nth-of-type(1){order:3}
+  .search-card>.search-row-3{order:4}
+  .search-card>.heb-flex{order:4;grid-column:3;flex-direction:column;gap:5px;margin:0;align-self:end}
+  .search-card>.heb-periods:last-of-type{order:5}
+  .search-card>.heb-more{order:6}
+  .search-card>.search-btn{order:7}
+  .search-card>.heb-periods,.search-card>.heb-more,.search-card>.search-btn{grid-column:1/-1}
+  .search-card .field-group{margin:0}
+  .heb-flexbtn{width:100%;text-align:center;padding:4px 10px}
+  .search-card>.heb-periods:first-of-type{margin:0!important}
+}
+
+@media(min-width:821px){
+  .search-card>.heb-form{order:-1!important}
+  .search-card>.search-row .field-group{order:2}
+  .search-card>.search-row-3 .field-group{order:4}
+  .search-card>.heb-fh{order:-2}
+}
+
+@media(min-width:821px){
+  .search-card>.heb-flex+.heb-periods{order:3!important;margin:0!important}
+  .search-card>.search-row-3+.heb-periods{order:5!important}
+}
+
+@media(min-width:821px){.search-card{grid-auto-flow:row dense!important}.search-card>.heb-flex{order:4!important}}
 </style>
 <script>
 /* ══════════════════════════════════════════════════
@@ -648,7 +708,6 @@ function toggleCompareStation(id){
 </div>
 </details>
 <button class="search-btn" onclick="lancerRecherche()">🔍 Search accommodation</button>
-<p class="heb-note">Same price as on Booking.com and Expedia · affiliate links, at no cost to you</p>
 </div>
 </div>
 </div>
