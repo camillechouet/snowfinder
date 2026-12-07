@@ -333,6 +333,18 @@ html.hebjs .heb-rv.in{opacity:1;transform:none}
   .heb-sec{margin-top:54px}
 }
 @media(prefers-reduced-motion:reduce){html.hebjs .heb-rv{opacity:1;transform:none;transition:none}}
+
+/* ══ ÉPURATION : une seule carte de recherche, moins de blocs ══ */
+html.sfc-edge .heb-deals{display:none}
+.heb-note{text-align:center;font-size:.74rem;color:#5d6b7d!important;margin:12px 0 0}
+.heb-prow.styles .heb-pchip{min-width:0;padding:8px 13px}
+.heb-prow.styles .heb-pchip b{font-size:.8rem;white-space:nowrap}
+@media(max-width:820px){
+  .search-row{grid-template-columns:1fr 1fr;gap:10px}
+  .search-row.heb-one{grid-template-columns:1fr}
+  .search-row-3{grid-template-columns:1fr 1fr;gap:10px}
+  .search-card{padding:20px 16px}
+}
 </style>
 <script>
 /* ══════════════════════════════════════════════════
@@ -359,7 +371,7 @@ const EXPEDIA_CJ = 'https://www.jdoqocy.com/click-101709262-13904689';
 .heb-hero+div [style*="border-radius:16px"]{box-shadow:0 14px 40px rgba(13,34,64,.2)!important}
 @media(max-width:700px){.heb-hero{padding:56px 14px 0}.search-card{padding:20px;border-radius:20px}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quelle semaine choisir pour les vacances de février 2027 ?", "acceptedAnswer": {"@type": "Answer", "text": "Zone C du 6 au 22 février, zone A du 13 février au 1er mars, zone B du 20 février au 8 mars. Les semaines du 13 au 20 et du 20 au 27 février réunissent deux zones : ce sont les plus fréquentées. La première (6 au 13) et la dernière (27 février au 6 mars) sont généralement plus calmes."}}, {"@type": "Question", "name": "Hôtel, chalet ou appartement : que choisir ?", "acceptedAnswer": {"@type": "Answer", "text": "L'hôtel simplifie tout (petit-déjeuner, service). L'appartement ou la résidence, avec cuisine, convient bien aux familles et aux budgets serrés. Le chalet est idéal pour un groupe d'amis ou une grande famille."}}, {"@type": "Question", "name": "Est-ce plus cher de réserver depuis SnowFinder ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Vous réservez sur Booking.com ou Expedia au même prix que sur leur site. Nos liens sont des liens d'affiliation : nous touchons une commission, sans aucun frais pour vous."}}, {"@type": "Question", "name": "L'annulation est-elle gratuite ?", "acceptedAnswer": {"@type": "Answer", "text": "Cela dépend de chaque hébergement et de chaque tarif. Beaucoup d'offres sont annulables gratuitement : vérifiez la mention « annulation gratuite » sur Booking.com ou Expedia avant de réserver."}}, {"@type": "Question", "name": "Comment réduire le budget de mon séjour ?", "acceptedAnswer": {"@type": "Answer", "text": "Comparez plusieurs semaines (celles à deux zones sont les plus demandées), choisissez un logement avec cuisine et regardez les offres du moment en haut de page : séjour avec forfait inclus ou dernière minute."}}, {"@type": "Question", "name": "Comment trouver un logement proche des pistes ?", "acceptedAnswer": {"@type": "Answer", "text": "Utilisez le filtre « Ski-in / ski-out » (Plus de critères) ou la tuile « Au pied des pistes » ci-dessus, et vérifiez toujours la distance indiquée sur la fiche de l'hébergement."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quelle semaine choisir pour les vacances de février 2027 ?", "acceptedAnswer": {"@type": "Answer", "text": "Zone C du 6 au 22 février, zone A du 13 février au 1er mars, zone B du 20 février au 8 mars. Les semaines du 13 au 20 et du 20 au 27 février réunissent deux zones : ce sont les plus fréquentées. La première (6 au 13) et la dernière (27 février au 6 mars) sont généralement plus calmes."}}, {"@type": "Question", "name": "Hôtel, chalet ou appartement : que choisir ?", "acceptedAnswer": {"@type": "Answer", "text": "L'hôtel simplifie tout (petit-déjeuner, service). L'appartement ou la résidence, avec cuisine, convient bien aux familles et aux budgets serrés. Le chalet est idéal pour un groupe d'amis ou une grande famille."}}, {"@type": "Question", "name": "Les prix et l'annulation : comment ça marche ?", "acceptedAnswer": {"@type": "Answer", "text": "Vous réservez sur Booking.com ou Expedia au même prix que sur leur site : nos liens sont des liens d'affiliation, nous touchons une commission sans frais pour vous. L'annulation gratuite dépend de chaque hébergement : vérifiez la mention avant de réserver."}}]}</script>
 <!--sf-i18n--><link rel="alternate" hreflang="fr" href="https://snowfinder.fr/hebergement.html"><link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/hebergement.html"><link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/hebergement.html"><!--/sf-i18n--></head>
 <body>
 
@@ -481,8 +493,7 @@ function toggleCompareStation(id){
     <h1>Trouvez votre hébergement au ski</h1>
     <p>Comparez hôtels, chalets et appartements sur Booking.com et Expedia</p>
 
-    <div class="heb-trust"><span>Prix identiques, sans frais pour vous</span><span>+ de 700 stations en Europe</span><span>Booking.com et Expedia comparés</span></div>
-<div class="heb-deals" id="hebDeals" hidden>
+    <div class="heb-deals" id="hebDeals" hidden>
   <div class="heb-deals-h"><i></i>Offres du moment</div>
   <div class="heb-deals-grid" id="hebDealsGrid"></div>
 </div>
@@ -581,6 +592,7 @@ function toggleCompareStation(id){
         </div>
       </div>
 
+<div class="heb-periods"><div class="heb-periods-h">Style de séjour</div><div class="heb-prow" id="hebStyles"></div></div>
 <details class="heb-more"><summary>Plus de critères : budget, note, équipements</summary>
       <!-- Ligne 4 : Budget + Ski-in/ski-out -->
       <div class="search-row">
@@ -632,6 +644,7 @@ function toggleCompareStation(id){
       <button class="search-btn" onclick="lancerRecherche()">
         🔍 Rechercher des hébergements
       </button>
+<p class="heb-note">Même prix que sur Booking.com et Expedia · liens affiliés, sans frais pour vous</p>
     </div>
   </div>
 </div>
@@ -688,69 +701,13 @@ function toggleCompareStation(id){
   <div class="heb-credit">Photos : Wikimedia Commons (auteurs et licences sur chaque fiche station).</div>
 </section>
 
-<!-- ══ FORMULES PAR PROFIL ══ -->
-<section class="heb-sec heb-rv">
-  <div class="heb-eyebrow">Selon votre séjour</div>
-  <h2 class="heb-h2">Quel hébergement pour vous ?</h2>
-  <p class="heb-lead">Un clic : on règle les filtres, il ne reste qu'à choisir votre station.</p>
-  <div class="heb-pgrid"><button type="button" class="heb-pt" onclick="hebPreset('famille')"><i>👨‍👩‍👧‍👦</i><b>En famille</b><span>Appartements et résidences, cuisine équipée</span></button><button type="button" class="heb-pt" onclick="hebPreset('pistes')"><i>⛷️</i><b>Au pied des pistes</b><span>Ski-in / ski-out : les skis aux pieds dès le matin</span></button><button type="button" class="heb-pt" onclick="hebPreset('budget')"><i>💶</i><b>Petit budget</b><span>Moins de 100 € la nuit</span></button><button type="button" class="heb-pt" onclick="hebPreset('spa')"><i>💆</i><b>Détente et spa</b><span>Hôtels avec spa et sauna</span></button><button type="button" class="heb-pt" onclick="hebPreset('amis')"><i>🏔️</i><b>Entre amis</b><span>Des chalets pour les grandes tablées</span></button><button type="button" class="heb-pt" onclick="hebPreset('luxe')"><i>💎</i><b>Grand luxe</b><span>Hôtels 5 étoiles</span></button></div>
-</section>
-
-<!-- ══ COMMENT ÇA MARCHE ══ -->
-<section class="heb-sec heb-rv">
-  <div class="heb-eyebrow">Simple et gratuit</div>
-  <h2 class="heb-h2" style="margin-bottom:34px">Comment ça marche</h2>
-  <div class="heb-steps"><div class="heb-step"><div class="heb-step-n">1</div><b>Choisissez</b><p>Vos dates, vos voyageurs et votre station : SnowFinder compare plus de 700 stations.</p></div><div class="heb-step"><div class="heb-step-n">2</div><b>Comparez</b><p>Un clic ouvre Booking.com ou Expedia directement sur votre destination, dates déjà remplies.</p></div><div class="heb-step"><div class="heb-step-n">3</div><b>Réservez</b><p>Vous payez le même prix que sur leur site. SnowFinder touche une commission, sans frais pour vous.</p></div></div>
-</section>
-
 <!-- ══ FAQ ══ -->
 <section class="heb-sec heb-rv heb-faq">
   <div class="heb-eyebrow">Bon à savoir</div>
   <h2 class="heb-h2" style="margin-bottom:24px">Questions fréquentes</h2>
-  <details><summary>Quelle semaine choisir pour les vacances de février 2027 ?</summary><p>Zone C du 6 au 22 février, zone A du 13 février au 1er mars, zone B du 20 février au 8 mars. Les semaines du 13 au 20 et du 20 au 27 février réunissent deux zones : ce sont les plus fréquentées. La première (6 au 13) et la dernière (27 février au 6 mars) sont généralement plus calmes.</p></details><details><summary>Hôtel, chalet ou appartement : que choisir ?</summary><p>L'hôtel simplifie tout (petit-déjeuner, service). L'appartement ou la résidence, avec cuisine, convient bien aux familles et aux budgets serrés. Le chalet est idéal pour un groupe d'amis ou une grande famille.</p></details><details><summary>Est-ce plus cher de réserver depuis SnowFinder ?</summary><p>Non. Vous réservez sur Booking.com ou Expedia au même prix que sur leur site. Nos liens sont des liens d'affiliation : nous touchons une commission, sans aucun frais pour vous.</p></details><details><summary>L'annulation est-elle gratuite ?</summary><p>Cela dépend de chaque hébergement et de chaque tarif. Beaucoup d'offres sont annulables gratuitement : vérifiez la mention « annulation gratuite » sur Booking.com ou Expedia avant de réserver.</p></details><details><summary>Comment réduire le budget de mon séjour ?</summary><p>Comparez plusieurs semaines (celles à deux zones sont les plus demandées), choisissez un logement avec cuisine et regardez les offres du moment en haut de page : séjour avec forfait inclus ou dernière minute.</p></details><details><summary>Comment trouver un logement proche des pistes ?</summary><p>Utilisez le filtre « Ski-in / ski-out » (Plus de critères) ou la tuile « Au pied des pistes » ci-dessus, et vérifiez toujours la distance indiquée sur la fiche de l'hébergement.</p></details>
+  <details><summary>Quelle semaine choisir pour les vacances de février 2027 ?</summary><p>Zone C du 6 au 22 février, zone A du 13 février au 1er mars, zone B du 20 février au 8 mars. Les semaines du 13 au 20 et du 20 au 27 février réunissent deux zones : ce sont les plus fréquentées. La première (6 au 13) et la dernière (27 février au 6 mars) sont généralement plus calmes.</p></details><details><summary>Hôtel, chalet ou appartement : que choisir ?</summary><p>L'hôtel simplifie tout (petit-déjeuner, service). L'appartement ou la résidence, avec cuisine, convient bien aux familles et aux budgets serrés. Le chalet est idéal pour un groupe d'amis ou une grande famille.</p></details><details><summary>Les prix et l'annulation : comment ça marche ?</summary><p>Vous réservez sur Booking.com ou Expedia au même prix que sur leur site : nos liens sont des liens d'affiliation, nous touchons une commission sans frais pour vous. L'annulation gratuite dépend de chaque hébergement : vérifiez la mention avant de réserver.</p></details>
 </section>
 
-<div class="heb-rv"><!-- HÉBERGEMENT CTA — identique à index.html -->
-<div style="max-width:860px;margin:68px auto 0;padding:0 20px">
-  <div style="font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.75);margin-bottom:12px;text-align:center">Réserver directement</div>
-  <div style="border-radius:16px;overflow:hidden;box-shadow:0 8px 28px rgba(13,34,64,.14)">
-    <!-- BOOKING -->
-    <a href="https://www.tkqlhce.com/click-101709262-15734710?sid=accueil&url=https%3A%2F%2Fwww.booking.com%2Fsearchresults.fr.html%3Fss%3Dalpes%2Bski%2Bfrance%26nflt%3Dreview_score%253D80" target="_blank" rel="noopener sponsored"
-       style="display:block;text-decoration:none;overflow:hidden;position:relative"
-       onmouseover="this.querySelector('img').style.transform='scale(1.05)'" onmouseout="this.querySelector('img').style.transform='scale(1)'">
-      <div style="position:relative;overflow:hidden;height:148px">
-        <img src="/img/chalet-booking.jpg" alt="Réserver sur Booking" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease" onerror="this.src='https://images.unsplash.com/photo-1502784444187-359ac186c5bb?w=600&q=80'">
-        <div style="position:absolute;inset:0;background:linear-gradient(to right,rgba(0,35,110,.78) 0%,rgba(0,35,110,.38) 55%,transparent 100%);display:flex;align-items:center;padding:0 22px;gap:14px">
-          <span style="font-size:2rem;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))"></span>
-          <div>
-            <div style="color:white;font-weight:800;font-size:1.05rem;text-shadow:0 1px 5px rgba(0,0,0,.6)">Réserver sur Booking.com</div>
-            <div style="color:rgba(255,255,255,.82);font-size:.75rem;margin-top:2px">Hôtels · Chalets · Appartements</div>
-          </div>
-          <div style="margin-left:auto;background:white;color:#003d96;font-size:.82rem;font-weight:800;padding:8px 16px;border-radius:22px;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.25)">Voir les offres →</div>
-        </div>
-      </div>
-    </a>
-    <!-- EXPEDIA -->
-    <a href="https://www.jdoqocy.com/click-101709262-13904689?sid=accueil&url=https%3A%2F%2Fwww.expedia.fr%2Fgo%2Fhotel%2Fsearch%2FDestination%2F%3FCityName%3Dalpes%2520ski%2520france%26City%3Dalpes%2520ski%2520france%26SortBy%3Ddistance%26NumRoom%3D1%26NumAdult1%3D1" target="_blank" rel="noopener sponsored"
-       style="display:block;text-decoration:none;overflow:hidden;position:relative;border-top:2px solid white"
-       onmouseover="this.querySelector('img').style.transform='scale(1.05)'" onmouseout="this.querySelector('img').style.transform='scale(1)'">
-      <div style="position:relative;overflow:hidden;height:148px">
-        <img src="/img/chalet-expedia.jpg" alt="Réserver sur Expedia" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease" onerror="this.src='https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=80'">
-        <div style="position:absolute;inset:0;background:linear-gradient(to right,rgba(140,95,0,.8) 0%,rgba(140,95,0,.38) 55%,transparent 100%);display:flex;align-items:center;padding:0 22px;gap:14px">
-          <span style="font-size:1.9rem;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))">✈️</span>
-          <div>
-            <div style="color:white;font-weight:800;font-size:1rem;text-shadow:0 1px 5px rgba(0,0,0,.6)">Vol + Hôtel sur Expedia</div>
-            <div style="color:rgba(255,255,255,.82);font-size:.73rem;margin-top:2px">Packs ski · Économisez jusqu'à 30%</div>
-          </div>
-          <div style="margin-left:auto;background:#ffcc00;color:#1a2060;font-size:.8rem;font-weight:800;padding:8px 16px;border-radius:22px;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.2)">Réserver →</div>
-        </div>
-      </div>
-    </a>
-  </div>
-  <div style="text-align:center;font-size:.65rem;color:rgba(255,255,255,.75);margin-top:8px">Liens affiliés — prix identiques, aucune commission prélevée sur vous</div>
-</div>
-
-</div>
 </div><!-- /heb-blue -->
 </div>
 
@@ -1273,7 +1230,7 @@ function acceptSfNotif(){
       g.innerHTML = DEST.map(function(x){
         var st = find(x[0]), chips = "";
         if(st && st.km) chips += '<span class="heb-chip">'+st.km+L.km+'</span>';
-        if(st && st.alt_max) chips += '<span class="heb-chip">'+fmtM(st.alt_max)+' m</span>';
+        
         var bk = buildUrl("booking", x[0], a, d, ad, en, ch), ex = buildUrl("expedia", x[0], a, d, ad, en, ch);
         return '<div class="heb-dc"><img src="/img/'+x[1]+'" alt="'+esc(x[0])+'" loading="lazy" onerror="this.style.display=\'none\'">'+
           '<div class="heb-dc-top">'+chips+'</div><div class="heb-dc-b"><div class="heb-dc-n">'+esc(x[0])+'</div>'+
@@ -1331,6 +1288,46 @@ function acceptSfNotif(){
       var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }); }, {threshold:.08});
       [].forEach.call(document.querySelectorAll(".heb-rv"), function(el){ io.observe(el); });
       setTimeout(function(){ [].forEach.call(document.querySelectorAll(".heb-rv"), function(el){ el.classList.add("in"); }); }, 4000);
+    }
+  } catch(e) {}
+})();
+</script>
+<script>
+// ══ ÉPURATION : style de séjour (filtres réglés sans lancer la recherche) ══
+(function(){
+  try {
+    var EN = String(document.documentElement.getAttribute("lang")||"fr").toLowerCase().indexOf("en")===0;
+    function $(i){ return document.getElementById(i); }
+    var ST = [["famille","👨‍👩‍👧‍👦",EN?"Family":"En famille"],["pistes","⛷️",EN?"Ski-in / ski-out":"Au pied des pistes"],["budget","💶",EN?"Small budget":"Petit budget"],
+              ["spa","💆",EN?"Spa":"Détente et spa"],["amis","🏔️",EN?"With friends":"Entre amis"],["luxe","💎",EN?"Luxury":"Grand luxe"]];
+    var PR = {famille:{type:"appartement",eq:["cuisine"],budget:""},pistes:{type:"",eq:["ski"],budget:""},budget:{type:"",eq:[],budget:"100"},
+              spa:{type:"hotel",eq:["spa"],budget:""},amis:{type:"chalet",eq:[],budget:""},luxe:{type:"luxe",eq:[],budget:""}};
+    var cur = null;
+    function apply(k){
+      var P = k ? PR[k] : {type:"",eq:[],budget:""};
+      $("typeLogement").value = P.type; $("budget").value = P.budget;
+      [].forEach.call(document.querySelectorAll(".equip-chip"), function(chip){
+        var inp = chip.querySelector("input"); if(!inp) return;
+        var on = P.eq.indexOf(inp.value)>=0; inp.checked = on; chip.classList.toggle("checked", on);
+      });
+    }
+    var host = $("hebStyles");
+    if(host){
+      host.innerHTML = ST.map(function(s){ return '<button type="button" class="heb-pchip" data-k="'+s[0]+'"><b>'+s[1]+' '+s[2]+'</b></button>'; }).join("");
+      host.addEventListener("click", function(e){
+        var b = e.target.closest && e.target.closest(".heb-pchip"); if(!b) return;
+        var k = b.getAttribute("data-k"); cur = (cur===k) ? null : k; apply(cur);
+        [].forEach.call(host.querySelectorAll(".heb-pchip"), function(x){ x.classList.toggle("on", x.getAttribute("data-k")===cur); });
+      });
+    }
+    // Mise en page : destination seule sur sa ligne ; type de logement et chambres rangés dans « Plus de critères ».
+    var more = document.querySelector(".heb-more"), tf = $("typeLogement"), cf = $("chambres");
+    if(more && tf && cf){
+      var tg = tf.closest(".field-group"), cg = cf.closest(".field-group"), row1 = $("destInput").closest(".search-row");
+      var extra = document.createElement("div"); extra.className = "search-row";
+      extra.appendChild(tg); extra.appendChild(cg);
+      var sum = more.querySelector("summary"); more.insertBefore(extra, sum.nextSibling);
+      if(row1) row1.classList.add("heb-one");
     }
   } catch(e) {}
 })();
