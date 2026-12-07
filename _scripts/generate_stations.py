@@ -5357,6 +5357,123 @@ document.addEventListener('keydown', function(e){{
 </body>
 </html>"""
 
+def build_dm_analyse(d, membres):
+    """Section « Notre analyse » d'une page de domaine : texte et questions/réponses calculés
+    UNIQUEMENT à partir des chiffres du domaine (aucun fait inventé), pour étoffer la page."""
+    def eur(x):
+        return f"{x:g}".replace(".", ",")
+    km = d.get("km_total") or 0
+    forfait = d.get("forfait_domaine") or 0
+    alt_min, alt_max = d.get("alt_min") or 0, d.get("alt_max") or 0
+    deniv = alt_max - alt_min
+    nb = len(d.get("stations", []))
+    nom = d["name"]
+    para = []
+    if nom.startswith("Les "):
+        de_nom = "des " + nom[4:]
+    elif nom.startswith("Le "):
+        de_nom = "du " + nom[3:]
+    elif nom.startswith("La "):
+        de_nom = "de la " + nom[3:]
+    elif nom[:2] in ("L'", "L\u2019"):
+        de_nom = "de l\u2019" + nom[2:]
+    else:
+        de_nom = "de " + nom
+
+    # Profil de pistes
+    P = d.get("pistes")
+    niveau = ""
+    if P and sum(P.values()) > 0:
+        tot = sum(P.values())
+        pc = {k: round(P.get(k, 0) / tot * 100) for k in ("v", "b", "r", "n")}
+        facile = pc["v"] + pc["b"]
+        dur = pc["r"] + pc["n"]
+        if facile >= 55:
+            niveau = "débutants, familles et skieurs qui veulent progresser tranquillement"
+            lecture = "le domaine est surtout fait de pistes faciles"
+        elif dur >= 45:
+            niveau = "skieurs confirmés qui cherchent du relief et des pistes exigeantes"
+            lecture = "la part de pistes rouges et noires est élevée"
+        else:
+            niveau = "tous les niveaux, avec de quoi progresser comme de quoi se challenger"
+            lecture = "la répartition des pistes est équilibrée"
+        para.append(
+            f"Sur {nom}, les pistes se répartissent ainsi : {pc['v']} % de vertes, {pc['b']} % de bleues, "
+            f"{pc['r']} % de rouges et {pc['n']} % de noires. Autrement dit, {lecture} : "
+            f"il convient surtout aux {niveau}."
+        )
+
+    # Taille, altitude, dénivelé
+    if km and alt_max:
+        if alt_max >= 2500:
+            neige = f"Culminant à {alt_max} m, il profite d'une altitude plutôt favorable à l'enneigement en cœur d'hiver."
+        elif alt_max >= 1900:
+            neige = "Avec un sommet à cette altitude, l'enneigement dépend davantage de la saison, surtout dans les villages du bas."
+        else:
+            neige = "Domaine de moyenne montagne : l'enneigement est plus aléatoire, il vaut mieux viser le cœur de l'hiver et vérifier les conditions avant de partir."
+        para.append(
+            f"{nom} totalise {km} km de pistes entre {alt_min} et {alt_max} m, soit {deniv} m de dénivelé"
+            + (f" et {d['remontees_total']} remontées mécaniques" if d.get("remontees_total") else "")
+            + f". {neige}"
+        )
+
+    # Budget
+    if forfait and km:
+        cout_km = forfait / km
+        autres = [x for x in DOMAINES.values() if x.get("forfait_domaine") and x.get("km_total")]
+        moy = sum(x["forfait_domaine"] / x["km_total"] for x in autres) / len(autres) if autres else None
+        phrase = (f"Le forfait journée donnant accès à tout le domaine est affiché à {eur(forfait)} €, "
+                  f"soit environ {eur(round(cout_km, 2))} € par kilomètre de piste.")
+        if moy:
+            if cout_km < moy * 0.85:
+                phrase += " C'est moins cher que la moyenne des domaines référencés sur SnowFinder, à surface skiable comparable."
+            elif cout_km > moy * 1.15:
+                phrase += " C'est plus cher que la moyenne des domaines référencés sur SnowFinder, ce qui se paie en confort et en renommée."
+            else:
+                phrase += " C'est proche de la moyenne des domaines référencés sur SnowFinder."
+        para.append(phrase)
+
+    # Où loger
+    conseils = []
+    if membres:
+        moins_cher = min(membres, key=lambda x: x["forfait"])
+        mieux = max(membres, key=lambda x: x["score"])
+        haut = max(membres, key=lambda x: d.get("alt_village", {}).get(x["name"], x["alt_min"]))
+        av = d.get("alt_village", {}).get(haut["name"], haut["alt_min"])
+        conseils.append(f"Pour le meilleur rapport qualité-prix, regardez {moins_cher['name']} (forfait local à {moins_cher['forfait']} €).")
+        conseils.append(f"{mieux['name']} est la station la mieux notée du domaine ({mieux['score']:.1f}/5).")
+        conseils.append(f"Pour loger le plus haut en altitude, {haut['name']} est le village le plus élevé du domaine ({av} m).")
+    if d.get("conditionnel"):
+        conseils.append("La liaison entre certaines stations dépend de l'enneigement : vérifiez son ouverture avant de réserver.")
+    if len(d.get("pays", [])) > 1:
+        conseils.append("Le domaine est transfrontalier : emportez une pièce d'identité et vérifiez la monnaie des restaurants d'altitude.")
+
+    html = ['<div class="dm-section">', '  <div class="dm-section-title">Notre analyse</div>', '  <div class="dm-card">']
+    for t in para:
+        html.append(f"    <p class=\"dm-analyse-p\">{t}</p>")
+    if conseils:
+        html.append('    <h3 class="dm-analyse-h">Où loger et que choisir ?</h3>')
+        html.append("    <ul class=\"dm-analyse-ul\">" + "".join(f"<li>{c}</li>" for c in conseils) + "</ul>")
+    # Questions fréquentes (réponses tirées des mêmes chiffres)
+    qa = []
+    if forfait:
+        qa.append((f"Combien coûte le forfait pour skier sur l'ensemble du domaine {de_nom} ?",
+                   f"Le forfait journée donnant accès à tout le domaine est affiché à {eur(forfait)} € ; les tarifs varient selon la saison et la durée, vérifiez-les auprès de la station."))
+    if km:
+        qa.append((f"Quelle est la taille du domaine {de_nom} ?",
+                   f"{km} km de pistes" + (f" répartis sur {nb} stations" if nb > 1 else "") + f", entre {alt_min} et {alt_max} m d'altitude."))
+    if niveau:
+        qa.append((f"{nom} convient-il aux débutants ?",
+                   f"Il convient surtout aux {niveau}."))
+    if qa:
+        html.append('    <h3 class="dm-analyse-h">Questions fréquentes</h3>')
+        for q, a in qa:
+            html.append(f'    <details class="dm-faq"><summary>{q}</summary><p>{a}</p></details>')
+    html += ["  </div>", "</div>"]
+    html.append("<style>.dm-analyse-p{font-size:.92rem;line-height:1.75;color:#5c4a35;margin:0 0 12px}.dm-analyse-h{font-size:1rem;margin:16px 0 8px;color:#2a1f14}.dm-analyse-ul{margin:0 0 8px 20px;font-size:.9rem;line-height:1.7;color:#5c4a35}.dm-faq{border-top:1px solid #eddcbf;padding:10px 0;font-size:.9rem;color:#5c4a35}.dm-faq summary{cursor:pointer;font-weight:600;color:#2a1f14}.dm-faq p{margin:8px 0 0;line-height:1.7}</style>")
+    return "\n".join(html)
+
+
 def render_domaine_page(slug, d):
     canonical = f"https://snowfinder.fr/domaines/{slug}.html"
     pays_txt = " · ".join(d["pays"])
@@ -5555,6 +5672,8 @@ def render_domaine_page(slug, d):
   <div class="dm-section-title">Autres domaines — {d['massif']}</div>
   <div class="dm-other-grid">{links}</div>
 </div>'''
+
+    analyse_html = build_dm_analyse(d, membres)
 
     return f"""<!DOCTYPE html>
 <html lang="fr">
@@ -5865,6 +5984,8 @@ def render_domaine_page(slug, d):
   <div class="dm-section-title">Chiffres clés</div>
   <div class="dm-faits">{faits_html}</div>
 </div>
+
+{analyse_html}
 
 {tableau_html}
 
