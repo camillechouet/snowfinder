@@ -345,6 +345,11 @@ html.sfc-edge .heb-deals{display:none}
   .search-row-3{grid-template-columns:1fr 1fr;gap:10px}
   .search-card{padding:20px 16px}
 }
+
+/* ══ ANCIEN FOND BLEU (photo Chamonix + voile bleu) remis en haut de page ══ */
+.heb-blue{background:linear-gradient(180deg,#2a9acd 0,#1a5a8a 900px,#12426b 1700px,#0d2240 100%)!important}
+.heb-blue::before{content:"";position:absolute;left:0;right:0;top:0;height:1150px;z-index:0;pointer-events:none;background:linear-gradient(165deg,rgba(13,34,64,.93) 0%,rgba(26,90,138,.86) 55%,rgba(42,154,205,.88) 100%),url('/img/chamonix1.jpg') center/cover no-repeat;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,#000 70%,transparent 100%)}
+.heb-blue>*{position:relative;z-index:1}
 </style>
 <script>
 /* ══════════════════════════════════════════════════
