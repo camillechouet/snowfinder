@@ -175,8 +175,8 @@ def render_card(a: dict) -> str:
 # sélecteur de langue posé par translate_site.py (<!--sf-lang-->…<!--/sf-lang-->), puis </body>.
 GRID_RE = re.compile(
     r'(<h1>Toutes nos actus</h1>\s*(?:<div class="count">.*?</div>\s*)?<div class="grid">)(.*?)'
-    r'(</div>\s*</div>\s*(?:<nav class="sf-bottomnav">.*?</nav>\s*)?)'
-    r'((?:<script src="/partenaires-bandeau\.js"></script>\s*)?(?:<!--sf-lang-->.*?<!--/sf-lang-->\s*)?(?:<script src="/partenaires-bandeau\.js"></script>\s*)?)'
+    r'(</div>\s*</div>\s*<nav class="sf-bottomnav">.*?</nav>\s*)'
+    r'(.*?)'          # scripts ajoutés après le menu (bandeau, menu PC, langue, offres…)
     r'(</body>)',
     re.S,
 )
