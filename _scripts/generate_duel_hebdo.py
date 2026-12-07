@@ -396,6 +396,15 @@ def compte_rendu(d: dict, a: dict, b: dict, notes: list[str], rang: int, total: 
 
 # ── Main ─────────────────────────────────────────────────────────────────────
 
+def paire_prioritaire(db: dict):
+    """Première paire de duels-prioritaires.json pas encore publiée (paires très recherchées)."""
+    faites = known_pairs()[0]
+    for na, nb in load_json(ROOT / "duels-prioritaires.json", []):
+        if na in db and nb in db and complete(db[na]) and complete(db[nb]) and pair_key(na, nb) not in faites:
+            return db[na], db[nb]
+    return None
+
+
 def main() -> None:
     global MOCK
     ap = argparse.ArgumentParser()
@@ -425,6 +434,9 @@ def main() -> None:
             sys.exit("❌ Fiche incomplète pour l'une des stations")
         if pair_key(na, nb) in known_pairs()[0]:
             sys.exit("❌ Cette paire existe déjà")
+        rang, total = 0, len(cands)
+    elif paire_prioritaire(db):
+        a, b = paire_prioritaire(db)
         rang, total = 0, len(cands)
     else:
         if not cands:

@@ -1,6 +1,6 @@
 name: Duel de la semaine (publication automatique)
 
-# Chaque lundi, prépare UN duel de stations, le contrôle, puis le PUBLIE tout seul.
+# Chaque lundi et chaque jeudi, prépare UN duel de stations, le contrôle, puis le PUBLIE tout seul.
 # Contrôles avant publication : structure, chiffres retrouvés dans les fiches, relecture factuelle
 # par une seconde passe d'IA (jusqu'à 3 essais). Publication directe, sans validation manuelle ;
 # si la relecture garde une réserve, l'e-mail est marqué « ⚠️ à relire ».
@@ -9,6 +9,7 @@ name: Duel de la semaine (publication automatique)
 on:
   schedule:
     - cron: "0 6 * * 1"       # lundi 6 h UTC (7 h ou 8 h en France)
+    - cron: "0 6 * * 4"       # jeudi : second duel de la semaine
   workflow_dispatch:
     inputs:
       pair:
