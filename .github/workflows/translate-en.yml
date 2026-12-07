@@ -104,6 +104,9 @@ jobs:
       - name: Menu PC sur les pages (idempotent)
         run: python3 _scripts/add_pcnav.py
 
+      - name: Cookies — Analytics seulement après accord (idempotent)
+        run: python3 _scripts/add_consent.py
+
       - name: Traduire
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -132,6 +135,10 @@ jobs:
       - name: Menu PC sur les pages traduites (idempotent)
         if: github.event.inputs.dry_run != 'true'
         run: python3 _scripts/add_pcnav.py
+
+      - name: Cookies sur les pages traduites (idempotent)
+        if: github.event.inputs.dry_run != 'true'
+        run: python3 _scripts/add_consent.py
 
       - name: Sitemap (avec hreflang fr/en)
         if: github.event.inputs.dry_run != 'true'
