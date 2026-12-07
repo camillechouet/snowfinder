@@ -2400,185 +2400,64 @@ def generate_verdict(s):
             f"En résumé : {name} convient à ceux qui veulent profiter du domaine {_dom['name']} en logeant au calme, en vallée.",
         ])
 
+    # Texte construit uniquement à partir des données de la fiche : aucune appréciation inventée.
+    pays = pays_code(s)
+    groupe = [x for x in DATA if pays_code(x) == pays and x.get('massif') == massif]
+    zone = "de sa zone"
+    if len(groupe) < 5:
+        groupe = [x for x in DATA if pays_code(x) == pays]
+        zone = PAYS_DE.get(pays, 'de France') + " suivies par SnowFinder"
     parts = []
 
-    # ── ACCROCHE (domaine + positionnement) ──
-    if km >= 300:
-        parts.append(
-            f"{name} fait partie des rares stations à offrir plus de {km} km de pistes skiables "
-            f"— un domaine colossal que même les skieurs les plus rapides ne parcourent pas en une semaine. "
-            f"Avec {rem} remontées mécaniques et {total_pistes} pistes répertoriées, c'est une destination "
-            f"qui peut absorber tous les flux touristiques sans jamais donner l'impression d'être bondée."
-        )
-    elif km >= 150:
-        parts.append(
-            f"Le domaine {nom_de} avec ses {km} km de pistes représente une belle offre pour tous les profils : "
-            f"suffisamment grand pour ne pas tourner en rond pendant une semaine, mais aussi assez compact "
-            f"pour retrouver ses secteurs favoris facilement. "
-            f"Les {rem} remontées mécaniques permettent d'enchaîner les descentes sans longues attentes."
-        )
-    elif km >= 80:
-        parts.append(
-            f"{name} propose {km} km de pistes bien balisées — un domaine de taille intermédiaire "
-            f"idéal pour passer 4 à 5 jours sans jamais faire deux fois exactement la même chose. "
-            f"Les {rem} remontées mécaniques sont généralement suffisantes pour absorber le débit en haute saison."
-        )
-    elif km >= 30:
-        parts.append(
-            f"Station à dimension humaine, {name} mise sur la qualité de l'accueil et la proximité plutôt que "
-            f"sur les chiffres impressionnants. Ses {km} km de pistes conviennent parfaitement pour un séjour "
-            f"de 3 à 4 jours, surtout en famille ou pour les skieurs qui n'ont pas besoin de renouveler "
-            f"constamment leur terrain de jeu."
-        )
-    else:
-        parts.append(
-            f"{name} est une station confidentielle à l'échelle modeste — {km} km de pistes "
-            f"pour une expérience de ski intimiste, loin de l'agitation des grandes stations. "
-            f"C'est ici qu'on vient chercher le calme, l'authenticité et des files d'attente inexistantes "
-            f"aux remontées."
-        )
+    # ── DOMAINE ──
+    phrase = f"{name} compte {km} km de pistes"
+    if rem:
+        phrase += f" et environ {rem} remontées mécaniques"
+    parts.append(phrase + ".")
 
-    # ── AMBIANCE / PUBLIC ──
-    if 'luxe' in ambs:
-        parts.append(
-            f"L'ADN {nom_de}, c'est le haut de gamme : les hébergements, les restaurants d'altitude "
-            f"et les services en station reflètent une clientèle qui ne compte pas. "
-            f"Avec un forfait journée à {fmt_eur(forfait)}€, le séjour a un prix, mais l'expérience est à la hauteur "
-            f"pour qui veut se faire plaisir sans compromis."
-        )
-    elif 'festif' in ambs and 'famille' not in ambs:
-        parts.append(
-            f"La station est reconnue pour son après-ski animé — bars, concerts au pied des pistes, "
-            f"ambiance internationale dès que les remontées ferment. "
-            f"Si tu cherches autant à profiter de la montagne le jour que des soirées le soir, "
-            f"{name} est clairement l'une des meilleures options de son massif."
-        )
-    elif 'famille' in ambs and 'debutant' in nivs:
-        parts.append(
-            f"La réputation familiale {nom_de} n'est pas usurpée : espaces débutants dédiés, "
-            f"{'garderie bien organisée, ' if 'garderie' in equip else ''}pistes vertes bien entretenues "
-            f"et ambiance bon enfant au pied des remontées. "
-            f"C'est une des stations les plus rassurantes du {massif} pour poser les bases du ski "
-            f"avec des enfants."
-        )
-    elif 'rider' in ambs or 'expert' in nivs:
-        noir_count = pistes.get('n', 0)
-        rouge_count = pistes.get('r', 0)
-        parts.append(
-            f"Le terrain technique est roi {nom_a} : avec {noir_count} pistes noires et "
-            f"{rouge_count} rouges au programme, les skieurs confirmés trouveront de quoi se challenger "
-            f"sérieusement. "
-            f"Le hors-piste et le freeride y sont pratiqués dans des conditions souvent excellentes "
-            f"grâce à l'altitude et l'exposition des versants."
-        )
-    elif 'nature' in ambs or 'village' in ambs:
-        parts.append(
-            f"{name} a su préserver une identité de village montagnard authentique, loin des stations "
-            f"bétonnées des années 70. "
-            f"Ici, on vient pour l'air pur, les paysages intacts et une ambiance humaine qui tranche "
-            f"avec l'industrialisation du ski dans certains grands domaines."
-        )
-    elif 'festif' in ambs and 'famille' in ambs:
-        parts.append(
-            f"Rare équilibre, {name} réussit à plaire autant aux familles qu'aux groupes d'amis "
-            f"cherchant à s'amuser. "
-            f"L'animation est présente sans être envahissante, et les secteurs se prêtent bien "
-            f"à une organisation souple selon les envies de chacun."
-        )
-    else:
-        parts.append(
-            f"Station polyvalente par excellence, {name} convient à un groupe hétérogène "
-            f"sans que personne ne soit lésé. "
-            f"Les niveaux débutant à avancé trouvent leur compte, et le forfait à {fmt_eur(forfait)}€/jour "
-            f"reste dans la moyenne raisonnable du massif."
-        )
+    # ── NIVEAU ──
+    total = sum((pistes.get(k) or 0) for k in ('v', 'b', 'r', 'n'))
+    if total:
+        faciles = round(((pistes.get('v') or 0) + (pistes.get('b') or 0)) * 100 / total)
+        unite = "des kilomètres" if name in PISTES_PCT else "des pistes"
+        if faciles >= 65:
+            parts.append(f"Les vertes et les bleues représentent {faciles} % {unite} : un terrain plutôt accessible.")
+        elif faciles <= 40:
+            parts.append(f"Les rouges et les noires représentent {100 - faciles} % {unite} : un terrain plutôt exigeant.")
+        else:
+            parts.append(f"On trouve {faciles} % de vertes et de bleues, et {100 - faciles} % de rouges et de noires.")
 
-    # ── ALTITUDE / ENNEIGEMENT ──
-    if alt >= 3000:
-        parts.append(
-            f"Côté enneigement, {name} est en position de force avec son point culminant à {alt} m — "
-            f"même lors des hivers capricieux, les pistes du haut tiennent bien jusqu'en avril. "
-            f"Le village à {alt_v} m est également bien situé pour garantir des conditions confortables "
-            f"du départ dès la mi-décembre."
-        )
-    elif alt >= 2500:
-        parts.append(
-            f"Avec un sommet à {alt} m et un village à {alt_v} m, l'enneigement {nom_de} est globalement "
-            f"fiable de janvier à fin mars. "
-            f"Quelques hivers exceptionnellement doux peuvent créer des tensions en début de saison, "
-            f"mais la situation se rétablit rapidement dès les premières chutes sérieuses."
-        )
+    # ── ALTITUDE ──
+    alt_txt = f"Le départ est à {alt_v} m et le point le plus haut à {alt} m."
+    if alt >= 2500:
+        alt_txt += " Cette altitude est un atout en début et en fin de saison, sans garantir la neige."
     elif alt >= 2000:
-        parts.append(
-            f"L'altitude {nom_de} ({alt_v} m au départ, {alt} m en haut) lui permet de maintenir "
-            f"un enneigement correct en plein hiver. "
-            f"Les mois de janvier et février sont les plus fiables ; en décembre et mars, il vaut mieux "
-            f"vérifier les conditions avant de finaliser une réservation."
-        )
+        alt_txt += " Janvier et février sont en général les mois les plus favorables."
     else:
-        parts.append(
-            f"L'altitude modérée {nom_de} — départ à {alt_v} m, sommet à {alt} m — "
-            f"la rend sensible aux variations climatiques. "
-            f"Les mois de janvier et février restent les plus sûrs pour un enneigement optimal. "
-            f"En dehors de cette fenêtre, le suivi des bulletins d'enneigement avant le départ est "
-            f"fortement conseillé."
-        )
+        alt_txt += " À cette hauteur, l'enneigement varie beaucoup d'une année à l'autre : consulte le bulletin avant de partir."
+    parts.append(alt_txt)
 
-    # ── VALEUR / RAPPORT QUALITÉ-PRIX ──
-    if forfait <= 22:
-        parts.append(
-            f"Avec un forfait journée à seulement {fmt_eur(forfait)}€, {name} est l'une des destinations "
-            f"les plus accessibles {PAYS_DE.get(pays_code(s), 'de France')}. "
-            f"Pour les familles à budget maîtrisé ou les skieurs qui veulent multiplier les sorties "
-            f"sans se ruiner, c'est une adresse sincère et souvent méconnue."
-        )
-    elif forfait <= 35:
-        parts.append(
-            f"Le forfait journée à {fmt_eur(forfait)}€ reste raisonnable pour la qualité du domaine offert. "
-            f"En comptant hébergement, ski et repas, {name} s'adresse à ceux qui veulent passer "
-            f"une belle semaine sans que la note finale ne les fasse tomber de leur chaise."
-        )
-    elif forfait <= 50:
-        parts.append(
-            f"Le forfait journée à {fmt_eur(forfait)}€ place {name} dans la catégorie des stations "
-            f"intermédiaires côté budget — ni donné, ni exorbitant. "
-            f"La qualité du domaine et des équipements justifie ce tarif pour la plupart des skieurs."
-        )
-    else:
-        parts.append(
-            f"Le budget séjour {nom_a} est clairement élevé : {fmt_eur(forfait)}€ le forfait journée, "
-            f"auxquels s'ajoutent des hébergements et des restaurants d'altitude parmi les plus chers "
-            f"des Alpes. "
-            f"C'est le prix de l'excellence — mais il faut en avoir conscience avant de partir."
-        )
+    # ── BUDGET ──
+    prix = [x['forfait'] for x in groupe if (x.get('forfait') or 0) > 0]
+    if forfait and len(prix) >= 5:
+        moins_chers = sum(1 for v in prix if v < forfait) / len(prix)
+        plus_chers = sum(1 for v in prix if v > forfait) / len(prix)
+        if plus_chers >= 2 / 3:
+            niveau = "parmi les moins chers"
+        elif moins_chers >= 2 / 3:
+            niveau = "parmi les plus chers"
+        else:
+            niveau = "dans la moyenne"
+        parts.append(f"Le forfait journée, à {fmt_eur(forfait)} €, se situe {niveau} des stations {zone}.")
 
-    # ── BILAN FINAL ──
-    if km >= 150 and alt >= 2500 and forfait <= 50:
-        parts.append(
-            f"Au final, {name} est une valeur sûre du ski {PAYS_ADJ.get(pays_code(s), 'français')} : grand domaine, bon enneigement "
-            f"et tarifs encore justifiés. Une destination qui mérite sa réputation."
-        )
-    elif 'famille' in ambs and 'village' in ambs:
-        parts.append(
-            f"En résumé : {name} est une de ces rares stations qui réunit un vrai village, "
-            f"une ambiance familiale sincère et des pistes adaptées à tous. "
-            f"Difficile de rater son séjour ici."
-        )
-    elif 'luxe' in ambs:
-        parts.append(
-            f"En résumé : {name} n'est pas pour tout le monde, mais pour qui peut se l'offrir, "
-            f"c'est probablement l'une des meilleures expériences de ski en Europe."
-        )
-    elif km < 50:
-        parts.append(
-            f"En résumé : {name} ne rivalise pas avec les géants du ski mais ne le prétend pas. "
-            f"C'est une destination honnête, souvent sous-estimée, qui mérite d'être (re)découverte."
-        )
-    else:
-        parts.append(
-            f"En résumé : {name} tient bien ses promesses. "
-            f"Une station du {massif} qui saura convenir à la majorité des profils sans décevoir."
-        )
+    # ── PROFIL ──
+    labels = {'famille': "famille", 'village': "village", 'nature': "nature", 'festif': "après-ski",
+              'luxe': "haut de gamme", 'rider': "freeride et freestyle", 'soleil': "soleil"}
+    profil = [labels[a] for a in ambs if a in labels]
+    if profil:
+        parts.append("Profil SnowFinder : " + ", ".join(profil) + ".")
+    if 'famille' in ambs and 'garderie' in equip:
+        parts.append("Une garderie figure dans les équipements : vérifie les âges et les réservations auprès de la station.")
 
     return ' '.join(parts)
 
@@ -3695,11 +3574,11 @@ def render_page(s):
 
     # Fiabilité enneigement (pré-calculé pour éviter backslash dans f-string — Python < 3.12)
     if s['alt_max'] >= 2000:
-        snow_reliability = "Au-dessus de 2 000 m, la neige est generalement garantie de mi-decembre a fin mars."
+        snow_reliability = "Au-dessus de 2 000 m, l'enneigement est souvent meilleur en haut du domaine, sans être garanti."
     elif s['alt_max'] >= 1500:
-        snow_reliability = "A cette altitude, l'enneigement depend des conditions de l'annee. Verifiez l'etat des pistes avant de partir."
+        snow_reliability = "À cette altitude, l'enneigement dépend des conditions de l'année. Vérifiez l'état des pistes avant de partir."
     else:
-        snow_reliability = "L'altitude moderee rend l'enneigement sensible aux variations climatiques. Privilegiez les mois de janvier-fevrier."
+        snow_reliability = "L'altitude modérée rend l'enneigement sensible aux variations climatiques. Privilégiez les mois de janvier et février."
 
     # Références neige village/sommet (estimations basées sur l'altitude et s['snow'])
     snow_ref = s.get('snow', 100)
@@ -4992,7 +4871,7 @@ function closeStation(){{
         </div>
 
         <div class="section" style="margin-bottom:0;border-left:4px solid var(--blue-mid);background:linear-gradient(135deg,var(--white) 0%,var(--blue-light) 100%);--rm-bg:var(--blue-light)">
-          <div class="section-title" style="color:var(--blue-dark)">✍️ Notre avis sur {s['name']}</div>
+          <div class="section-title" style="color:var(--blue-dark)">📋 {s['name']} en bref</div>
           <div class="readmore-wrap" id="rm-avis">
             <p style="font-size:.85rem;line-height:1.7;color:var(--text-mid)">{verdict}</p>
           </div>
@@ -5072,7 +4951,7 @@ function closeStation(){{
             <div style="padding:12px;background:#f8f9ff;border-radius:10px">
               <div style="font-size:.72rem;font-weight:700;color:var(--text);margin-bottom:6px">🏘 Au village</div>
               <div style="font-size:.8rem;color:var(--text-mid);line-height:1.5">
-                {'Neige garantie dès novembre — village à haute altitude.' if display_alt_min >= 1800 else
+                {'Village en altitude : un atout pour la neige, sans garantie.' if display_alt_min >= 1800 else
                  'Bonne couverture de janvier à mars en moyenne.' if display_alt_min >= 1200 else
                  'Enneigement variable selon les années — vérifier avant de partir.'}
               </div>
