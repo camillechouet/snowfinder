@@ -503,8 +503,7 @@ function toggleCompareStation(id){
 <div class="heb-deals-grid" id="hebDealsGrid"></div>
 </div>
 <div class="search-card">
-<div class="heb-fh">Your package</div><div class="heb-form" id="hebFormule"><button type="button" class="heb-fbtn on" data-f="logement"><b>🛏️ Stay only</b><span>Booking</span></button><button type="button" class="heb-fbtn" data-f="forfait"><b>⛷️ All-inclusive</b><span>stay + lift pass</span></button><button type="button" class="heb-fbtn" data-f="vols"><b>✈️ Stay + flight</b><span>Expedia</span></button></div>
-
+<div class="heb-fh">Your option</div><div class="heb-form" id="hebFormule"><button class="heb-fbtn on" data-f="logement" type="button"><b>🛏️ Accommodation only</b><span>Booking</span></button><button class="heb-fbtn" data-f="forfait" type="button"><b>⛷️ All inclusive</b><span>accommodation + lift pass</span></button><button class="heb-fbtn" data-f="vols" type="button"><b>✈️ Accommodation + flight</b><span>Expedia</span></button></div>
 <!-- Ligne 1 : Destination + type -->
 <div class="search-row">
 <div class="field-group">
@@ -907,11 +906,11 @@ function renderAnnonces(dest, budget, noteMin, type, dateArr, dateDep, adultes, 
 
   // Filtrer si type sélectionné
   var fm = window.hebFormule || 'logement';
-  if(fm === 'forfait') categories = [categories[0]];
+  if(fm === 'lift pass') categories = [categories[0]];
   else if(fm === 'vols') categories = [categories[4]];
   else if(type === 'hotel') categories = [categories[1]];
   else if(type === 'chalet') categories = [categories[2]];
-  else if(type === 'appartement') categories = [categories[3]];
+  else if(type === 'apartment') categories = [categories[3]];
   else categories = categories.slice(1,4);
 
   var list = document.getElementById('annoncesList');
