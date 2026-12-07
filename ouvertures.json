@@ -1,0 +1,165 @@
+{
+ "saison": "2026-2027",
+ "releve": "2026-12-07",
+ "_regle": "Une date n'est ajoutée que si France Montagnes ET Skipass donnent la même. En cas de doute : ne rien mettre.",
+ "sources": [
+  [
+   "France Montagnes",
+   "https://www.france-montagnes.com/experiences/dates-ouverture-stations/"
+  ],
+  [
+   "Skipass",
+   "https://www.skipass.com/stations/?action=resortsOpening&start_or_end=start"
+  ]
+ ],
+ "stations": {
+  "Tignes": {
+   "date": "2026-11-21"
+  },
+  "Val Thorens": {
+   "date": "2026-11-21"
+  },
+  "Val d'Isère": {
+   "date": "2026-11-28"
+  },
+  "Montgenèvre": {
+   "date": "2026-11-28"
+  },
+  "Chamonix": {
+   "date": "2026-11-28",
+   "note": "Les secteurs de la vallée ouvrent à des dates différentes."
+  },
+  "Courchevel": {
+   "date": "2026-12-04"
+  },
+  "Les Menuires": {
+   "date": "2026-12-05"
+  },
+  "Méribel": {
+   "date": "2026-12-05"
+  },
+  "Chamrousse": {
+   "date": "2026-12-05"
+  },
+  "Auron": {
+   "date": "2026-12-05"
+  },
+  "Isola 2000": {
+   "date": "2026-12-05"
+  },
+  "Serre Chevalier": {
+   "date": "2026-12-05"
+  },
+  "Vars": {
+   "date": "2026-12-05"
+  },
+  "Ax-3-Domaines": {
+   "date": "2026-12-05"
+  },
+  "La Mongie": {
+   "date": "2026-12-05"
+  },
+  "Barèges": {
+   "date": "2026-12-05"
+  },
+  "Les Saisies": {
+   "date": "2026-12-05",
+   "note": "Pré-ouverture les 5 et 6 décembre, puis tous les jours à partir du 12 décembre."
+  },
+  "Valloire": {
+   "date": "2026-12-05",
+   "note": "Pré-ouverture partielle les 5 et 6 décembre, domaine complet à partir du 12 décembre."
+  },
+  "Aussois": {
+   "date": "2026-12-12"
+  },
+  "Champagny-en-Vanoise": {
+   "date": "2026-12-12"
+  },
+  "La Rosière": {
+   "date": "2026-12-12"
+  },
+  "Le Corbier": {
+   "date": "2026-12-12"
+  },
+  "Les Arcs": {
+   "date": "2026-12-12"
+  },
+  "Peisey-Vallandry": {
+   "date": "2026-12-12"
+  },
+  "Saint-François-Longchamp": {
+   "date": "2026-12-12"
+  },
+  "Saint-Martin-de-Belleville": {
+   "date": "2026-12-12"
+  },
+  "Saint-Sorlin-d'Arves": {
+   "date": "2026-12-12"
+  },
+  "Sainte-Foy-Tarentaise": {
+   "date": "2026-12-12"
+  },
+  "Orcières Merlette 1850": {
+   "date": "2026-12-12"
+  },
+  "Superdévoluy": {
+   "date": "2026-12-12"
+  },
+  "Valmeinier": {
+   "date": "2026-12-12",
+   "note": "Du 12 au 18 décembre, seul le domaine de Valmeinier est ouvert."
+  },
+  "Valmorel": {
+   "date": "2026-12-18"
+  },
+  "Albiez-Montrond": {
+   "date": "2026-12-19"
+  },
+  "Bonneval-sur-Arc": {
+   "date": "2026-12-19"
+  },
+  "Crest-Voland": {
+   "date": "2026-12-19"
+  },
+  "Flumet": {
+   "date": "2026-12-19"
+  },
+  "La Giettaz": {
+   "date": "2026-12-19"
+  },
+  "La Norma": {
+   "date": "2026-12-19"
+  },
+  "Les Karellis": {
+   "date": "2026-12-19"
+  },
+  "Notre-Dame-de-Bellecombe": {
+   "date": "2026-12-19"
+  },
+  "Pralognan-la-Vanoise": {
+   "date": "2026-12-19"
+  },
+  "Combloux": {
+   "date": "2026-12-19"
+  },
+  "Thollon-les-Mémises": {
+   "date": "2026-12-19"
+  },
+  "Alpe du Grand Serre": {
+   "date": "2026-12-19"
+  },
+  "Gérardmer": {
+   "date": "2026-12-19"
+  },
+  "La Bresse-Hohneck": {
+   "date": "2026-12-19"
+  },
+  "Le Mont Dore": {
+   "date": "2026-12-19"
+  },
+  "Super Besse": {
+   "date": "2026-12-19"
+  }
+ }
+}

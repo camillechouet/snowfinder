@@ -3278,6 +3278,39 @@ def region_prep(r):
     return "en", r
 
 
+def render_saison_html(s):
+    """Date d'ouverture vérifiée (ouvertures.json) et relevé de neige du jour (station-neige.js)."""
+    if pays_code(s) != 'FR':
+        return ''
+    try:
+        with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'ouvertures.json'), encoding='utf-8') as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        data = {}
+    info = data.get('stations', {}).get(s['name'])
+    date_html = ''
+    if info:
+        import datetime as _dt
+        jours = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche']
+        mois = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre']
+        def fr(iso, jour=True):
+            d = _dt.date.fromisoformat(iso)
+            return (jours[d.weekday()] + ' ' if jour else '') + f"{'1er' if d.day == 1 else d.day} {mois[d.month-1]} {d.year}"
+        liens = ' et '.join(f'<a href="{u}" target="_blank" rel="noopener nofollow" style="color:var(--blue-mid)">{n}</a>' for n, u in data.get('sources', []))
+        note = f" {info['note']}" if info.get('note') else ''
+        date_html = (f'<p style="font-size:.88rem;line-height:1.7;color:var(--text-mid)">Ouverture annoncée pour la saison {data["saison"]} : '
+                     f'<strong>{fr(info["date"])}</strong>, sous réserve de l\'enneigement.{note}</p>'
+                     f'<p style="font-size:.7rem;color:var(--text-light);margin-top:6px;line-height:1.5">Date concordante chez {liens}, '
+                     f'relevée le {fr(data["releve"], False)}. Confirme-la auprès de la station avant de partir.</p>')
+    from html import escape as _esc
+    nom = _esc(s['name'], quote=True)
+    cache = '' if date_html else ';display:none'
+    return (f'<div class="section" id="sf-saison" style="margin-bottom:14px{cache}">'
+            f'<div class="section-title">📅 {s["name"]} : la saison</div>{date_html}'
+            f'<p id="sf-neige" data-station="{nom}" style="display:none;font-size:.85rem;line-height:1.6;margin-top:8px;color:var(--text-mid)"></p></div>'
+            f'<script src="/station-neige.js" defer></script>')
+
+
 def render_page(s):
     slug = slugify(s['name'])
     canonical = f"https://snowfinder.fr/stations/{slug}.html"
@@ -4808,6 +4841,7 @@ function closeStation(){{
 
       <!-- ONGLET 1 : LA STATION — chiffres + présentation éditoriale -->
       <div class="tab-content active" id="tab-infos">
+{render_saison_html(s)}
 
         <!-- PISTES — cercles colorés + pourcentages, façon appli des stations -->
         <div class="section">
