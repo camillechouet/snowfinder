@@ -425,6 +425,19 @@ p.heb-note{color:#3f4c5c!important;opacity:1!important;text-shadow:none!importan
 }
 
 @media(min-width:821px){.search-card{grid-auto-flow:row dense!important}.search-card>.heb-flex{order:4!important}}
+
+.heb-pop{max-width:900px;margin:12px auto 0;padding:8px 14px;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:16px;backdrop-filter:blur(6px)}
+.heb-pop-l{color:#fff;font-weight:700;font-size:.85rem;white-space:nowrap}
+.heb-pop select{border:none;border-radius:10px;padding:7px 10px;font-family:inherit;font-size:.86rem;font-weight:600;color:#12365a;background:#fff;min-width:150px}
+.heb-pop-btns{display:flex;gap:8px}
+.heb-pop-btns a{padding:7px 14px;border-radius:10px;font-weight:700;font-size:.82rem;text-decoration:none}
+.heb-pop-btns a.bk{background:#fff;color:#003580}.heb-pop-btns a.ex{background:#ffd24a;color:#4a2f00}
+.heb-pop-all{background:none;border:none;color:#ffd24a;font-family:inherit;font-size:.78rem;font-weight:600;cursor:pointer;text-decoration:underline}
+.heb-promo{display:block;text-align:center;margin:8px 0 0;font-size:.74rem;color:#6b7a8c;text-decoration:none}
+.heb-promo b{color:#b5821b}.heb-promo:hover{text-decoration:underline}
+
+.heb-promo[hidden]{display:none!important}
+@media(min-width:821px){.search-card>.heb-promo{grid-column:1/-1;order:8;margin:0}.heb-pop{margin-top:8px}}
 </style>
 <script>
 /* ══════════════════════════════════════════════════
@@ -727,11 +740,13 @@ function toggleCompareStation(id){
       <button class="search-btn" onclick="lancerRecherche()">
         🔍 Rechercher des hébergements
       </button>
+<a class="heb-promo" id="hebPromo" hidden rel="sponsored nofollow noopener" target="_blank"></a>
 </div>
   </div>
 </div>
 
 <!-- RÉSULTATS -->
+<div class="heb-pop" id="hebDest"><span class="heb-pop-l">🔥 Les plus demandées</span><select id="hebPopSel" aria-label="🔥 Les plus demandées"></select><div class="heb-pop-btns" id="hebDGrid"></div><button type="button" class="heb-pop-all" onclick="hebFocusSearch()">Autre station ? Recherchez parmi 700+ →</button></div>
 <div class="results-wrap" id="resultsWrap" style="display:none">
 
   <div class="results-header">
@@ -772,16 +787,6 @@ function toggleCompareStation(id){
   </div>
 </div>
 
-
-<!-- ══ DESTINATIONS VEDETTES ══ -->
-<section class="heb-sec heb-rv" id="hebDest">
-  <div class="heb-eyebrow">Les plus demandées</div>
-  <h2 class="heb-h2">Où dormir cet hiver ?</h2>
-  <p class="heb-lead">Les dates choisies plus haut sont déjà dans les boutons : un clic, et vous arrivez directement sur les prix.</p>
-  <div class="heb-dgrid" id="hebDGrid"></div>
-  <button type="button" class="heb-all" onclick="hebFocusSearch()">Une autre station ? Recherchez parmi 700+ →</button>
-  <div class="heb-credit">Photos : Wikimedia Commons (auteurs et licences sur chaque fiche station).</div>
-</section>
 
 <!-- ══ FAQ ══ -->
 <section class="heb-sec heb-rv heb-faq">
@@ -1313,19 +1318,12 @@ function acceptSfNotif(){
     }
     function fmtM(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g," "); }
     function renderDest(){
-      var g = $("hebDGrid"); if(!g) return;
+      var g = $("hebDGrid"), sel = $("hebPopSel"); if(!g || !sel) return;
+      if(!sel.options.length){ DEST.forEach(function(x,i){ var o=document.createElement("option"); o.value=i; o.textContent=x[0]; sel.appendChild(o); }); sel.addEventListener("change", renderDest); }
+      var x = DEST[+sel.value||0];
       var a=$("dateArrivee").value, d=$("dateDepart").value, ad=$("adultes").value||2, en=$("enfants").value||0, ch=$("chambres").value||1;
-      g.innerHTML = DEST.map(function(x){
-        var st = find(x[0]), chips = "";
-        if(st && st.km) chips += '<span class="heb-chip">'+st.km+L.km+'</span>';
-        
-        var bk = buildUrl("booking", x[0], a, d, ad, en, ch), ex = buildUrl("expedia", x[0], a, d, ad, en, ch);
-        return '<div class="heb-dc"><img src="/img/'+x[1]+'" alt="'+esc(x[0])+'" loading="lazy" onerror="this.style.display=\'none\'">'+
-          '<div class="heb-dc-top">'+chips+'</div><div class="heb-dc-b"><div class="heb-dc-n">'+esc(x[0])+'</div>'+
-          '<div class="heb-dc-r">'+esc(st&&st.region?st.region:"")+'</div>'+
-          '<div class="heb-dc-btns"><a class="bk" href="'+esc(bk)+'" target="_blank" rel="sponsored nofollow noopener">'+L.bk+'</a>'+
-          '<a class="ex" href="'+esc(ex)+'" target="_blank" rel="sponsored nofollow noopener">'+L.ex+'</a></div></div></div>';
-      }).join("");
+      var bk = buildUrl("booking", x[0], a, d, ad, en, ch), ex = buildUrl("expedia", x[0], a, d, ad, en, ch);
+      g.innerHTML = '<a class="bk" href="'+esc(bk)+'" target="_blank" rel="sponsored nofollow noopener">'+L.bk+'</a><a class="ex" href="'+esc(ex)+'" target="_blank" rel="sponsored nofollow noopener">'+L.ex+'</a>';
     }
     ["dateArrivee","dateDepart","adultes","enfants","chambres"].forEach(function(id){
       var el=$(id); if(!el) return;
@@ -1430,7 +1428,14 @@ bd.addEventListener("click",function(){var on=!bd.classList.contains("on");bd.cl
  if(on){keep=[a.value,d.value];a.value="";d.value="";a.disabled=d.disabled=true;[].forEach.call(document.querySelectorAll("#hebPeriods .heb-pchip"),function(c){c.classList.remove("on")});}
  else{a.disabled=d.disabled=false;if(keep){a.value=keep[0];d.value=keep[1];}}});
 }catch(e){}})();</script>
-<script src="/partenaires-bandeau.js"></script>
+<script>(function(){try{
+var EN=String(document.documentElement.getAttribute("lang")||"fr").toLowerCase().indexOf("en")===0,el=document.getElementById("hebPromo");if(!el)return;
+fetch("/partenaires.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){
+ var t=new Date();var iso=t.getFullYear()+"-"+("0"+(t.getMonth()+1)).slice(-2)+"-"+("0"+t.getDate()).slice(-2);
+ var o=(d.offres||[]).filter(function(o){return o&&o.actif!==false&&/expedia/i.test((o.id||"")+" "+(o.partenaire||""))&&/^https?:\/\//i.test(o.lien||"")&&!(o.debut&&iso<o.debut)&&!(o.fin&&iso>o.fin)})[0];
+ if(!o)return;var e=(EN&&o.en)||{};
+ el.href=o.lien;el.innerHTML='🏷️ <b></b> · '+(EN?"see the offer":"voir l\'offre")+' →';el.querySelector("b").textContent=e.titre||o.titre;el.hidden=false;
+}).catch(function(){});}catch(e){}})();</script>\n<script src="/partenaires-bandeau.js"></script>
 <script src="/sf-nav-pc.js" defer></script>
 <!--sf-lang--><a class="sf-lang-switch" href="/en/hebergement.html" hreflang="en" lang="en" rel="alternate">🇬🇧 English</a><style>.sf-lang-switch{position:fixed;left:10px;bottom:76px;z-index:900;background:rgba(255,255,255,.94);color:#1d4f7a;border:1px solid #d6dde4;border-radius:20px;padding:6px 12px;font:600 .74rem/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.15)}.sf-lang-switch:hover{background:#fff}</style><!--/sf-lang--></body>
 </html>
