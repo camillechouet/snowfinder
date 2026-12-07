@@ -857,7 +857,7 @@ function renderAnnonces(dest, budget, noteMin, type, dateArr, dateDep, adultes, 
 
   // Catégories de logement avec vraies URLs Booking filtrées (filtre inséré AVANT l'encodage CJ)
   var categories = [
-    {icon:'⛷️',label:'All-inclusive stay: accommodation + lift pass',desc:"One price, no queue at the ticket office",color:'#0b6b8a',textColor:'white',photo:'/img/alpedhuez1.jpg',tags:['🎿 Lift pass included','🧾 One payment','💶 Great package price'],url:'https://www.awin1.com/cread.php?awinmid=127965&awinaffid=3158316&ued=https%3A%2F%2Fwww.snowtrex.fr',cta:'See stays with lift pass',partner:'snowtrex'},
+    {icon:'⛷️',label:'All-inclusive stay: accommodation + lift pass',desc:"One price, no queueing at the ticket desks",color:'#0b6b8a',textColor:'white',photo:'/img/alpedhuez1.jpg',tags:['🎿 Lift pass included','🧾 One single payment','💶 Good-value package price'],url:'https://www.awin1.com/cread.php?awinmid=127965&awinaffid=3158316&ued=https%3A%2F%2Fwww.snowtrex.fr',cta:'See stays with a lift pass',partner:'snowtrex'},
 
     {
       icon:'🛎️', label:'Hotels', desc:'Half board, breakfast, on-site services',
@@ -887,10 +887,10 @@ function renderAnnonces(dest, budget, noteMin, type, dateArr, dateDep, adultes, 
       partner:'booking'
     },
     {
-      icon:'🛌', label:'Hotels and stays on Expedia', desc:'Wide choice, reduced prices right now',
+      icon:'🛌', label:'Expedia hotels and stays', desc:'Wide choice, discounted prices right now',
       color:'#c98a00', textColor:'white',
       photo:'/img/tignes1.jpg',
-      tags:['🔍 Compare several options','🏷️ Reduced-price deals','↩️ Free cancellation on many offers'],
+      tags:['🔍 Compare several options','🏷️ Discounted offers','↩️ Free cancellation on many offers'],
       url: urlE,
       cta:'See the deals on Expedia',
       partner:'expedia'
@@ -900,7 +900,7 @@ function renderAnnonces(dest, budget, noteMin, type, dateArr, dateDep, adultes, 
   // Filtrer si type sélectionné
   if(type === 'hotel')      categories = [categories[1]];
   else if(type === 'chalet') categories = [categories[2]];
-  else if(type === 'appartement') categories = [categories[3]];
+  else if(type === 'apartment') categories = [categories[3]];
 
   var list = document.getElementById('annoncesList');
   list.innerHTML = [
@@ -938,7 +938,7 @@ function renderPartnerCtas(dest, dateArr, dateDep, adultes, enfants, chambres, b
     +'</a>'
     +'<a class="partner-cta partner-expedia" href="'+urlE+'" target="_blank" rel="noopener">'
     +'<div class="partner-logo">✈️</div>'
-    +'<div><div class="partner-name">Expedia</div><div class="partner-desc">Hotels and stays at reduced prices</div></div>'
+    +'<div><div class="partner-name">Expedia</div><div class="partner-desc">Discounted hotels and stays</div></div>'
     +'<div class="partner-arrow">→</div>'
     +'</a>';
 }
