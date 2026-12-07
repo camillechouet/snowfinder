@@ -2422,6 +2422,8 @@ def generate_verdict(s):
         unite = "des kilomètres" if name in PISTES_PCT else "des pistes"
         if faciles >= 65:
             parts.append(f"Les vertes et les bleues représentent {faciles} % {unite} : un terrain plutôt accessible.")
+            if pays == 'FR':
+                parts.append('<a href="../articles/meilleures-stations-ski-debutants-france.html" style="color:#3a7db8;font-weight:600">Voir les stations les plus faciles pour débuter</a>.')
         elif faciles <= 40:
             parts.append(f"Les rouges et les noires représentent {100 - faciles} % {unite} : un terrain plutôt exigeant.")
         else:
