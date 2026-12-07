@@ -30,5 +30,13 @@
     "slug": "stations-ski-plus-hautes-alpes-du-nord",
     "title": "Les 10 domaines skiables où l'on skie le plus haut dans les Alpes du Nord françaises",
     "date": "2026-11-23"
+  },
+  {
+    "key": "notes:france",
+    "format": "notes",
+    "scope": "france",
+    "slug": "stations-ski-mieux-notees-france",
+    "title": "Les 10 stations de ski les mieux notées en France",
+    "date": "2026-12-07"
   }
 ]
