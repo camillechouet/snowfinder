@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-06T16:30Z",
+ "maj": "2026-12-07T20:54Z",
  "source": "bulletins des stations (ANMSM) via Skipass",
  "stations": {
   "Les 2 Alpes": {
-   "haut": 200,
+   "haut": 198,
    "bas": 20,
    "alt_haut": 3600,
    "alt_bas": 1300,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "Les Deux Alpes"
    ]
@@ -17,37 +17,37 @@
    "bas": 0,
    "alt_haut": 3550,
    "alt_bas": 1400,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "La Grave - La Meije"
    ]
   },
   "Val d'Isère": {
-   "haut": 112,
-   "bas": 47,
+   "haut": 111,
+   "bas": 46,
    "alt_haut": 3500,
    "alt_bas": 1850,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "Val d'Isère"
    ]
   },
   "Tignes": {
    "haut": 170,
-   "bas": 73,
+   "bas": 75,
    "alt_haut": 3450,
    "alt_bas": 1550,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "Tignes"
    ]
   },
   "Alpe d'Huez": {
    "haut": 175,
-   "bas": 75,
+   "bas": 50,
    "alt_haut": 3330,
    "alt_bas": 1120,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "Alpe d'Huez"
    ]
@@ -57,7 +57,7 @@
    "bas": 20,
    "alt_haut": 3250,
    "alt_bas": 1250,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "La Plagne",
     "Champagny-en-Vanoise",
@@ -65,11 +65,11 @@
    ]
   },
   "Val Thorens": {
-   "haut": 140,
-   "bas": 70,
+   "haut": 135,
+   "bas": 65,
    "alt_haut": 3230,
    "alt_bas": 1800,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "Val Thorens",
     "Orelle"
@@ -80,18 +80,18 @@
    "bas": 0,
    "alt_haut": 3226,
    "alt_bas": 1200,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "Les Arcs",
     "Peisey-Vallandry"
    ]
   },
   "Méribel": {
-   "haut": 100,
+   "haut": 98,
    "bas": 30,
    "alt_haut": 2952,
    "alt_bas": 1100,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "Méribel",
     "Brides-les-Bains"
@@ -99,10 +99,10 @@
   },
   "Les Menuires": {
    "haut": 50,
-   "bas": 15,
+   "bas": 10,
    "alt_haut": 2850,
    "alt_bas": 1450,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "Les Menuires"
    ]
@@ -112,7 +112,7 @@
    "bas": 60,
    "alt_haut": 2700,
    "alt_bas": 1860,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "Montgenèvre"
    ]
@@ -122,7 +122,7 @@
    "bas": 90,
    "alt_haut": 2800,
    "alt_bas": 1190,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "La Rosière"
    ]
@@ -132,7 +132,7 @@
    "bas": 35,
    "alt_haut": 2800,
    "alt_bas": 1200,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "Serre Chevalier"
    ]
@@ -142,7 +142,7 @@
    "bas": 5,
    "alt_haut": 2750,
    "alt_bas": 1500,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "Aussois"
    ]
@@ -152,7 +152,7 @@
    "bas": 10,
    "alt_haut": 2750,
    "alt_bas": 1350,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "La Norma"
    ]
@@ -162,7 +162,7 @@
    "bas": 85,
    "alt_haut": 2277,
    "alt_bas": 1100,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "Avoriaz"
    ]
@@ -172,7 +172,7 @@
   "Val Cenis": {
    "alt_haut": 2800,
    "alt_bas": 1300,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "couvre": [
     "Val Cenis"
    ],
