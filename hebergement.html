@@ -361,6 +361,10 @@ p.heb-note{color:#3f4c5c!important;opacity:1!important;text-shadow:none!importan
 .heb-fbtn b{display:block;font-size:.82rem}.heb-fbtn span{display:block;font-size:.68rem;color:#6b7a8c;margin-top:2px}
 .heb-fbtn.on{background:#12365a;border-color:#12365a;color:#fff;box-shadow:0 6px 16px rgba(18,54,90,.3)}.heb-fbtn.on span{color:#ffd24a}
 .heb-fh{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6b7a8c;margin:0 0 8px}
+
+.heb-flex{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 14px}
+.heb-flexbtn{border:1.5px dashed #9fb4c8;background:#f4f8fc;color:#12365a;border-radius:20px;padding:8px 14px;font-family:inherit;font-size:.8rem;font-weight:600;cursor:pointer}
+.heb-flexbtn.on{background:#ffd24a;border-color:#ffd24a;color:#4a2f00;border-style:solid}
 </style>
 <script>
 /* ══════════════════════════════════════════════════
@@ -560,6 +564,7 @@ function toggleCompareStation(id){
         </div>
       </div>
 
+<div class="heb-flex" id="hebFlex"><button type="button" class="heb-flexbtn" id="flexSt">🌍 Je suis flexible sur la station</button><button type="button" class="heb-flexbtn" id="flexDt">📅 Je suis flexible sur les dates</button></div>
 <div class="heb-periods"><div class="heb-periods-h">Raccourcis dates : vacances et fêtes</div><div class="heb-prow" id="hebPeriods"></div></div>
       <!-- Ligne 3 : Voyageurs + chambres + budget -->
       <div class="search-row-3">
@@ -883,8 +888,8 @@ function lancerRecherche(){
   var nights = dateArr && dateDep ? Math.round((new Date(dateDep)-new Date(dateArr))/(1000*60*60*24)) : 7;
   document.getElementById('resultsSub').textContent =
     (dateArr ? formatDate(dateArr)+' → '+formatDate(dateDep)+' · ' : '') +
-    nights + ' nuit' + (nights>1?'s':'') + ' · ' + adultes + ' adulte'+(adultes>1?'s':'') +
-    (enfants>0?' · '+enfants+' enfant'+(enfants>1?'s':''):'') + ' · ' + chambres + ' chambre'+(chambres>1?'s':'');
+    (dateArr ? nights + ' nuit' + (nights>1?'s':'') : 'dates flexibles') + ' · ' + adultes + ' adulte'+(adultes>1?'s':'') +
+    (enfants>0?' · '+enfants+' enfant'+(enfants>1?'s':''):'') + (chambres ? ' · ' + chambres + ' chambre'+(chambres>1?'s':'') : '');
 
   renderAnnonces(dest, budget, noteMin, type, dateArr, dateDep, adultes, enfants, chambres);
   renderPartnerCtas(dest, dateArr, dateDep, adultes, enfants, chambres, budget, type);
@@ -1005,7 +1010,7 @@ function buildUrl(source, dest, dateArr, dateDep, adultes, enfants, chambres, ex
     if(dateDep) base += '&checkout='+dateDep;
     base += '&group_adults='+adultes;
     if(enfants && enfants>0){ base += '&group_children='+enfants; for(var i=0;i<enfants;i++) base+='&age=8'; }
-    base += '&no_rooms='+chambres;
+    if(chambres) base += '&no_rooms='+chambres;
     if(extra) base += extra; // filtres (nflt=...) — doivent être DANS l'URL Booking, avant l'encodage CJ
     return BOOKING_CJ + '?sid=hebergement&url=' + encodeURIComponent(base);
   } else {
@@ -1357,6 +1362,15 @@ function acceptSfNotif(){
 })();
 </script>
 <script>(function(){try{window.hebFormule="logement";var h=document.getElementById("hebFormule");if(!h)return;h.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".heb-fbtn");if(!b)return;window.hebFormule=b.getAttribute("data-f");[].forEach.call(h.querySelectorAll(".heb-fbtn"),function(x){x.classList.toggle("on",x===b)});});}catch(e){}})();</script>
+<script>(function(){try{
+var $=function(i){return document.getElementById(i)},dst=$("destInput"),a=$("dateArrivee"),d=$("dateDepart"),bs=$("flexSt"),bd=$("flexDt"),keep=null;
+if(!bs||!bd||!dst)return;
+bs.addEventListener("click",function(){var on=!bs.classList.contains("on");bs.classList.toggle("on",on);if(on){dst.value="Alpes françaises";}else if(dst.value==="Alpes françaises"){dst.value="";}});
+dst.addEventListener("input",function(){if(dst.value!=="Alpes françaises")bs.classList.remove("on");});
+bd.addEventListener("click",function(){var on=!bd.classList.contains("on");bd.classList.toggle("on",on);
+ if(on){keep=[a.value,d.value];a.value="";d.value="";a.disabled=d.disabled=true;[].forEach.call(document.querySelectorAll("#hebPeriods .heb-pchip"),function(c){c.classList.remove("on")});}
+ else{a.disabled=d.disabled=false;if(keep){a.value=keep[0];d.value=keep[1];}}});
+}catch(e){}})();</script>
 <script src="/partenaires-bandeau.js"></script>
 <script src="/sf-nav-pc.js" defer></script>
 <!--sf-lang--><a class="sf-lang-switch" href="/en/hebergement.html" hreflang="en" lang="en" rel="alternate">🇬🇧 English</a><style>.sf-lang-switch{position:fixed;left:10px;bottom:76px;z-index:900;background:rgba(255,255,255,.94);color:#1d4f7a;border:1px solid #d6dde4;border-radius:20px;padding:6px 12px;font:600 .74rem/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.15)}.sf-lang-switch:hover{background:#fff}</style><!--/sf-lang--></body>
