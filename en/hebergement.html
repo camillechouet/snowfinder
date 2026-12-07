@@ -1359,7 +1359,7 @@ function acceptSfNotif(){
       });
     }
     // Mise en page : destination seule sur sa ligne ; type de logement et chambres rangés dans « Plus de critères ».
-    var more = document.querySelector(".heb-more"), tf = $("typeLogement"), cf = $("chambres");
+    var more = document.querySelector(".heb-more"), tf = $("typeLogement"), cf = $("rooms");
     if(more && tf && cf){
       var tg = tf.closest(".field-group"), cg = cf.closest(".field-group"), row1 = $("destInput").closest(".search-row");
       var extra = document.createElement("div"); extra.className = "search-row";
