@@ -438,6 +438,23 @@ p.heb-note{color:#3f4c5c!important;opacity:1!important;text-shadow:none!importan
 
 .heb-promo[hidden]{display:none!important}
 @media(min-width:821px){.search-card>.heb-promo{grid-column:1/-1;order:8;margin:0}.heb-pop{margin-top:8px}}
+
+.heb-pop{display:block!important;padding:8px 0 10px!important;overflow:hidden;background:rgba(255,255,255,.1)}
+.heb-pop-l{display:block;text-align:center;margin:0 0 6px}
+.heb-mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.heb-mq-t{display:flex;gap:10px;width:max-content;animation:hebmq 40s linear infinite}
+.heb-mq:hover .heb-mq-t{animation-play-state:paused}
+@keyframes hebmq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.heb-mq-t{animation:none}.heb-mq{overflow-x:auto}}
+.heb-vg{position:relative;flex:0 0 178px;height:78px;border-radius:12px;overflow:hidden;background:#12365a;border:1px solid rgba(255,255,255,.3);display:flex;flex-direction:column;justify-content:flex-end;padding:6px 8px;box-sizing:border-box}
+.heb-vg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.heb-vg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,20,40,.05) 20%,rgba(6,20,40,.85));z-index:1}
+.heb-vg>*{position:relative;z-index:2}
+.heb-vg b{color:#fff;font-size:.82rem;font-family:'DM Serif Display',serif;font-weight:400;line-height:1.1}
+.heb-vg div{display:flex;gap:5px;margin-top:4px}
+.heb-vg a{flex:1;text-align:center;font-size:.68rem;font-weight:700;border-radius:7px;padding:3px 0;text-decoration:none}
+.heb-vg a.bk{background:#fff;color:#003580}.heb-vg a.ex{background:#ffd24a;color:#4a2f00}
+.heb-vg b{text-shadow:0 1px 4px rgba(0,0,0,.9);font-size:.9rem!important}.heb-vg::after{background:linear-gradient(180deg,rgba(6,20,40,.2) 10%,rgba(6,20,40,.9))!important}
 </style>
 <script>
 /* ══════════════════════════════════════════════════
@@ -746,7 +763,7 @@ function toggleCompareStation(id){
 </div>
 
 <!-- RÉSULTATS -->
-<div class="heb-pop" id="hebDest"><span class="heb-pop-l">🔥 Les plus demandées</span><select id="hebPopSel" aria-label="🔥 Les plus demandées"></select><div class="heb-pop-btns" id="hebDGrid"></div><button type="button" class="heb-pop-all" onclick="hebFocusSearch()">Autre station ? Recherchez parmi 700+ →</button></div>
+<div class="heb-pop" id="hebDest"><span class="heb-pop-l">🔥 Les plus demandées</span><div class="heb-mq"><div class="heb-mq-t" id="hebMqT"></div></div></div>
 <div class="results-wrap" id="resultsWrap" style="display:none">
 
   <div class="results-header">
@@ -1318,12 +1335,15 @@ function acceptSfNotif(){
     }
     function fmtM(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g," "); }
     function renderDest(){
-      var g = $("hebDGrid"), sel = $("hebPopSel"); if(!g || !sel) return;
-      if(!sel.options.length){ DEST.forEach(function(x,i){ var o=document.createElement("option"); o.value=i; o.textContent=x[0]; sel.appendChild(o); }); sel.addEventListener("change", renderDest); }
-      var x = DEST[+sel.value||0];
+      var g = $("hebMqT"); if(!g) return;
       var a=$("dateArrivee").value, d=$("dateDepart").value, ad=$("adultes").value||2, en=$("enfants").value||0, ch=$("chambres").value||1;
-      var bk = buildUrl("booking", x[0], a, d, ad, en, ch), ex = buildUrl("expedia", x[0], a, d, ad, en, ch);
-      g.innerHTML = '<a class="bk" href="'+esc(bk)+'" target="_blank" rel="sponsored nofollow noopener">'+L.bk+'</a><a class="ex" href="'+esc(ex)+'" target="_blank" rel="sponsored nofollow noopener">'+L.ex+'</a>';
+      var one = DEST.map(function(x){
+        var bk = buildUrl("booking", x[0], a, d, ad, en, ch), ex = buildUrl("expedia", x[0], a, d, ad, en, ch);
+        return '<div class="heb-vg"><img src="/img/'+x[1]+'" alt="" loading="lazy" onerror="this.style.display=\'none\'"><b>'+esc(x[0])+'</b><div>'+
+          '<a class="bk" href="'+esc(bk)+'" target="_blank" rel="sponsored nofollow noopener">'+L.bk+'</a>'+
+          '<a class="ex" href="'+esc(ex)+'" target="_blank" rel="sponsored nofollow noopener">'+L.ex+'</a></div></div>';
+      }).join("");
+      g.innerHTML = one + one;
     }
     ["dateArrivee","dateDepart","adultes","enfants","chambres"].forEach(function(id){
       var el=$(id); if(!el) return;
