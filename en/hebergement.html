@@ -455,6 +455,13 @@ p.heb-note{color:#3f4c5c!important;opacity:1!important;text-shadow:none!importan
 .heb-vg a{flex:1;text-align:center;font-size:.68rem;font-weight:700;border-radius:7px;padding:3px 0;text-decoration:none}
 .heb-vg a.bk{background:#fff;color:#003580}.heb-vg a.ex{background:#ffd24a;color:#4a2f00}
 .heb-vg b{text-shadow:0 1px 4px rgba(0,0,0,.9);font-size:.9rem!important}.heb-vg::after{background:linear-gradient(180deg,rgba(6,20,40,.2) 10%,rgba(6,20,40,.9))!important}
+
+.heb-pop-l{display:none!important}
+.heb-pop{padding:8px 0!important;margin-top:6px!important}
+.heb-vg{flex:0 0 210px!important;height:104px!important;cursor:pointer;justify-content:flex-end;transition:transform .2s}
+.heb-vg:hover{transform:translateY(-3px)}
+.heb-vg b{font-size:1.15rem!important}
+.heb-vg i{position:relative;z-index:2;font-style:normal;font-size:.7rem;color:rgba(255,255,255,.85);margin-top:2px}
 </style>
 <script>
 /* ══════════════════════════════════════════════════
@@ -1263,12 +1270,10 @@ function acceptSfNotif(){
     function fmtM(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g," "); }
     function renderDest(){
       var g = $("hebMqT"); if(!g) return;
-      var a=$("dateArrivee").value, d=$("dateDepart").value, ad=$("adults").value||2, en=$("children").value||0, ch=$("rooms").value||1;
+      if(!g.getAttribute("data-on")){ g.setAttribute("data-on","1"); g.addEventListener("click", function(e){ var v=e.target.closest&&e.target.closest(".heb-vg"); if(!v) return; $("destInput").value=v.getAttribute("data-n"); if(window.lancerRecherche) lancerRecherche(); }); }
       var one = DEST.map(function(x){
-        var bk = buildUrl("booking", x[0], a, d, ad, en, ch), ex = buildUrl("expedia", x[0], a, d, ad, en, ch);
-        return '<div class="heb-vg"><img src="/img/'+x[1]+'" alt="" loading="lazy" onerror="this.style.display=\'none\'"><b>'+esc(x[0])+'</b><div>'+
-          '<a class="bk" href="'+esc(bk)+'" target="_blank" rel="sponsored nofollow noopener">'+L.bk+'</a>'+
-          '<a class="ex" href="'+esc(ex)+'" target="_blank" rel="sponsored nofollow noopener">'+L.ex+'</a></div></div>';
+        var st = find(x[0]), km = (st && st.km) ? st.km+L.km : "";
+        return '<div class="heb-vg" data-n="'+esc(x[0])+'"><img src="/img/'+x[1]+'" alt="'+esc(x[0])+'" loading="lazy" onerror="this.style.display=\'none\'"><b>'+esc(x[0])+'</b>'+(km?'<i>'+km+'</i>':'')+'</div>';
       }).join("");
       g.innerHTML = one + one;
     }
@@ -1354,7 +1359,7 @@ function acceptSfNotif(){
       });
     }
     // Mise en page : destination seule sur sa ligne ; type de logement et chambres rangés dans « Plus de critères ».
-    var more = document.querySelector(".heb-more"), tf = $("typeLogement"), cf = $("rooms");
+    var more = document.querySelector(".heb-more"), tf = $("typeLogement"), cf = $("chambres");
     if(more && tf && cf){
       var tg = tf.closest(".field-group"), cg = cf.closest(".field-group"), row1 = $("destInput").closest(".search-row");
       var extra = document.createElement("div"); extra.className = "search-row";
