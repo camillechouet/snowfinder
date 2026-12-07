@@ -5377,6 +5377,8 @@ def build_dm_analyse(d, membres):
         de_nom = "de la " + nom[3:]
     elif nom[:2] in ("L'", "L\u2019"):
         de_nom = "de l\u2019" + nom[2:]
+    elif nom[:1] in "AEIOUYÀÂÄÉÈÊËÎÏÔÖÛÜ":
+        de_nom = "d\u2019" + nom
     else:
         de_nom = "de " + nom
 
