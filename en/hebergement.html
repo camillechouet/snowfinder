@@ -721,12 +721,12 @@ function toggleCompareStation(id){
 </div>
 </details>
 <button class="search-btn" onclick="lancerRecherche()">🔍 Search accommodation</button>
-<a class="heb-promo" id="hebPromo" hidden rel="sponsored nofollow noopener" target="_blank"></a>
+<a class="heb-promo" hidden="" id="hebPromo" rel="sponsored nofollow noopener" target="_blank"></a>
 </div>
 </div>
 </div>
 <!-- RÉSULTATS -->
-<div class="heb-pop" id="hebDest"><span class="heb-pop-l">🔥 Most requested</span><select id="hebPopSel" aria-label="🔥 Most requested"></select><div class="heb-pop-btns" id="hebDGrid"></div><button type="button" class="heb-pop-all" onclick="hebFocusSearch()">Another resort? Search among 700+ →</button></div>
+<div class="heb-pop" id="hebDest"><span class="heb-pop-l">🔥 Most requested</span><select aria-label="🔥 Most requested" id="hebPopSel"></select><div class="heb-pop-btns" id="hebDGrid"></div><button class="heb-pop-all" onclick="hebFocusSearch()" type="button">Another resort? Search among 700+ →</button></div>
 <div class="results-wrap" id="resultsWrap" style="display:none">
 <div class="results-header">
 <div>
@@ -1248,7 +1248,7 @@ function acceptSfNotif(){
       var g = $("hebDGrid"), sel = $("hebPopSel"); if(!g || !sel) return;
       if(!sel.options.length){ DEST.forEach(function(x,i){ var o=document.createElement("option"); o.value=i; o.textContent=x[0]; sel.appendChild(o); }); sel.addEventListener("change", renderDest); }
       var x = DEST[+sel.value||0];
-      var a=$("dateArrivee").value, d=$("dateDepart").value, ad=$("adultes").value||2, en=$("enfants").value||0, ch=$("chambres").value||1;
+      var a=$("dateArrivee").value, d=$("dateDepart").value, ad=$("adults").value||2, en=$("children").value||0, ch=$("rooms").value||1;
       var bk = buildUrl("booking", x[0], a, d, ad, en, ch), ex = buildUrl("expedia", x[0], a, d, ad, en, ch);
       g.innerHTML = '<a class="bk" href="'+esc(bk)+'" target="_blank" rel="sponsored nofollow noopener">'+L.bk+'</a><a class="ex" href="'+esc(ex)+'" target="_blank" rel="sponsored nofollow noopener">'+L.ex+'</a>';
     }
@@ -1361,7 +1361,7 @@ fetch("/partenaires.json",{cache:"no-cache"}).then(function(r){return r.json()})
  var t=new Date();var iso=t.getFullYear()+"-"+("0"+(t.getMonth()+1)).slice(-2)+"-"+("0"+t.getDate()).slice(-2);
  var o=(d.offres||[]).filter(function(o){return o&&o.actif!==false&&/expedia/i.test((o.id||"")+" "+(o.partenaire||""))&&/^https?:\/\//i.test(o.lien||"")&&!(o.debut&&iso<o.debut)&&!(o.fin&&iso>o.fin)})[0];
  if(!o)return;var e=(EN&&o.en)||{};
- el.href=o.lien;el.innerHTML='🏷️ <b></b> · '+(EN?"see the offer":"voir l\'offre")+' →';el.querySelector("b").textContent=e.titre||o.titre;el.hidden=false;
+ el.href=o.lien;el.innerHTML='🏷️ <b></b> · '+(EN?"see the offer":"see the offer")+' →';el.querySelector("b").textContent=e.titre||o.titre;el.hidden=false;
 }).catch(function(){});}catch(e){}})();</script>\n<script src="/partenaires-bandeau.js"></script>
 <script defer="" src="/sf-nav-pc.js"></script>
 <!--sf-lang--><a class="sf-lang-switch" href="/hebergement.html" hreflang="fr" lang="fr" rel="alternate">🇫🇷 Français</a><style>.sf-lang-switch{position:fixed;left:10px;bottom:76px;z-index:900;background:rgba(255,255,255,.94);color:#1d4f7a;border:1px solid #d6dde4;border-radius:20px;padding:6px 12px;font:600 .74rem/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.15)}.sf-lang-switch:hover{background:#fff}</style><!--/sf-lang--></body>
