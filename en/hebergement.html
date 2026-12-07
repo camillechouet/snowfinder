@@ -243,6 +243,96 @@ footer a{color:rgba(255,255,255,.5);text-decoration:none}
 .heb-pop button{border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.12);color:#fff;font:inherit;font-size:.82rem;font-weight:700;padding:7px 14px;border-radius:20px;cursor:pointer;transition:background .15s}
 .heb-pop button:hover{background:rgba(255,255,255,.28)}
 @media(max-width:600px){.heb-deal{min-height:140px}.heb-deal-t{font-size:1.12rem}}
+
+/* ══ REFONTE HÉBERGEMENT : fond bleu continu, sections, cartes ══ */
+.heb-blue{background:linear-gradient(180deg,#16507d 0%,#1a5a8a 12%,#2a6aa0 38%,#1b4f7c 68%,#10365a 100%);position:relative;padding-bottom:136px;margin-bottom:-66px}
+.heb-hero{background:none!important}
+.page-wrap{padding-bottom:0!important}
+footer{margin-top:0!important}
+.heb-hero h1{text-shadow:0 3px 18px rgba(0,0,0,.35)}
+.heb-hero h1::after{content:"";display:block;width:90px;height:3px;background:linear-gradient(90deg,transparent,#ffd24a,transparent);margin:14px auto 0}
+.heb-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 auto 26px}
+.heb-trust span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;font-size:.76rem;font-weight:700;padding:6px 13px;border-radius:20px}
+.heb-trust span::before{content:"✓";color:#ffd24a;font-weight:900;margin-right:6px}
+.search-card{box-shadow:0 22px 60px rgba(0,0,0,.4),0 0 0 4px rgba(255,210,74,.35)}
+.heb-periods{margin:-2px 0 16px}
+.heb-periods-h{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-light);margin-bottom:8px;text-align:left}
+.heb-prow{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+.heb-pchip{flex:0 0 auto;scroll-snap-align:start;border:1.5px solid var(--border);background:#fff;border-radius:14px;padding:7px 12px;font:inherit;cursor:pointer;text-align:left;color:var(--text);transition:all .15s;min-width:108px}
+.heb-pchip b{display:block;font-size:.8rem;font-weight:800}
+.heb-pchip small{display:block;font-size:.68rem;color:var(--text-mid);margin-top:1px}
+.heb-pchip em{display:inline-block;font-style:normal;font-size:.6rem;font-weight:800;text-transform:uppercase;letter-spacing:.03em;margin-top:4px;padding:2px 7px;border-radius:10px}
+.heb-pchip em.hot{background:#ffe3d1;color:#b34100}
+.heb-pchip em.calm{background:#dff3e4;color:#1d6b2f}
+.heb-pchip:hover{border-color:var(--blue-mid)}
+.heb-pchip.on{background:var(--blue-dark);border-color:var(--blue-dark);color:#fff}
+.heb-pchip.on small{color:rgba(255,255,255,.85)}
+.heb-more{margin-bottom:16px}
+.heb-more>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.84rem;color:var(--blue-dark);padding:8px 14px;border:1.5px dashed var(--blue-mid);border-radius:20px;margin-bottom:16px}
+.heb-more>summary::-webkit-details-marker{display:none}
+.heb-more>summary::before{content:"+";font-weight:900;font-size:1rem}
+.heb-more[open]>summary::before{content:"−"}
+.heb-sec{max-width:860px;margin:68px auto 0;padding:0 20px;position:relative;z-index:1}
+.heb-eyebrow{color:#ffd24a;font-weight:800;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;text-align:center;margin-bottom:6px}
+.heb-h2{font-family:"DM Serif Display",serif;color:#fff;font-size:clamp(1.6rem,3.6vw,2.25rem);text-align:center;line-height:1.15}
+.heb-h2::after{content:"";display:block;width:70px;height:3px;background:linear-gradient(90deg,transparent,#ffd24a,transparent);margin:12px auto 0}
+.heb-lead{color:rgba(255,255,255,.84);text-align:center;font-size:.92rem;max-width:560px;margin:12px auto 26px;line-height:1.5}
+.heb-dgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.heb-dc{position:relative;min-height:262px;border-radius:18px;overflow:hidden;background:#12365a;box-shadow:0 12px 30px rgba(0,0,0,.35);display:flex;flex-direction:column;justify-content:flex-end;border:1.5px solid rgba(255,255,255,.28);transition:transform .25s,box-shadow .25s}
+.heb-dc:hover{transform:translateY(-5px);box-shadow:0 18px 42px rgba(0,0,0,.5)}
+.heb-dc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s;z-index:0}
+.heb-dc:hover img{transform:scale(1.08)}
+.heb-dc::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,20,40,0) 15%,rgba(6,20,40,.6) 52%,rgba(6,20,40,.96) 100%);z-index:1}
+.heb-dc>*{position:relative;z-index:2}
+.heb-dc-top{position:absolute!important;top:10px;left:10px;right:10px;display:flex;gap:6px;flex-wrap:wrap;z-index:3}
+.heb-chip{background:rgba(255,255,255,.93);color:#0b2942;font-size:.66rem;font-weight:800;padding:3px 8px;border-radius:14px}
+.heb-dc-b{padding:12px 12px 13px}
+.heb-dc-n{font-family:"DM Serif Display",serif;color:#fff;font-size:1.32rem;line-height:1.1;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.heb-dc-r{color:rgba(255,255,255,.8);font-size:.7rem;margin:2px 0 10px}
+.heb-dc-btns{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.heb-dc-btns a{text-align:center;text-decoration:none!important;font-weight:800;font-size:.76rem;padding:9px 4px;border-radius:20px;transition:transform .15s}
+.heb-dc-btns a:hover{transform:scale(1.05)}
+.heb-dc-btns .bk{background:#fff;color:#003580!important}
+.heb-dc-btns .ex{background:#ffcc00;color:#1a2060!important}
+.heb-all{display:block;margin:20px auto 0;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.55);color:#fff;font:inherit;font-weight:700;font-size:.88rem;padding:12px 24px;border-radius:26px;cursor:pointer;transition:background .15s}
+.heb-all:hover{background:rgba(255,255,255,.28)}
+.heb-credit{text-align:center;color:rgba(255,255,255,.55);font-size:.64rem;margin-top:10px}
+.heb-pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.heb-pt{background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.3);border-radius:18px;padding:18px 14px;text-align:center;color:#fff;font:inherit;cursor:pointer;backdrop-filter:blur(4px);transition:transform .2s,border-color .2s,background .2s}
+.heb-pt:hover{transform:translateY(-4px);border-color:#ffd24a;background:rgba(255,255,255,.2)}
+.heb-pt i{display:block;font-style:normal;font-size:2rem;margin-bottom:8px}
+.heb-pt b{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:1.2rem;margin-bottom:4px}
+.heb-pt span{display:block;font-size:.78rem;line-height:1.35;opacity:.88}
+.heb-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.heb-step{background:#fff;border-radius:18px;padding:22px 18px 20px;text-align:center;box-shadow:0 10px 28px rgba(0,0,0,.25)}
+.heb-step-n{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#ffe07a,#f0b429);color:#4a2f00;font-weight:900;font-size:1.1rem;display:flex;align-items:center;justify-content:center;margin:-40px auto 10px;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+.heb-step b{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:1.25rem;color:var(--text);margin-bottom:6px}
+.heb-step p{font-size:.84rem;line-height:1.5;color:var(--text-mid)}
+.heb-faq details{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.heb-faq summary{cursor:pointer;list-style:none;color:#fff;font-weight:700;font-size:.95rem;padding:15px 44px 15px 18px;position:relative}
+.heb-faq summary::-webkit-details-marker{display:none}
+.heb-faq summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);color:#ffd24a;font-size:1.4rem;font-weight:700}
+.heb-faq details[open] summary::after{content:"−"}
+.heb-faq details[open]{background:rgba(255,255,255,.16)}
+.heb-faq p{color:rgba(255,255,255,.9);font-size:.88rem;line-height:1.6;padding:0 18px 16px}
+html.hebjs .heb-rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+html.hebjs .heb-rv.in{opacity:1;transform:none}
+#placeholderWrap{display:none!important}
+.heb-blue .results-title{color:#fff}
+.heb-blue .results-sub{color:rgba(255,255,255,.78)}
+.heb-blue .results-wrap{margin-top:70px}
+.heb-blue .sort-btn{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.heb-blue .sort-btn.active{background:#ffd24a;border-color:#ffd24a;color:#4a2f00}
+@media(max-width:820px){
+  .heb-dgrid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .heb-dc{min-height:236px}
+  .heb-pgrid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .heb-steps{grid-template-columns:1fr;gap:34px;margin-top:20px}
+  .heb-deals-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding:0 4px 10px;-webkit-overflow-scrolling:touch}
+  .heb-deal{flex:0 0 84%;scroll-snap-align:center}
+  .heb-sec{margin-top:54px}
+}
+@media(prefers-reduced-motion:reduce){html.hebjs .heb-rv{opacity:1;transform:none;transition:none}}
 </style>
 <script>
 /* ══════════════════════════════════════════════════
@@ -269,7 +359,8 @@ const EXPEDIA_CJ = 'https://www.jdoqocy.com/click-101709262-13904689';
 .heb-hero+div [style*="border-radius:16px"]{box-shadow:0 14px 40px rgba(13,34,64,.2)!important}
 @media(max-width:700px){.heb-hero{padding:56px 14px 0}.search-card{padding:20px;border-radius:20px}}
 </style>
-<link href="https://snowfinder.fr/en/hebergement.html" rel="canonical"/><link href="https://snowfinder.fr/hebergement.html" hreflang="fr" rel="alternate"/><link href="https://snowfinder.fr/en/hebergement.html" hreflang="en" rel="alternate"/><link href="https://snowfinder.fr/hebergement.html" hreflang="x-default" rel="alternate"/></head>
+<link href="https://snowfinder.fr/en/hebergement.html" rel="canonical"/><link href="https://snowfinder.fr/hebergement.html" hreflang="fr" rel="alternate"/><link href="https://snowfinder.fr/en/hebergement.html" hreflang="en" rel="alternate"/><link href="https://snowfinder.fr/hebergement.html" hreflang="x-default" rel="alternate"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which week should I pick for the February 2027 school holidays?", "acceptedAnswer": {"@type": "Answer", "text": "Zone C runs 6 to 22 February, zone A 13 February to 1 March, zone B 20 February to 8 March. The weeks of 13 to 20 and 20 to 27 February overlap two zones, so they are the busiest. The first (6 to 13) and the last (27 February to 6 March) are generally quieter."}}, {"@type": "Question", "name": "Hotel, chalet or apartment: which one?", "acceptedAnswer": {"@type": "Answer", "text": "A hotel keeps things simple (breakfast, service). An apartment or residence with a kitchen suits families and tight budgets. A chalet is ideal for a group of friends or a large family."}}, {"@type": "Question", "name": "Is it more expensive to book through SnowFinder?", "acceptedAnswer": {"@type": "Answer", "text": "No. You book on Booking.com or Expedia at the same price as on their own site. Our links are affiliate links: we earn a commission, at no cost to you."}}, {"@type": "Question", "name": "Is cancellation free?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on each property and each rate. Many offers can be cancelled for free: check for the free cancellation label on Booking.com or Expedia before you book."}}, {"@type": "Question", "name": "How can I lower the cost of my trip?", "acceptedAnswer": {"@type": "Answer", "text": "Compare several weeks (those with two zones are the busiest), pick a place with a kitchen and look at the deals at the top of the page: stay with lift pass included or last minute."}}, {"@type": "Question", "name": "How do I find a place close to the slopes?", "acceptedAnswer": {"@type": "Answer", "text": "Use the Ski-in / ski-out filter (More filters) or the Ski-in / ski-out tile above, and always check the distance shown on the property page."}}]}</script>
+</head>
 <body>
 <canvas aria-hidden="true" id="pageSnow"></canvas>
 <style>
@@ -373,16 +464,17 @@ function toggleCompareStation(id){
 @media(max-width:900px){#navLinks{display:none!important}}
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.3)}}
 </style>
+<div class="heb-blue">
 <!-- HERO + FORMULAIRE -->
 <div class="heb-hero">
 <div class="heb-hero-inner">
 <h1>Find your ski accommodation</h1>
 <p>Compare hotels, chalets and apartments on Booking.com and Expedia</p>
+<div class="heb-trust"><span>Same price for you, no extra fees</span><span>700+ resorts across Europe</span><span>Booking.com and Expedia compared</span></div>
 <div class="heb-deals" hidden="" id="hebDeals">
 <div class="heb-deals-h"><i></i>Offers of the moment</div>
 <div class="heb-deals-grid" id="hebDealsGrid"></div>
 </div>
-<div class="heb-pop"><span>Popular:</span><button onclick="quickDest('Val Thorens')" type="button">Val Thorens</button><button onclick="quickDest('Chamonix')" type="button">Chamonix</button><button onclick="quickDest('Tignes')" type="button">Tignes</button><button onclick="quickDest('Les Arcs')" type="button">Les Arcs</button><button onclick="quickDest('Alpe d'Huez')" type="button">Alpe d'Huez</button><button onclick="quickDest('Morzine')" type="button">Morzine</button><button onclick="quickDest('Le Lioran')" type="button">Le Lioran</button></div>
 <div class="search-card">
 <!-- Ligne 1 : Destination + type -->
 <div class="search-row">
@@ -400,7 +492,7 @@ function toggleCompareStation(id){
 <span class="fi">🏘</span>
 <select class="field-input field-select" id="typeLogement">
 <option value="">All types</option>
-<option value="hotel">🏨 Hotel</option>
+<option value="hotel">Hotel</option>
 <option value="chalet">🏔 Chalet</option>
 <option value="appartement">🏢 Apartment / Residence</option>
 <option value="auberge">🛏 Hostel / Gîte</option>
@@ -426,6 +518,7 @@ function toggleCompareStation(id){
 </div>
 </div>
 </div>
+<div class="heb-periods"><div class="heb-periods-h">Date shortcuts: holidays and festive weeks</div><div class="heb-prow" id="hebPeriods"></div></div>
 <!-- Ligne 3 : Voyageurs + chambres + budget -->
 <div class="search-row-3">
 <div class="field-group">
@@ -474,6 +567,7 @@ function toggleCompareStation(id){
 </div>
 </div>
 </div>
+<details class="heb-more"><summary>More filters: budget, rating, amenities</summary>
 <!-- Ligne 4 : Budget + Ski-in/ski-out -->
 <div class="search-row">
 <div class="field-group">
@@ -518,44 +612,10 @@ function toggleCompareStation(id){
 <label class="equip-chip"><input type="checkbox" value="petitdej"/> ☕ Breakfast included</label>
 </div>
 </div>
+</details>
 <button class="search-btn" onclick="lancerRecherche()">🔍 Search accommodation</button>
 </div>
 </div>
-</div>
-<!-- HÉBERGEMENT CTA — identique à index.html -->
-<div style="max-width:860px;margin:60px auto 0;padding:0 20px">
-<div style="font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--text-light);margin-bottom:12px;text-align:center">🏡 Find accommodation</div>
-<div style="border-radius:16px;overflow:hidden;box-shadow:0 8px 28px rgba(13,34,64,.14)">
-<!-- BOOKING -->
-<a href="https://www.tkqlhce.com/click-101709262-15734710?sid=accueil&amp;url=https%3A%2F%2Fwww.booking.com%2Fsearchresults.en-gb.html%3Fss%3Dalpes%2Bski%2Bfrance%26nflt%3Dreview_score%253D80" onmouseout="this.querySelector('img').style.transform='scale(1)'" onmouseover="this.querySelector('img').style.transform='scale(1.05)'" rel="noopener sponsored" style="display:block;text-decoration:none;overflow:hidden;position:relative" target="_blank">
-<div style="position:relative;overflow:hidden;height:148px">
-<img alt="Book on Booking" onerror="this.src='https://images.unsplash.com/photo-1502784444187-359ac186c5bb?w=600&amp;q=80'" src="/img/chalet-booking.jpg" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease"/>
-<div style="position:absolute;inset:0;background:linear-gradient(to right,rgba(0,35,110,.78) 0%,rgba(0,35,110,.38) 55%,transparent 100%);display:flex;align-items:center;padding:0 22px;gap:14px">
-<span style="font-size:2rem;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))">🏨</span>
-<div>
-<div style="color:white;font-weight:800;font-size:1.05rem;text-shadow:0 1px 5px rgba(0,0,0,.6)">Book on Booking.com</div>
-<div style="color:rgba(255,255,255,.82);font-size:.75rem;margin-top:2px">Hotels · Chalets · Apartments</div>
-</div>
-<div style="margin-left:auto;background:white;color:#003d96;font-size:.82rem;font-weight:800;padding:8px 16px;border-radius:22px;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.25)">See offers →</div>
-</div>
-</div>
-</a>
-<!-- EXPEDIA -->
-<a href="https://www.jdoqocy.com/click-101709262-13904689?sid=accueil&amp;url=https%3A%2F%2Fwww.expedia.fr%2Fgo%2Fhotel%2Fsearch%2FDestination%2F%3FCityName%3Dalpes%2520ski%2520france%26City%3Dalpes%2520ski%2520france%26SortBy%3Ddistance%26NumRoom%3D1%26NumAdult1%3D1" onmouseout="this.querySelector('img').style.transform='scale(1)'" onmouseover="this.querySelector('img').style.transform='scale(1.05)'" rel="noopener sponsored" style="display:block;text-decoration:none;overflow:hidden;position:relative;border-top:2px solid white" target="_blank">
-<div style="position:relative;overflow:hidden;height:148px">
-<img alt="Book on Expedia" onerror="this.src='https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&amp;q=80'" src="/img/chalet-expedia.jpg" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease"/>
-<div style="position:absolute;inset:0;background:linear-gradient(to right,rgba(140,95,0,.8) 0%,rgba(140,95,0,.38) 55%,transparent 100%);display:flex;align-items:center;padding:0 22px;gap:14px">
-<span style="font-size:1.9rem;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))">✈️</span>
-<div>
-<div style="color:white;font-weight:800;font-size:1rem;text-shadow:0 1px 5px rgba(0,0,0,.6)">Flight + Hotel on Expedia</div>
-<div style="color:rgba(255,255,255,.82);font-size:.73rem;margin-top:2px">Ski packages · Save up to 30%</div>
-</div>
-<div style="margin-left:auto;background:#ffcc00;color:#1a2060;font-size:.8rem;font-weight:800;padding:8px 16px;border-radius:22px;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.2)">Book →</div>
-</div>
-</div>
-</a>
-</div>
-<div style="text-align:center;font-size:.65rem;color:var(--text-light);margin-top:8px">Affiliate links — same prices, no commission charged to you</div>
 </div>
 <!-- RÉSULTATS -->
 <div class="results-wrap" id="resultsWrap" style="display:none">
@@ -580,7 +640,76 @@ function toggleCompareStation(id){
 <div style="display:flex;gap:12px;justify-content:center;margin-top:28px;flex-wrap:wrap"><button onclick="quickDest('Val Thorens')" style="padding:8px 18px;background:var(--blue-light);color:var(--blue-dark);border:1px solid var(--blue-mid);border-radius:20px;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:.82rem;font-weight:600">Val Thorens</button> <button onclick="quickDest('Chamonix')" style="padding:8px 18px;background:var(--blue-light);color:var(--blue-dark);border:1px solid var(--blue-mid);border-radius:20px;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:.82rem;font-weight:600">Chamonix</button> <button onclick="quickDest('Courchevel')" style="padding:8px 18px;background:var(--blue-light);color:var(--blue-dark);border:1px solid var(--blue-mid);border-radius:20px;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:.82rem;font-weight:600">Courchevel</button> <button onclick="quickDest('Avoriaz')" style="padding:8px 18px;background:var(--blue-light);color:var(--blue-dark);border:1px solid var(--blue-mid);border-radius:20px;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:.82rem;font-weight:600">Avoriaz</button> <button onclick="quickDest('Méribel')" style="padding:8px 18px;background:var(--blue-light);color:var(--blue-dark);border:1px solid var(--blue-mid);border-radius:20px;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:.82rem;font-weight:600">Méribel</button></div>
 </div>
 </div>
-<footer><strong>SnowFinder</strong> — over 700 ski resorts in Europe<br/> <a href="/en/mentions-legales.html">Legal notice</a> · <a href="/en/index.html">Home</a></footer>
+
+<!-- ══ DESTINATIONS VEDETTES ══ -->
+<section class="heb-sec heb-rv" id="hebDest">
+  <div class="heb-eyebrow">Most popular</div>
+  <h2 class="heb-h2">Where to stay this winter?</h2>
+  <p class="heb-lead">The dates you pick above are already in the buttons: one click and you land straight on the prices.</p>
+  <div class="heb-dgrid" id="hebDGrid"></div>
+  <button type="button" class="heb-all" onclick="hebFocusSearch()">Another resort? Search among 700+ →</button>
+  <div class="heb-credit">Photos: Wikimedia Commons (authors and licences on each resort page).</div>
+</section>
+
+<!-- ══ FORMULES PAR PROFIL ══ -->
+<section class="heb-sec heb-rv">
+  <div class="heb-eyebrow">Made for your trip</div>
+  <h2 class="heb-h2">Which stay suits you?</h2>
+  <p class="heb-lead">One click: we set the filters, you just pick your resort.</p>
+  <div class="heb-pgrid"><button type="button" class="heb-pt" onclick="hebPreset('famille')"><i>👨‍👩‍👧‍👦</i><b>Family</b><span>Apartments and residences with a kitchen</span></button><button type="button" class="heb-pt" onclick="hebPreset('pistes')"><i>⛷️</i><b>Ski-in / ski-out</b><span>Skis on your feet from the front door</span></button><button type="button" class="heb-pt" onclick="hebPreset('budget')"><i>💶</i><b>Small budget</b><span>Under €100 a night</span></button><button type="button" class="heb-pt" onclick="hebPreset('spa')"><i>💆</i><b>Relax and spa</b><span>Hotels with spa and sauna</span></button><button type="button" class="heb-pt" onclick="hebPreset('amis')"><i>🏔️</i><b>With friends</b><span>Chalets for big get-togethers</span></button><button type="button" class="heb-pt" onclick="hebPreset('luxe')"><i>💎</i><b>Luxury</b><span>5-star hotels</span></button></div>
+</section>
+
+<!-- ══ COMMENT ÇA MARCHE ══ -->
+<section class="heb-sec heb-rv">
+  <div class="heb-eyebrow">Simple and free</div>
+  <h2 class="heb-h2" style="margin-bottom:34px">How it works</h2>
+  <div class="heb-steps"><div class="heb-step"><div class="heb-step-n">1</div><b>Choose</b><p>Your dates, travellers and resort: SnowFinder compares more than 700 resorts.</p></div><div class="heb-step"><div class="heb-step-n">2</div><b>Compare</b><p>One click opens Booking.com or Expedia on your destination, with your dates already filled in.</p></div><div class="heb-step"><div class="heb-step-n">3</div><b>Book</b><p>You pay the same price as on their site. SnowFinder earns a commission, at no cost to you.</p></div></div>
+</section>
+
+<!-- ══ FAQ ══ -->
+<section class="heb-sec heb-rv heb-faq">
+  <div class="heb-eyebrow">Good to know</div>
+  <h2 class="heb-h2" style="margin-bottom:24px">Frequently asked questions</h2>
+  <details><summary>Which week should I pick for the February 2027 school holidays?</summary><p>Zone C runs 6 to 22 February, zone A 13 February to 1 March, zone B 20 February to 8 March. The weeks of 13 to 20 and 20 to 27 February overlap two zones, so they are the busiest. The first (6 to 13) and the last (27 February to 6 March) are generally quieter.</p></details><details><summary>Hotel, chalet or apartment: which one?</summary><p>A hotel keeps things simple (breakfast, service). An apartment or residence with a kitchen suits families and tight budgets. A chalet is ideal for a group of friends or a large family.</p></details><details><summary>Is it more expensive to book through SnowFinder?</summary><p>No. You book on Booking.com or Expedia at the same price as on their own site. Our links are affiliate links: we earn a commission, at no cost to you.</p></details><details><summary>Is cancellation free?</summary><p>It depends on each property and each rate. Many offers can be cancelled for free: check for the free cancellation label on Booking.com or Expedia before you book.</p></details><details><summary>How can I lower the cost of my trip?</summary><p>Compare several weeks (those with two zones are the busiest), pick a place with a kitchen and look at the deals at the top of the page: stay with lift pass included or last minute.</p></details><details><summary>How do I find a place close to the slopes?</summary><p>Use the Ski-in / ski-out filter (More filters) or the Ski-in / ski-out tile above, and always check the distance shown on the property page.</p></details>
+</section>
+
+<div class="heb-rv"><!-- HÉBERGEMENT CTA — identique à index.html -->
+<div style="max-width:860px;margin:68px auto 0;padding:0 20px">
+<div style="font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.75);margin-bottom:12px;text-align:center">Book directly</div>
+<div style="border-radius:16px;overflow:hidden;box-shadow:0 8px 28px rgba(13,34,64,.14)">
+<!-- BOOKING -->
+<a href="https://www.tkqlhce.com/click-101709262-15734710?sid=accueil&amp;url=https%3A%2F%2Fwww.booking.com%2Fsearchresults.en-gb.html%3Fss%3Dalpes%2Bski%2Bfrance%26nflt%3Dreview_score%253D80" onmouseout="this.querySelector('img').style.transform='scale(1)'" onmouseover="this.querySelector('img').style.transform='scale(1.05)'" rel="noopener sponsored" style="display:block;text-decoration:none;overflow:hidden;position:relative" target="_blank">
+<div style="position:relative;overflow:hidden;height:148px">
+<img alt="Book on Booking" onerror="this.src='https://images.unsplash.com/photo-1502784444187-359ac186c5bb?w=600&amp;q=80'" src="/img/chalet-booking.jpg" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease"/>
+<div style="position:absolute;inset:0;background:linear-gradient(to right,rgba(0,35,110,.78) 0%,rgba(0,35,110,.38) 55%,transparent 100%);display:flex;align-items:center;padding:0 22px;gap:14px">
+<span style="font-size:2rem;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))"></span>
+<div>
+<div style="color:white;font-weight:800;font-size:1.05rem;text-shadow:0 1px 5px rgba(0,0,0,.6)">Book on Booking.com</div>
+<div style="color:rgba(255,255,255,.82);font-size:.75rem;margin-top:2px">Hotels · Chalets · Apartments</div>
+</div>
+<div style="margin-left:auto;background:white;color:#003d96;font-size:.82rem;font-weight:800;padding:8px 16px;border-radius:22px;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.25)">See offers →</div>
+</div>
+</div>
+</a>
+<!-- EXPEDIA -->
+<a href="https://www.jdoqocy.com/click-101709262-13904689?sid=accueil&amp;url=https%3A%2F%2Fwww.expedia.fr%2Fgo%2Fhotel%2Fsearch%2FDestination%2F%3FCityName%3Dalpes%2520ski%2520france%26City%3Dalpes%2520ski%2520france%26SortBy%3Ddistance%26NumRoom%3D1%26NumAdult1%3D1" onmouseout="this.querySelector('img').style.transform='scale(1)'" onmouseover="this.querySelector('img').style.transform='scale(1.05)'" rel="noopener sponsored" style="display:block;text-decoration:none;overflow:hidden;position:relative;border-top:2px solid white" target="_blank">
+<div style="position:relative;overflow:hidden;height:148px">
+<img alt="Book on Expedia" onerror="this.src='https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&amp;q=80'" src="/img/chalet-expedia.jpg" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease"/>
+<div style="position:absolute;inset:0;background:linear-gradient(to right,rgba(140,95,0,.8) 0%,rgba(140,95,0,.38) 55%,transparent 100%);display:flex;align-items:center;padding:0 22px;gap:14px">
+<span style="font-size:1.9rem;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))">✈️</span>
+<div>
+<div style="color:white;font-weight:800;font-size:1rem;text-shadow:0 1px 5px rgba(0,0,0,.6)">Flight + Hotel on Expedia</div>
+<div style="color:rgba(255,255,255,.82);font-size:.73rem;margin-top:2px">Ski packages · Save up to 30%</div>
+</div>
+<div style="margin-left:auto;background:#ffcc00;color:#1a2060;font-size:.8rem;font-weight:800;padding:8px 16px;border-radius:22px;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.2)">Book →</div>
+</div>
+</div>
+</a>
+</div>
+<div style="text-align:center;font-size:.65rem;color:rgba(255,255,255,.75);margin-top:8px">Affiliate links — same prices, no commission charged to you</div>
+</div>
+</div>
+</div><!-- /heb-blue -->
 </div>
 <script>
 // ── Offres du moment (partenaires.json : mêmes offres que les colonnes latérales) ──
@@ -760,7 +889,7 @@ function renderAnnonces(dest, budget, noteMin, type, dateArr, dateDep, adultes, 
   // Catégories de logement avec vraies URLs Booking filtrées (filtre inséré AVANT l'encodage CJ)
   var categories = [
     {
-      icon:'🏨', label:'Hotels', desc:'Half board, breakfast, on-site services',
+      icon:'🛎️', label:'Hotels', desc:'Half board, breakfast, on-site services',
       color:'#003580', textColor:'white',
       photo:'https://images.unsplash.com/photo-1502784444187-359ac186c5bb?w=500&q=80',
       tags:['🍳 Breakfast often included','🛎️ Room service','↩️ Free cancellation on many offers'],
@@ -804,8 +933,8 @@ function renderAnnonces(dest, budget, noteMin, type, dateArr, dateDep, adultes, 
 
   var list = document.getElementById('annoncesList');
   list.innerHTML = [
-    '<div style="font-size:.85rem;color:var(--text-light);margin-bottom:16px;line-height:1.5">',
-    'Choose a type of accommodation for <strong style="color:var(--text)">'+dest+'</strong>',
+    '<div style="font-size:.88rem;color:rgba(255,255,255,.88);margin-bottom:16px;line-height:1.55">',
+    'Choose a type of accommodation for <strong style="color:#ffd24a">'+dest+'</strong>',
     (dateArr ? ' · ' + formatDate(dateArr) + ' → ' + formatDate(dateDep) : ''),
     ' — you\'ll be redirected to Booking.com or Expedia with your criteria already filled in, to see real-time availability and prices.',
     '</div>',
@@ -832,7 +961,7 @@ function renderPartnerCtas(dest, dateArr, dateDep, adultes, enfants, chambres, b
   var urlE = buildUrl('expedia', dest, dateArr, dateDep, adultes, enfants, chambres);
   document.getElementById('partnerCtas').innerHTML =
     '<a class="partner-cta partner-booking" href="'+urlB+'" target="_blank" rel="noopener">'
-    +'<div class="partner-logo">🏨</div>'
+    +'<div class="partner-logo">🛎️</div>'
     +'<div><div class="partner-name">Booking.com</div><div class="partner-desc">See all accommodation '+sfA(dest)+'</div></div>'
     +'<div class="partner-arrow">→</div>'
     +'</a>'
@@ -1004,6 +1133,132 @@ function acceptSfNotif(){
     try{ await OneSignal.Notifications.requestPermission(); }catch(e){}
   });
 }
+</script>
+<script>
+// ══ REFONTE HÉBERGEMENT : raccourcis de dates, destinations, formules par profil ══
+(function(){
+  try {
+    var EN = String(document.documentElement.getAttribute("lang")||"fr").toLowerCase().indexOf("en")===0;
+    var L = EN ? {bk:"Booking", ex:"Expedia", km:" km of slopes", hot:"Very busy", calm:"Quieter", loc:"en-GB"}
+               : {bk:"Booking", ex:"Expedia", km:" km de pistes", hot:"Forte affluence", calm:"Plus calme", loc:"fr-FR"};
+    function $(i){ return document.getElementById(i); }
+    function pad(n){ return (n<10?"0":"")+n; }
+    function iso(d){ return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate()); }
+    function pd(s){ var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||""); return m?new Date(+m[1],+m[2]-1,+m[3]):null; }
+    function short(s){ var d=pd(s); return d?d.toLocaleDateString(L.loc,{day:"numeric",month:"short"}).replace(".",""):""; }
+    function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
+
+    // ── Raccourcis de dates (calendrier scolaire 2026-2027) ──
+    var PERIODS = [
+      {a:"2026-12-19", d:"2026-12-26", fr:"Noël", en:"Christmas"},
+      {a:"2026-12-26", d:"2027-01-02", fr:"Nouvel An", en:"New Year"},
+      {a:"2027-02-06", d:"2027-02-13", fr:"Février · zone C", en:"Feb · zone C", t:"calm"},
+      {a:"2027-02-13", d:"2027-02-20", fr:"Février · A + C", en:"Feb · A + C", t:"hot"},
+      {a:"2027-02-20", d:"2027-02-27", fr:"Février · A + B", en:"Feb · A + B", t:"hot"},
+      {a:"2027-02-27", d:"2027-03-06", fr:"Mars · zone B", en:"Mar · zone B", t:"calm"},
+      {a:"2027-04-03", d:"2027-04-10", fr:"Pâques", en:"Easter"}
+    ];
+    var activeP = null;
+    function renderPeriods(){
+      var host = $("hebPeriods"); if(!host) return;
+      var today = iso(new Date());
+      host.innerHTML = PERIODS.filter(function(p){ return p.d > today; }).map(function(p){
+        var on = activeP===p.a;
+        return '<button type="button" class="heb-pchip'+(on?' on':'')+'" data-a="'+p.a+'" data-d="'+p.d+'"><b>'+esc(EN?p.en:p.fr)+'</b><small>'+short(p.a)+' → '+short(p.d)+'</small>'+
+          (p.t?'<em class="'+p.t+'">'+L[p.t]+'</em>':'')+'</button>';
+      }).join("");
+    }
+    function fire(el){ try{ el.dispatchEvent(new Event("change",{bubbles:true})); }catch(e){} }
+    function setDates(a,d){
+      var A=$("dateArrivee"), D=$("dateDepart"); if(!A||!D) return;
+      A.value=a; fire(A); D.value=d; fire(D);
+      activeP=a; renderPeriods(); renderDest();
+    }
+    var ph = $("hebPeriods");
+    if(ph) ph.addEventListener("click", function(e){
+      var b = e.target.closest && e.target.closest(".heb-pchip"); if(!b) return;
+      setDates(b.getAttribute("data-a"), b.getAttribute("data-d"));
+    });
+
+    // ── Destinations vedettes ──
+    var DEST = [
+      ["Val Thorens","valthorens1.jpg"],["Tignes","tignes1.jpg"],["Les Arcs","lesarcs1.jpg"],["Chamonix","chamonix1.jpg"],
+      ["Courchevel","courchevel1.jpg"],["Alpe d'Huez","alpedhuez1.jpg"],["Morzine","morzine1.jpg"],["Le Lioran","lelioran1.jpg"]
+    ];
+    function norm(s){ return String(s).normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim(); }
+    function find(name){
+      var n = norm(name), data = window.SF_DATA||[];
+      for(var i=0;i<data.length;i++){ if(norm(data[i].name)===n) return data[i]; }
+      return null;
+    }
+    function fmtM(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g," "); }
+    function renderDest(){
+      var g = $("hebDGrid"); if(!g) return;
+      var a=$("dateArrivee").value, d=$("dateDepart").value, ad=$("adultes").value||2, en=$("enfants").value||0, ch=$("chambres").value||1;
+      g.innerHTML = DEST.map(function(x){
+        var st = find(x[0]), chips = "";
+        if(st && st.km) chips += '<span class="heb-chip">'+st.km+L.km+'</span>';
+        if(st && st.alt_max) chips += '<span class="heb-chip">'+fmtM(st.alt_max)+' m</span>';
+        var bk = buildUrl("booking", x[0], a, d, ad, en, ch), ex = buildUrl("expedia", x[0], a, d, ad, en, ch);
+        return '<div class="heb-dc"><img src="/img/'+x[1]+'" alt="'+esc(x[0])+'" loading="lazy" onerror="this.style.display=\'none\'">'+
+          '<div class="heb-dc-top">'+chips+'</div><div class="heb-dc-b"><div class="heb-dc-n">'+esc(x[0])+'</div>'+
+          '<div class="heb-dc-r">'+esc(st&&st.region?st.region:"")+'</div>'+
+          '<div class="heb-dc-btns"><a class="bk" href="'+esc(bk)+'" target="_blank" rel="sponsored nofollow noopener">'+L.bk+'</a>'+
+          '<a class="ex" href="'+esc(ex)+'" target="_blank" rel="sponsored nofollow noopener">'+L.ex+'</a></div></div></div>';
+      }).join("");
+    }
+    ["dateArrivee","dateDepart","adultes","enfants","chambres"].forEach(function(id){
+      var el=$(id); if(!el) return;
+      el.addEventListener("change", function(){
+        if(id==="dateArrivee"||id==="dateDepart"){
+          var cur=null; PERIODS.forEach(function(p){ if(p.a===$("dateArrivee").value && p.d===$("dateDepart").value) cur=p.a; });
+          if(cur!==activeP){ activeP=cur; renderPeriods(); }
+        }
+        renderDest();
+      });
+    });
+
+    // ── Formules par profil ──
+    var PRESETS = {
+      famille:{type:"appartement", eq:["cuisine"], budget:""},
+      pistes:{type:"", eq:["ski"], budget:""},
+      budget:{type:"", eq:[], budget:"100"},
+      spa:{type:"hotel", eq:["spa"], budget:""},
+      amis:{type:"chalet", eq:[], budget:""},
+      luxe:{type:"luxe", eq:[], budget:""}
+    };
+    window.hebPreset = function(k){
+      var P = PRESETS[k]; if(!P) return;
+      $("typeLogement").value = P.type; $("budget").value = P.budget;
+      [].forEach.call(document.querySelectorAll(".equip-chip"), function(chip){
+        var inp = chip.querySelector("input"); if(!inp) return;
+        var on = P.eq.indexOf(inp.value)>=0; inp.checked = on; chip.classList.toggle("checked", on);
+      });
+      var m = document.querySelector(".heb-more"); if(m && (P.eq.length||P.budget)) m.open = true;
+      if(!$("destInput").value.trim()){
+        var c = document.querySelector(".search-card"); if(c) c.scrollIntoView({behavior:"smooth",block:"center"});
+      }
+      setTimeout(lancerRecherche, 350);
+    };
+    window.hebFocusSearch = function(){
+      var c = document.querySelector(".search-card"); if(c) c.scrollIntoView({behavior:"smooth",block:"center"});
+      setTimeout(function(){ var i=$("destInput"); if(i) i.focus(); }, 450);
+    };
+
+    renderPeriods();
+    // Les dates par défaut sont posées par un autre script : on attend la fin du chargement.
+    renderDest(); window.addEventListener("load", function(){ renderDest(); });
+    setTimeout(renderDest, 400);
+
+    // ── Apparition douce des sections ──
+    if("IntersectionObserver" in window){
+      document.documentElement.classList.add("hebjs");
+      var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }); }, {threshold:.08});
+      [].forEach.call(document.querySelectorAll(".heb-rv"), function(el){ io.observe(el); });
+      setTimeout(function(){ [].forEach.call(document.querySelectorAll(".heb-rv"), function(el){ el.classList.add("in"); }); }, 4000);
+    }
+  } catch(e) {}
+})();
 </script>
 <script src="/partenaires-bandeau.js"></script>
 <script defer="" src="/sf-nav-pc.js"></script>
