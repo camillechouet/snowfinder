@@ -293,6 +293,12 @@
   ],
   "duels": [
     {
+      "a": "Tignes",
+      "b": "Les Arcs",
+      "img": "/img/tignes1.jpg",
+      "img_b": "/img/lesarcs1.jpg"
+    },
+    {
       "a": "Combloux",
       "b": "Les Contamines-Montjoie",
       "img": "/img/combloux1.jpg",

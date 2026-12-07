@@ -478,5 +478,65 @@
     ],
     "date": "2026-11-30",
     "modele": "claude-opus-5-5"
+  },
+  {
+    "a": "Tignes",
+    "b": "Les Arcs",
+    "img_a": "tignes1",
+    "img_b": "lesarcs1",
+    "teaser": "Deux grandes stations de Tarentaise s'affrontent : Tignes, dont le village est à 2100 m et le glacier de la Grande Motte culmine à 3456 m, et Les Arcs, station piétonne aux 200 km de pistes. Avec seulement 1 € d'écart sur le forfait, le choix dépend surtout de votre niveau, de l'ambiance recherchée et du domaine relié qui vous intéresse.",
+    "profils": [
+      [
+        "👨‍👩‍👧 Famille avec jeunes enfants",
+        "Les Arcs",
+        "Les Arcs affiche une ambiance familiale, dispose d'une garderie et propose des pistes pour tous les niveaux, des débutants aux skieurs avancés."
+      ],
+      [
+        "🔰 Skieur débutant",
+        "Les Arcs",
+        "Les Arcs comptent 10 pistes vertes et 55 bleues, contre 6 vertes et 38 bleues à Tignes, dont l'offre s'adresse d'abord aux skieurs intermédiaires à experts."
+      ],
+      [
+        "🏂 Snowboardeur et freestyler",
+        "Tignes",
+        "Les deux stations ont un snowpark, mais celui de Tignes est présenté comme une référence mondiale, et la station est très prisée des snowboardeurs et des freeriders."
+      ],
+      [
+        "⛷️ Skieur expert en quête d'altitude",
+        "Tignes",
+        "Tignes culmine à 3456 m, soit 230 m de plus que Les Arcs, et cible explicitement le niveau expert. Les deux stations proposent chacune 16 pistes noires."
+      ],
+      [
+        "🗺️ Amateur de très grand domaine",
+        "Les Arcs",
+        "Avec La Plagne, Les Arcs forment Paradiski (425 km), reliés par la Vanoise Express, contre 300 km pour le domaine Tignes-Val d'Isère."
+      ],
+      [
+        "💶 Skieur attentif au prix du forfait",
+        "Égalité",
+        "Le forfait coûte 70 € à Tignes et 71 € aux Arcs : un écart de 1 €, soit 1 %, qui ne devrait pas peser dans votre choix."
+      ]
+    ],
+    "verdict": "<strong>Tignes</strong> convient aux skieurs confirmés, aux riders et à ceux qui recherchent une ambiance festive, grâce à son altitude de 2100 m au village et à son glacier ouvert presque toute l'année. <strong>Les Arcs</strong> sont plus adaptés aux familles et aux groupes de niveaux variés, avec 53 remontées, une garderie et une offre de pistes vertes et bleues plus large. Côté domaine, <strong>Les Arcs</strong> l'emportent avec 200 km en propre et 425 km via Paradiski. Le prix du forfait, quasi identique, ne départage pas les deux stations.",
+    "faq": [
+      [
+        "Quelle station a le forfait le moins cher entre Tignes et Les Arcs ?",
+        "Le forfait est affiché à 70 € à Tignes et à 71 € aux Arcs. L'écart n'est que de 1 €, soit 1 %."
+      ],
+      [
+        "Laquelle des deux stations est la plus haute ?",
+        "Tignes culmine à 3456 m, contre 3226 m pour Les Arcs, soit 230 m d'écart. Le village de Tignes est situé à 2100 m, celui des Arcs à 1800 m, et le glacier de la Grande Motte est ouvert presque toute l'année."
+      ],
+      [
+        "Quel domaine skiable relié est le plus étendu ?",
+        "Les Arcs forment avec La Plagne le domaine Paradiski (425 km), relié par la Vanoise Express. Tignes forme avec Val d'Isère le domaine Tignes-Val d'Isère (300 km)."
+      ],
+      [
+        "Tignes ou Les Arcs pour apprendre à skier ?",
+        "Les Arcs sont plus adaptés aux débutants : la station cible ce niveau et compte 10 pistes vertes et 55 bleues, ainsi qu'une garderie. Tignes, avec 6 pistes vertes, s'adresse surtout aux skieurs intermédiaires à experts."
+      ]
+    ],
+    "date": "2026-12-07",
+    "modele": "claude-opus-5-5"
   }
 ]
