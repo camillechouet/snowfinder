@@ -40,8 +40,14 @@ jobs:
             echo "Rien à mettre à jour."
           else
             git commit -m "🤖 Mise à jour des contenus (accueil + actus)"
-            git pull --rebase
-            git push
+            # un autre robot peut pousser en même temps : on réessaie
+            ok=
+            for i in 1 2 3 4 5; do
+              if git pull --rebase -X theirs origin main && git push; then ok=1; break; fi
+              git rebase --abort || true
+              sleep 20
+            done
+            [ -n "$ok" ] || exit 1
           fi
 
       - name: Signaler une erreur de génération
