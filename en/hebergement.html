@@ -350,6 +350,11 @@ html.sfc-edge .heb-deals{display:none}
 .heb-blue{background:linear-gradient(180deg,#2a9acd 0,#1a5a8a 900px,#12426b 1700px,#0d2240 100%)!important}
 .heb-blue::before{content:"";position:absolute;left:0;right:0;top:0;height:1150px;z-index:0;pointer-events:none;background:linear-gradient(165deg,rgba(13,34,64,.93) 0%,rgba(26,90,138,.86) 55%,rgba(42,154,205,.88) 100%),url('/img/chamonix1.jpg') center/cover no-repeat;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,#000 70%,transparent 100%)}
 .heb-blue>*{position:relative;z-index:1}
+
+.sort-btn,.sort-bar,#sortBar{display:none!important}
+.search-row>*,.search-row-3>*{min-width:0}
+.search-card input[type=date]{min-width:0;width:100%;max-width:100%;box-sizing:border-box}
+p.heb-note{color:#3f4c5c!important;opacity:1!important;text-shadow:none!important}
 </style>
 <script>
 /* ══════════════════════════════════════════════════
@@ -852,10 +857,12 @@ function renderAnnonces(dest, budget, noteMin, type, dateArr, dateDep, adultes, 
 
   // Catégories de logement avec vraies URLs Booking filtrées (filtre inséré AVANT l'encodage CJ)
   var categories = [
+    {icon:'⛷️',label:'All-inclusive stay: accommodation + lift pass',desc:"One price, no queue at the ticket office",color:'#0b6b8a',textColor:'white',photo:'/img/alpedhuez1.jpg',tags:['🎿 Lift pass included','🧾 One payment','💶 Great package price'],url:'https://www.awin1.com/cread.php?awinmid=127965&awinaffid=3158316&ued=https%3A%2F%2Fwww.snowtrex.fr',cta:'See stays with lift pass',partner:'snowtrex'},
+
     {
       icon:'🛎️', label:'Hotels', desc:'Half board, breakfast, on-site services',
       color:'#003580', textColor:'white',
-      photo:'https://images.unsplash.com/photo-1502784444187-359ac186c5bb?w=500&q=80',
+      photo:'/img/courchevel1.jpg',
       tags:['🍳 Breakfast often included','🛎️ Room service','↩️ Free cancellation on many offers'],
       url: buildUrl('booking', dest, dateArr, dateDep, adultes, enfants, chambres, '&nflt=ht_id%3D204'),
       cta:'See hotels on Booking',
@@ -864,7 +871,7 @@ function renderAnnonces(dest, budget, noteMin, type, dateArr, dateDep, adultes, 
     {
       icon:'🏔', label:'Chalets', desc:'Independent, sauna, mountain view',
       color:'#2a5a2a', textColor:'white',
-      photo:'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&q=80',
+      photo:'/img/morzine1.jpg',
       tags:['🔥 Fireplace & wood','💆 Sauna / spa often included','👨‍👩‍👧‍👦 Ideal for groups & families'],
       url: buildUrl('booking', dest, dateArr, dateDep, adultes, enfants, chambres, '&nflt=property_type%3D67'),
       cta:'See chalets on Booking',
@@ -873,17 +880,17 @@ function renderAnnonces(dest, budget, noteMin, type, dateArr, dateDep, adultes, 
     {
       icon:'🏢', label:'Apartments & Residences', desc:'Equipped kitchen, ideal for families',
       color:'#1a4a7a', textColor:'white',
-      photo:'https://images.unsplash.com/photo-1601024445121-e5b82f020549?w=500&q=80',
+      photo:'/img/lesarcs1.jpg',
       tags:['🍳 Equipped kitchen','🧺 More space and independence','💰 Often the best value for money per person'],
       url: buildUrl('booking', dest, dateArr, dateDep, adultes, enfants, chambres, '&nflt=ht_id%3D201'),
       cta:'See apartments on Booking',
       partner:'booking'
     },
     {
-      icon:'✈️', label:'Hotels + Combined Flights', desc:'All-in-one on Expedia',
+      icon:'🛌', label:'Hotels and stays on Expedia', desc:'Wide choice, reduced prices right now',
       color:'#c98a00', textColor:'white',
-      photo:'https://images.unsplash.com/photo-1548133612-cb5a8c886b4c?w=500&q=80',
-      tags:['✈️ Flight + hotel in one click','🧳 Handy for long journeys','🔍 Compare several options'],
+      photo:'/img/tignes1.jpg',
+      tags:['🔍 Compare several options','🏷️ Reduced-price deals','↩️ Free cancellation on many offers'],
       url: urlE,
       cta:'See the deals on Expedia',
       partner:'expedia'
@@ -891,9 +898,9 @@ function renderAnnonces(dest, budget, noteMin, type, dateArr, dateDep, adultes, 
   ];
 
   // Filtrer si type sélectionné
-  if(type === 'hotel')      categories = [categories[0]];
-  else if(type === 'chalet') categories = [categories[1]];
-  else if(type === 'apartment') categories = [categories[2]];
+  if(type === 'hotel')      categories = [categories[1]];
+  else if(type === 'chalet') categories = [categories[2]];
+  else if(type === 'appartement') categories = [categories[3]];
 
   var list = document.getElementById('annoncesList');
   list.innerHTML = [
@@ -905,8 +912,8 @@ function renderAnnonces(dest, budget, noteMin, type, dateArr, dateDep, adultes, 
     categories.map(function(cat){
       return '<a href="'+cat.url+'" target="_blank" rel="noopener" class="heb-visual-card" style="--card-color:'+cat.color+'">'
         +'<div class="hvc-img">'
-        +'<img src="'+cat.photo+'" alt="'+cat.label+' '+sfA(dest)+'" loading="lazy">'
-        +'<span class="hvc-badge" style="background:'+cat.color+';color:'+cat.textColor+'">'+(cat.partner==='booking'?'Booking.com':'Expedia')+'</span>'
+        +'<img src="'+cat.photo+'" onerror="this.src=\'/img/chamonix1.jpg\'" alt="'+cat.label+' '+sfA(dest)+'" loading="lazy">'
+        +'<span class="hvc-badge" style="background:'+cat.color+';color:'+cat.textColor+'">'+(cat.partner==='booking'?'Booking.com':(cat.partner==='snowtrex'?'Snowtrex':'Expedia'))+'</span>'
         +'</div>'
         +'<div class="hvc-body">'
         +'<div class="hvc-title">'+cat.icon+' '+cat.label+'</div>'
@@ -931,7 +938,7 @@ function renderPartnerCtas(dest, dateArr, dateDep, adultes, enfants, chambres, b
     +'</a>'
     +'<a class="partner-cta partner-expedia" href="'+urlE+'" target="_blank" rel="noopener">'
     +'<div class="partner-logo">✈️</div>'
-    +'<div><div class="partner-name">Expedia</div><div class="partner-desc">Hotels + combined flights</div></div>'
+    +'<div><div class="partner-name">Expedia</div><div class="partner-desc">Hotels and stays at reduced prices</div></div>'
     +'<div class="partner-arrow">→</div>'
     +'</a>';
 }
