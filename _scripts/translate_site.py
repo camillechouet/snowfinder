@@ -1393,6 +1393,8 @@ def discover():
             head = f.read(6000).lower()
         if re.search(r'<meta[^>]+name=["\']robots["\'][^>]+noindex', head):
             continue
+        if "sf-redirect" in head:
+            continue                                   # page de redirection (ancienne adresse) : ni traduite ni listée
         if "<body" not in head and "<html" not in head:
             continue                                   # fichier de vérification, fragment…
         keep.append(rel)

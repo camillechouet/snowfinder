@@ -141,6 +141,12 @@ def collect_pages(root_dir):
                 continue
             full = os.path.join(dirpath, fname)
             rel = os.path.relpath(full, root_dir).replace(os.sep, "/")
+            try:
+                with open(full, "r", encoding="utf-8", errors="ignore") as fh:
+                    if "sf-redirect" in fh.read(800):
+                        continue   # page de redirection (ancienne adresse) : jamais dans le sitemap
+            except OSError:
+                pass
             if rel in git_lastmod:
                 lastmod = git_lastmod[rel]
                 n_from_git += 1

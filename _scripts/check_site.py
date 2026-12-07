@@ -105,7 +105,7 @@ def main() -> int:
             ctx = txt[max(0, m.start() - 30): m.end() + 30].replace("\n", " ")
             err("Texte cassé", f"{rel} : …{ctx.strip()}…")
             break  # une alerte par page suffit
-        if len(html) < 3000 and rel.split("/")[0] in ("stations", "domaines"):
+        if len(html) < 3000 and "sf-redirect" not in html[:800] and rel.split("/")[0] in ("stations", "domaines"):
             err("Page vide", f"{rel} ({len(html)} octets)")
 
     # ── 3. Une page par station ──────────────────────────────────────────────
