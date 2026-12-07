@@ -378,11 +378,11 @@ function toggleCompareStation(id){
 <div class="heb-hero-inner">
 <h1>Find your ski accommodation</h1>
 <p>Compare hotels, chalets and apartments on Booking.com and Expedia</p>
-<div class="heb-deals" id="hebDeals" hidden>
-  <div class="heb-deals-h"><i></i>Deals right now</div>
-  <div class="heb-deals-grid" id="hebDealsGrid"></div>
+<div class="heb-deals" hidden="" id="hebDeals">
+<div class="heb-deals-h"><i></i>Offers of the moment</div>
+<div class="heb-deals-grid" id="hebDealsGrid"></div>
 </div>
-<div class="heb-pop"><span>Popular:</span><button type="button" onclick="quickDest('Val Thorens')">Val Thorens</button><button type="button" onclick="quickDest('Chamonix')">Chamonix</button><button type="button" onclick="quickDest('Tignes')">Tignes</button><button type="button" onclick="quickDest('Les Arcs')">Les Arcs</button><button type="button" onclick="quickDest('Alpe d&#39;Huez')">Alpe d&#39;Huez</button><button type="button" onclick="quickDest('Morzine')">Morzine</button><button type="button" onclick="quickDest('Le Lioran')">Le Lioran</button></div>
+<div class="heb-pop"><span>Popular:</span><button onclick="quickDest('Val Thorens')" type="button">Val Thorens</button><button onclick="quickDest('Chamonix')" type="button">Chamonix</button><button onclick="quickDest('Tignes')" type="button">Tignes</button><button onclick="quickDest('Les Arcs')" type="button">Les Arcs</button><button onclick="quickDest('Alpe d'Huez')" type="button">Alpe d'Huez</button><button onclick="quickDest('Morzine')" type="button">Morzine</button><button onclick="quickDest('Le Lioran')" type="button">Le Lioran</button></div>
 <div class="search-card">
 <!-- Ligne 1 : Destination + type -->
 <div class="search-row">
@@ -603,9 +603,9 @@ function toggleCompareStation(id){
       var esc = function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});};
       grid.innerHTML = list.map(function(o){
         var e = (EN && o.en) || {};
-        var titre = e.titre || o.titre, texte = e.texte || o.texte, cta = e.cta || o.cta || (EN?"See the offer":"Voir l'offre");
+        var titre = e.titre || o.titre, texte = e.texte || o.texte, cta = e.cta || o.cta || (EN?"See the offer":"See the offer");
         var id = String(o.id||""), img = o.image || (/expedia/.test(id) ? "/img/chalet-expedia.jpg" : "/img/chalet-booking.jpg");
-        var tag = EN ? "Deal" : "Bon plan";
+        var tag = EN ? "Deal" : "Good deal";
         return '<a class="heb-deal" href="'+esc(o.lien)+'" target="_blank" rel="sponsored nofollow noopener" style="background-image:url(\''+esc(img)+'\')">'
           + '<span class="heb-deal-tag">'+tag+'</span><div class="heb-deal-t">'+esc(titre)+'</div>'
           + (texte?'<div class="heb-deal-p">'+esc(texte)+'</div>':'')
