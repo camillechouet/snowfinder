@@ -19360,5 +19360,245 @@
     }
    ]
   }
+ },
+ "Lermoos": {
+  "balades": {
+   "resume": "On loge au village : certaines adresses sont juste à côté de la cabine du Grubigstein ou à quelques minutes à pied. Le bus des hôtes est gratuit avec la carte d'hôte ou le forfait.",
+   "paysage": "Large vallée face à la Zugspitze, qui permet aussi de longues marches à plat.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Plus de 60 km de sentiers préparés annoncés dans la Zugspitz Arena."
+    },
+    {
+     "nom": "Luge naturelle",
+     "texte": "De la station intermédiaire vers le départ de l'Hochmoos-Express, avec soirées éclairées."
+    },
+    {
+     "nom": "Terrasses",
+     "texte": "Restaurants et terrasses ensoleillées, une belle option sans skier."
+    },
+    {
+     "nom": "Autres plaisirs",
+     "texte": "Patin, ski de fond, raquettes et promenades en traîneau."
+    }
+   ]
+  }
+ },
+ "Schlick 2000": {
+  "balades": {
+   "resume": "On loge à Fulpmes ou à Telfes, au pied du domaine. Depuis Innsbruck, le train du Stubai ou le bus rejoignent Fulpmes, à environ 10 minutes à pied de la station de départ.",
+   "paysage": "Domaine abrité devant la silhouette des Kalkkögel.",
+   "liste": [
+    {
+     "nom": "Froneben – Schlickeralm",
+     "texte": "Marche d'hiver facile et préparée, entre forêts enneigées et auberge."
+    },
+    {
+     "nom": "Luge en nocturne",
+     "texte": "Descente depuis Froneben le mercredi soir, location de luges."
+    },
+    {
+     "nom": "Fulpmes – Telfes",
+     "texte": "Itinéraire d'hiver d'environ 2 heures dans la vallée."
+    },
+    {
+     "nom": "Vers Innsbruck",
+     "texte": "La ville n'est qu'à une quinzaine de minutes en voiture."
+    }
+   ]
+  }
+ },
+ "Ifen (Kleinwalsertal)": {
+  "balades": {
+   "resume": "On loge dans le Kleinwalsertal, par exemple à Hirschegg : le Walserbus (ligne 5) mène à la télécabine de l'Ifen.",
+   "paysage": "Plateau calcaire du Gottesacker, aux étonnantes dunes de neige, sous les parois de l'Ifen.",
+   "liste": [
+    {
+     "nom": "Boucle du Gottesacker",
+     "texte": "Environ 3 ou 5 km préparés vers 2000 m, depuis le haut de la télécabine."
+    },
+    {
+     "nom": "Heuberg – Baad",
+     "texte": "Chemin panoramique d'environ 5,7 km, apprécié des familles."
+    },
+    {
+     "nom": "Le long de la Breitach",
+     "texte": "Marche de vallée de Baad vers Hirschegg et Riezlern."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes dans les villages de la vallée."
+    }
+   ]
+  }
+ },
+ "Maribor – Pohorje": {
+  "titre": "En ville au pied, ou en forêt là-haut",
+  "intro": "La cabine relie le bord de Maribor au massif du Pohorje.",
+  "villages": [
+   {
+    "nom": "Au pied (Maribor)",
+    "alt": "env. 330 m",
+    "texte": "Hôtels et appartements près du départ de la cabine, avec la ville à portée de main.",
+    "pour": "Séjour ville et ski",
+    "pistes": "Cabine à pied depuis certaines adresses",
+    "cadre": "Ville",
+    "services": "Restaurants, hôtels avec bien-être",
+    "acces": "Bus urbain jusqu'à la cabine"
+   },
+   {
+    "nom": "En altitude (Pohorje)",
+    "alt": "env. 1050 m",
+    "texte": "Hébergements en forêt près de l'arrivée de la cabine.",
+    "pour": "Calme et nature",
+    "pistes": "Proche du domaine",
+    "cadre": "Grandes forêts",
+    "services": "Refuges, cafés, hôtels",
+    "acces": "Cabine ou voiture par Hoče"
+   }
+  ],
+  "balades": {
+   "resume": "La ville offre de quoi remplir les journées sans ski.",
+   "paysage": "Massif boisé avec vue sur Maribor et la plaine de la Drave.",
+   "liste": [
+    {
+     "nom": "Luge pležuh",
+     "texte": "Descente sur les luges traditionnelles du Pohorje."
+    },
+    {
+     "nom": "Luge et snowtubing",
+     "texte": "Glisses familiales sur le massif."
+    },
+    {
+     "nom": "Monter en cabine",
+     "texte": "Pour la vue depuis Bolfenk, même sans skis."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Autour d'Areh."
+    }
+   ]
+  }
+ },
+ "Torgon": {
+  "balades": {
+   "resume": "Village-station au pied des pistes : appartements en résidence, chalets et quelques hôtels, avec des adresses proches de Plan-de-Croix.",
+   "paysage": "Le « Balcon du Chablais », avec vue sur la plaine du Rhône et les Dents du Midi.",
+   "liste": [
+    {
+     "nom": "Sentier panoramique raquettes",
+     "texte": "Boucle d'environ 2,6 km au départ de Plan-de-Croix, avec 225 m de dénivelé."
+    },
+    {
+     "nom": "Parcours de la Jorette",
+     "texte": "Itinéraires raquettes balisés."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "Raquettes en soirée avec un moniteur, selon le programme."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Pour les familles."
+    }
+   ]
+  }
+ },
+ "Visperterminen": {
+  "titre": "Au village ou là-haut au Giw",
+  "intro": "Un télésiège relie le village au domaine à travers les forêts de conifères.",
+  "villages": [
+   {
+    "nom": "Le village",
+    "alt": "env. 1340 m",
+    "texte": "Village viticole réputé pour son vin Heida, avec un hôtel à côté du télésiège.",
+    "pour": "Vie de village",
+    "pistes": "Télésiège depuis le village",
+    "cadre": "Vue sur les Alpes valaisannes et bernoises",
+    "services": "Hôtel-restaurant, magasin de sport",
+    "acces": "Depuis Viège"
+   },
+   {
+    "nom": "Giw",
+    "alt": "env. 2000 m",
+    "texte": "Quelques hébergements (chalet, gîte de groupe) au cœur du domaine.",
+    "pour": "Skis aux pieds et grand calme",
+    "pistes": "Sur les pistes",
+    "cadre": "Panorama d'altitude",
+    "services": "Restaurant de montagne",
+    "acces": "En hiver par le télésiège, penser à ses horaires"
+   }
+  ],
+  "balades": {
+   "resume": "Des activités simples et authentiques, au village comme en haut.",
+   "paysage": "Soleil, forêts et grande vue sur les sommets.",
+   "liste": [
+    {
+     "nom": "Luge Giw – village",
+     "texte": "Environ 7 km, selon l'enneigement."
+    },
+    {
+     "nom": "Rundweg Giw",
+     "texte": "Tour à raquettes depuis le haut du télésiège."
+    },
+    {
+     "nom": "Tärbiner Rundwanderweg",
+     "texte": "Chemin d'hiver au départ du village."
+    },
+    {
+     "nom": "Patinoire naturelle",
+     "texte": "Gratuite, près du télésiège, en hiver."
+    }
+   ]
+  }
+ },
+ "Crévacol": {
+  "balades": {
+   "resume": "On loge à Saint-Rhémy-en-Bosses ou dans la vallée du Grand-Saint-Bernard, au calme, près de la frontière suisse.",
+   "paysage": "Versant plein sud, très ensoleillé.",
+   "liste": [
+    {
+     "nom": "Soleil en terrasse",
+     "texte": "La station est aussi appréciée pour se détendre au soleil."
+    },
+    {
+     "nom": "Ski de fond à Flassin",
+     "texte": "Pistes en forêt, avec foyer, location et restauration."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Itinéraires dans la vallée ; bien choisir son parcours selon la neige."
+    },
+    {
+     "nom": "Espace neige de Flassin",
+     "texte": "Coin ludique pour les enfants près du foyer."
+    }
+   ]
+  }
+ },
+ "Pfelders": {
+  "balades": {
+   "resume": "Village sans voitures : on rejoint son hébergement pour décharger et se garer, puis tout se fait à pied ou avec le Dorfexpress. Les pistes sont toutes proches des logements.",
+   "paysage": "Fond du Val Passiria, dans le parc naturel du Gruppo di Tessa, entouré de 3000.",
+   "liste": [
+    {
+     "nom": "Luge",
+     "texte": "Deux pistes, à Pfelders et au Grünboden."
+    },
+    {
+     "nom": "Grünboden",
+     "texte": "La remontée mène au-dessus de 2000 m, aussi pour piétons et lugeurs."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Dans le domaine et dans la vallée de Lazins."
+    },
+    {
+     "nom": "Marche et raquettes",
+     "texte": "Au calme depuis le village."
+    }
+   ]
+  }
  }
 }
