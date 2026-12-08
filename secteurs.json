@@ -34,7 +34,25 @@
     "pour": "Dormir en vallée et monter skier"
    }
   ],
-  "apropos": "Des navettes gratuites relient Arc 1600, 1800, 1950 et 2000 (environ toutes les 20 à 30 minutes, de 7 h à 23 h en hiver). À Arc 1800, 1950 et 2000, le stationnement se réserve. Le domaine comprend aussi <a href=\"peisey-vallandry.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Peisey-Vallandry</a>, côté forêt, d'où part le Vanoise Express vers <a href=\"la-plagne.html\" style=\"color:var(--blue-mid);text-decoration:underline\">La Plagne</a>."
+  "apropos": "Des navettes gratuites relient Arc 1600, 1800, 1950 et 2000 (environ toutes les 20 à 30 minutes, de 7 h à 23 h en hiver). À Arc 1800, 1950 et 2000, le stationnement se réserve. Le domaine comprend aussi <a href=\"peisey-vallandry.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Peisey-Vallandry</a>, côté forêt, d'où part le Vanoise Express vers <a href=\"la-plagne.html\" style=\"color:var(--blue-mid);text-decoration:underline\">La Plagne</a>.",
+  "balades": {
+   "resume": "Possible sans skis : des itinéraires piétons partent de chaque village et de Bourg-Saint-Maurice, et plusieurs remontées sont ouvertes aux piétons.",
+   "paysage": "Forêt côté Arc 1600 et 1800, haute montagne côté Arc 2000, vue sur le Mont-Blanc et la vallée de la Tarentaise.",
+   "liste": [
+    {
+     "nom": "D'Arc 1600 à Arc 1800 par le chemin de Bellecôte",
+     "texte": "Balade en balcon dans la forêt, familiale, environ 1 h 30."
+    },
+    {
+     "nom": "Boucle de Courbaton",
+     "texte": "Itinéraire raquettes au départ d'Arc 1600."
+    },
+    {
+     "nom": "Panoramas sans skier",
+     "texte": "Avec un pass piéton : funiculaire, télécabines et jusqu'au téléphérique de l'Aiguille Rouge."
+    }
+   ]
+  }
  },
  "Peisey-Vallandry": {
   "titre": "Plan-Peisey, Vallandry ou Peisey village : que choisir ?",
@@ -112,7 +130,29 @@
    ],
    "note": "Le Vanoise Express traverse la vallée en moins de 4 minutes et réunit les deux côtés. Le forfait local ne couvre que son côté ; pour skier sur les 425 km, il faut un forfait Paradiski."
   },
-  "apropos": "Voir aussi <a href=\"les-arcs.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Les Arcs</a> et <a href=\"montchavin-les-coches.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Montchavin-Les Coches</a>."
+  "apropos": "Voir aussi <a href=\"les-arcs.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Les Arcs</a> et <a href=\"montchavin-les-coches.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Montchavin-Les Coches</a>.",
+  "balades": {
+   "resume": "L'un des coins les plus agréables du secteur pour marcher, grâce au vallon de Rosuel, à l'écart des pistes de ski alpin.",
+   "paysage": "Forêts, torrent du Ponturin, sommets de plus de 3 000 m aux portes du Parc national de la Vanoise.",
+   "liste": [
+    {
+     "nom": "Vallon de Rosuel",
+     "texte": "Huit parcours piétons et raquettes sur le site nordique de Pont Baudin. Navettes en hiver depuis Peisey, Plan-Peisey et Vallandry."
+    },
+    {
+     "nom": "Le long du Ponturin vers le Plan de l'Épinerie",
+     "texte": "Piste piétonne damée, facile, environ 2 h."
+    },
+    {
+     "nom": "Boucle courte de Rosuel",
+     "texte": "Très facile, accessible aux poussettes à grandes roues."
+    },
+    {
+     "nom": "Forêt de Vallandry",
+     "texte": "Balade d'environ 2 h au départ du village ; prévoir des crampons si c'est verglacé."
+    }
+   ]
+  }
  },
  "Montchavin-Les Coches": {
   "titre": "Montchavin ou Les Coches : quelle différence ?",
@@ -172,7 +212,25 @@
    ],
    "note": "Le Vanoise Express traverse la vallée en moins de 4 minutes et réunit les deux côtés. Le forfait local ne couvre que son côté ; pour skier sur les 425 km, il faut un forfait Paradiski."
   },
-  "apropos": "Voir aussi <a href=\"peisey-vallandry.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Peisey-Vallandry</a>, juste en face, et <a href=\"la-plagne.html\" style=\"color:var(--blue-mid);text-decoration:underline\">La Plagne</a>."
+  "apropos": "Voir aussi <a href=\"peisey-vallandry.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Peisey-Vallandry</a>, juste en face, et <a href=\"la-plagne.html\" style=\"color:var(--blue-mid);text-decoration:underline\">La Plagne</a>.",
+  "balades": {
+   "resume": "Un bon camp de base pour les non-skieurs : villages en forêt et plusieurs balades au départ même.",
+   "paysage": "Forêt d'épicéas, hameaux, vue sur le Mont-Blanc et le Beaufortain.",
+   "liste": [
+    {
+     "nom": "La Pierra",
+     "texte": "Balade facile au départ de Montchavin, panorama sur la vallée, environ 2 h aller-retour."
+    },
+    {
+     "nom": "Plateau de Plan Bois",
+     "texte": "Montée en télécabines (celle des Coches est gratuite pour les piétons), plateau ensoleillé, forêt, restaurants et vue sur le Mont-Blanc."
+    },
+    {
+     "nom": "Tour du village de Montchavin",
+     "texte": "Parcours découverte d'environ 1 h, dès 5 ans."
+    }
+   ]
+  }
  },
  "La Plagne": {
   "titre": "Les villages de La Plagne : lequel choisir ?",
@@ -233,6 +291,91 @@
     "pour": "Vrai village et soleil"
    }
   ],
-  "apropos": "Le Vanoise Express, au départ du secteur Montchavin-Les Coches, rejoint <a href=\"les-arcs.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Les Arcs</a> avec un forfait Paradiski."
+  "apropos": "Le Vanoise Express, au départ du secteur Montchavin-Les Coches, rejoint <a href=\"les-arcs.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Les Arcs</a> avec un forfait Paradiski.",
+  "balades": {
+   "resume": "Tout dépend du village : pour marcher en forêt, mieux vaut regarder Montalbert, Champagny ou Montchavin-Les Coches, qui comptent à eux trois plus de vingt itinéraires raquettes balisés.",
+   "paysage": "Grands espaces d'altitude en haut, forêts autour des villages plus bas.",
+   "liste": [
+    {
+     "nom": "Clairière de Cavard",
+     "texte": "Depuis Plagne 1800, sentier en forêt, environ 30 minutes pour atteindre la clairière."
+    },
+    {
+     "nom": "Plateau du Dou du Praz",
+     "texte": "Depuis Aime 2000, boucle damée d'environ 5 km avec vue sur le Mont-Blanc."
+    },
+    {
+     "nom": "Côté Montchavin-Les Coches",
+     "texte": "<a href=\"montchavin-les-coches.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Voir les balades de ce secteur</a>."
+    }
+   ]
+  }
+ },
+ "Le Grand-Bornand": {
+  "titre": "Village, Chinaillon ou vallée du Bouchet : que choisir ?",
+  "intro": "Le Grand-Bornand, ce sont trois ambiances bien différentes.",
+  "villages": [
+   {
+    "nom": "Le Grand-Bornand Village",
+    "alt": "1 000 m",
+    "texte": "Le chef-lieu : église au clocher à bulbe, ateliers d'artistes, commerces, hôtels et restaurants. On monte au domaine par les télécabines du Rosay et de la Joyère.",
+    "pour": "Qui veut une vraie vie de village"
+   },
+   {
+    "nom": "Le Chinaillon",
+    "alt": "1 300 m",
+    "texte": "Six kilomètres plus haut, sur la route de la Colombière : le principal pied de pistes, de grands espaces et des chalets centenaires autour du vieux village.",
+    "pour": "Qui vient d'abord pour skier"
+   },
+   {
+    "nom": "Vallée du Bouchet",
+    "alt": "près du village",
+    "texte": "Un fond de vallée paisible au pied de la chaîne des Aravis, tourné vers le ski nordique.",
+    "pour": "Calme, ski de fond, balades"
+   }
+  ],
+  "apropos": "Des navettes gratuites relient le Village et le Chinaillon en hiver.",
+  "balades": {
+   "resume": "Très bon choix pour qui ne skie pas : la station annonce 43 km de sentiers piétons damés et plus de 86 km d'itinéraires raquettes.",
+   "paysage": "La chaîne des Aravis, la rivière du Borne, des chalets et chapelles anciens.",
+   "liste": [
+    {
+     "nom": "Vallée du Bouchet",
+     "texte": "Le long du Borne jusqu'au pied des Aravis, au départ de la patinoire. Faisable sans raquettes."
+    },
+    {
+     "nom": "Plateau du Rosay",
+     "texte": "Petite boucle au sommet de la télécabine du Rosay, vue sur le Jalouvre et le Chinaillon. Faisable sans raquettes."
+    },
+    {
+     "nom": "Le Borne",
+     "texte": "Balade tranquille au bord de la rivière, depuis le centre du Village."
+    }
+   ]
+  }
+ },
+ "Val d'Isère": {
+  "balades": {
+   "resume": "La station est surtout connue pour le ski, mais un non-skieur a de quoi marcher, à condition de sortir du centre (navettes gratuites).",
+   "paysage": "Haute montagne, vallon du Manchet, rivière Isère, abords du Parc national de la Vanoise.",
+   "liste": [
+    {
+     "nom": "Vallée du Manchet",
+     "texte": "Boucles piétonnes à l'écart des skieurs : le tour du Manchet (4 km), ou la vallée jusqu'à sa cascade de glace (6 km aller-retour)."
+    },
+    {
+     "nom": "La Daille",
+     "texte": "Le chemin des Sources suit le torrent vers le centre (environ 3 km)."
+    },
+    {
+     "nom": "Vers Le Fornet",
+     "texte": "Sentier le long de l'Isère depuis Le Laisinant ; depuis Le Fornet, balade du pont Saint-Charles jusqu'aux portes du Parc de la Vanoise."
+    },
+    {
+     "nom": "Avec des enfants",
+     "texte": "La station indique des balades possibles avec une poussette à grosses roues."
+    }
+   ]
+  }
  }
 }

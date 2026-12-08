@@ -3279,7 +3279,7 @@ def region_prep(r):
 
 
 def render_secteurs_html(s):
-    """Bloc « Quel village choisir ? » pour les stations à plusieurs secteurs (secteurs.json)."""
+    """Bloc « Quel village choisir ? » et « Sans les skis » (paysages, balades) (secteurs.json)."""
     try:
         with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'secteurs.json'), encoding='utf-8') as f:
             info = json.load(f).get(s['name'])
@@ -3287,12 +3287,13 @@ def render_secteurs_html(s):
         return ''
     if not info:
         return ''
+    html = ''
     cartes = ''.join(
         '<div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px">'
         f'<div style="font-weight:700;font-size:.88rem">{v["nom"]} <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· {v["alt"]}</span></div>'
         f'<p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">{v["texte"]}</p>'
         f'<p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> {v["pour"]}</p>'
-        '</div>' for v in info['villages'])
+        '</div>' for v in info.get('villages', []))
     tableau = ''
     t = info.get('tableau')
     if t:
@@ -3303,10 +3304,22 @@ def render_secteurs_html(s):
                    f'<div style="overflow-x:auto"><table style="width:100%;min-width:480px;border-collapse:collapse;font-size:.76rem">'
                    f'<thead><tr>{tete}</tr></thead><tbody>{corps}</tbody></table></div>'
                    f'<p style="font-size:.74rem;line-height:1.55;color:var(--text-soft);margin-top:6px">{t["note"]}</p>')
-    return (f'<div class="section"><div class="section-title">{info["titre"]}</div>'
-            f'<p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">{info["intro"]}</p>'
-            f'<div style="display:grid;gap:10px">{cartes}</div>{tableau}'
-            f'<p style="font-size:.78rem;line-height:1.6;color:var(--text-mid);margin-top:10px">{info.get("apropos","")}</p></div>')
+    if info.get('villages'):
+        html = (f'<div class="section"><div class="section-title">{info["titre"]}</div>'
+                f'<p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">{info["intro"]}</p>'
+                f'<div style="display:grid;gap:10px">{cartes}</div>{tableau}'
+                f'<p style="font-size:.78rem;line-height:1.6;color:var(--text-mid);margin-top:10px">{info.get("apropos","")}</p></div>')
+    b = info.get('balades')
+    if b:
+        items = ''.join(
+            '<li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)">'
+            f'<strong>{x["nom"]}</strong> : {x["texte"]}</li>' for x in b['liste'])
+        html += ('<div class="section"><div class="section-title">Sans les skis : paysages et balades</div>'
+                 f'<p style="font-size:.83rem;line-height:1.65;color:var(--text-mid)">{b["resume"]}</p>'
+                 f'<p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin:8px 0"><strong>Paysages :</strong> {b["paysage"]}</p>'
+                 f'<ul style="padding-left:18px;margin:0">{items}</ul>'
+                 '<p style="font-size:.72rem;line-height:1.5;color:var(--text-soft)">Les itinéraires d\'hiver dépendent de la neige et de la météo : vérifiez leur ouverture auprès de l\'office de tourisme.</p></div>')
+    return html
 
 
 def render_saison_html(s):
