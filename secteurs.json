@@ -9959,5 +9959,331 @@
     }
    ]
   }
+ },
+ "Saalbach": {
+  "titre": "Saalbach centre ou Vorderglemm ?",
+  "intro": "Un village animé du Glemmtal, au cœur du Skicircus.",
+  "villages": [
+   {
+    "nom": "Saalbach centre",
+    "alt": "environ 1 000 m",
+    "texte": "Le cœur du village, avec ses hôtels, restaurants et son après-ski.",
+    "pour": "Ambiance et ski au départ du village",
+    "pistes": "Plusieurs hôtels sont annoncés skis aux pieds, d'autres à quelques centaines de mètres des télécabines.",
+    "services": "Hôtels, restaurants, bars, commerces."
+   },
+   {
+    "nom": "Vorderglemm",
+    "alt": "à l'entrée de la vallée",
+    "texte": "Un secteur plus tranquille, avec la Schönleitenbahn.",
+    "pour": "Budget calme et départ ski rapide",
+    "pistes": "Certains hébergements sont au bord de la piste de retour.",
+    "acces": "Bus vers Saalbach et Hinterglemm avec le ticket mobilité des hôtes."
+   }
+  ],
+  "balades": {
+   "resume": "Très riche sans les skis : sentiers d'hiver, remontées ouvertes aux piétons, luge.",
+   "paysage": "Longue vallée entourée de forêts et de sommets doux.",
+   "liste": [
+    {
+     "nom": "140 km de sentiers d'hiver",
+     "texte": "Des chemins damés et balisés dans la vallée et en altitude."
+    },
+    {
+     "nom": "En télécabine à pied",
+     "texte": "Un billet piéton permet de monter déjeuner avec les skieurs."
+    },
+    {
+     "nom": "Fond de vallée (Talschluss)",
+     "texte": "Une excursion appréciée au bout du Glemmtal."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Plusieurs pistes, certaines éclairées en soirée."
+    }
+   ]
+  }
+ },
+ "Formigal": {
+  "titre": "Urbanisation de Formigal ou Sallent de Gállego ?",
+  "intro": "La station et le village de pierre de la vallée de Tena.",
+  "villages": [
+   {
+    "nom": "Urbanisation de Formigal",
+    "alt": "environ 1 500 m",
+    "texte": "La station elle-même, surtout des hôtels et appartements.",
+    "pour": "Skieurs qui veulent la neige tout près",
+    "pistes": "Beaucoup d'hébergements au pied des pistes ou près du ski-bus ; vérifier l'adresse.",
+    "services": "Hôtels, appartements, restaurants, ambiance après-ski."
+   },
+   {
+    "nom": "Sallent de Gállego",
+    "alt": "à environ 5,6 km",
+    "texte": "Un village de pierre au caractère pyrénéen.",
+    "pour": "Charme et maisons rurales",
+    "cadre": "Au confluent de deux rivières de montagne.",
+    "acces": "Rejoindre les pistes en voiture ou en navette."
+   }
+  ],
+  "balades": {
+   "resume": "De nombreux loisirs pour ceux qui ne skient pas.",
+   "paysage": "Vallée de Tena, jusqu'au col du Portalet.",
+   "liste": [
+    {
+     "nom": "Télésiège ou télécabine piétonne",
+     "texte": "Un billet promenade permet de monter jusqu'à environ 2 000 m."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des itinéraires et sorties pour découvrir des paysages préservés."
+    },
+    {
+     "nom": "Luge et jeux de neige",
+     "texte": "Un espace pour les familles avec piste de luge."
+    },
+    {
+     "nom": "Les villages et Panticosa",
+     "texte": "Balade à Sallent de Gállego ; thermes à Panticosa."
+    }
+   ]
+  }
+ },
+ "Madonna di Campiglio": {
+  "titre": "Campiglio centre ou Campo Carlo Magno ?",
+  "intro": "Une station élégante des Dolomites de Brenta.",
+  "villages": [
+   {
+    "nom": "Madonna di Campiglio centre",
+    "alt": "environ 1 520 m",
+    "texte": "Le village chic, avec ses hôtels et ses boutiques.",
+    "pour": "Ambiance, shopping et non-skieurs",
+    "pistes": "Selon l'hôtel : remontées à pied ou en navette.",
+    "services": "Hôtels, spas, restaurants."
+   },
+   {
+    "nom": "Campo Carlo Magno",
+    "alt": "juste au-dessus du village",
+    "texte": "Un col plus ouvert, avec le centre de ski de fond.",
+    "pour": "Calme, neige et ski de fond",
+    "pistes": "Certains hôtels sont directement sur les pistes.",
+    "cadre": "Panorama dégagé et forêts.",
+    "acces": "À quelques minutes du centre."
+   }
+  ],
+  "balades": {
+   "resume": "Un décor superbe pour marcher, avec des itinéraires balisés depuis le village.",
+   "paysage": "Forêts de conifères entre Brenta et Presanella.",
+   "liste": [
+    {
+     "nom": "Lac de Nambino",
+     "texte": "Une promenade en forêt vers un lac gelé et son refuge ; prévoir crampons légers ou raquettes selon la neige."
+    },
+    {
+     "nom": "Cascades de Vallesinella",
+     "texte": "Un sentier depuis le village vers un vallon au pied du Brenta ; se renseigner sur les conditions."
+    },
+    {
+     "nom": "De Campo Carlo Magno à Malga Mondifrà",
+     "texte": "Un itinéraire d'hiver entretenu après les chutes de neige."
+    },
+    {
+     "nom": "Luge et chiens de traîneau",
+     "texte": "Luge sur le Monte Spinale et sorties en traîneau."
+    }
+   ]
+  }
+ },
+ "Arabba": {
+  "balades": {
+   "resume": "Un village où l'on peut souvent rentrer à l'hôtel skis aux pieds, avec de jolis sentiers.",
+   "paysage": "Au pied du Sella et face à la Marmolada, dans la vallée de Fodom.",
+   "liste": [
+    {
+     "nom": "Sentier des animaux en forêt",
+     "texte": "Un parcours facile d'environ 1,8 km au départ des remontées de Porta Vescovo, avec 10 étapes pour les familles."
+    },
+    {
+     "nom": "Vers le hameau de Renaz",
+     "texte": "Une plus longue promenade en forêt."
+    },
+    {
+     "nom": "Vers Varda et Pieve",
+     "texte": "Une balade jusqu'aux hameaux, avec pause gourmande."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des sorties panoramiques, notamment vers le plateau de Cherz."
+    }
+   ]
+  }
+ },
+ "Kaprun": {
+  "titre": "Kaprun village ou côté Maiskogel ?",
+  "intro": "Un village avec montagne familiale et glacier du Kitzsteinhorn.",
+  "villages": [
+   {
+    "nom": "Kaprun centre",
+    "alt": "environ 786 m",
+    "texte": "Le village, avec ses commerces et son château.",
+    "pour": "Non-skieurs et séjour polyvalent",
+    "pistes": "Remontées à pied ou en ski-bus selon l'adresse.",
+    "services": "Hôtels, restaurants, commerces, Tauern Spa à proximité."
+   },
+   {
+    "nom": "Au pied du Maiskogel",
+    "alt": "en bordure du village",
+    "texte": "Le départ de la liaison 3K vers le Kitzsteinhorn.",
+    "pour": "Skis aux pieds et familles",
+    "pistes": "Quelques chalets et résidences au bord de la piste, selon l'enneigement.",
+    "acces": "Télécabines vers le Maiskogel puis le glacier."
+   }
+  ],
+  "balades": {
+   "resume": "Excellent sans les skis : spa, sentiers, glacier et patrimoine.",
+   "paysage": "Village au pied du Kitzsteinhorn, près du lac de Zell.",
+   "liste": [
+    {
+     "nom": "Randonnées d'hiver et raquettes",
+     "texte": "Des chemins dans le village et aux alentours."
+    },
+    {
+     "nom": "Kitzsteinhorn",
+     "texte": "Monter en télécabine pour le panorama sur la haute montagne."
+    },
+    {
+     "nom": "Traîneau et sorties aux flambeaux",
+     "texte": "Des promenades en calèche-traîneau et marches en soirée."
+    },
+    {
+     "nom": "Tauern Spa",
+     "texte": "Détente à Kaprun les jours de repos."
+    }
+   ]
+  }
+ },
+ "Engelberg": {
+  "titre": "Centre, côté Titlis ou côté Brunni ?",
+  "intro": "Un village-monastère de Suisse centrale avec deux versants.",
+  "villages": [
+   {
+    "nom": "Centre et monastère",
+    "alt": "environ 1 000 m",
+    "texte": "Le village, la gare et la rue principale.",
+    "pour": "Venir en train, commerces et patrimoine",
+    "services": "Hôtels, boutiques, restaurants, abbaye."
+   },
+   {
+    "nom": "Côté Titlis",
+    "alt": "au sud du centre",
+    "texte": "Les rues proches de la station de départ du Titlis.",
+    "pour": "Skieurs qui veulent la première benne",
+    "pistes": "Hébergements proches du Titlis Xpress."
+   },
+   {
+    "nom": "Côté Brunni",
+    "alt": "en face",
+    "texte": "Un versant orienté au sud, plus tranquille.",
+    "pour": "Familles et marcheurs",
+    "soleil": "Versant sud, réputé ensoleillé.",
+    "cadre": "Vue sur le Titlis."
+   }
+  ],
+  "balades": {
+   "resume": "Un paradis pour les non-skieurs, avec des sentiers d'hiver variés.",
+   "paysage": "Vallée dominée par le Titlis, forêts et alpages.",
+   "liste": [
+    {
+     "nom": "Tour du Trübsee",
+     "texte": "Boucle facile d'environ 3 km autour du lac gelé, accessible par le Titlis Xpress."
+    },
+    {
+     "nom": "De Ristis à la Brunnihütte",
+     "texte": "Une promenade d'hiver panoramique sur le versant ensoleillé."
+    },
+    {
+     "nom": "Schneetandliweg",
+     "texte": "Petite boucle d'environ 2,4 km depuis Ristis."
+    },
+    {
+     "nom": "L'abbaye",
+     "texte": "Une visite au village, avec la fromagerie du monastère."
+    }
+   ]
+  }
+ },
+ "Ortisei": {
+  "balades": {
+   "resume": "Un vrai village à vivre, avec centre piétonnier et trois montées depuis le bourg.",
+   "paysage": "Dolomites : Alpe di Siusi au sud, Seceda au nord.",
+   "liste": [
+    {
+     "nom": "Centre piétonnier",
+     "texte": "Boutiques de sculpteurs sur bois, cafés et pâtisseries."
+    },
+    {
+     "nom": "Alpe di Siusi",
+     "texte": "Le grand plateau, accessible aux piétons en télécabine."
+    },
+    {
+     "nom": "Rasciesa",
+     "texte": "Le funiculaire mène à des promenades tranquilles et à la luge."
+    },
+    {
+     "nom": "Ancienne voie ferrée et musée",
+     "texte": "Une promenade accessible à tous et le Museum Gherdëina sur la culture ladine."
+    }
+   ]
+  }
+ },
+ "Selva di Val Gardena": {
+  "titre": "Selva centre, La Selva ou Plan de Gralba ?",
+  "intro": "Le plus haut village du Val Gardena, sur le Sella Ronda.",
+  "villages": [
+   {
+    "nom": "Selva centre",
+    "alt": "environ 1 560 m",
+    "texte": "Le village animé, avec accès direct au Sella Ronda.",
+    "pour": "Skieurs et ambiance",
+    "pistes": "Beaucoup d'hébergements proches des remontées ou skis aux pieds.",
+    "services": "Hôtels, restaurants, commerces."
+   },
+   {
+    "nom": "La Selva",
+    "alt": "au-dessus du village",
+    "texte": "Un hameau recherché pour partir à ski du logement.",
+    "pour": "Ski aux pieds au calme",
+    "pistes": "Plusieurs hôtels avec accès direct aux pistes."
+   },
+   {
+    "nom": "Plan de Gralba",
+    "alt": "plus haut dans la vallée",
+    "texte": "Un secteur retiré au pied des cols.",
+    "pour": "Skieurs qui veulent la neige au réveil",
+    "pistes": "Hébergements proches des pistes.",
+    "acces": "Bus ou voiture pratique pour rejoindre le village."
+   }
+  ],
+  "balades": {
+   "resume": "Superbe sans les skis grâce à la Vallunga, aux portes du village.",
+   "paysage": "Parois des Dolomites, parc naturel Puez-Odle.",
+   "liste": [
+    {
+     "nom": "La Vallunga",
+     "texte": "Une longue vallée préservée, avec promenade d'hiver aller-retour : on fait demi-tour quand on veut."
+    },
+    {
+     "nom": "Raquettes en Vallunga",
+     "texte": "Des traces réservées aux raquettes."
+    },
+    {
+     "nom": "Sentier de la Coupe du monde",
+     "texte": "Un parcours à thème avec audioguide, au départ du centre ; vérifier l'ouverture en hiver."
+    },
+    {
+     "nom": "Luge et ski de fond",
+     "texte": "Piste de luge éclairée et réseau de fond dans la vallée."
+    }
+   ]
+  }
  }
 }
