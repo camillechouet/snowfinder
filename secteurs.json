@@ -12472,5 +12472,367 @@
     }
    ]
   }
+ },
+ "Schladming": {
+  "titre": "Schladming, Rohrmoos ou Untertal ?",
+  "intro": "La ville au pied de la Planai, le plateau de Rohrmoos au-dessus, ou le calme de la vallée de l'Untertal.",
+  "villages": [
+   {
+    "nom": "Schladming centre",
+    "alt": "745 m",
+    "texte": "La ville elle-même, avec le départ de la télécabine de la Planai.",
+    "pour": "La vie en ville et les remontées à portée",
+    "services": "Commerces, restaurants",
+    "acces": "Télécabine de la Planai"
+   },
+   {
+    "nom": "Rohrmoos",
+    "alt": "",
+    "texte": "Plateau ensoleillé au-dessus de la ville, au pied de la Hochwurzen. Plusieurs hébergements sont directement au bord des pistes, avec vue sur le massif du Dachstein.",
+    "pour": "Le ski aux pieds au calme",
+    "pistes": "Ski aux pieds possible",
+    "cadre": "Plateau ensoleillé, vue sur le Dachstein",
+    "acces": "Bus des remontées, accès direct aux pistes"
+   },
+   {
+    "nom": "Untertal",
+    "alt": "",
+    "texte": "Vallée tranquille et nature, avec une piste de ski de fond et une promenade vers le fond de la vallée.",
+    "pour": "Le silence et le ski de fond",
+    "cadre": "Vallée préservée",
+    "acces": "Skibus vers la Planai et la Hochwurzen"
+   }
+  ],
+  "balades": {
+   "resume": "De quoi marcher chaque jour sans skis, entre plateau, vallée et gorge.",
+   "paysage": "Le Dachstein en toile de fond.",
+   "liste": [
+    {
+     "nom": "Sentier des quatre saisons",
+     "texte": "À Rohrmoos, damé chaque jour ; accessible en bus."
+    },
+    {
+     "nom": "Planai West et gorge du Talbach",
+     "texte": "Retour vers Schladming par le Spreitzweg, très ensoleillé l'après-midi."
+    },
+    {
+     "nom": "Boucle de Rohrmoos",
+     "texte": "Depuis Untertal-Dorf, montée vers le plateau ensoleillé."
+    },
+    {
+     "nom": "Planai",
+     "texte": "Promenade hivernale entre la station haute de la télécabine et la station intermédiaire."
+    }
+   ]
+  }
+ },
+ "Klosters": {
+  "titre": "Klosters Platz ou Klosters Dorf ?",
+  "intro": "Deux quartiers reliés par bus, chacun avec sa gare et sa montagne.",
+  "villages": [
+   {
+    "nom": "Klosters Platz",
+    "alt": "",
+    "texte": "Le centre le plus animé, avec la plupart des hôtels, les boutiques et les restaurants. Départ du téléphérique de la Gotschna vers le domaine de la Parsenn.",
+    "pour": "Skier la Parsenn et vivre au centre",
+    "services": "Commerces, restaurants, gare",
+    "acces": "Téléphérique de la Gotschna"
+   },
+   {
+    "nom": "Klosters Dorf",
+    "alt": "",
+    "texte": "Quartier plus calme, au pied de la télécabine de la Madrisa, un domaine aux pentes douces apprécié des familles.",
+    "pour": "Les familles et les débutants",
+    "cadre": "Ambiance paisible",
+    "services": "Gare",
+    "acces": "Télécabine de la Madrisa, bus gratuit vers Platz"
+   }
+  ],
+  "balades": {
+   "resume": "Un vrai programme pour les non-skieurs, avec un accès facile en train.",
+   "paysage": "Les montagnes du Prättigau.",
+   "liste": [
+    {
+     "nom": "Madrisa à pied",
+     "texte": "Itinéraires de marche hivernale et de raquettes en altitude."
+    },
+    {
+     "nom": "Luge vers Saas",
+     "texte": "Descente de 7,7 km depuis la Madrisa, quand l'enneigement le permet."
+    },
+    {
+     "nom": "Patinage",
+     "texte": "Patinoire en hiver."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes de fond autour de Klosters."
+    }
+   ]
+  }
+ },
+ "Kaltenbach": {
+  "titre": "Kaltenbach ou un village voisin ?",
+  "intro": "Un village de fond de vallée au pied de la télécabine du Hochzillertal, entouré de villages plus tranquilles.",
+  "villages": [
+   {
+    "nom": "Kaltenbach",
+    "alt": "560 m",
+    "texte": "Au départ de la télécabine du Hochzillertal. Certains hébergements sont à quelques minutes à pied de la gare de départ, d'autres au bord de la piste de retour en vallée.",
+    "pour": "Monter sur les pistes sans voiture",
+    "pistes": "Quelques adresses au bord de la piste de vallée",
+    "acces": "Télécabine du Hochzillertal"
+   },
+   {
+    "nom": "Stumm",
+    "alt": "",
+    "texte": "Village voisin, à environ 2 km de la télécabine.",
+    "pour": "Un séjour au calme, près du domaine",
+    "cadre": "Village de la vallée du Zillertal",
+    "acces": "Skibus gratuit jusqu'à la télécabine"
+   }
+  ],
+  "balades": {
+   "resume": "Environ 50 km de chemins d'hiver préparés dans le secteur Fügen-Kaltenbach.",
+   "paysage": "La vallée du Zillertal et ses forêts de sapins.",
+   "liste": [
+    {
+     "nom": "Schwarzachalm",
+     "texte": "Côté Gerlos (voiture) : marche facile d'environ 5 km jusqu'à l'alpage, retour en luge si la neige le permet."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties guidées possibles."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Plusieurs pistes dans le secteur, dont le Spieljoch."
+    },
+    {
+     "nom": "Winteralpinsteig",
+     "texte": "Itinéraire alpin d'hiver près du Wimbachexpress, pour marcheurs équipés et aguerris."
+    }
+   ]
+  }
+ },
+ "Hochfügen": {
+  "balades": {
+   "resume": "Un hameau d'altitude à environ 1500 m, où l'on trouve des hôtels, appartements et chalets directement au bord des pistes, ainsi qu'un hébergement de groupes skis aux pieds.",
+   "paysage": "Alpages enneigés des Alpes du Zillertal.",
+   "liste": [
+    {
+     "nom": "Marche et raquettes",
+     "texte": "Chemins d'hiver au départ de la station."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste éclairée le soir, appréciée des familles."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Boucle d'altitude."
+    },
+    {
+     "nom": "Patinage",
+     "texte": "Patinoire devant la Montana-Alm."
+    }
+   ]
+  }
+ },
+ "Maria Alm": {
+  "titre": "Maria Alm, Aberg ou Hinterthal ?",
+  "intro": "Le village et son clocher, les pentes de l'Aberg ou le hameau de Hinterthal, reliés par skibus.",
+  "villages": [
+   {
+    "nom": "Maria Alm village",
+    "alt": "802 m",
+    "texte": "Le cœur du village, avec la télécabine du Natrun.",
+    "pour": "Tout faire à pied",
+    "cadre": "Face au massif de la Steinernes Meer",
+    "services": "Commerces, hôtels, restaurants",
+    "acces": "Télécabine Natrunbahn au centre"
+   },
+   {
+    "nom": "Aberg / Natrun",
+    "alt": "",
+    "texte": "Des adresses au bord des pistes, dont des fermes et chalets où l'on part skis aux pieds.",
+    "pour": "Le ski aux pieds",
+    "pistes": "Ski aux pieds possible",
+    "acces": "Skibus"
+   },
+   {
+    "nom": "Hinterthal",
+    "alt": "",
+    "texte": "Hameau plus retiré, proche de la nature, avec la piste de luge de la Jufenalm.",
+    "pour": "Le calme et les paysages",
+    "cadre": "Au pied du Hochkönig",
+    "acces": "Skibus vers Maria Alm"
+   }
+  ],
+  "balades": {
+   "resume": "Un large réseau de chemins d'hiver damés ou déneigés pour les non-skieurs.",
+   "paysage": "Les parois du Hochkönig et de la Steinernes Meer.",
+   "liste": [
+    {
+     "nom": "Boucle du Natrun",
+     "texte": "Promenade au départ du village."
+    },
+    {
+     "nom": "Boucle du golf",
+     "texte": "Balade tranquille."
+    },
+    {
+     "nom": "Luge de la Jufenalm",
+     "texte": "Piste naturelle de 2,5 km sur un versant nord."
+    },
+    {
+     "nom": "Autres plaisirs",
+     "texte": "Ski de fond, patinage et promenade en traîneau à chevaux."
+    }
+   ]
+  }
+ },
+ "Flachau": {
+  "titre": "Flachau ou Flachauwinkl ?",
+  "intro": "Le village principal avec ses services, ou le secteur de Flachauwinkl, un peu plus haut dans la vallée.",
+  "villages": [
+   {
+    "nom": "Flachau village",
+    "alt": "925 m",
+    "texte": "Le centre, avec la télécabine Space Jet, des pistes d'apprentissage et l'après-ski. Certaines adresses sont au bord des pistes, d'autres à quelques minutes à pied.",
+    "pour": "Les familles et ceux qui veulent de l'animation",
+    "pistes": "Adresses au bord des pistes ou toutes proches",
+    "services": "Écoles de ski, location, restaurants",
+    "acces": "Space Jet 1, skibus"
+   },
+   {
+    "nom": "Flachauwinkl",
+    "alt": "",
+    "texte": "Secteur plus tranquille, connu pour le grand snowpark Absolut Park, avec des appartements proches des remontées.",
+    "pour": "Les freestyleurs et le calme",
+    "pistes": "Adresses à environ 100 m d'un télésiège selon l'hébergement",
+    "cadre": "Fond de vallée",
+    "acces": "Remontées de Flachauwinkl"
+   }
+  ],
+  "balades": {
+   "resume": "Une quarantaine de kilomètres de chemins d'hiver et plusieurs pistes de luge.",
+   "paysage": "La vallée et les montagnes de la Salzburger Sportwelt.",
+   "liste": [
+    {
+     "nom": "Marche et raquettes",
+     "texte": "Chemins balisés dans et autour du village."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Sattelbauer, Brennhütte, Munzenhof ou Winklalm, dont certaines en soirée."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Piste de la Tauern."
+    },
+    {
+     "nom": "Détente",
+     "texte": "Traîneau à chevaux et thermes Amadé à quelques minutes en voiture."
+    }
+   ]
+  }
+ },
+ "Lauchernalp": {
+  "titre": "Sur l'alpage ou dans la vallée ?",
+  "intro": "Dormir en altitude sans voitures en hiver, ou dans les villages du Lötschental.",
+  "villages": [
+   {
+    "nom": "Lauchernalp",
+    "alt": "1970 m",
+    "texte": "Terrasse d'altitude face au Bietschhorn, avec des chalets accessibles en hiver uniquement par le téléphérique. Selon l'adresse, on rejoint les remontées à skis ou en quelques minutes à pied.",
+    "pour": "Le dépaysement et le calme en altitude",
+    "pistes": "Certains chalets accessibles à skis",
+    "cadre": "Balcon ensoleillé, grande vue",
+    "acces": "Téléphérique depuis Wiler"
+   },
+   {
+    "nom": "Wiler",
+    "alt": "",
+    "texte": "Village de vallée au départ du téléphérique de la Lauchernalp.",
+    "pour": "Garder la voiture et profiter des traditions",
+    "cadre": "Vallée aux traditions fortes (masques Tschäggättä au carnaval)",
+    "acces": "Téléphérique ; bus depuis la gare de Goppenstein"
+   }
+  ],
+  "balades": {
+   "resume": "Une vallée préservée, parfaite pour marcher loin de l'agitation.",
+   "paysage": "Le Bietschhorn et le Langgletscher au fond de la vallée.",
+   "liste": [
+    {
+     "nom": "Lauchernalp – Kippel",
+     "texte": "Descente à pied jusqu'au village, avec vue sur la vallée."
+    },
+    {
+     "nom": "Luge vers Wiler",
+     "texte": "Longue descente depuis la station haute du téléphérique."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes dans le fond de vallée vers la Fafleralp."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Itinéraires dans la neige."
+    }
+   ]
+  }
+ },
+ "Obersaxen Mundaun": {
+  "titre": "Meierhof, Surcuolm ou Vella ?",
+  "intro": "Un domaine étiré entre les hameaux d'Obersaxen, le Piz Mundaun et le Val Lumnezia.",
+  "villages": [
+   {
+    "nom": "Obersaxen Meierhof",
+    "alt": "1280 m",
+    "texte": "Village central d'Obersaxen, entouré de nombreux hameaux et de maisons walser, avec une remontée vers Kartitscha.",
+    "pour": "Un séjour village et ski",
+    "cadre": "Hameaux walser",
+    "acces": "Remontée Meierhof – Kartitscha"
+   },
+   {
+    "nom": "Surcuolm / Valata",
+    "alt": "",
+    "texte": "Secteur côté Piz Mundaun, avec la remontée Valata – Cuolm Sura et le départ de la grande luge vers la vallée.",
+    "pour": "Le calme et la luge",
+    "cadre": "Petits villages au pied du Piz Mundaun",
+    "acces": "Valata – Cuolm Sura"
+   },
+   {
+    "nom": "Vella",
+    "alt": "",
+    "texte": "Village du Val Lumnezia, avec sa remontée vers Triel.",
+    "pour": "Découvrir le Val Lumnezia",
+    "services": "Hôtels, pensions",
+    "acces": "Remontée Vella – Triel"
+   }
+  ],
+  "balades": {
+   "resume": "Un terrain de jeu rare pour la marche d'hiver et la luge.",
+   "paysage": "Vue sur le Piz Mundaun et les vallées de la Surselva.",
+   "liste": [
+    {
+     "nom": "Boucle d'Affeier",
+     "texte": "Facile, 4,3 km entre les hameaux."
+    },
+    {
+     "nom": "Via Mundaun",
+     "texte": "Trois jours de marche d'hiver autour du Piz Mundaun."
+    },
+    {
+     "nom": "Luge Kartitscha – Meierhof",
+     "texte": "Environ 4 km."
+    },
+    {
+     "nom": "Luge Cuolm Sura – Ilanz",
+     "texte": "Près de 9 km par Surcuolm et Flond."
+    }
+   ]
+  }
  }
 }
