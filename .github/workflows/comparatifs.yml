@@ -38,6 +38,10 @@ jobs:
             echo "✓ Pas de changement"
           else
             git commit -m "🤖 Régénération des comparatifs"
-            git pull --rebase
-            git push
+            for i in 1 2 3 4 5; do
+              git pull --rebase -X theirs origin main && git push && exit 0
+              git rebase --abort || true
+              sleep 15
+            done
+            exit 1
           fi
