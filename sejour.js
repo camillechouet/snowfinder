@@ -120,7 +120,8 @@
     }
 
     function place(bar) {
-      var anchor = document.querySelector(".heb-list")                // MountainSummer : page Hébergement
+      var anchor = document.querySelector(".sej-ancre")               // SnowFinder : fiche station, au-dessus des cartes Booking / Expedia
+        || document.querySelector(".heb-list")                        // MountainSummer : page Hébergement
         || document.querySelector(".booking-cta")                       // SnowFinder : fiche station
         || document.querySelector(".sfo-stay");                         // SnowFinder : articles et duels
       if (!anchor) {                                                    // MountainSummer : bloc « Où dormir » (bouton hébergements)

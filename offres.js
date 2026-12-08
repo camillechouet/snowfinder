@@ -17,7 +17,7 @@
     // Sélecteur de dates de séjour (sejour.js) : complète les liens Booking / Expedia avec les dates et le nombre de voyageurs.
     if (!document.querySelector("script[src*='sejour.js']")) {
       var sj = document.createElement("script");
-      sj.src = "/sejour.js?v=1"; sj.async = true;
+      sj.src = "/sejour.js?v=2"; sj.async = true;
       sj.setAttribute("data-season", "winter"); sj.setAttribute("data-accent", "#ff7a1a");
       document.head.appendChild(sj);
     }

@@ -3294,25 +3294,12 @@ def render_secteurs_html(s):
     def _reperes(v):
         return ''.join(f'<li style="margin-top:3px"><strong>{lib} :</strong> {v[k]}</li>' for k, lib in reperes if v.get(k))
 
-    def _resa(v):
-        # Lien d'affiliation Booking vers le secteur (seulement si le nom à chercher est renseigné : clé « resa »)
-        if not v.get('resa'):
-            return ''
-        from urllib.parse import quote
-        pays = {"ES": "espagne", "AD": "andorre", "CH": "suisse", "IT": "italie", "DE": "allemagne", "LI": "liechtenstein", "AT": "autriche", "SI": "slovenie"}.get(s.get('pays'), "france")
-        cible = f"https://www.booking.com/searchresults.fr.html?ss={quote(v['resa'] + ' ' + pays)}&lang=fr"
-        sid = re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', v['resa']).encode('ascii', 'ignore').decode().lower()).strip('-')
-        return (f'<a href="{BOOKING_CJ}?sid=secteur-{sid}&url={quote(cible, safe="")}" target="_blank" rel="noopener sponsored" '
-                'style="display:inline-block;margin-top:8px;font-size:.76rem;font-weight:700;background:#12365a;color:#fff;border-radius:8px;padding:8px 12px;text-decoration:none">'
-                '🏨 Voir les logements ici (Booking, lien partenaire)</a>')
-
     cartes = ''.join(
         '<div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px">'
         f'<div style="font-weight:700;font-size:.88rem">{v["nom"]} <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· {v["alt"]}</span></div>'
         f'<p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">{v["texte"]}</p>'
         + (f'<ul style="list-style:none;padding:0;margin:6px 0 0;font-size:.76rem;line-height:1.5;color:var(--text-mid)">{_reperes(v)}</ul>' if _reperes(v) else '') +
         f'<p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> {v["pour"]}</p>'
-        + _resa(v) +
         '</div>' for v in info.get('villages', []))
     tableau = ''
     t = info.get('tableau')
@@ -5145,7 +5132,7 @@ function closeStation(){{
       {liens_officiels_html}
 
       <!-- BOOKING / EXPEDIA — style index -->
-      <div style="border-radius:16px;overflow:hidden;box-shadow:0 8px 28px rgba(13,34,64,.18);margin-bottom:16px">
+      <div class="sej-ancre" style="border-radius:16px;overflow:hidden;box-shadow:0 8px 28px rgba(13,34,64,.18);margin-bottom:16px">
 
         <a href="{booking_url}" target="_blank" rel="noopener sponsored"
            style="display:block;text-decoration:none;overflow:hidden;position:relative"
