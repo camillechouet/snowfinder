@@ -17761,5 +17761,329 @@
     }
    ]
   }
+ },
+ "Schwemmalm": {
+  "titre": "Kuppelwies ou les villages du Val d'Ultimo",
+  "intro": "La télécabine part de Kuppelwies ; un bus assure le rôle de ski-bus entre les villages de la vallée.",
+  "villages": [
+   {
+    "nom": "Kuppelwies",
+    "alt": "1145 m",
+    "texte": "Hameau au bord du lac de Zoggl, au départ de la télécabine, avec quelques hôtels et résidences à pied ou à courte distance. En quelques minutes de télécabine on est sur les pistes.",
+    "pour": "Rejoindre les pistes sans voiture",
+    "pistes": "Départ de la télécabine de la Schwemmalm",
+    "services": "Patinoire près du lac, pistes de fond au départ",
+    "cadre": "Lac et forêts"
+   },
+   {
+    "nom": "St. Walburg et vallée",
+    "alt": "",
+    "texte": "St. Walburg, St. Pankraz, St. Nikolaus et St. Gertraud proposent un choix plus large d'hébergements, dont hôtels familiaux et fermes.",
+    "pour": "Familles et amateurs de calme",
+    "pistes": "Ski-bus jusqu'à Kuppelwies",
+    "services": "Hôtels, appartements, fermes-vacances",
+    "cadre": "Vallée préservée près de Merano",
+    "acces": "Bus régulier vers la télécabine ; vérifier l'arrêt le plus proche"
+   },
+   {
+    "nom": "Au bord des pistes (Breiteben)",
+    "alt": "",
+    "texte": "Hébergement ski aux pieds près du départ de Breiteben.",
+    "pour": "Priorité au ski",
+    "pistes": "Directement sur la piste"
+   }
+  ],
+  "balades": {
+   "resume": "La vallée se prête bien aux séjours calmes, avec ou sans skis.",
+   "paysage": "Forêts de conifères, fermes d'altitude et lac de Zoggl.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Itinéraires au départ des fermes et autour de la Schwemmalm."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes de Kuppelwies à St. Nikolaus puis vers St. Gertraud."
+    },
+    {
+     "nom": "Patinoire de Kuppelwies",
+     "texte": "Patin et curling près du lac."
+    },
+    {
+     "nom": "Luge et marche d'hiver",
+     "texte": "À pratiquer dans la vallée."
+    }
+   ]
+  }
+ },
+ "Hochoetz": {
+  "titre": "Oetz ou Ochsengarten",
+  "intro": "Deux bases bien différentes : le village d'Oetz au fond de la vallée avec sa télécabine, ou le hameau d'Ochsengarten en altitude, entre Hochoetz et Kühtai.",
+  "villages": [
+   {
+    "nom": "Oetz",
+    "alt": "820 m",
+    "texte": "Village principal à l'entrée de l'Ötztal, avec la télécabine Acherkogel et des ski-bus dans le village.",
+    "pour": "Vie de village et accès à toute la vallée",
+    "pistes": "Télécabine au départ du village",
+    "services": "Commerces, hôtels, ski-bus fréquents",
+    "cadre": "Près du lac de Piburg"
+   },
+   {
+    "nom": "Ochsengarten",
+    "alt": "env. 1520 m",
+    "texte": "Petit village d'altitude avec chalets, appartements et auberges, dont certains tout près des pistes.",
+    "pour": "Calme et ski proche de la porte",
+    "pistes": "Départ tout proche pour plusieurs adresses ; Kühtai à environ 7 km",
+    "services": "Navettes gratuites vers Kühtai",
+    "cadre": "Ambiance d'alpage"
+   }
+  ],
+  "balades": {
+   "resume": "Beaucoup d'activités d'hiver sans les skis.",
+   "paysage": "Forêts d'arolles, lac de Piburg et Alpes de l'Ötztal.",
+   "liste": [
+    {
+     "nom": "Rotes Wandl",
+     "texte": "Balade d'environ 40 minutes en forêt d'arolles jusqu'à une plateforme panoramique, à Hochoetz."
+    },
+    {
+     "nom": "Lac de Piburg",
+     "texte": "Marche d'hiver depuis Oetz ; patin sur glace naturelle quand les conditions le permettent."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste éclairée à Piburg et pistes à Ochsengarten (Feldringalm, Marlstein)."
+    },
+    {
+     "nom": "Chemin panoramique",
+     "texte": "Au départ du restaurant panoramique de Hochoetz, en deux niveaux."
+    }
+   ]
+  }
+ },
+ "Sonnenkopf (Klösterle)": {
+  "balades": {
+   "resume": "Domaine de neige naturelle dont la télécabine part de Danöfen. On loge à Klösterle, Wald am Arlberg ou Braz, dans le Klostertal, avec l'Arlberg tout proche.",
+   "paysage": "Vallée du Klostertal et vue à 360° depuis le Muttjöchle.",
+   "liste": [
+    {
+     "nom": "Muttjöchle",
+     "texte": "Randonnée d'hiver jusqu'à un sommet à 2074 m, avec la télécabine pour monter."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste d'environ 2 km au Sonnenkopf, entre arrivée et station intermédiaire, location au départ."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties libres ou guidées."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes à Klösterle, Wald, Dalaas et Braz."
+    }
+   ]
+  }
+ },
+ "Espot": {
+  "balades": {
+   "resume": "Pas d'hébergement sur les pistes : on dort au village d'Espot, à environ 2 km de la station, ou dans la vallée. Village de montagne calme, bon pour couples et familles.",
+   "paysage": "Porte d'entrée du parc national d'Aigüestortes i Estany de Sant Maurici.",
+   "liste": [
+    {
+     "nom": "Estany de Sant Maurici",
+     "texte": "Sortie raquettes vers le lac, avec montée en taxi 4x4 organisée depuis le village selon les conditions."
+    },
+    {
+     "nom": "Cascade et lac de Ratera",
+     "texte": "Parcours raquettes plus long dans le parc, à faire avec un guide de préférence."
+    },
+    {
+     "nom": "Village d'Espot",
+     "texte": "Architecture de montagne traditionnelle au bord de la rivière."
+    },
+    {
+     "nom": "Sorties guidées",
+     "texte": "Itinéraires raquettes faciles, dont des formules pour enfants."
+    }
+   ]
+  }
+ },
+ "Port del Comte": {
+  "titre": "Au pied des pistes ou à Sant Llorenç",
+  "intro": "On loge soit à la station même, sur la commune de La Coma i la Pedra, soit dans la vallée à Sant Llorenç de Morunys.",
+  "villages": [
+   {
+    "nom": "Port del Comte (station)",
+    "alt": "env. 1700 m",
+    "texte": "Hôtels, appartements et chalets, certains au pied des pistes, d'autres dans l'urbanisation à quelques centaines de mètres ou un peu plus.",
+    "pour": "Familles qui veulent limiter la voiture",
+    "pistes": "Pied des pistes pour plusieurs adresses ; vérifier la distance",
+    "services": "Restauration, école de ski",
+    "cadre": "Prépyrénée catalan"
+   },
+   {
+    "nom": "Sant Llorenç de Morunys",
+    "alt": "",
+    "texte": "Village au bord du lac de la Llosa del Cavall, avec hôtels, appartements et maisons rurales.",
+    "pour": "Vie de village et séjour en maison rurale",
+    "pistes": "Trajet par la route jusqu'à la station",
+    "services": "Commerces et restaurants",
+    "cadre": "Vall de Lord"
+   }
+  ],
+  "balades": {
+   "resume": "La station propose des activités pour ceux qui ne skient pas.",
+   "paysage": "Montagnes du Prépyrénée et vallée de Lord.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Circuits balisés de plusieurs niveaux."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste de luge à la station."
+    },
+    {
+     "nom": "Espace enfants",
+     "texte": "Aire de jeux et trampolines."
+    },
+    {
+     "nom": "Sant Llorenç de Morunys",
+     "texte": "Découverte du village et du lac."
+    }
+   ]
+  }
+ },
+ "Zugspitze": {
+  "titre": "Garmisch, Grainau ou le lac Eibsee",
+  "intro": "Le train à crémaillère relie Garmisch-Partenkirchen, Grainau et l'Eibsee au plateau de la Zugspitze ; un téléphérique part aussi de l'Eibsee.",
+  "villages": [
+   {
+    "nom": "Garmisch-Partenkirchen",
+    "alt": "708 m",
+    "texte": "La ville la plus animée, départ du train à crémaillère.",
+    "pour": "Commerces, restaurants et séjour sans voiture",
+    "pistes": "Train jusqu'au plateau de la Zugspitze",
+    "services": "Offre complète d'hébergements et de commerces",
+    "acces": "Gare du Zugspitzbahn au centre"
+   },
+   {
+    "nom": "Grainau",
+    "alt": "",
+    "texte": "Village au pied de la montagne, desservi par le train à crémaillère ; hébergements dont un camping avec locations.",
+    "pour": "Calme et accès direct au train",
+    "pistes": "Gare du train à crémaillère",
+    "cadre": "Face au Wetterstein"
+   },
+   {
+    "nom": "Eibsee",
+    "alt": "",
+    "texte": "Hôtel au bord du lac, au pied du téléphérique de la Zugspitze.",
+    "pour": "Parenthèse nature",
+    "pistes": "Téléphérique et train au départ",
+    "cadre": "Lac entouré de forêts"
+   }
+  ],
+  "balades": {
+   "resume": "Le sommet se visite très bien sans skis.",
+   "paysage": "Panorama depuis le point culminant d'Allemagne (2962 m) et lac Eibsee en contrebas.",
+   "liste": [
+    {
+     "nom": "Tour en trois remontées",
+     "texte": "Train à crémaillère, télécabine du glacier et téléphérique de la Zugspitze en circuit."
+    },
+    {
+     "nom": "Tour de l'Eibsee",
+     "texte": "Chemin d'environ 7,5 km autour du lac, praticable en hiver selon les conditions."
+    },
+    {
+     "nom": "Zugspitzplatt",
+     "texte": "Plateau à environ 2600 m, avec village d'igloos en saison."
+    },
+    {
+     "nom": "Garmisch-Partenkirchen",
+     "texte": "Flânerie en ville."
+    }
+   ]
+  }
+ },
+ "Abetone": {
+  "titre": "Centre, Le Regine ou Val di Luce",
+  "intro": "Plusieurs bases autour du col de l'Abetone, qui ne se valent pas selon le type de séjour.",
+  "villages": [
+   {
+    "nom": "Abetone centre",
+    "alt": "1388 m",
+    "texte": "Le village du col, avec restaurants, bars et accès rapide aux départs ; plusieurs hôtels permettent de rejoindre les pistes en quelques minutes à pied.",
+    "pour": "Tout faire à pied",
+    "pistes": "Départs proches",
+    "services": "Commerces, restaurants, bars"
+   },
+   {
+    "nom": "Le Regine",
+    "alt": "",
+    "texte": "Hameau plus tranquille, près de la piste Chierroni et de son télésiège.",
+    "pour": "Familles",
+    "pistes": "Quelques hôtels près du télésiège",
+    "cadre": "Calme"
+   },
+   {
+    "nom": "Val di Luce",
+    "alt": "env. 1500 m",
+    "texte": "Vallée latérale à l'ambiance plus nature, avec hôtel spa, résidences et appartements, certains directement sur les pistes.",
+    "pour": "Couples, familles, ski aux pieds",
+    "pistes": "Plusieurs hébergements face aux pistes",
+    "services": "Spa au Val di Luce Resort",
+    "cadre": "Amphithéâtre naturel"
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes, refuges et détente complètent le ski.",
+   "paysage": "Forêts et sommets de l'Apennin toscan.",
+   "liste": [
+    {
+     "nom": "Sentiero del Maiori",
+     "texte": "Boucle de ski de fond en forêt, à courte distance du village."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties autour du col et du Val di Luce."
+    },
+    {
+     "nom": "Spa du Val di Luce",
+     "texte": "Soins et détente."
+    },
+    {
+     "nom": "Refuges",
+     "texte": "Pauses gourmandes en altitude."
+    }
+   ]
+  }
+ },
+ "Gargellen": {
+  "balades": {
+   "resume": "Village de montagne au bout d'une haute vallée du Montafon, à 1423 m. Plusieurs hôtels et appartements sont ski aux pieds ou à quelques minutes des remontées.",
+   "paysage": "Haute vallée calme à la frontière suisse.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties dans la neige autour du village."
+    },
+    {
+     "nom": "Ski de randonnée",
+     "texte": "Nombreux sommets à gravir en peaux de phoque, de préférence avec un guide."
+    },
+    {
+     "nom": "Détente",
+     "texte": "Plusieurs hôtels disposent d'un spa."
+    },
+    {
+     "nom": "Montafon",
+     "texte": "Découverte de la vallée et de son programme d'hiver."
+    }
+   ]
+  }
  }
 }
