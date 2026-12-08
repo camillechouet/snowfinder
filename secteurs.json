@@ -3837,7 +3837,7 @@
     "nom": "Le Mont Rond",
     "alt": "1 350 m",
     "texte": "Départ du télésiège du Mont Rond et boucle de ski de fond gratuite.",
-    "pour": "Skiers et fondeurs"
+    "pour": "Skieurs et fondeurs"
    },
    {
     "nom": "La Boulangère",
@@ -3897,6 +3897,306 @@
     {
      "nom": "Ax-les-Thermes",
      "texte": "Balade en ville et détente dans la cité thermale."
+    }
+   ]
+  }
+ },
+ "Aussois": {
+  "balades": {
+   "resume": "Forts, forêts de pins et grands panoramas : des balades d'hiver au départ du village.",
+   "paysage": "La Dent Parrachée, les sommets de la Vanoise, la vallée de la Maurienne et les forts de l'Esseillon.",
+   "liste": [
+    {
+     "nom": "Sentier de découverte",
+     "texte": "Boucle balisée n°5 d'environ 2,8 km (1 h 30), non damée, avec vue sur les forts. Un passage étroit vers le fort Marie-Christine peut être verglacé : prévoir bâtons et crampons ou raquettes."
+    },
+    {
+     "nom": "Piste Blanche vers le Monolithe",
+     "texte": "Itinéraire damé et balisé d'environ 7,5 km au départ de la Croix d'Aussois, jusqu'à l'aiguille rocheuse de Sardières, haute de 93 m, en pleine forêt."
+    },
+    {
+     "nom": "Forts de l'Esseillon",
+     "texte": "Un ensemble de fortifications remarquable, à découvrir lors d'une sortie en raquettes."
+    }
+   ]
+  }
+ },
+ "Sainte-Foy-Tarentaise": {
+  "titre": "La station ou les villages ?",
+  "intro": "La station et le village de Sainte-Foy sont deux lieux distincts, à quelques kilomètres l'un de l'autre.",
+  "villages": [
+   {
+    "nom": "La station (Bonconseil)",
+    "alt": "1 550 m",
+    "texte": "Le départ des remontées et de plusieurs itinéraires raquettes, avec hébergements et commerces.",
+    "pour": "Skier au départ du logement"
+   },
+   {
+    "nom": "Le chef-lieu et les hameaux",
+    "alt": "En contrebas",
+    "texte": "Le village et ses hameaux traditionnels, comme La Masure ou Le Miroir.",
+    "pour": "Le patrimoine et le calme"
+   }
+  ],
+  "balades": {
+   "resume": "Huit itinéraires raquettes balisés, entre forêts et hameaux.",
+   "paysage": "Forêts de mélèzes et d'épicéas, hameaux d'altitude et sommets de Haute-Tarentaise.",
+   "liste": [
+    {
+     "nom": "Bonconseil",
+     "texte": "Itinéraire balisé de difficulté modérée, en forêt, au départ de la station."
+    },
+    {
+     "nom": "Plan Bois",
+     "texte": "Depuis la chapelle Notre-Dame de Bonconseil jusqu'au haut du télésiège de Plan Bois et ses restaurants d'altitude."
+    },
+    {
+     "nom": "La Masure",
+     "texte": "Un itinéraire noir à travers la forêt jusqu'au hameau, avec retour possible en navette."
+    },
+    {
+     "nom": "Le Monal",
+     "texte": "Le célèbre hameau classé, face au Mont Pourri : en hiver, à découvrir avec un accompagnateur."
+    }
+   ]
+  }
+ },
+ "Bonneval-sur-Arc": {
+  "titre": "Vieux village, Tralenta ou L'Écot ?",
+  "intro": "Un village classé parmi les Plus Beaux Villages de France, une station à part et un hameau hors du temps.",
+  "villages": [
+   {
+    "nom": "Le vieux village",
+    "alt": "1 800 m",
+    "texte": "Le cœur ancien préservé, avec ses maisons de pierre.",
+    "pour": "Le charme authentique"
+   },
+   {
+    "nom": "Tralenta",
+    "alt": "Juste en amont",
+    "texte": "Le hameau où la station a été créée en 1968, au départ du ski.",
+    "pour": "Être près des pistes"
+   },
+   {
+    "nom": "L'Écot",
+    "alt": "Environ 2 000 m",
+    "texte": "Hameau classé tout au bout de la vallée ; en hiver on le rejoint à pied ou en raquettes.",
+    "pour": "But de balade"
+   }
+  ],
+  "balades": {
+   "resume": "La balade vers L'Écot est à elle seule une raison de venir.",
+   "paysage": "Une vallée de haute montagne aux portes du Parc national de la Vanoise, le long de l'Arc.",
+   "liste": [
+    {
+     "nom": "Le hameau de L'Écot",
+     "texte": "Depuis Tralenta, en remontant l'Arc : environ 200 m de dénivelé, compter 3 h à 3 h 30 aller-retour en raquettes. Se renseigner sur les conditions avant de partir."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "Raquettes avec moniteurs ou guides, autour de la nature et de l'histoire locale. L'Écot a servi de décor au film « Belle et Sébastien »."
+    }
+   ]
+  }
+ },
+ "Les Karellis": {
+  "balades": {
+   "resume": "24 km d'itinéraires balisés à pied ou en raquettes.",
+   "paysage": "Forêts, points de vue et panorama sur la vallée de la Maurienne.",
+   "liste": [
+    {
+     "nom": "Vers Albanne",
+     "texte": "Balade vers le village voisin, à pied, en raquettes ou à ski de fond."
+    },
+    {
+     "nom": "La Ponsonnière",
+     "texte": "Un itinéraire piéton proposé par la station."
+    },
+    {
+     "nom": "Bec de l'Aigle",
+     "texte": "Une randonnée en raquettes."
+    },
+    {
+     "nom": "Télésiège de Vinouve",
+     "texte": "Accessible aux piétons, il mène à des sentiers avec vue sur la Maurienne."
+    }
+   ]
+  }
+ },
+ "Piau-Engaly": {
+  "titre": "La station ou la vallée ?",
+  "intro": "La station est en altitude ; les villages d'Aragnouet sont plus bas, dans la vallée d'Aure.",
+  "villages": [
+   {
+    "nom": "Piau-Engaly",
+    "alt": "1 850 m",
+    "texte": "Station piétonne au pied des pistes, dans un cirque, avec commerces, restaurants et espace aqualudique.",
+    "pour": "Le ski aux pieds"
+   },
+   {
+    "nom": "Les villages d'Aragnouet",
+    "alt": "Dans la vallée",
+    "texte": "Le Plan, Eget et Fabian : des hameaux au caractère préservé, avec la chapelle des Templiers au Plan.",
+    "pour": "Le patrimoine et le calme, avec une voiture"
+   }
+  ],
+  "balades": {
+   "resume": "Même sans ski, on prend de la hauteur grâce au télésiège ouvert aux piétons.",
+   "paysage": "Paysages d'altitude entre le Pic de Piau et la vallée du Badet.",
+   "liste": [
+    {
+     "nom": "Sentiers par le télésiège du Campbielh",
+     "texte": "Itinéraires piétons et raquettes réservés aux non-skieurs, avec forfait piéton."
+    },
+    {
+     "nom": "Belvédères de Piau",
+     "texte": "Des points de vue aménagés avec tables de pique-nique, repérés sur le plan des pistes."
+    },
+    {
+     "nom": "Vallée du Badet",
+     "texte": "Sorties raquettes avec un accompagnateur, dans le secteur du Parc national des Pyrénées."
+    },
+    {
+     "nom": "Raquettes en nocturne",
+     "texte": "Sorties encadrées à la découverte des métiers de la nuit sur la station."
+    }
+   ]
+  }
+ },
+ "Praz-sur-Arly": {
+  "balades": {
+   "resume": "Deux jolis parcours raquettes balisés, en accès libre, au départ du village et des hauteurs.",
+   "paysage": "Forêts, clairières et hameaux, avec vue sur les Aravis et la vallée de l'Arly.",
+   "liste": [
+    {
+     "nom": "Circuit des Evettes",
+     "texte": "Environ 1 h 50 aller-retour, à partir de 10 ans. Départ par le télésiège de la Rosière (accès piéton payant), les Bernards ou le parking des Grabilles."
+    },
+    {
+     "nom": "Cassioz et les Thouvassières",
+     "texte": "Boucle d'environ 1 h 40 au départ du parking du domaine skiable, à travers les hameaux."
+    },
+    {
+     "nom": "Vol en montgolfière",
+     "texte": "Pour voir le massif du Mont-Blanc d'en haut, selon la météo."
+    }
+   ]
+  }
+ },
+ "Valfréjus": {
+  "balades": {
+   "resume": "On quitte la station à pied et on est tout de suite en forêt.",
+   "paysage": "Le vallon boisé du Charmaix, son ruisseau et les montagnes de Haute-Maurienne.",
+   "liste": [
+    {
+     "nom": "Sentier des Herbiers",
+     "texte": "Balisage orange : environ 2 km (1 h 30) en forêt jusqu'au hameau des Herbiers."
+    },
+    {
+     "nom": "Sentier des Essarts",
+     "texte": "Balisage fuchsia : environ 4 km (3 h) en forêt, vers la chapelle Notre-Dame du Charmaix."
+    },
+    {
+     "nom": "Notre-Dame du Charmaix",
+     "texte": "Sanctuaire accroché au rocher, un des sites emblématiques de la station."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "Des balades en raquettes encadrées, notamment avec l'ESF."
+    }
+   ]
+  }
+ },
+ "Puy-Saint-Vincent": {
+  "titre": "1400, 1600 ou 1800 ?",
+  "intro": "La station s'étage sur trois niveaux aux ambiances bien différentes, reliés par navettes.",
+  "villages": [
+   {
+    "nom": "1400",
+    "alt": "1 400 m",
+    "texte": "Le village d'origine et ses hameaux (Les Prés, Les Alberts, Le Puy), avec accès au domaine par le télésiège des Prés.",
+    "pour": "L'ambiance village"
+   },
+   {
+    "nom": "1600",
+    "alt": "1 600 m",
+    "texte": "La station des années 1970, avec son grand front de neige et les écoles de ski.",
+    "pour": "L'animation et les familles"
+   },
+   {
+    "nom": "1800",
+    "alt": "1 800 m",
+    "texte": "Le quartier le plus récent et le plus haut.",
+    "pour": "Skier au pied du logement"
+   }
+  ],
+  "balades": {
+   "resume": "Des balades en balcon dans les mélèzes, aux portes des Écrins.",
+   "paysage": "Forêts de mélèzes et sommets du massif des Écrins.",
+   "liste": [
+    {
+     "nom": "Belvédère du Fournel",
+     "texte": "Depuis la station 1600, environ 7,5 km (3 h) par le secteur nordique. Attention à la traversée des pistes ; raquettes selon la neige."
+    },
+    {
+     "nom": "Vallon de Narreyroux",
+     "texte": "Hameau d'alpage à environ 2 h de 1600, en raquettes. Secteur exposé aux avalanches : partir avec un guide ou se renseigner impérativement."
+    }
+   ]
+  }
+ },
+ "Abondance": {
+  "balades": {
+   "resume": "Raquettes sur les hauteurs ou entre chapelles, et un riche patrimoine au village.",
+   "paysage": "La vallée d'Abondance, ses fermes traditionnelles et les montagnes autour du domaine de l'Essert.",
+   "liste": [
+    {
+     "nom": "Domaine de l'Essert",
+     "texte": "Montée en télécabine (forfait piéton) puis itinéraire raquettes vers les chalets de l'Essert."
+    },
+    {
+     "nom": "Chapelles et oratoires",
+     "texte": "Boucle d'environ 4,5 km (2 h 15) depuis le lac des Plagnes, sur un versant ensoleillé."
+    },
+    {
+     "nom": "Abbaye d'Abondance",
+     "texte": "Monument historique fondé au Moyen Âge, à visiter au village."
+    }
+   ]
+  }
+ },
+ "Sauze-Super-Sauze": {
+  "titre": "Le Sauze 1400 ou Super-Sauze ?",
+  "intro": "Deux niveaux, avec un accès direct au même domaine skiable.",
+  "villages": [
+   {
+    "nom": "Le Sauze",
+    "alt": "1 400 m",
+    "texte": "Le village-station historique, où l'on skie depuis les années 1930, au-dessus de Barcelonnette.",
+    "pour": "L'ambiance village"
+   },
+   {
+    "nom": "Super-Sauze",
+    "alt": "1 700 m",
+    "texte": "Plus haut, au contact des pistes, avec un front de neige réservé aux piétons.",
+    "pour": "Le ski aux pieds"
+   }
+  ],
+  "balades": {
+   "resume": "Des itinéraires raquettes balisés relient les deux niveaux, entre mélèzes et alpages.",
+   "paysage": "Forêts, alpages et sommets de la vallée de l'Ubaye.",
+   "liste": [
+    {
+     "nom": "La Rente – Sauze 1700",
+     "texte": "Itinéraire facile et familial d'environ 2 km (1 h 30)."
+    },
+    {
+     "nom": "Sauze 1400 – Sauze 1700",
+     "texte": "Niveau modéré, environ 2 h et 300 m de montée, avec deux passages un peu raides et des traversées de pistes."
+    },
+    {
+     "nom": "Les Cabanes",
+     "texte": "Niveau modéré, environ 3 km (1 h 30) en descente depuis 1700."
     }
    ]
   }
