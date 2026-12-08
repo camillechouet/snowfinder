@@ -14443,5 +14443,310 @@
     }
    ]
   }
+ },
+ "Kühtai": {
+  "balades": {
+   "resume": "À 2020 m, de nombreux hôtels et appartements sont directement au bord des pistes : on part skis aux pieds, plusieurs avec sauna, spa ou piscine. Innsbruck est à environ 30 minutes.",
+   "paysage": "Haute vallée des Alpes de Stubai, avec forêts de pins cembros.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Marches préparées, accessibles sans expérience, entre haute vallée et pins cembros."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste d'environ 1,3 km, location sur place."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Une dizaine de kilomètres de pistes."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties dans la neige d'altitude."
+    }
+   ]
+  }
+ },
+ "Arinsal": {
+  "balades": {
+   "resume": "Village compact où la télécabine part du centre, entourée de la plupart des hôtels, plusieurs avec spa : on rejoint les pistes à pied. Les soirées sont animées.",
+   "paysage": "Les plus hauts sommets d'Andorre et le parc naturel du Comapedrosa tout proche.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties guidées dans la neige."
+    },
+    {
+     "nom": "Glisse ludique",
+     "texte": "Luge et snowtubing dans le domaine Pal Arinsal."
+    },
+    {
+     "nom": "Sensations",
+     "texte": "Motoneige et grande tyrolienne."
+    },
+    {
+     "nom": "Vallée de Sorteny",
+     "texte": "Itinéraires à raquettes dans la vallée voisine d'Ordino."
+    }
+   ]
+  }
+ },
+ "Artesina": {
+  "balades": {
+   "resume": "Station du Mondolè Ski où de nombreux appartements et hôtels sont au bord des pistes ou à quelques dizaines de mètres, certains avec bien-être.",
+   "paysage": "Les Alpes du sud du Piémont, autour du Mondolè.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Balades en forêt dans le domaine du Mondolè."
+    },
+    {
+     "nom": "Prato Nevoso",
+     "texte": "La station voisine, avec village de jeux dans la neige."
+    },
+    {
+     "nom": "Grottes de Bossea",
+     "texte": "Visite souterraine dans les environs."
+    },
+    {
+     "nom": "Frabosa",
+     "texte": "Villages authentiques en contrebas."
+    }
+   ]
+  }
+ },
+ "Ordino Arcalís": {
+  "titre": "Quel village pour dormir ?",
+  "intro": "La station n'a pas d'hébergement sur place : on choisit l'un des villages de la vallée d'Ordino, à quelques minutes en voiture.",
+  "villages": [
+   {
+    "nom": "El Serrat",
+    "alt": "env. 1540 m",
+    "texte": "Le village le plus proche des pistes, avec des hôtels dont certains avec spa.",
+    "pour": "Arriver tôt sur les pistes",
+    "cadre": "Haute vallée, nature",
+    "services": "Hôtels, restaurants",
+    "acces": "Route vers la station"
+   },
+   {
+    "nom": "Llorts",
+    "alt": "",
+    "texte": "Petit village de montagne sur la route du fer.",
+    "pour": "Le calme et l'authenticité",
+    "cadre": "Pierre et montagne",
+    "acces": "Voiture conseillée"
+   },
+   {
+    "nom": "Ordino village",
+    "alt": "",
+    "texte": "Joli village de caractère, avec commerces et hébergements avec spa.",
+    "pour": "Détente et patrimoine",
+    "services": "Commerces, restaurants",
+    "acces": "Route vers Arcalís"
+   }
+  ],
+  "balades": {
+   "resume": "Neige, nature et villages préservés.",
+   "paysage": "Haute montagne sauvage au nord de l'Andorre.",
+   "liste": [
+    {
+     "nom": "Port del Rat",
+     "texte": "Sortie à raquettes accompagnée, avec montée en téléporté."
+    },
+    {
+     "nom": "Motoneige et igloos",
+     "texte": "Activités proposées à la station."
+    },
+    {
+     "nom": "Sorteny",
+     "texte": "Itinéraires à raquettes dans la vallée."
+    },
+    {
+     "nom": "Ordino",
+     "texte": "Flânerie dans le village."
+    }
+   ]
+  }
+ },
+ "Meiringen-Hasliberg": {
+  "titre": "Sur la terrasse du Hasliberg ou à Meiringen ?",
+  "intro": "Un balcon de villages au soleil, ou la petite ville dans la vallée.",
+  "villages": [
+   {
+    "nom": "Hasliberg Reuti",
+    "alt": "env. 1060 m",
+    "texte": "Relié à Meiringen par téléphérique, avec la télécabine vers le domaine et des hôtels juste à côté.",
+    "pour": "Accès direct au domaine",
+    "cadre": "Terrasse panoramique",
+    "acces": "Téléphérique et télécabine"
+   },
+   {
+    "nom": "Hasliberg Wasserwendi",
+    "alt": "env. 1220 m",
+    "texte": "Village avec sa propre télécabine vers Käserstatt, face aux sommets enneigés.",
+    "pour": "Familles et panorama",
+    "acces": "Télécabine, bus"
+   },
+   {
+    "nom": "Meiringen",
+    "alt": "",
+    "texte": "Bourg avec gare, commerces et piscine couverte.",
+    "pour": "Les services et les visites",
+    "services": "Commerces, restaurants, piscine",
+    "acces": "Train, téléphérique vers Reuti"
+   }
+  ],
+  "balades": {
+   "resume": "Environ 25 km de chemins d'hiver et de luge sont annoncés.",
+   "paysage": "Le Haslital et les sommets de l'Oberland bernois.",
+   "liste": [
+    {
+     "nom": "Panoramaweg Brünig – Reuti",
+     "texte": "Belle traversée du Hasliberg, entre forêts et vieilles maisons."
+    },
+    {
+     "nom": "Bidmi – Reuti",
+     "texte": "Marche depuis la station intermédiaire de la télécabine."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Descentes sur le Hasliberg, parfois en soirée."
+    },
+    {
+     "nom": "Piscine",
+     "texte": "Bassin couvert à Meiringen."
+    }
+   ]
+  }
+ },
+ "Saanenmöser – Schönried – Zweisimmen": {
+  "titre": "Schönried, Saanenmöser ou Zweisimmen ?",
+  "intro": "Trois portes d'entrée du grand domaine de la région de Gstaad, chacune avec des adresses proches des pistes.",
+  "villages": [
+   {
+    "nom": "Schönried",
+    "alt": "env. 1230 m",
+    "texte": "Village élégant et ensoleillé, face au Rellerli et au Horneggli.",
+    "pour": "Confort et pistes faciles",
+    "services": "Hôtels, restaurants",
+    "acces": "Remontée du Horneggli, train MOB"
+   },
+   {
+    "nom": "Saanenmöser",
+    "alt": "1269 m",
+    "texte": "Hameau paisible sur le haut plateau, au départ de la télécabine.",
+    "pour": "Le calme et le ski",
+    "cadre": "Prés et forêts",
+    "acces": "Télécabine, train"
+   },
+   {
+    "nom": "Zweisimmen",
+    "alt": "948 m",
+    "texte": "Bourg principal, avec la télécabine du Rinderberg.",
+    "pour": "Les services",
+    "services": "Commerces, restaurants",
+    "acces": "Train, télécabine"
+   }
+  ],
+  "balades": {
+   "resume": "De très nombreux chemins d'hiver, accessibles en train ou en remontée.",
+   "paysage": "Chalets du Saanenland et larges panoramas.",
+   "liste": [
+    {
+     "nom": "Saanenmöser – Schönried",
+     "texte": "Chemin d'histoire facile d'environ 45 minutes."
+    },
+    {
+     "nom": "Hornberg – Gfell",
+     "texte": "Boucle d'environ 4 km en altitude."
+    },
+    {
+     "nom": "Rellerli",
+     "texte": "Marche panoramique au départ de Schönried, selon l'ouverture."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Plusieurs pistes sur le domaine."
+    }
+   ]
+  }
+ },
+ "Rinerhorn (Davos)": {
+  "balades": {
+   "resume": "On loge à Davos, à Frauenkirch ou à Glaris selon l'ambiance voulue ; un hébergement simple à la gare d'arrivée, à 2054 m, donne directement sur les pistes.",
+   "paysage": "Un coin calme et familial de la vallée de Davos.",
+   "liste": [
+    {
+     "nom": "Vers Glaris",
+     "texte": "Marche d'hiver facile d'environ 4,8 km, toute en descente."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste d'environ 3,5 km, location à la station de départ."
+    },
+    {
+     "nom": "Luge de nuit",
+     "texte": "Soirées proposées certains jours."
+    },
+    {
+     "nom": "Frauenkirch – Glaris",
+     "texte": "Chemin d'hiver dans la vallée."
+    }
+   ]
+  }
+ },
+ "Civetta": {
+  "titre": "Alleghe, Val di Zoldo ou Selva di Cadore ?",
+  "intro": "Trois vallées reliées par le même domaine, face à la paroi du Civetta et au Pelmo.",
+  "villages": [
+   {
+    "nom": "Alleghe",
+    "alt": "env. 1000 m",
+    "texte": "Village au bord de son lac, au pied de la face nord du Civetta, tout près des remontées.",
+    "pour": "Le charme du lac",
+    "cadre": "Lac et parois dolomitiques",
+    "services": "Hôtels, restaurants",
+    "acces": "Remontées proches"
+   },
+   {
+    "nom": "Pecol (Val di Zoldo)",
+    "alt": "",
+    "texte": "Au départ de la nouvelle télécabine vers Pian del Crep, avec location sur place.",
+    "pour": "Ski et familles",
+    "services": "Location de skis et de raquettes",
+    "acces": "Télécabine Pecol – Pian del Crep"
+   },
+   {
+    "nom": "Selva di Cadore",
+    "alt": "env. 1400 m",
+    "texte": "Village tranquille de la Val Fiorentina, proche des remontées.",
+    "pour": "Calme et gastronomie",
+    "cadre": "Face au Pelmo",
+    "acces": "Voiture ou navette"
+   }
+  ],
+  "balades": {
+   "resume": "Des paysages parmi les plus beaux des Dolomites.",
+   "paysage": "Le Civetta, le Pelmo et le lac d'Alleghe.",
+   "liste": [
+    {
+     "nom": "Lac d'Alleghe",
+     "texte": "Promenade au bord du lac."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Location à Pecol et sorties dans les vallées."
+    },
+    {
+     "nom": "Villages",
+     "texte": "Flânerie à Selva di Cadore et en Val di Zoldo."
+    },
+    {
+     "nom": "Refuges",
+     "texte": "Pauses face aux sommets."
+    }
+   ]
+  }
  }
 }
