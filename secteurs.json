@@ -20105,5 +20105,226 @@
     }
    ]
   }
+ },
+ "Ehrwald": {
+  "balades": {
+   "resume": "On loge au village, avec restaurants et arrêts de bus à quelques minutes pour rejoindre les différents domaines ; la télécabine de l'Ehrwalder Alm part d'Ehrwald.",
+   "paysage": "Large vallée face à la Zugspitze, propice aux marches à plat comme en altitude.",
+   "liste": [
+    {
+     "nom": "Ehrwalder Alm à pied",
+     "texte": "La télécabine monte aussi les non-skieurs vers 1500 m, avec chemins et restaurants."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Environ 3 km depuis le haut, en nocturne certains soirs."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Réseau déneigé d'environ 60 km dans la région."
+    },
+    {
+     "nom": "Bien-être",
+     "texte": "Certains hôtels ouvrent leur sauna aux non-résidents."
+    }
+   ]
+  }
+ },
+ "Torgnon": {
+  "balades": {
+   "resume": "Village ensoleillé fait de nombreux hameaux sur une terrasse : hôtels, chambres d'hôtes, chalets et appartements, dont certains à quelques pas des pistes et du ski de fond.",
+   "paysage": "« Le pays du soleil », avec vue sur le Cervin.",
+   "liste": [
+    {
+     "nom": "Plan Prorion – Chantorné",
+     "texte": "Raquettes faciles et familiales avec haltes gourmandes."
+    },
+    {
+     "nom": "Lac Gorzà",
+     "texte": "Parcours raquettes depuis le secteur de Chantorné, avec refuge à proximité."
+    },
+    {
+     "nom": "Winter Park",
+     "texte": "Jeux de neige pour les enfants."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes sur le plateau."
+    }
+   ]
+  }
+ },
+ "Reinswald": {
+  "balades": {
+   "resume": "On loge à Reinswald ou ailleurs dans le Val Sarentino ; la télécabine part du bord du village, à environ 30 minutes de Bolzano.",
+   "paysage": "Alpages ensoleillés des Alpes Sarentines.",
+   "liste": [
+    {
+     "nom": "Montée au Pichlberg",
+     "texte": "Chemin d'hiver damé depuis la station de départ, ou télécabine."
+    },
+    {
+     "nom": "Luge Reinswalder Wiesn",
+     "texte": "Environ 4,5 km jusqu'à la vallée, location au départ."
+    },
+    {
+     "nom": "Terrasse du Pichlberg",
+     "texte": "Restaurant ensoleillé en altitude."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sentiers préparés et panoramiques."
+    }
+   ]
+  }
+ },
+ "Werfenweng": {
+  "balades": {
+   "resume": "Village pionnier de la mobilité douce : on peut venir en train et se déplacer avec les navettes. Certains hébergements sont juste au départ de la télécabine, au centre.",
+   "paysage": "Versant sud ensoleillé au pied du Tennengebirge.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Promenades au calme dans la vallée."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Plusieurs pistes, dont une éclairée près de la télécabine."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Boucles d'environ 5 et 9 km."
+    },
+    {
+     "nom": "Détente",
+     "texte": "Promenades en traîneau et espace aquatique du Badehaus."
+    }
+   ]
+  }
+ },
+ "Brauneck": {
+  "balades": {
+   "resume": "On loge à Lenggries (hôtels, appartements, fermes, chalets) avec ski-bus ; quelques cabanes de montagne proposent aussi la nuit. À environ une heure de Munich.",
+   "paysage": "Vue sur les Alpes bavaroises et la Benediktenwand.",
+   "liste": [
+    {
+     "nom": "Chemin des crêtes aménagé",
+     "texte": "Petit itinéraire d'hiver depuis le haut du téléphérique, avec refuges."
+    },
+    {
+     "nom": "Reiseralm",
+     "texte": "Montée de 30 à 45 minutes depuis la station de départ, retour en luge."
+    },
+    {
+     "nom": "Refuges",
+     "texte": "De nombreuses tables d'altitude."
+    },
+    {
+     "nom": "Dans la vallée",
+     "texte": "Ski de fond, traîneau et Eisstock."
+    }
+   ]
+  }
+ },
+ "Patscherkofel": {
+  "balades": {
+   "resume": "On loge à Igls, certains hôtels à distance de marche du téléphérique, ou à Innsbruck pour profiter de la ville.",
+   "paysage": "Montagne boisée de pins cembro dominant Innsbruck et la vallée de l'Inn.",
+   "liste": [
+    {
+     "nom": "Station intermédiaire – Schutzhaus",
+     "texte": "Marche d'hiver préparée avec vue et auberge."
+    },
+    {
+     "nom": "Heiligwasser",
+     "texte": "Montée vers le lieu de pèlerinage et son auberge, par la Teehütt'n."
+    },
+    {
+     "nom": "Piste olympique",
+     "texte": "Le couloir de bobsleigh d'Igls."
+    },
+    {
+     "nom": "Innsbruck",
+     "texte": "Visites en ville, idéal par mauvais temps."
+    }
+   ]
+  }
+ },
+ "Altaussee – Loser": {
+  "titre": "Au village ou au pied du Loser",
+  "intro": "Le domaine domine le lac ; l'hébergement se choisit selon l'envie de ski ou de village.",
+  "villages": [
+   {
+    "nom": "Altaussee",
+    "alt": "env. 710 m",
+    "texte": "Village au bord du lac.",
+    "pour": "Charme et promenades",
+    "cadre": "Lac et montagnes",
+    "acces": "Quelques kilomètres jusqu'au domaine selon l'adresse"
+   },
+   {
+    "nom": "Au pied du Loser",
+    "alt": "",
+    "texte": "Chalets et hôtel avec accès direct aux pistes (dont le village de chalets Hagan Lodge et le JUFA à Lichtersberg).",
+    "pour": "Skis aux pieds, familles",
+    "pistes": "Accès direct selon l'adresse",
+    "services": "Location de luges dans certains hébergements"
+   },
+   {
+    "nom": "Sur le domaine",
+    "alt": "",
+    "texte": "La Loser Hütte, au bord de la route panoramique et de la piste.",
+    "pour": "Nuit au calme en altitude",
+    "pistes": "Sur la piste",
+    "soleil": "Terrasse panoramique",
+    "acces": "Accès à vérifier avec l'hébergeur en hiver"
+   }
+  ],
+  "balades": {
+   "resume": "Un très beau cadre pour non-skieurs.",
+   "paysage": "Lac d'Altaussee, Tote Gebirge et vue jusqu'au Dachstein ; le haut est souvent au soleil au-dessus du brouillard.",
+   "liste": [
+    {
+     "nom": "Luge panoramique",
+     "texte": "Longue descente de plusieurs kilomètres sur la route du Loser."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Au village et sur le Loser."
+    },
+    {
+     "nom": "Salines",
+     "texte": "Les Salzwelten d'Altaussee à visiter, selon leurs horaires."
+    },
+    {
+     "nom": "Glace naturelle",
+     "texte": "Patin sur les lacs quand les conditions le permettent."
+    }
+   ]
+  }
+ },
+ "Moléson": {
+  "balades": {
+   "resume": "Village de vacances au pied de la montagne : appartements et chalets, près du funiculaire vers Plan-Francey.",
+   "paysage": "Préalpes fribourgeoises, entre forêts et alpages, au-dessus de Gruyères.",
+   "liste": [
+    {
+     "nom": "Luge",
+     "texte": "Environ 4 km de Plan-Francey au village, à l'écart du ski ; location au départ."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Environ 8 km de sentiers aménagés."
+    },
+    {
+     "nom": "Sommet à 2002 m",
+     "texte": "Funiculaire puis téléphérique pour un panorama à 360°, selon l'exploitation."
+    },
+    {
+     "nom": "Gruyères",
+     "texte": "Cité médiévale et château tout près."
+    }
+   ]
+  }
  }
 }
