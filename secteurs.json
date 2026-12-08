@@ -22916,5 +22916,287 @@
     }
    ]
   }
+ },
+ "Campitello Matese": {
+  "balades": {
+   "resume": "Les hôtels de la station sont proches des pistes, certains directement au bord, avec parfois spa ou piscine intérieure : l'idéal pour tout faire sans voiture. Dormir plus bas (San Massimo, Bojano, Roccamandolfi) oblige à monter chaque jour par la route de montagne.",
+   "paysage": "Un haut plateau du massif du Matese, au pied du mont Miletto, entouré de bois.",
+   "liste": [
+    {
+     "nom": "Raquettes dans les bois",
+     "texte": "Des sorties accompagnées, proposées notamment par des hôtels de la station."
+    },
+    {
+     "nom": "Neige en famille",
+     "texte": "Des hôtels familiaux organisent des sorties en raquettes adaptées aux enfants."
+    },
+    {
+     "nom": "Bien-être",
+     "texte": "Spa ou piscine chauffée dans certaines adresses."
+    },
+    {
+     "nom": "Table du Matese",
+     "texte": "La cuisine de montagne du Molise, à découvrir au restaurant."
+    }
+   ]
+  }
+ },
+ "Antagnod": {
+  "titre": "Antagnod ou Champoluc : où loger dans le Val d'Ayas",
+  "intro": "Antagnod, classé parmi les plus beaux villages d'Italie, domine le Val d'Ayas face au Mont-Rose ; Champoluc est à environ 4 km.",
+  "villages": [
+   {
+    "nom": "Antagnod",
+    "alt": "vers 1 710 m",
+    "texte": "Un village de caractère avec hôtels et résidences, certains au pied du télésiège Boudin.",
+    "pour": "Les familles, les débutants et les couples en quête de calme.",
+    "pistes": "Plusieurs hôtels sont à une minute ou quelques pas des pistes.",
+    "soleil": "L'un des secteurs les plus ensoleillés du Monterosa Ski.",
+    "services": "École de ski, location et baby snow park au départ.",
+    "cadre": "Centre ancien et beau clocher."
+   },
+   {
+    "nom": "Champoluc",
+    "alt": "",
+    "texte": "Le grand village voisin de la vallée.",
+    "pour": "Ceux qui veulent plus de services et la détente.",
+    "services": "Thermes Monterosaterme.",
+    "acces": "À environ 4 km d'Antagnod."
+   }
+  ],
+  "balades": {
+   "resume": "Pour skier à pied et profiter du calme, logez à Antagnod, près du départ du télésiège.",
+   "paysage": "Un balcon ensoleillé du Val d'Ayas, au pied du Mont-Rose.",
+   "liste": [
+    {
+     "nom": "Village et église Saint-Martin",
+     "texte": "Une courte promenade dans le vieux bourg."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des sentiers et des sorties avec des guides locaux."
+    },
+    {
+     "nom": "Promenades panoramiques",
+     "texte": "Des balades face aux montagnes, selon l'enneigement."
+    },
+    {
+     "nom": "Thermes à Champoluc",
+     "texte": "Une pause bien-être à quelques kilomètres."
+    }
+   ]
+  }
+ },
+ "Forni di Sopra": {
+  "balades": {
+   "resume": "Forni di Sopra réunit les hameaux de Vico, Cella et Andrazza : on loge en hôtels, chambres d'hôtes ou appartements. Choisissez selon la proximité du télésiège du Varmost, du centre ou de la glace.",
+   "paysage": "Les Dolomites frioulanes, en grande partie dans un parc naturel, avec les maisons traditionnelles à base de pierre et étage en bois.",
+   "liste": [
+    {
+     "nom": "Anneau de Forni",
+     "texte": "Au départ de Vico, praticable en raquettes quand la neige suffit ; ne marchez pas sur la piste de fond."
+    },
+    {
+     "nom": "Varmost en télésiège",
+     "texte": "Monter vers le restaurant d'altitude puis partir en raquettes, avec un guide de préférence."
+    },
+    {
+     "nom": "Patinoire, piscine et luge",
+     "texte": "Un palais de glace, une piscine couverte et une piste de luge."
+    },
+    {
+     "nom": "Patrimoine",
+     "texte": "La place de Vico et sa fontaine, l'église San Floriano à Cella."
+    }
+   ]
+  }
+ },
+ "Buchensteinwand": {
+  "titre": "St. Jakob in Haus ou St. Ulrich am Pillersee",
+  "intro": "La Buchensteinwand domine le Pillerseetal : les villages au pied offrent des séjours calmes, parfois skis aux pieds.",
+  "villages": [
+   {
+    "nom": "St. Jakob in Haus",
+    "alt": "vers 850 m",
+    "texte": "Un village ensoleillé et tranquille, avec pensions, appartements à la ferme et hôtels.",
+    "pour": "Les familles.",
+    "pistes": "Certaines fermes et appartements sont directement au bord de la piste.",
+    "soleil": "Village annoncé comme ensoleillé.",
+    "cadre": "Prairies face à la croix de Saint-Jacques.",
+    "acces": "Télésiège vers le sommet."
+   },
+   {
+    "nom": "St. Ulrich am Pillersee",
+    "alt": "",
+    "texte": "Le village au bord du Pillersee.",
+    "pour": "Les amateurs de ski de fond et de promenades.",
+    "pistes": "Des appartements permettent de partir à ski ou sur les pistes de fond depuis la porte.",
+    "cadre": "Chemins d'hiver et pistes de luge."
+   }
+  ],
+  "balades": {
+   "resume": "Pour partir skis aux pieds, vérifiez que le logement est bien au bord de la piste.",
+   "paysage": "Le Pillerseetal, au cœur des Alpes de Kitzbühel.",
+   "liste": [
+    {
+     "nom": "Jakobskreuz",
+     "texte": "Au sommet, une croix-belvédère d'environ 30 m que l'on visite, avec ascenseur ; vérifiez les horaires."
+    },
+    {
+     "nom": "Auberge du sommet",
+     "texte": "Une halte avec vue juste à côté de la croix."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Des randonnées dans la vallée enneigée."
+    },
+    {
+     "nom": "Luge et ski de fond",
+     "texte": "Pistes de luge et de fond dans les villages."
+    }
+   ]
+  }
+ },
+ "Radstadt – Altenmarkt": {
+  "titre": "Radstadt ou Altenmarkt : ville fortifiée ou thermes",
+  "intro": "Les deux voisines encadrent le domaine, avec des skibus vers les remontées et les stations des environs.",
+  "villages": [
+   {
+    "nom": "Radstadt",
+    "alt": "vers 856 m",
+    "texte": "Une petite ville entourée de remparts, avec pensions, hôtels et appartements.",
+    "pour": "Les amateurs de patrimoine et d'ambiance de ville.",
+    "services": "Commerces et skibus.",
+    "acces": "Le domaine est à quelques minutes ; Obertauern à environ 15 km."
+   },
+   {
+    "nom": "Altenmarkt",
+    "alt": "",
+    "texte": "Le bourg voisin, où se trouve la Therme Amadé.",
+    "pour": "Les non-skieurs et les familles.",
+    "services": "Thermes, écoles de ski, location et skibus.",
+    "acces": "Skibus aussi vers Zauchensee."
+   }
+  ],
+  "balades": {
+   "resume": "Pour les thermes à pied, choisissez Altenmarkt ; pour les remparts, Radstadt. Vérifiez l'arrêt de skibus le plus proche.",
+   "paysage": "La vallée de l'Enns salzbourgeoise, entre remparts et prairies enneigées.",
+   "liste": [
+    {
+     "nom": "Tour des remparts",
+     "texte": "Une promenade d'hiver autour des murailles de Radstadt."
+    },
+    {
+     "nom": "Therme Amadé",
+     "texte": "Eau thermale salée et bassin extérieur, ouverts même quand le temps est gris."
+    },
+    {
+     "nom": "Marche aux flambeaux",
+     "texte": "Une sortie accompagnée vers la Bürgerbergalm, programmée en saison."
+    },
+    {
+     "nom": "Ski de fond et traîneau",
+     "texte": "La Tauernloipe et des promenades en traîneau à chevaux."
+    }
+   ]
+  }
+ },
+ "Les Marécottes": {
+  "balades": {
+   "resume": "On loge au village, à quinze minutes environ de Martigny : certains hébergements sont à quelques pas des remontées, et le zoo possède même son boutique-hôtel. Le Mont-Blanc Express permet un séjour sans voiture.",
+   "paysage": "Un balcon ensoleillé de la vallée du Trient, avec vue sur le massif du Mont-Blanc et la plaine du Rhône.",
+   "liste": [
+    {
+     "nom": "Zoo alpin",
+     "texte": "Ouvert toute l'année, dans une forêt de mélèzes, avec ours, lynx ou marmottes."
+    },
+    {
+     "nom": "La Creusaz",
+     "texte": "La télécabine mène au restaurant d'altitude et à son panorama sur le Mont-Blanc."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une longue piste d'environ 9 km, avec location au départ."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Un sentier raquettes sur le domaine."
+    }
+   ]
+  }
+ },
+ "Bielmonte": {
+  "balades": {
+   "resume": "La station est petite : dormir à Bielmonte, par exemple dans son hôtel avec espace bien-être, permet de tout faire sur place. La route Panoramica Zegna impose pneus hiver ou chaînes de mi-novembre à mi-avril.",
+   "paysage": "Au cœur de l'Oasi Zegna, un territoire protégé des Alpes biellaises, avec vue sur la plaine du Pô.",
+   "liste": [
+    {
+     "nom": "Anneau du Mucrone",
+     "texte": "Un itinéraire facile en raquettes d'environ 2 heures, au départ de Moncerchio."
+    },
+    {
+     "nom": "Raquettes accompagnées",
+     "texte": "Des sorties pour tous, parfois au clair de lune."
+    },
+    {
+     "nom": "Baby Park et ski de fond",
+     "texte": "Pour les plus petits et les fondeurs."
+    },
+    {
+     "nom": "Panoramas et refuges",
+     "texte": "Des terrasses et auberges le long de la Panoramica."
+    }
+   ]
+  }
+ },
+ "Muttereralm": {
+  "titre": "Mutters, Götzens ou Innsbruck : où loger",
+  "intro": "Deux télécabines montent à l'alpage, depuis Mutters et depuis Götzens, aux portes d'Innsbruck.",
+  "villages": [
+   {
+    "nom": "Mutters",
+    "alt": "vers 830 m",
+    "texte": "Un village ancien au pied de la Nockspitze, départ de la Muttereralmbahn.",
+    "pour": "Ceux qui veulent un village relié à la ville.",
+    "pistes": "Télécabine au village, descente de retour selon conditions.",
+    "acces": "Tramway du Stubaital depuis Innsbruck ; skibus."
+   },
+   {
+    "nom": "Götzens",
+    "alt": "",
+    "texte": "Un village voisin avec sa télécabine, la Nockspitzbahn.",
+    "pour": "Les familles et les séjours en appartement.",
+    "services": "École de ski et location au départ ; centre de glace."
+   },
+   {
+    "nom": "Innsbruck",
+    "alt": "",
+    "texte": "La ville, avec son large choix d'hôtels.",
+    "pour": "Ceux qui veulent combiner ski et visites.",
+    "acces": "Skibus gratuit annoncé vers la station inférieure."
+   }
+  ],
+  "balades": {
+   "resume": "Pour le calme, logez à Mutters ou Götzens ; pour les visites, Innsbruck.",
+   "paysage": "Un alpage au-dessus de la vallée de l'Inn, avec de belles vues sur les montagnes.",
+   "liste": [
+    {
+     "nom": "Vers la Götzner Alm",
+     "texte": "Un chemin d'hiver depuis l'arrivée de la télécabine jusqu'à l'auberge d'alpage."
+    },
+    {
+     "nom": "Luge sportive",
+     "texte": "Environ 4,7 km jusqu'en bas, non éclairée."
+    },
+    {
+     "nom": "Luge familiale",
+     "texte": "Du sommet à la station intermédiaire."
+    },
+    {
+     "nom": "Télécabine panoramique",
+     "texte": "Pour profiter de la vue et d'une terrasse au soleil."
+    }
+   ]
+  }
  }
 }
