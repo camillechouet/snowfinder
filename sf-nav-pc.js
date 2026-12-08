@@ -98,6 +98,7 @@
       /* plus de barre du bas : marge réservée libérée, bouton de langue redescendu */
       '.page-wrap{padding-bottom:24px!important}' +
       '.sf-lang-switch{bottom:16px!important}' +
+      '.sf-topbar .sf-lang-switch{position:static!important;display:inline-block!important;margin-right:8px;box-shadow:none;white-space:nowrap}' +
       '}' +
       /* fenêtre PC étroite : on resserre pour que tout tienne */
       '@media ' + MQ + ' and (max-width:1279px){' +
@@ -107,6 +108,10 @@
       '.sf-pcnav-link{padding:8px 9px;font-size:.84rem;gap:6px}.sf-pcnav-link.active::after{left:9px;right:9px}' +
       '}';
     document.head.appendChild(css);
+    /* PC : le bouton de langue quitte le coin bas gauche (il recouvrait les filtres) pour la barre du haut */
+    var lang = document.querySelector('.sf-lang-switch');
+    var droite = bar.querySelector('.sf-topbar-right');
+    if (lang && droite) droite.insertBefore(lang, droite.firstChild);
     var fl = document.createElement('link'); fl.rel = 'stylesheet'; fl.href = 'https://fonts.googleapis.com/css2?family=Inter:wght@500;600&display=swap'; document.head.appendChild(fl);
   }
 
