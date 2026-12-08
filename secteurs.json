@@ -7951,5 +7951,165 @@
     }
    ]
   }
+ },
+ "Gréolières-les-Neiges": {
+  "balades": {
+   "resume": "Une station très agréable pour les familles, même sans skier, au-dessus de la Côte d'Azur.",
+   "paysage": "Massif du Cheiron et forêts enneigées.",
+   "liste": [
+    {
+     "nom": "Circuits raquettes",
+     "texte": "Plusieurs itinéraires, de la petite boucle à la sortie à la journée."
+    },
+    {
+     "nom": "Gréo'Luge",
+     "texte": "Une luge sur rails au cœur de la station, selon l'ouverture."
+    },
+    {
+     "nom": "Pistes de luge",
+     "texte": "Des espaces pour la luge traditionnelle."
+    }
+   ]
+  }
+ },
+ "La Bresse Lispach": {
+  "balades": {
+   "resume": "Un site idéal pour les accompagnants et les familles.",
+   "paysage": "Lac et tourbière de Lispach, forêts vosgiennes.",
+   "liste": [
+    {
+     "nom": "Tour du lac de Lispach",
+     "texte": "Une petite boucle accessible, avec des panneaux de découverte."
+    },
+    {
+     "nom": "Piste de la Forêt Blanche",
+     "texte": "Un parcours damé pour piétons et raquettes (accès payant)."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une piste en accès gratuit près du tremplin."
+    }
+   ]
+  }
+ },
+ "Font d'Urle": {
+  "balades": {
+   "resume": "Les grands espaces du plateau se découvrent facilement sans skier.",
+   "paysage": "Alpages et crêtes du Vercors drômois.",
+   "liste": [
+    {
+     "nom": "Itinéraires raquettes",
+     "texte": "Des parcours tracés autour de l'alpage et du col de Carri."
+    },
+    {
+     "nom": "Chiens de traîneau",
+     "texte": "Des sorties très appréciées des enfants, sur réservation."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Un vaste domaine nordique."
+    }
+   ]
+  }
+ },
+ "Les Plans d'Hotonnes": {
+  "balades": {
+   "resume": "Un des grands terrains de raquettes du Jura, sur le plateau de Retord.",
+   "paysage": "Combes, forêts et panoramas vers le mont Blanc.",
+   "liste": [
+    {
+     "nom": "Sentiers raquettes balisés",
+     "texte": "Plusieurs parcours au départ de la station ; accès à vérifier sur place."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "Des balades à thème en raquettes."
+    },
+    {
+     "nom": "Chiens de traîneau",
+     "texte": "Des balades avec des mushers, selon la saison."
+    }
+   ]
+  }
+ },
+ "Le Lac Blanc": {
+  "balades": {
+   "resume": "Beaucoup d'activités accessibles à tous.",
+   "paysage": "Forêts et hauteurs du massif des Vosges, côté Alsace.",
+   "liste": [
+    {
+     "nom": "Circuits raquettes",
+     "texte": "Des parcours balisés de plusieurs niveaux au départ du Lac Blanc 1200."
+    },
+    {
+     "nom": "Luge sur rails et pistes de luge",
+     "texte": "Pour toute la famille, selon l'ouverture."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "Des balades en raquettes avec un guide."
+    }
+   ]
+  }
+ },
+ "Mijanès-Donezan": {
+  "balades": {
+   "resume": "La station « déconnexion » : nature et calme. En hiver, l'accès se fait par Quillan ou par le Capcir.",
+   "paysage": "Forêts du Donezan.",
+   "liste": [
+    {
+     "nom": "Itinéraires raquettes",
+     "texte": "Des parcours balisés autour de la station."
+    },
+    {
+     "nom": "Luge et chiens de traîneau",
+     "texte": "Des activités familiales, selon la saison."
+    },
+    {
+     "nom": "Château d'Usson",
+     "texte": "Un château de l'époque cathare à proximité ; ouverture à vérifier."
+    }
+   ]
+  }
+ },
+ "Le Revard": {
+  "balades": {
+   "resume": "L'un des plus beaux panoramas de Savoie, accessible sans skier.",
+   "paysage": "Lac du Bourget, massifs voisins et mont Blanc par beau temps.",
+   "liste": [
+    {
+     "nom": "Belvédère du Revard",
+     "texte": "Les passerelles en bois restent ouvertes l'hiver (la passerelle vitrée est fermée)."
+    },
+    {
+     "nom": "Balcons du lac du Bourget",
+     "texte": "Un long itinéraire raquettes entre La Féclaz et Le Revard, pour bons marcheurs."
+    },
+    {
+     "nom": "Boucle des crêtes",
+     "texte": "Une balade face aux sommets alpins."
+    }
+   ]
+  }
+ },
+ "Col d'Ornon": {
+  "balades": {
+   "resume": "Une petite station sauvage, très appréciée pour la raquette.",
+   "paysage": "Sous-bois et prairies alpines, aux portes des Écrins.",
+   "liste": [
+    {
+     "nom": "Circuits raquettes balisés",
+     "texte": "Plusieurs boucles, dont de très courtes."
+    },
+    {
+     "nom": "Parcours d'orientation",
+     "texte": "Un jeu ludique pour les enfants."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Un espace réservé."
+    }
+   ]
+  }
  }
 }
