@@ -11868,5 +11868,307 @@
     }
    ]
   }
+ },
+ "Brixen im Thale": {
+  "balades": {
+   "resume": "Le départ des deux télécabines est à quelques centaines de mètres du centre, et certaines adresses sont juste à côté : pratique pour les skieurs comme pour les piétons.",
+   "paysage": "Un village du Brixental, sur le versant ensoleillé de la vallée, avec des montagnes des deux côtés.",
+   "liste": [
+    {
+     "nom": "Hochbrixen par Nieding",
+     "texte": "Chemin d'hiver d'environ 5,2 km, avec auberges ; retour possible en télécabine Hochbrixen."
+    },
+    {
+     "nom": "Brixenbachalm",
+     "texte": "Chemin d'hiver préparé le long du torrent jusqu'à une auberge d'alpage, puis retour en luge."
+    },
+    {
+     "nom": "Village d'igloos",
+     "texte": "L'Alpeniglu, près de la gare d'altitude de Hochbrixen ; vérifier l'ouverture de la saison."
+    },
+    {
+     "nom": "Ski de fond du Brixental",
+     "texte": "Piste d'environ 18 km reliant Westendorf, Brixen et Kirchberg."
+    }
+   ]
+  }
+ },
+ "Westendorf": {
+  "balades": {
+   "resume": "La télécabine Alpenrosenbahn part en bord de village : plusieurs hébergements sont à quelques minutes à pied, certains juste à côté du départ.",
+   "paysage": "Un village tyrolien sur un plateau, avec son église baroque, face aux Alpes de Kitzbühel et près de la vallée sauvage du Windautal.",
+   "liste": [
+    {
+     "nom": "Aunerrunde",
+     "texte": "Boucle d'environ 8,5 km et peu de dénivelé, au départ du centre."
+    },
+    {
+     "nom": "Windautal",
+     "texte": "Chemins d'hiver et sorties en raquettes dans une vallée préservée."
+    },
+    {
+     "nom": "Luge Talkaser – Schrandlhof",
+     "texte": "Environ 7,5 km depuis l'arrivée de l'Alpenrosenbahn, retour en ski-bus."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "La piste passe près du départ de l'Alpenrosenbahn."
+    }
+   ]
+  }
+ },
+ "Kirchberg in Tirol": {
+  "titre": "Centre, Klausen ou Aschau : où loger à Kirchberg ?",
+  "intro": "Un village animé relié au domaine KitzSki, avec des ambiances différentes selon le quartier.",
+  "villages": [
+   {
+    "nom": "Centre de Kirchberg",
+    "alt": "",
+    "texte": "Le village traditionnel et vivant, où tout se fait à pied.",
+    "pour": "Commerces, restaurants et soirées",
+    "acces": "Court trajet en bus ou à pied vers la Maierlbahn et la Fleckalmbahn, selon l'adresse."
+   },
+   {
+    "nom": "Klausen",
+    "alt": "",
+    "texte": "Le hameau au départ de la Fleckalmbahn, pratique et calme le soir.",
+    "pour": "Skieurs qui veulent être les premiers sur les pistes",
+    "pistes": "Plusieurs hébergements sont à quelques pas de la télécabine, certains avec retour à skis.",
+    "services": "Location, école de ski, restaurant et après-ski à proximité."
+   },
+   {
+    "nom": "Aschau im Spertental",
+    "alt": "",
+    "texte": "Un hameau plus loin dans la vallée, en pleine nature.",
+    "pour": "Tranquillité et nature",
+    "acces": "Bus nécessaire pour rejoindre les remontées.",
+    "cadre": "Vallée traditionnelle, arrivée d'itinéraires à skis."
+   }
+  ],
+  "balades": {
+   "resume": "Luge, raquettes et marches : le village offre de quoi s'occuper sans skier.",
+   "paysage": "Vallée de Spertental, Gaisberg et vues sur les Alpes de Kitzbühel.",
+   "liste": [
+    {
+     "nom": "Luge au Gaisberg",
+     "texte": "Environ 3,3 km, avec télésiège pour monter ; certains soirs en nocturne."
+    },
+    {
+     "nom": "Raquettes au Gaisberg",
+     "texte": "Sorties guidées sur le versant ensoleillé."
+    },
+    {
+     "nom": "Marche vers Aschau",
+     "texte": "Paysage d'hiver au fil de la vallée."
+    },
+    {
+     "nom": "Ski de fond du Brixental",
+     "texte": "Piste d'environ 18 km reliant Kirchberg, Brixen et Westendorf."
+    }
+   ]
+  }
+ },
+ "Grindelwald": {
+  "titre": "Village ou Grund-Terminal : où loger à Grindelwald ?",
+  "intro": "Un grand village sous la face nord de l'Eiger, avec deux pôles de remontées et de trains.",
+  "villages": [
+   {
+    "nom": "Grindelwald Dorf (centre)",
+    "alt": "1 034 m",
+    "texte": "Le cœur du village autour de la gare, avec la télécabine de First accessible à pied.",
+    "pour": "Premier séjour, non-skieurs, séjour sans voiture",
+    "services": "Commerces, restaurants, piscine.",
+    "acces": "Train et bus ; environ 10 minutes à pied jusqu'à First selon l'adresse.",
+    "cadre": "Chalets face à l'Eiger."
+   },
+   {
+    "nom": "Grund et Grindelwald Terminal",
+    "alt": "937 m",
+    "texte": "Plus bas, le pôle de l'Eiger Express et de la télécabine du Männlichen.",
+    "pour": "Skieurs, Männlichen, Kleine Scheidegg et Jungfraujoch",
+    "pistes": "Départ des télécabines tout près ; consignes à skis au Terminal.",
+    "acces": "Gare ferroviaire au Terminal.",
+    "cadre": "Plus calme le soir."
+   }
+  ],
+  "balades": {
+   "resume": "Une destination remarquable pour ceux qui ne skient pas.",
+   "paysage": "Face nord de l'Eiger, crête du Männlichen et lac de Bachalpsee sous la neige.",
+   "liste": [
+    {
+     "nom": "First Cliff Walk et chemins de First",
+     "texte": "Passerelle panoramique et sentiers d'hiver damés, notamment vers le Bachalpsee."
+    },
+    {
+     "nom": "Royal Walk au Männlichen",
+     "texte": "Itinéraire d'hiver sur la crête, avec vue sur les grands sommets."
+    },
+    {
+     "nom": "Luge",
+     "texte": "De longues pistes au-dessus du village."
+    },
+    {
+     "nom": "Jungfraujoch",
+     "texte": "Excursion en train et télécabine jusqu'à la haute montagne."
+    }
+   ]
+  }
+ },
+ "Davos": {
+  "titre": "Davos Dorf ou Davos Platz : où loger ?",
+  "intro": "Davos s'étire en deux pôles : Dorf au nord, côté lac et Parsenn ; Platz au sud, côté centre animé et Jakobshorn.",
+  "villages": [
+   {
+    "nom": "Davos Dorf",
+    "alt": "",
+    "texte": "La partie plus calme et sportive, près du funiculaire de la Parsenn et du lac de Davos.",
+    "pour": "Skieurs de la Parsenn et fondeurs",
+    "pistes": "La Parsennbahn est à quelques minutes à pied de nombreux hébergements.",
+    "cadre": "Proximité du lac."
+   },
+   {
+    "nom": "Davos Platz",
+    "alt": "",
+    "texte": "Le centre animé, avec commerces, restaurants, musée Kirchner et centre de congrès.",
+    "pour": "Sorties, culture et non-skieurs",
+    "services": "Large choix de boutiques et de vie nocturne.",
+    "pistes": "Départ du Jakobshorn et funiculaire de la Schatzalp.",
+    "acces": "Gare de Davos Platz."
+   }
+  ],
+  "balades": {
+   "resume": "Les chemins d'hiver sont très nombreux : plus de 100 km balisés à Davos.",
+   "paysage": "Forêts enneigées, terrasses d'altitude et vues sur la vallée.",
+   "liste": [
+    {
+     "nom": "Hohe Promenade",
+     "texte": "Promenade très appréciée au-dessus de la ville."
+    },
+    {
+     "nom": "Thomas-Mann-Weg vers la Schatzalp",
+     "texte": "Montée en forêt sur le versant ensoleillé, ou funiculaire en quelques minutes."
+    },
+    {
+     "nom": "Schatzalp – Strela Alp",
+     "texte": "Chemin d'hiver avec restaurant d'alpage."
+    },
+    {
+     "nom": "Stafelalp",
+     "texte": "Petit hameau d'alpage en bois, avec possibilité de redescendre en luge."
+    }
+   ]
+  }
+ },
+ "Valdaora – Kronplatz": {
+  "titre": "Dans les villages ou à Sorafurcia : où loger à Valdaora ?",
+  "intro": "Valdaora (Olang) réunit plusieurs villages au pied du Plan de Corones.",
+  "villages": [
+   {
+    "nom": "Valdaora di Sotto, di Mezzo et di Sopra",
+    "alt": "environ 980 à 1 100 m",
+    "texte": "Les trois villages de la vallée, calmes et reliés par une promenade familiale.",
+    "pour": "Familles, séjour en village",
+    "acces": "Gare à Valdaora di Sotto ; ski-bus vers les remontées.",
+    "cadre": "Prés et montagnes autour."
+   },
+   {
+    "nom": "Sorafurcia (Geiselsberg)",
+    "alt": "environ 1 350 m",
+    "texte": "Le village de montagne, directement le long des pistes qui descendent du Plan de Corones.",
+    "pour": "Être au plus près du ski",
+    "pistes": "Au bord des pistes : la distance reste à vérifier selon l'hébergement.",
+    "cadre": "Vue plongeante sur la vallée."
+   }
+  ],
+  "balades": {
+   "resume": "Un haut lieu de la luge, avec beaucoup de promenades.",
+   "paysage": "Villages ladins et prés au pied du Plan de Corones, face au Piz da Peres.",
+   "liste": [
+    {
+     "nom": "Entre les villages",
+     "texte": "Promenade familiale de Valdaora di Sotto à Valdaora di Sopra."
+    },
+    {
+     "nom": "Boucle Panorama – Voppichl",
+     "texte": "Environ 6,5 km, facile, depuis Valdaora di Sopra."
+    },
+    {
+     "nom": "Luge Brunst",
+     "texte": "Environ 6 km de piste naturelle ; l'alpage n'est pas ouvert l'hiver."
+    },
+    {
+     "nom": "Patin et tubing",
+     "texte": "Patinoires et espace enfants dans les villages."
+    }
+   ]
+  }
+ },
+ "Going": {
+  "titre": "Au village ou à Prama : où loger à Going ?",
+  "intro": "Un village tranquille au pied du Wilder Kaiser, à l'est de la SkiWelt.",
+  "villages": [
+   {
+    "nom": "Le village",
+    "alt": "",
+    "texte": "Un village d'artisans, avec le départ vers l'Astberg et un tapis débutants au centre.",
+    "pour": "Familles et débutants",
+    "pistes": "Télésiège de l'Astberg ; certaines adresses sont à quelques minutes à pied.",
+    "acces": "Ski-bus local."
+   },
+   {
+    "nom": "Prama",
+    "alt": "",
+    "texte": "Un quartier calme face au Wilder Kaiser, avec chemin d'hiver et piste de fond à proximité.",
+    "pour": "Calme, fondeurs et marcheurs",
+    "acces": "Arrêts de ski-bus près de plusieurs hébergements.",
+    "cadre": "Prés, lisière de forêt et vue sur les montagnes."
+   }
+  ],
+  "balades": {
+   "resume": "Beaucoup de choses à faire à pied, y compris en altitude : le télésiège de l'Astberg accepte les piétons.",
+   "paysage": "Le Wilder Kaiser en toile de fond, des prés enneigés et le plateau de l'Astberg.",
+   "liste": [
+    {
+     "nom": "Prama Winterrunde",
+     "texte": "Boucle d'environ 7,8 km à travers les champs de neige."
+    },
+    {
+     "nom": "Hausberg Winterrunde",
+     "texte": "Environ 7 km en montée, avec auberges ; retour à pied, en télésiège ou en luge."
+    },
+    {
+     "nom": "Luge de l'Astberg",
+     "texte": "Environ 4,5 km vers Going ou Ellmau, aussi en soirée."
+    },
+    {
+     "nom": "Patinoire et calèche",
+     "texte": "Des sorties paisibles au village."
+    }
+   ]
+  }
+ },
+ "Obertauern": {
+  "balades": {
+   "resume": "La station est connue pour son ski aux pieds : de nombreux hébergements donnent sur les pistes, la voiture peut rester garée.",
+   "paysage": "Une cuvette d'altitude entourée des Tauern, avec la tourbière protégée du Hundsfeld.",
+   "liste": [
+    {
+     "nom": "Chemin du Hundsfeld",
+     "texte": "Environ 6 km damés, annoncé adapté aux poussettes."
+    },
+    {
+     "nom": "Vers le Seekar",
+     "texte": "Depuis le col, à travers le Hundsfeldmoor jusqu'aux auberges."
+    },
+    {
+     "nom": "Gnadenalm",
+     "texte": "En contrebas : boucle facile d'environ 4,3 km, ski de fond, luge et traîneaux à chevaux ; accès en ski-bus."
+    },
+    {
+     "nom": "Remontées en piéton",
+     "texte": "Grünwaldkopf, Plattenkar et Zehnerkar permettent de monter profiter de la vue."
+    }
+   ]
+  }
  }
 }
