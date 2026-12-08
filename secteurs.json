@@ -6313,5 +6313,262 @@
     }
    ]
   }
+ },
+ "Sixt-Fer-à-Cheval": {
+  "titre": "Le chef-lieu ou les hameaux ?",
+  "intro": "Un des plus beaux villages de France, entre un bourg autour de son abbaye et de nombreux hameaux.",
+  "villages": [
+   {
+    "nom": "Le chef-lieu",
+    "alt": "centre-bourg",
+    "texte": "Le bourg organisé autour de l'abbaye, avec le charme du patrimoine.",
+    "pour": "La vie de village",
+    "pistes": "La piste des Cascades, longue descente bleue du Grand Massif, arrive au village.",
+    "cadre": "Village authentique, classé parmi les plus beaux de France."
+   },
+   {
+    "nom": "Les hameaux (Salvagny…)",
+    "alt": "autour du bourg",
+    "texte": "Des hameaux paisibles dans la vallée, dont Salvagny.",
+    "pour": "Le calme et la nature",
+    "cadre": "Au plus près des cascades et des sentiers.",
+    "acces": "Voiture pratique."
+   }
+  ],
+  "balades": {
+   "resume": "Cirque, cascades, raquettes et ski nordique.",
+   "paysage": "Cirque du Fer-à-Cheval et nombreuses cascades.",
+   "liste": [
+    {
+     "nom": "Cascade du Rouget",
+     "texte": "En hiver la route est fermée après Salvagny : on y monte à pied ou en raquettes, prudence près de l'eau."
+    },
+    {
+     "nom": "Cirque du Fer-à-Cheval",
+     "texte": "Des balades au cœur du cirque, selon les conditions."
+    },
+    {
+     "nom": "Le village et l'abbaye",
+     "texte": "Une découverte du patrimoine."
+    }
+   ]
+  }
+ },
+ "Luchon-Superbagnères": {
+  "titre": "En ville à Luchon ou là-haut à Superbagnères ?",
+  "intro": "Une ville thermale et un plateau skiable, reliés par la télécabine Crémaillère Express.",
+  "villages": [
+   {
+    "nom": "Bagnères-de-Luchon",
+    "alt": "630 m",
+    "texte": "Ville thermale élégante : thermes, casino, villas Belle Époque et commerces.",
+    "pour": "Non-skieurs, détente et soirées",
+    "pistes": "La télécabine, au départ de l'avenue Gallieni, monte au plateau en une dizaine de minutes.",
+    "cadre": "Patrimoine et ambiance de ville.",
+    "services": "Commerces, location de matériel, restaurants, thermes."
+   },
+   {
+    "nom": "Superbagnères",
+    "alt": "1 800 m",
+    "texte": "Le plateau au pied des pistes, avec terrasses et restaurants.",
+    "pour": "Skier dès le réveil",
+    "pistes": "Au contact du domaine skiable.",
+    "cadre": "Plateau d'altitude avec grand panorama.",
+    "services": "Restaurants, location de matériel, village-club.",
+    "acces": "Télécabine depuis Luchon."
+   }
+  ],
+  "balades": {
+   "resume": "Le plateau se découvre aussi sans skis, et les thermes attendent en bas.",
+   "paysage": "Crêtes et sommets des Pyrénées luchonnaises.",
+   "liste": [
+    {
+     "nom": "Raquettes à Superbagnères",
+     "texte": "Trois itinéraires balisés d'environ 1,3 à 5,3 km, en forêt ou sur les crêtes."
+    },
+    {
+     "nom": "Télécabine piétons",
+     "texte": "Accessible sans skier, pour la vue, la luge ou un déjeuner en altitude."
+    },
+    {
+     "nom": "Thermes de Luchon",
+     "texte": "Une pause bien-être en ville."
+    }
+   ]
+  }
+ },
+ "Pralognan-la-Vanoise": {
+  "titre": "Centre du village ou hameau de La Croix ?",
+  "intro": "Un village au cœur de la Vanoise, avec des quartiers tout proches du front de neige et des hameaux plus à l'écart.",
+  "villages": [
+   {
+    "nom": "Centre, Le Barioz, Les Bieux, Darbelays",
+    "alt": "environ 1 410 m",
+    "texte": "Les quartiers qui entourent le front de neige, avec les services à portée de main.",
+    "pour": "Familles qui veulent tout faire à pied",
+    "pistes": "Proximité du front de neige ; certaines adresses sont au pied des pistes, à vérifier selon l'adresse.",
+    "cadre": "Village savoyard au milieu des sommets.",
+    "services": "Écoles de ski, espace débutants, location, restaurants."
+   },
+   {
+    "nom": "La Croix",
+    "alt": "environ 1 390 m",
+    "texte": "Un hameau pittoresque à environ 2 km, à l'entrée du village.",
+    "pour": "Le calme et le charme",
+    "cadre": "Maisons anciennes et nature.",
+    "acces": "Quelques navettes quotidiennes ou voiture."
+   }
+  ],
+  "balades": {
+   "resume": "Un grand terrain de balades à pied et en raquettes.",
+   "paysage": "Parc national de la Vanoise.",
+   "liste": [
+    {
+     "nom": "Sentiers piétons d'hiver",
+     "texte": "Des itinéraires balisés autour du village."
+    },
+    {
+     "nom": "Le Barioz et la table d'orientation",
+     "texte": "Du vieux hameau du Barioz vers Les Bieux puis le Rocher de la Fraîche, selon l'enneigement."
+    },
+    {
+     "nom": "Vers Les Prioux",
+     "texte": "La route fermée l'hiver devient un chemin de randonnée dans la vallée de Chavière ; se renseigner sur les conditions."
+    }
+   ]
+  }
+ },
+ "Les Rousses": {
+  "titre": "Les Rousses, Prémanon, Lamoura ou Bois-d'Amont ?",
+  "intro": "Une station, quatre villages au charme différent, reliés par des navettes gratuites.",
+  "villages": [
+   {
+    "nom": "Les Rousses",
+    "alt": "bourg principal",
+    "texte": "Le bourg principal, animé et commerçant.",
+    "pour": "L'animation",
+    "services": "Commerces et restaurants."
+   },
+   {
+    "nom": "Prémanon",
+    "alt": "village de la station",
+    "texte": "Un village qui abrite l'Espace des Mondes Polaires.",
+    "pour": "Familles et débutants",
+    "services": "Espace des Mondes Polaires.",
+    "cadre": "Ambiance calme."
+   },
+   {
+    "nom": "Lamoura",
+    "alt": "village de la station",
+    "texte": "Un petit village au bord de son lac, gelé en hiver.",
+    "pour": "Nature, ski de fond et raquettes",
+    "cadre": "Lac et combes du Jura."
+   },
+   {
+    "nom": "Bois-d'Amont",
+    "alt": "village de la station",
+    "texte": "Un village marqué par l'artisanat du bois, au calme.",
+    "pour": "Fondeurs et amateurs de tranquillité",
+    "acces": "Quelques minutes de route vers le ski alpin."
+   }
+  ],
+  "balades": {
+   "resume": "Un des grands terrains de raquettes du Jura, répartis sur les quatre villages.",
+   "paysage": "Combes, forêts et grands espaces du Haut-Jura.",
+   "liste": [
+    {
+     "nom": "Pistes et itinéraires raquettes",
+     "texte": "Au départ des quatre villages ; un pass peut être demandé."
+    },
+    {
+     "nom": "Espace des Mondes Polaires",
+     "texte": "Une visite originale à Prémanon."
+    },
+    {
+     "nom": "Lac de Lamoura",
+     "texte": "Un décor d'hiver paisible."
+    }
+   ]
+  }
+ },
+ "Bernex": {
+  "balades": {
+   "resume": "Station-village face à la Dent d'Oche, à quelques minutes du Léman.",
+   "paysage": "Dent d'Oche, plateau de Gavot et vues vers le lac Léman.",
+   "liste": [
+    {
+     "nom": "Descente aux Esserts",
+     "texte": "Itinéraire raquettes d'environ 2,2 km depuis le sommet du télésiège de Pré-Richard, avec vue sur la Dent d'Oche et le lac."
+    },
+    {
+     "nom": "Itinéraires raquettes",
+     "texte": "Des parcours balisés autour de la station-village."
+    },
+    {
+     "nom": "Évian et le Léman",
+     "texte": "Une sortie facile les jours sans ski."
+    }
+   ]
+  }
+ },
+ "Porte-Puymorens": {
+  "balades": {
+   "resume": "Village catalan calme, avec des départs de raquettes depuis le village.",
+   "paysage": "Haute montagne entre Andorre et Espagne.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Des sorties au départ du village et de la station."
+    },
+    {
+     "nom": "Balades à traîneau",
+     "texte": "Avec des chevaux, selon la saison."
+    },
+    {
+     "nom": "Bains d'eaux chaudes",
+     "texte": "Des bains naturels à proximité."
+    }
+   ]
+  }
+ },
+ "Bolquère-Pyrénées 2000": {
+  "titre": "Le village de Bolquère ou Superbolquère ?",
+  "intro": "Un village traditionnel et un quartier résidentiel en forêt, à Pyrénées 2000.",
+  "villages": [
+   {
+    "nom": "Le village de Bolquère",
+    "alt": "village ancien",
+    "texte": "Habitat traditionnel et ruelles au calme, autour de l'église Sainte-Eulalie.",
+    "pour": "L'authenticité",
+    "cadre": "Village de montagne de Cerdagne.",
+    "acces": "Voiture ou navette selon la période : à vérifier."
+   },
+   {
+    "nom": "Superbolquère / Pyrénées 2000",
+    "alt": "quartier station",
+    "texte": "Le quartier résidentiel niché dans la forêt, côté station.",
+    "pour": "Skieurs et familles",
+    "pistes": "Plus proche des remontées ; la distance est à vérifier selon l'adresse.",
+    "cadre": "Chalets au milieu des pins."
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes balisées et balades en forêt.",
+   "paysage": "Forêts de Cerdagne et vallée de la Têt.",
+   "liste": [
+    {
+     "nom": "Circuits raquettes",
+     "texte": "Plusieurs circuits balisés autour de Bolquère."
+    },
+    {
+     "nom": "Sentier des Glaces",
+     "texte": "En raquettes depuis Superbolquère, en forêt le long de la Têt."
+    },
+    {
+     "nom": "Le village",
+     "texte": "Une promenade dans les ruelles anciennes."
+    }
+   ]
+  }
  }
 }
