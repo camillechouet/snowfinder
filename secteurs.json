@@ -20922,5 +20922,275 @@
     }
    ]
   }
+ },
+ "Zoncolan": {
+  "titre": "Ravascletto, Sutrio ou sur le domaine",
+  "intro": "Deux versants et quelques adresses en altitude.",
+  "villages": [
+   {
+    "nom": "Ravascletto",
+    "alt": "env. 950 m",
+    "texte": "Le téléphérique part du village ; hôtels, appartements et albergo diffuso.",
+    "pour": "Accès direct depuis le village",
+    "pistes": "Départ du téléphérique",
+    "services": "Hôtels et appartements"
+   },
+   {
+    "nom": "Versant de Sutrio",
+    "alt": "",
+    "texte": "Des hôtels permettent de loger tout près des pistes.",
+    "pour": "Skieurs",
+    "pistes": "À proximité immédiate pour certaines adresses"
+   },
+   {
+    "nom": "Sur le domaine",
+    "alt": "env. 1600 m",
+    "texte": "La Baita Goles propose repas et nuitée.",
+    "pour": "Nuit en altitude",
+    "pistes": "Dans le domaine"
+   }
+  ],
+  "balades": {
+   "resume": "De belles sorties sans ski alpin.",
+   "paysage": "Montagnes de Carnie, en Frioul.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties, parfois de nuit aux lanternes."
+    },
+    {
+     "nom": "Balades photo",
+     "texte": "Proposées sur le domaine."
+    },
+    {
+     "nom": "Ski de fond en altitude",
+     "texte": "Anneau d'environ 2 km accessible par le téléphérique."
+    },
+    {
+     "nom": "Terme di Arta",
+     "texte": "Détente thermale à proximité, selon les ouvertures."
+    }
+   ]
+  }
+ },
+ "Sudelfeld": {
+  "titre": "Au village ou sur le domaine",
+  "intro": "À environ une heure de Munich.",
+  "villages": [
+   {
+    "nom": "Bayrischzell",
+    "alt": "env. 800 m",
+    "texte": "Village au pied du domaine, avec gare et location de matériel.",
+    "pour": "Familles",
+    "services": "Hébergements, location"
+   },
+   {
+    "nom": "Sur le Sudelfeld",
+    "alt": "env. 1100 m",
+    "texte": "Hôtel et auberges directement au bord des pistes.",
+    "pour": "Skis aux pieds",
+    "pistes": "Accès direct pour certaines adresses",
+    "cadre": "Forêts et alpages"
+   },
+   {
+    "nom": "Oberaudorf",
+    "alt": "",
+    "texte": "L'autre versant, avec appartements de vacances.",
+    "pour": "Séjour au calme"
+   }
+  ],
+  "balades": {
+   "resume": "Beaucoup d'activités simples et familiales.",
+   "paysage": "Massif du Wendelstein, entre forêts et alpages.",
+   "liste": [
+    {
+     "nom": "Luge au Tannerfeld",
+     "texte": "Pente préparée en bordure de Bayrischzell."
+    },
+    {
+     "nom": "Promenades d'hiver",
+     "texte": "Dont des sorties guidées."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Autour du village et d'Oberaudorf."
+    },
+    {
+     "nom": "Eisstock",
+     "texte": "À Bayrischzell quand le temps le permet."
+    }
+   ]
+  }
+ },
+ "Feldberg": {
+  "balades": {
+   "resume": "On loge au Feldberg même, avec quelques résidences et hôtels au bord des pistes, ou dans les villages voisins reliés par bus.",
+   "paysage": "Plus haut sommet de Forêt-Noire, larges vues.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Réseau dégagé, dont un chemin panoramique."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Deux parcours balisés, au Seebuck et vers le sommet."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Pente au Seebuck et piste naturelle d'environ 3,5 km à la Todtnauer Hütte."
+    },
+    {
+     "nom": "Feldbergturm",
+     "texte": "Montée par le Feldbergbahn vers la tour panoramique, selon l'exploitation."
+    }
+   ]
+  }
+ },
+ "Champorcher": {
+  "titre": "Chardonney, Castello ou les hameaux",
+  "intro": "Une vallée préservée près du parc du Mont Avic.",
+  "villages": [
+   {
+    "nom": "Chardonney",
+    "alt": "",
+    "texte": "Départ du téléphérique, avec commerces, bars et restaurants.",
+    "pour": "Skieurs",
+    "pistes": "Près du téléphérique",
+    "services": "Commerces, location de raquettes"
+   },
+   {
+    "nom": "Castello",
+    "alt": "",
+    "texte": "Hameau central, à environ 1 km du domaine.",
+    "pour": "Séjour au village",
+    "services": "Commerces et restaurants proches"
+   },
+   {
+    "nom": "Hameaux comme Verana",
+    "alt": "",
+    "texte": "Petits hameaux au calme, proches du vallon de l'Alleigne.",
+    "pour": "Nature",
+    "cadre": "Près du parc du Mont Avic",
+    "acces": "Voiture conseillée"
+   }
+  ],
+  "balades": {
+   "resume": "Un paradis pour marcher dans la neige.",
+   "paysage": "Vallée sauvage, pinède et mélèzes.",
+   "liste": [
+    {
+     "nom": "Boucle de la pinède",
+     "texte": "Environ 5 km, pour le fond et les raquettes en partie haute."
+    },
+    {
+     "nom": "Boucle des hameaux",
+     "texte": "Itinéraire simple en raquettes."
+    },
+    {
+     "nom": "Lac Muffé",
+     "texte": "Sortie en altitude avec halte gourmande certains week-ends."
+    },
+    {
+     "nom": "Chardonney",
+     "texte": "Pause au café après la balade."
+    }
+   ]
+  }
+ },
+ "Achenkirch": {
+  "balades": {
+   "resume": "Plusieurs hôtels sont directement au bord des pistes de la Christlum ou des pistes de fond ; d'autres sont à courte distance dans le village.",
+   "paysage": "Lac Achensee et montagnes du Karwendel.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Environ 150 km dégagés autour de l'Achensee."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste à la Christlum, en nocturne le mercredi selon le programme."
+    },
+    {
+     "nom": "Traîneau",
+     "texte": "Promenades à cheval."
+    },
+    {
+     "nom": "Rofan",
+     "texte": "Téléphérique à Maurach pour une vue sur le lac."
+    }
+   ]
+  }
+ },
+ "La Fouly": {
+  "balades": {
+   "resume": "Petit village du Val Ferret avec hôtels, restaurants, magasins et chalets, près des pistes.",
+   "paysage": "Au pied du Mont Dolent, dans une vallée glaciaire.",
+   "liste": [
+    {
+     "nom": "L'A Neuve",
+     "texte": "Boucle facile d'environ 1,3 km."
+    },
+    {
+     "nom": "Forêt derrière",
+     "texte": "Environ 2 km."
+    },
+    {
+     "nom": "La Fouly – Prayon",
+     "texte": "Environ 6 km le long du val."
+    },
+    {
+     "nom": "Ski de fond et luge",
+     "texte": "Piste de fond d'environ 10 km et piste de luge."
+    }
+   ]
+  }
+ },
+ "Rosswald": {
+  "balades": {
+   "resume": "Village sans voitures en hiver, accessible en télécabine depuis Ried-Brig ; chalets et appartements, certains au bord des pistes.",
+   "paysage": "Terrasse très ensoleillée face aux sommets valaisans.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Marches au calme sur le plateau."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Entre forêts et traces d'animaux."
+    },
+    {
+     "nom": "Luge de nuit",
+     "texte": "Environ 8 km vers Ried-Brig certains soirs, non éclairée."
+    },
+    {
+     "nom": "Brig",
+     "texte": "La ville en bas de la télécabine, et les bains de Brigerbad à proximité."
+    }
+   ]
+  }
+ },
+ "Fideriser Heuberge": {
+  "balades": {
+   "resume": "On dort en altitude dans les maisons de montagne (Arflina, Heuberge) ou en chalet d'alpage ; en hiver, on monte en navette depuis Fideris, la route étant fermée aux voitures.",
+   "paysage": "Alpages vers 2000 m, calmes et ensoleillés.",
+   "liste": [
+    {
+     "nom": "Grande piste de luge",
+     "texte": "Environ 12 km jusqu'à Fideris, location sur place."
+    },
+    {
+     "nom": "Plateau des lacs Gluner",
+     "texte": "Promenade d'hiver depuis l'Arflina."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Parcours de l'Arflinafurgga."
+    },
+    {
+     "nom": "Soirée à l'alpage",
+     "texte": "Nuit et fondue en maison de montagne."
+    }
+   ]
+  }
  }
 }
