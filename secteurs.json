@@ -9042,5 +9042,312 @@
     }
    ]
   }
+ },
+ "Warth-Schröcken": {
+  "titre": "Warth, Schröcken ou Hochkrumbach ?",
+  "intro": "Deux villages et un secteur d'altitude, avec de nombreux logements au bord des pistes, au sein de Ski Arlberg.",
+  "villages": [
+   {
+    "nom": "Warth",
+    "alt": "environ 1 500 m",
+    "texte": "Le village le plus pratique à ski, avec une remontée en lisière et la Dorfbahn au centre.",
+    "pour": "Skieurs qui veulent partir à pied ou skis aux pieds",
+    "pistes": "Plusieurs hôtels et appartements sont directement sur les pistes ou face à la Dorfbahn."
+   },
+   {
+    "nom": "Schröcken",
+    "alt": "sur la route du col",
+    "texte": "Un petit village paisible d'ambiance walser.",
+    "pour": "Le calme",
+    "pistes": "Bus de ski gratuit vers les remontées ; retour à ski possible par deux itinéraires balisés quand la neige le permet.",
+    "acces": "Bus de ski gratuit."
+   },
+   {
+    "nom": "Hochkrumbach",
+    "alt": "au col du Hochtannberg",
+    "texte": "Quelques hôtels en pleine montagne, près des départs des télésièges Jägeralpe et Salober.",
+    "pour": "Séjour au cœur de la neige",
+    "pistes": "Ski aux pieds depuis plusieurs établissements.",
+    "cadre": "Grands espaces enneigés."
+   }
+  ],
+  "balades": {
+   "resume": "Sentiers d'hiver damés, ski de fond et paysages très enneigés.",
+   "paysage": "La région du Hochtannberg, réputée pour son abondant enneigement naturel.",
+   "liste": [
+    {
+     "nom": "Marche au col du Hochtannberg",
+     "texte": "Des chemins d'hiver préparés au milieu des paysages enneigés."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Des pistes accessibles notamment près de Hochkrumbach."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Pour s'éloigner des pistes, en suivant les itinéraires conseillés sur place."
+    }
+   ]
+  }
+ },
+ "Champoluc": {
+  "titre": "Champoluc, Frachey ou Antagnod ?",
+  "intro": "Trois bases dans le Val d'Ayas, au pied du Mont Rose.",
+  "villages": [
+   {
+    "nom": "Champoluc",
+    "alt": "environ 1 570 m",
+    "texte": "Le bourg principal, avec commerces, restaurants et télécabine vers Crest.",
+    "pour": "L'animation et l'accès direct au Monterosa Ski",
+    "pistes": "Certains hôtels ouvrent sur les pistes, d'autres sont à environ 200 m des départs.",
+    "services": "Commerces, restaurants, location de matériel."
+   },
+   {
+    "nom": "Frachey",
+    "alt": "au-delà de Champoluc",
+    "texte": "Le second accès au domaine dans la vallée, par télésiège.",
+    "pour": "Skieurs qui veulent partir au calme",
+    "cadre": "Pinède et nature.",
+    "pistes": "Télésiège vers le Monterosa Ski."
+   },
+   {
+    "nom": "Antagnod",
+    "alt": "environ 1 710 m",
+    "texte": "Un village en balcon avec son petit domaine familial.",
+    "pour": "Familles, débutants et amateurs d'authenticité",
+    "pistes": "Petit domaine sur place ; les remontées de Champoluc sont à quelques kilomètres.",
+    "cadre": "Village alpin traditionnel avec vues sur les sommets."
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes, ski de fond et hameaux traditionnels du Val d'Ayas.",
+   "paysage": "Une vallée dominée par les 4 000 du Mont Rose, avec ses hameaux anciens.",
+   "liste": [
+    {
+     "nom": "Sentiers en raquettes",
+     "texte": "Des chemins enneigés au départ des villages et hameaux, notamment vers Antagnod."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Des pistes près du centre de Champoluc."
+    },
+    {
+     "nom": "Hameaux de la vallée",
+     "texte": "Chapelles et maisons traditionnelles à découvrir au fil d'une promenade."
+    }
+   ]
+  }
+ },
+ "Alagna Valsesia": {
+  "titre": "Alagna, Riva Valdobbia ou le Val Vogna ?",
+  "intro": "Un village walser et ses hameaux, au pied du Mont Rose.",
+  "villages": [
+   {
+    "nom": "Alagna centre",
+    "alt": "environ 1 190 m",
+    "texte": "Le cœur walser, avec hôtels et appartements.",
+    "pour": "Skieurs qui veulent aller aux remontées à pied",
+    "pistes": "Certaines adresses sont à moins de 5 minutes à pied des remontées du Monterosa Ski.",
+    "cadre": "Maisons walser et ancien hameau de Pedemonte tout proche.",
+    "services": "Hébergements et commerces au centre."
+   },
+   {
+    "nom": "Riva Valdobbia",
+    "alt": "à environ 3 km d'Alagna",
+    "texte": "Un ancien village au calme.",
+    "pour": "La vue et la tranquillité",
+    "pistes": "Remontées à quelques minutes en navette ou en voiture.",
+    "cadre": "L'une des belles vues de la vallée sur le Mont Rose."
+   },
+   {
+    "nom": "Val Vogna",
+    "alt": "vallée latérale, à environ 5 km",
+    "texte": "De petits hameaux walser au cœur de la nature.",
+    "pour": "Un séjour authentique, loin de l'agitation",
+    "cadre": "Vallée préservée.",
+    "acces": "Prévoir la voiture ; accès en partie réglementé selon les hameaux."
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes entre maisons walser et vues sur le Mont Rose.",
+   "paysage": "La haute Valsesia : hameaux walser, vallées latérales et la face sud du Mont Rose.",
+   "liste": [
+    {
+     "nom": "D'Alagna à Riva Valdobbia",
+     "texte": "Une balade simple pour profiter de l'hiver."
+    },
+    {
+     "nom": "Alpe Pile",
+     "texte": "Une randonnée en raquettes avec vue sur le Mont Rose."
+    },
+    {
+     "nom": "Val Vogna",
+     "texte": "Une sortie en raquettes pour toute la famille entre les maisons walser."
+    }
+   ]
+  }
+ },
+ "Gressoney-La-Trinité": {
+  "titre": "Stafal, Tschaval ou le village ?",
+  "intro": "Un village walser étiré dans la haute vallée du Lys, au centre du Monterosa Ski.",
+  "villages": [
+   {
+    "nom": "Stafal (Staffal)",
+    "alt": "environ 1 820 m",
+    "texte": "Le hameau le plus haut, au pied des grandes remontées.",
+    "pour": "Skieurs qui veulent partir tôt sur tout le domaine",
+    "pistes": "Départ direct des remontées, vers le Passo dei Salati notamment ; hôtels et résidences à proximité."
+   },
+   {
+    "nom": "Tschaval",
+    "alt": "juste avant Stafal",
+    "texte": "Un hameau d'hôtels et de résidences près du départ des pistes.",
+    "pour": "Le côté pratique",
+    "pistes": "Certaines adresses sont à environ 100 m des remontées, avec retour à ski possible."
+   },
+   {
+    "nom": "La Trinité",
+    "alt": "environ 1 640 m",
+    "texte": "Le village principal, avec son architecture walser.",
+    "pour": "L'ambiance de village",
+    "cadre": "Maisons traditionnelles walser.",
+    "pistes": "Accès rapide au domaine.",
+    "acces": "Gressoney-Saint-Jean, plus bas, offre aussi une base paisible, en voiture ou en navette."
+   }
+  ]
+ },
+ "St. Christoph": {
+  "balades": {
+   "resume": "Un hameau d'altitude chargé d'histoire, avec des hôtels au bord des pistes.",
+   "paysage": "À 1 800 m sous le col de l'Arlberg, quelques maisons dans un décor de haute montagne ; la plupart des hôtels permettent de partir skis aux pieds.",
+   "liste": [
+    {
+     "nom": "L'Arlberg Hospiz",
+     "texte": "L'ancien refuge pour les voyageurs du col, devenu hôtel : plus de six siècles d'histoire et le berceau du Ski Club Arlberg."
+    },
+    {
+     "nom": "L'église",
+     "texte": "Une église protégée au titre du patrimoine, au cœur du hameau."
+    },
+    {
+     "nom": "Luge et détente",
+     "texte": "Luge près de l'hôtel Hospiz et espaces bien-être dans plusieurs établissements ; St. Anton est à une dizaine de minutes en voiture."
+    }
+   ]
+  }
+ },
+ "Stuben": {
+  "balades": {
+   "resume": "Marche d'hiver, piste de fond au village et charme d'un petit hameau très enneigé.",
+   "paysage": "Un village de montagne d'une centaine d'habitants au pied de l'Albona, ancien relais avant le col de l'Arlberg. Plusieurs logements sont à quelques minutes à pied de l'Albonabahn.",
+   "liste": [
+    {
+     "nom": "Marche d'hiver",
+     "texte": "Des promenades au départ du village, entre toits chargés de neige."
+    },
+    {
+     "nom": "La Dorfloipe",
+     "texte": "La piste de ski de fond du village."
+    },
+    {
+     "nom": "Le village historique",
+     "texte": "Un ancien relais de poste mentionné dès 1330, où les voyageurs se réchauffaient avant le col."
+    }
+   ]
+  }
+ },
+ "Samnaun": {
+  "titre": "Samnaun-Dorf, Ravaisch ou Laret-Compatsch ?",
+  "intro": "Plusieurs villages dans une même vallée, reliés par bus, avec accès à la Silvretta Arena vers Ischgl.",
+  "villages": [
+   {
+    "nom": "Samnaun-Dorf",
+    "alt": "environ 1 840 m",
+    "texte": "Le village principal, avec ses boutiques hors taxes.",
+    "pour": "Le shopping et l'animation",
+    "services": "Commerces, hôtels et restaurants.",
+    "acces": "Bus dans la vallée."
+   },
+   {
+    "nom": "Ravaisch",
+    "alt": "au centre de la vallée",
+    "texte": "Le village de la station aval du téléphérique à deux étages vers l'Alp Trider Sattel.",
+    "pour": "Skieurs qui veulent la montée à pied",
+    "pistes": "Départ du téléphérique sur place."
+   },
+   {
+    "nom": "Laret et Compatsch",
+    "alt": "en bas de la vallée",
+    "texte": "Deux villages paisibles, près du centre aquatique Alpenquell.",
+    "pour": "Familles et calme",
+    "pistes": "Descente de vallée vers Laret ; remontées à quelques minutes en bus.",
+    "acces": "Arrêts de bus dans les villages."
+   }
+  ],
+  "balades": {
+   "resume": "Chemins d'hiver damés, sentier d'altitude et centre aquatique Alpenquell.",
+   "paysage": "Une haute vallée aux portes de l'Autriche ; le téléphérique et le bus rapprochent les départs de promenade.",
+   "liste": [
+    {
+     "nom": "Laret - Samnaun-Dorf (W3)",
+     "texte": "Un chemin en balcon, facile, d'environ 3,3 km avec de jolies vues sur la vallée."
+    },
+    {
+     "nom": "Alp Trida - Alp Bella",
+     "texte": "Un sentier d'altitude très ensoleillé, accessible avec les remontées."
+    },
+    {
+     "nom": "Alpenquell",
+     "texte": "Le centre aquatique de la vallée, pour les après-midi détente."
+    }
+   ]
+  }
+ },
+ "Pas de la Casa": {
+  "titre": "Le centre, le haut de la station ou Grau Roig ?",
+  "intro": "Une station-frontière d'altitude, porte d'entrée de Grandvalira.",
+  "villages": [
+   {
+    "nom": "Pas de la Casa centre",
+    "alt": "environ 2 100 m",
+    "texte": "Commerces, bars et restaurants à deux pas.",
+    "pour": "L'ambiance et le shopping",
+    "pistes": "De nombreux hôtels sont entre 50 et 250 m des pistes.",
+    "services": "Commerces, restaurants, location de matériel."
+   },
+   {
+    "nom": "Côté pistes",
+    "alt": "partie haute et front de neige",
+    "texte": "Des résidences au pied des pistes, un peu à l'écart du centre.",
+    "pour": "Skieurs et familles",
+    "pistes": "Départ skis aux pieds depuis plusieurs résidences."
+   },
+   {
+    "nom": "Grau Roig",
+    "alt": "de l'autre côté du col",
+    "texte": "Un secteur sans village, au cœur d'un cirque glaciaire.",
+    "pour": "Le calme et la nature",
+    "pistes": "Hôtel et hébergements directement au pied des pistes.",
+    "cadre": "Paysage de cirque d'altitude."
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes, chiens de traîneau et motoneige du côté de Grau Roig.",
+   "paysage": "Les hauts reliefs andorrans, avec le cirque glaciaire de Grau Roig tout proche.",
+   "liste": [
+    {
+     "nom": "Raquettes à Grau Roig",
+     "texte": "Une belle façon de profiter des paysages enneigés sans skier."
+    },
+    {
+     "nom": "Chiens de traîneau",
+     "texte": "Une initiation au mushing est proposée à Grandvalira."
+    },
+    {
+     "nom": "Balades en motoneige",
+     "texte": "Des sorties guidées au départ de Grau Roig, de jour comme de nuit, réservées aux adultes pour la conduite."
+    }
+   ]
+  }
  }
 }
