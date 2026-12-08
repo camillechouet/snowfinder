@@ -86,31 +86,48 @@
     "nom": "Plan-Peisey",
     "alt": "1 650 m",
     "texte": "Le berceau touristique de la station, au pied des pistes, avec la gare du Vanoise Express vers La Plagne.",
-    "pour": "Qui veut profiter de tout Paradiski"
+    "pour": "Qui veut profiter de tout Paradiski",
+    "pistes": "Au pied des pistes ; selon l'adresse, quelques centaines de mètres à faire.",
+    "soleil": "Versant exposé à l'ouest : soleil surtout l'après-midi.",
+    "services": "Commerces répartis entre les quartiers du Soleil et des Aiguilles.",
+    "acces": "Navettes gratuites ; Vanoise Express vers La Plagne.",
+    "resa": "Plan Peisey"
    },
    {
     "nom": "Vallandry",
     "alt": "1 600 m",
     "texte": "Village-station né dans les années 1980, sur la commune de Landry, au pied des pistes et du côté d'Arc 1800. On y trouve les services courants.",
-    "pour": "Familles, séjour pratique skis aux pieds"
+    "pour": "Familles, séjour pratique skis aux pieds",
+    "pistes": "Résidences au pied des pistes possibles.",
+    "soleil": "Versant exposé à l'ouest : soleil surtout l'après-midi.",
+    "cadre": "En lisière de forêt, ski entre les arbres.",
+    "services": "Place piétonne avec de nombreux commerces ; parkings gratuits en bord de route.",
+    "resa": "Vallandry"
    },
    {
     "nom": "Peisey village",
     "alt": "1 320 m",
     "texte": "Le chef-lieu historique, à l'architecture traditionnelle. Nouveauté 2026-2027 : la télécabine Télévillage, gratuite, monte à Plan-Peisey en moins de 4 minutes (du 19 décembre 2026 au 24 avril 2027, de 8 h 30 à 19 h 30).",
-    "pour": "Qui préfère un vrai village de montagne"
+    "pour": "Qui préfère un vrai village de montagne",
+    "pistes": "Pas au pied des pistes : on monte par la télécabine.",
+    "services": "Commerces au village.",
+    "resa": "Peisey-Nancroix"
    },
    {
     "nom": "Nancroix",
     "alt": "1 450 m",
     "texte": "Hameau paisible, porte d'entrée du domaine nordique et du Parc national de la Vanoise.",
-    "pour": "Ski de fond, raquettes, calme"
+    "pour": "Ski de fond, raquettes, calme",
+    "pistes": "Pas de ski alpin sur place : navette ou voiture.",
+    "cadre": "Calme, nature."
    },
    {
     "nom": "Landry",
     "alt": "780 m",
     "texte": "Le village en vallée, avec la gare SNCF et une navette vers la station.",
-    "pour": "Arrivée en train"
+    "pour": "Arrivée en train",
+    "pistes": "Pas de ski aux pieds.",
+    "acces": "Gare SNCF et navette vers la station."
    }
   ],
   "tableau": {
@@ -186,13 +203,23 @@
     "nom": "Montchavin",
     "alt": "1 250 m",
     "texte": "Un ancien village savoyard rénové : chalets de bois et de pierre, chapelle, ferme encore en activité et centre piéton.",
-    "pour": "Qui cherche le charme et l'authenticité"
+    "pour": "Qui cherche le charme et l'authenticité",
+    "pistes": "Retour skis aux pieds pour de nombreuses résidences, selon l'enneigement.",
+    "cadre": "En lisière de forêt, architecture bois, pierre et lauze.",
+    "services": "Commerces, location de ski, école de ski.",
+    "acces": "Navette avec Les Coches.",
+    "resa": "Montchavin"
    },
    {
     "nom": "Les Coches",
     "alt": "1 450 m",
     "texte": "Plus haut et plus contemporain, à quelques virages du Vanoise Express vers Les Arcs.",
-    "pour": "Priorité au ski et à l'accès à tout Paradiski"
+    "pour": "Priorité au ski et à l'accès à tout Paradiski",
+    "pistes": "Certains logements sont skis aux pieds, d'autres à quelques centaines de mètres des commerces et des pistes.",
+    "cadre": "Résidences en lisière de forêt, vue sur le Mont-Blanc selon l'orientation.",
+    "services": "Supérette, boulangerie, restaurants, location de ski.",
+    "acces": "Télébufette gratuit vers le centre (en journée) et navette vers Montchavin.",
+    "resa": "Les Coches La Plagne"
    }
   ],
   "tableau": {
@@ -252,6 +279,10 @@
     {
      "nom": "Tour du village de Montchavin",
      "texte": "Parcours découverte d'environ 1 h, dès 5 ans."
+    },
+    {
+     "nom": "Marcher en altitude",
+     "texte": "Itinéraires à pied entretenus aux arrivées du télésiège de Montchavin et de la télécabine du Lac Noir."
     }
    ]
   }
@@ -922,25 +953,40 @@
     "nom": "Centre (Jandri)",
     "alt": "environ 1 650 m",
     "texte": "La partie la plus animée, départ vers le glacier, tout à pied.",
-    "pour": "Animation et commerces"
+    "pour": "Animation et commerces",
+    "pistes": "Plusieurs départs de remontées ; selon l'adresse, ski aux pieds ou navette.",
+    "services": "Le plus grand choix de commerces et de restaurants, patinoire.",
+    "acces": "Navettes gratuites.",
+    "resa": "Les 2 Alpes centre"
    },
    {
     "nom": "1800",
     "alt": "environ 1 800 m",
     "texte": "En bout de station, plus tranquille.",
-    "pour": "Calme"
+    "pour": "Calme",
+    "pistes": "Départ skis aux pieds possible depuis certaines résidences.",
+    "cadre": "Quartier plus calme, avec des allées piétonnes.",
+    "services": "Commerces de proximité.",
+    "acces": "Navette gratuite vers le centre.",
+    "resa": "Les 2 Alpes 1800"
    },
    {
     "nom": "Alpe de Venosc",
     "alt": "environ 1 650 m",
     "texte": "Ambiance de village de station avec boutiques et restaurants, départ de la télécabine de Venosc.",
-    "pour": "Compromis calme et services"
+    "pour": "Compromis calme et services",
+    "pistes": "Quelques résidences permettent de partir à ski, d'autres sont à plusieurs centaines de mètres.",
+    "services": "Boutiques et restaurants.",
+    "acces": "Navette gratuite.",
+    "resa": "Les 2 Alpes Venosc"
    },
    {
     "nom": "Venosc village",
     "alt": "environ 960 m",
     "texte": "Vieux village de l'Oisans aux ruelles pavées et aux artisans, à 8 minutes en télécabine. La neige y est souvent absente et on redescend par la télécabine.",
-    "pour": "Authenticité, budget plus doux"
+    "pour": "Authenticité, budget plus doux",
+    "pistes": "Pas de ski aux pieds : télécabine pour monter.",
+    "resa": "Venosc"
    }
   ],
   "apropos": "",
@@ -959,6 +1005,14 @@
     {
      "nom": "Raquettes",
      "texte": "Des boucles, dont celle de la Molière en forêt, seules ou avec un accompagnateur."
+    },
+    {
+     "nom": "Domaine piéton",
+     "texte": "Remontées ouvertes aux piétons, balades et restaurants d'altitude avec un forfait piéton."
+    },
+    {
+     "nom": "Patinoire et bien-être",
+     "texte": "Patinoire extérieure, piscine et spas dans la station."
     }
    ]
   }
@@ -2266,31 +2320,51 @@
     "nom": "La Croisette",
     "alt": "environ 1 850 m",
     "texte": "Le centre : commerces, principales remontées, cinéma et centre sportif avec piscine.",
-    "pour": "Premier séjour, tout à pied"
+    "pour": "Premier séjour, tout à pied",
+    "pistes": "Front de neige et pentes école accessibles skis aux pieds.",
+    "services": "Commerces, école de ski, patinoire, piscine et centre sportif à quelques pas.",
+    "acces": "Navettes gratuites entre les quartiers.",
+    "resa": "Les Menuires La Croisette"
    },
    {
     "nom": "Les Bruyères",
     "alt": "plus haut",
     "texte": "Un petit village à part entière avec sa place piétonne, un espace aquatique et les télécabines vers le col de la Chambre.",
-    "pour": "Familles, ambiance de village"
+    "pour": "Familles, ambiance de village",
+    "pistes": "La plupart des logements sont proches des pistes ; liaison vers Val Thorens.",
+    "services": "Place piétonne et espace aquatique et bien-être.",
+    "acces": "Navettes gratuites entre les quartiers.",
+    "resa": "Les Menuires Les Bruyères"
    },
    {
     "nom": "Reberty",
     "alt": "sur le versant de Grand Reberty",
     "texte": "Résidences plus au calme.",
-    "pour": "Tranquillité"
+    "pour": "Tranquillité",
+    "pistes": "Beaucoup de résidences skis aux pieds ; pour certaines, un court chemin jusqu'aux pistes.",
+    "cadre": "Chalets et résidences en bois et pierre, au calme, avec vue.",
+    "acces": "Navettes gratuites entre les quartiers.",
+    "resa": "Les Menuires Reberty"
    },
    {
     "nom": "Preyerand",
     "alt": "partie basse",
     "texte": "Quartier calme à l'ouest de la station.",
-    "pour": "Séjour paisible"
+    "pour": "Séjour paisible",
+    "pistes": "Plusieurs résidences près des pistes.",
+    "cadre": "Résidentiel et calme.",
+    "acces": "Navettes gratuites entre les quartiers.",
+    "resa": "Les Menuires Preyerand"
    },
    {
     "nom": "Les Fontanettes",
     "alt": "près du centre",
     "texte": "Un autre quartier relié par la navette.",
-    "pour": "Un point de chute à l'écart du centre"
+    "pour": "Un point de chute à l'écart du centre",
+    "pistes": "Liaisons à ski possibles, mais certaines résidences demandent de marcher : vérifiez l'adresse.",
+    "cadre": "Petites résidences, au calme.",
+    "acces": "Navette gratuite vers La Croisette.",
+    "resa": "Les Menuires Les Fontanettes"
    }
   ],
   "apropos": "Pour un vieux village, voir <a href=\"saint-martin-de-belleville.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Saint-Martin-de-Belleville</a>.",
@@ -2309,6 +2383,14 @@
     {
      "nom": "Au chaud",
      "texte": "piscine à La Croisette et espace aquatique aux Bruyères."
+    },
+    {
+     "nom": "Monter sans skis",
+     "texte": "Avec un forfait piéton : notamment les télécabines Bruyères 1, Roc 1 et Pointe de la Masse."
+    },
+    {
+     "nom": "Luge La Mine et patinoire",
+     "texte": "Luge sur rails ouverte aussi en hiver, et patinoire."
     }
    ]
   }
@@ -3048,13 +3130,23 @@
     "nom": "Champagny village",
     "alt": "environ 1 250 m",
     "texte": "Les hameaux avec commerces et services, et la télécabine qui rejoint le domaine de La Plagne.",
-    "pour": "Skieurs, familles, vie de village"
+    "pour": "Skieurs, familles, vie de village",
+    "pistes": "Retour à ski jusqu'au village selon l'enneigement ; certains logements sont à quelques minutes de la télécabine, d'autres plus loin.",
+    "soleil": "Versant sud.",
+    "services": "Commerces, restaurants, école de ski, cinéma, piscine.",
+    "acces": "Navettes hivernales gratuites entre les hameaux.",
+    "resa": "Champagny-en-Vanoise"
    },
    {
     "nom": "Champagny-le-Haut",
     "alt": "à environ 5 km",
     "texte": "Un vallon glaciaire préservé aux portes du parc de la Vanoise, avec le domaine nordique et quelques hameaux.",
-    "pour": "Nature, calme, ski de fond"
+    "pour": "Nature, calme, ski de fond",
+    "pistes": "Pas de ski alpin sur place : navette ou voiture jusqu'à la télécabine.",
+    "cadre": "Vallon classé, très calme.",
+    "services": "Peu de services ; ski de fond, raquettes, cascade de glace.",
+    "acces": "Navette gratuite en hiver.",
+    "resa": "Champagny le Haut"
    }
   ],
   "apropos": "",
