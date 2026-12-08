@@ -8782,5 +8782,265 @@
     }
    ]
   }
+ },
+ "Aiguilles": {
+  "balades": {
+   "resume": "Village du Queyras, raquettes vers les alpages et espace de glisse.",
+   "paysage": "Un village de montagne à environ 1 450 m dans le Parc naturel régional du Queyras, entre mélèzes, prairies d'altitude et architecture en bois.",
+   "liste": [
+    {
+     "nom": "Hameau et alpages de Peynin",
+     "texte": "Au départ du village, une montée en raquettes par l'ancien sentier muletier jusqu'au hameau et à ses alpages."
+    },
+    {
+     "nom": "Chemin des Astragales",
+     "texte": "Un sentier entre Ville-Vieille et Aiguilles, avec un beau panorama sur le Haut-Queyras."
+    },
+    {
+     "nom": "Plaine des Ribes",
+     "texte": "L'espace de glisse : piste de luge, modules débutants avec tapis et aire de jeux, ouvert aussi aux accompagnants piétons."
+    }
+   ]
+  }
+ },
+ "La Planche des Belles Filles": {
+  "balades": {
+   "resume": "Trois circuits raquettes, luge et tubing.",
+   "paysage": "Un sommet des Ballons des Vosges à 1 148 m, entre Haute-Saône et Territoire de Belfort, rendu célèbre par le Tour de France.",
+   "liste": [
+    {
+     "nom": "Circuits raquettes",
+     "texte": "Trois circuits balisés pour tous les niveaux, 14 km au total ; les plans sont disponibles en caisse."
+    },
+    {
+     "nom": "Le Périmètre",
+     "texte": "Un sentier d'interprétation d'environ 3,8 km, avec tables de lecture et sculptures à découvrir."
+    },
+    {
+     "nom": "Luge et tubing",
+     "texte": "Une piste de luge en accès libre et une descente en bouée pour toute la famille."
+    }
+   ]
+  }
+ },
+ "Brameloup": {
+  "balades": {
+   "resume": "Raquettes, ski de fond et luge en forêt d'Aubrac.",
+   "paysage": "Au cœur de la forêt domaniale d'Aubrac, entre hêtres et grands espaces du plateau.",
+   "liste": [
+    {
+     "nom": "Itinéraires raquettes",
+     "texte": "Quatre parcours pour découvrir la forêt et les paysages du plateau de l'Aubrac. Les pistes de ski de fond sont réservées aux fondeurs."
+    },
+    {
+     "nom": "Piste de luge",
+     "texte": "Pour les petits et les grands, dès que la neige le permet."
+    },
+    {
+     "nom": "Ski de fond vers Bonnecombe et le col d'Aubrac",
+     "texte": "Des liaisons nordiques pour élargir la balade."
+    }
+   ]
+  }
+ },
+ "La Source du Doubs-Mouthe": {
+  "balades": {
+   "resume": "Source du Doubs, itinéraires raquettes et forêts du Haut-Jura.",
+   "paysage": "Le val de Mouthe, dans le Parc naturel régional du Haut-Jura : prairies enneigées, bois et ambiance de « petite Sibérie ».",
+   "liste": [
+    {
+     "nom": "La source du Doubs",
+     "texte": "La balade emblématique depuis le village : la résurgence dans son écrin rocheux, partiellement gelée au cœur de l'hiver."
+    },
+    {
+     "nom": "Site nordique Chez Liadet",
+     "texte": "Trois itinéraires raquettes balisés, environ 20 km, à côté des pistes de ski de fond."
+    },
+    {
+     "nom": "Grande Traversée du Jura en raquettes",
+     "texte": "L'itinéraire Le Chaumois, source du Doubs, Pré Poncet pour les bons marcheurs."
+    }
+   ]
+  }
+ },
+ "Menthières": {
+  "balades": {
+   "resume": "Raquettes vers le Crêt de la Goutte et grands panoramas.",
+   "paysage": "Une petite station au pied du Crêt d'Eau, entre forêts, alpages et vues vers le Léman et le Mont-Blanc.",
+   "liste": [
+    {
+     "nom": "Crêt de la Goutte (1 621 m)",
+     "texte": "Une belle randonnée en raquettes au départ de la station ; panorama sur le Léman et les Alpes par temps clair. Respecter la zone de quiétude de la faune sous le sommet."
+    },
+    {
+     "nom": "De Menthières à la Poutouille",
+     "texte": "Un long itinéraire balisé (environ 12 km, niveau soutenu) vers un chalet d'alpage et ses panoramas."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "Des sorties raquettes sont proposées au départ de la station, avec retour en luge ou version nocturne ; location de matériel sur place."
+    }
+   ]
+  }
+ },
+ "La Schlucht": {
+  "balades": {
+   "resume": "Raquettes sur les crêtes et dans les forêts des Hautes-Vosges.",
+   "paysage": "Un col emblématique de la Route des Crêtes, à 1 139 m entre Lorraine et Alsace, au cœur des Ballons des Vosges.",
+   "liste": [
+    {
+     "nom": "Vers les Trois Fours",
+     "texte": "Des itinéraires au départ du col pour découvrir le secteur des crêtes en raquettes."
+    },
+    {
+     "nom": "Sorties en raquettes accompagnées",
+     "texte": "Des guides proposent des balades dans la forêt enneigée au départ du col."
+    },
+    {
+     "nom": "Prudence sur les sentiers",
+     "texte": "Le sentier des Roches est fermé en hiver : s'en tenir aux itinéraires ouverts et vérifier la météo."
+    }
+   ]
+  }
+ },
+ "La Combe Saint-Pierre": {
+  "balades": {
+   "resume": "Raquettes, luge et patinoire extérieure.",
+   "paysage": "Un site de loisirs en forêt du Pays Horloger, à 2 km du centre de Charquemont et près de la Suisse.",
+   "liste": [
+    {
+     "nom": "Itinéraires raquettes",
+     "texte": "Deux parcours balisés, environ 8 km."
+    },
+    {
+     "nom": "Piste de luge",
+     "texte": "Location de luges sur place."
+    },
+    {
+     "nom": "Patinoire extérieure",
+     "texte": "Une patinoire synthétique en plein air, avec location de patins."
+    }
+   ]
+  }
+ },
+ "Xonrupt-Le Poli": {
+  "balades": {
+   "resume": "Raquettes en forêt, vues sur le lac de Longemer et luge.",
+   "paysage": "Au-dessus de Xonrupt-Longemer, près de Gérardmer : forêts vosgiennes, vallées et lac de Longemer.",
+   "liste": [
+    {
+     "nom": "Circuits raquettes",
+     "texte": "Des itinéraires balisés à travers bois, avec de belles vues sur le massif et le lac."
+    },
+    {
+     "nom": "Zone de luge",
+     "texte": "Un espace réservé, séparé des pistes de ski."
+    },
+    {
+     "nom": "Lac de Longemer",
+     "texte": "Une jolie promenade hivernale au bord du lac, au décor superbe quand il gèle (ne pas marcher sur la glace)."
+    }
+   ]
+  }
+ },
+ "Haut Asco": {
+  "balades": {
+   "resume": "Ambiance de haute montagne au pied du Monte Cinto, raquettes et luge.",
+   "paysage": "Un fond de vallée spectaculaire dominé par les grands sommets du massif du Cinto, avec un hôtel-restaurant à la station.",
+   "liste": [
+    {
+     "nom": "Raquettes autour de la station",
+     "texte": "Pour profiter des paysages enneigés de la vallée ; location sur place."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Location de luges dans le bâtiment d'accueil, face à l'hôtel Le Chalet."
+    },
+    {
+     "nom": "Gorges d'Asco",
+     "texte": "La route d'accès traverse un décor de gorges avant le village d'Asco ; elle est étroite par endroits."
+    }
+   ]
+  }
+ },
+ "La Loge des Gardes": {
+  "balades": {
+   "resume": "Raquettes en forêt de l'Assise, au cœur de la Montagne bourbonnaise.",
+   "paysage": "La forêt domaniale de l'Assise, environ 600 hectares, sur les flancs des Pierres du Jour, point culminant des monts de la Madeleine.",
+   "liste": [
+    {
+     "nom": "Circuit des Pierres",
+     "texte": "Un sentier balisé en raquettes, entre sous-bois et clairières."
+    },
+    {
+     "nom": "Pierres du Jour (1 164 m)",
+     "texte": "Le sommet des monts de la Madeleine, juste au-dessus de la station."
+    },
+    {
+     "nom": "Luge et raquettes",
+     "texte": "À vivre selon l'enneigement, avec location de matériel sur place quand la station est ouverte."
+    }
+   ]
+  }
+ },
+ "Bussang-Larcenaire": {
+  "balades": {
+   "resume": "Trois itinéraires raquettes, luge et forêts vosgiennes.",
+   "paysage": "Le Larcenaire, à 3 km du village de Bussang : un cirque forestier des Ballons des Vosges, avec un village vacances à proximité des pistes.",
+   "liste": [
+    {
+     "nom": "Itinéraires raquettes du Larcenaire",
+     "texte": "Trois parcours en accès libre, d'environ 1 h 30 à 4 h (boucle de 7,5 km pour la plus longue)."
+    },
+    {
+     "nom": "Piste de luge de la Bouloie",
+     "texte": "Environ 1,5 km sur une ancienne route sécurisée et damée, selon la neige."
+    },
+    {
+     "nom": "Aire de luge de la station",
+     "texte": "À côté des pistes de ski, idéale avec les enfants."
+    }
+   ]
+  }
+ },
+ "Le Grand Valtin": {
+  "balades": {
+   "resume": "Raquettes, luge et auberge dans une clairière entourée de sapins.",
+   "paysage": "Un hameau de montagne au calme, dans une vaste clairière ceinturée de forêt, à quelques minutes de Gérardmer.",
+   "liste": [
+    {
+     "nom": "Sentiers raquettes",
+     "texte": "De nombreux sentiers balisés serpentent autour de la station ; plan disponible sur place."
+    },
+    {
+     "nom": "Piste de luge",
+     "texte": "Pour les petits et les grands."
+    },
+    {
+     "nom": "Col de la Schlucht",
+     "texte": "Tout proche, pour des sorties en raquettes du côté des crêtes."
+    }
+   ]
+  }
+ },
+ "Le Frenz": {
+  "balades": {
+   "resume": "Raquettes avec vue sur la vallée de la Thur, luge et lac de Kruth à proximité.",
+   "paysage": "Un hameau paisible à 770 m sur les hauteurs de Kruth, face aux paysages des Hautes Vosges d'Alsace.",
+   "liste": [
+    {
+     "nom": "Raquettes au Frenz",
+     "texte": "Balade avec vue sur la vallée de la Thur par beau temps ; location à la caisse des remontées."
+    },
+    {
+     "nom": "Piste de luge",
+     "texte": "Une piste sécurisée, préparée pour la glisse des petits et des grands."
+    },
+    {
+     "nom": "Lac de Kruth-Wildenstein",
+     "texte": "En contrebas, un tour d'environ 6 km au bord de l'eau, quand les conditions le permettent."
+    }
+   ]
+  }
  }
 }
