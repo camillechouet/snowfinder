@@ -764,28 +764,41 @@
     "alt": "environ 1 200 à 1 300 m",
     "texte": "Une vraie ville avec sa cité fortifiée Vauban, classée à l'Unesco, reliée au domaine par téléphérique.",
     "pour": "Non-skieurs, patrimoine, budget",
-    "resa": "Briançon"
+    "resa": "Briançon",
+    "pistes": "Télécabine du Prorel au départ de la ville ; certaines résidences sont au pied des pistes.",
+    "cadre": "Ville et cité fortifiée ; plus basse en altitude, la neige en bas de piste est moins sûre.",
+    "services": "Commerces et restaurants ouverts à l'année.",
+    "acces": "Gare SNCF."
    },
    {
     "nom": "Chantemerle (Saint-Chaffrey)",
     "alt": "environ 1 350 m",
     "texte": "Pied de pistes et accès rapide au secteur historique.",
     "pour": "Skier sans perdre de temps",
-    "resa": "Serre Chevalier Chantemerle"
+    "resa": "Serre Chevalier Chantemerle",
+    "pistes": "Télécabine du Ratier et téléphérique ; certaines résidences sont à plusieurs centaines de mètres : vérifiez la distance.",
+    "cadre": "Au centre du domaine, forêts de mélèzes sur les versants.",
+    "acces": "Navette gratuite en hiver."
    },
    {
     "nom": "Villeneuve (La Salle-les-Alpes)",
     "alt": "1 400 m",
     "texte": "Position centrale sur le domaine, accès direct aux pistes.",
     "pour": "Familles et groupes",
-    "resa": "Serre Chevalier Villeneuve"
+    "resa": "Serre Chevalier Villeneuve",
+    "pistes": "Front de neige ; position centrale pour parcourir tout le domaine à ski.",
+    "services": "Village animé, avec école de ski et espaces débutants."
    },
    {
     "nom": "Le Monêtier-les-Bains",
     "alt": "environ 1 500 m",
     "texte": "Le village le plus haut et le plus calme, avec les bains thermaux des Grands Bains.",
     "pour": "Détente, charme, non-skieurs",
-    "resa": "Le Monêtier-les-Bains"
+    "resa": "Le Monêtier-les-Bains",
+    "pistes": "Pas forcément au pied des pistes : vérifiez la distance de votre logement.",
+    "cadre": "Village de montagne au caractère préservé, plus calme.",
+    "services": "Bains thermaux des Grands Bains.",
+    "acces": "Navette dans le village ; secteur le plus éloigné de Briançon et de la gare."
    }
   ],
   "apropos": "Les quatre secteurs sont reliés par le domaine skiable.",
@@ -808,6 +821,14 @@
     {
      "nom": "Raquettes et piétons",
      "texte": "Des sentiers balisés parcourent la vallée ; un pass piéton permet de monter par les remontées."
+    },
+    {
+     "nom": "Les jours sans ski à Briançon",
+     "texte": "Patinoire, centre aqualudique, bowling, théâtre."
+    },
+    {
+     "nom": "Traîneau et calèche",
+     "texte": "Balades proposées au Monêtier-les-Bains."
     }
    ]
   }
@@ -820,31 +841,49 @@
     "nom": "Vieil Alpe",
     "alt": "dans la station",
     "texte": "Le quartier historique, au charme de village avec restaurants et commerces.",
-    "pour": "Ambiance village"
+    "pour": "Ambiance village",
+    "pistes": "Pas de ski aux pieds garanti : comptez quelques minutes à pied jusqu'aux remontées.",
+    "cadre": "Quartier ancien, ambiance village, plus calme.",
+    "services": "Commerces et restaurants traditionnels.",
+    "resa": "Vieil Alpe Alpe d'Huez"
    },
    {
     "nom": "Les Bergers",
     "alt": "dans la station",
     "texte": "Quartier plus moderne, surtout des résidences, avec un accès rapide aux pistes et un espace débutants.",
-    "pour": "Familles, débutants"
+    "pour": "Familles, débutants",
+    "pistes": "Départ des pistes et école de ski sur place ; certaines résidences sont skis aux pieds.",
+    "services": "Commerces, restaurants et galerie marchande.",
+    "resa": "Les Bergers Alpe d'Huez"
    },
    {
     "nom": "L'Éclose",
     "alt": "dans la station",
     "texte": "Quartier plus résidentiel, près du centre sportif et des congrès.",
-    "pour": "Calme"
+    "pour": "Calme",
+    "soleil": "Quartier exposé au sud.",
+    "cadre": "Résidentiel.",
+    "resa": "Eclose Alpe d'Huez"
    },
    {
     "nom": "Les Jeux et Cognet",
     "alt": "dans la station",
     "texte": "Près des remontées et des commerces ; piscine extérieure et patinoire côté Jeux.",
-    "pour": "Qui veut des activités à côté"
+    "pour": "Qui veut des activités à côté",
+    "pistes": "Proche des fronts de neige ; l'accès varie d'une résidence à l'autre.",
+    "services": "Au Cognet, les courses se font plutôt vers le centre.",
+    "resa": "Cognet Alpe d'Huez"
    },
    {
     "nom": "Huez village",
     "alt": "1 450 m",
     "texte": "Petit village traditionnel sous la station, relié par la télécabine Télévillage.",
-    "pour": "Calme et authenticité"
+    "pour": "Calme et authenticité",
+    "pistes": "Pas au pied des grandes pistes : on monte par la télécabine.",
+    "cadre": "Village traditionnel.",
+    "services": "Quelques hôtels et bars.",
+    "acces": "Télécabine Télévillage vers le Vieil Alpe.",
+    "resa": "Huez village"
    }
   ],
   "apropos": "",
@@ -863,6 +902,14 @@
     {
      "nom": "Forfait piéton",
      "texte": "Il donne accès aux remontées ouvertes aux piétons, pour les vues et les restaurants d'altitude."
+    },
+    {
+     "nom": "35 km de sentiers piétons",
+     "texte": "Circuits balisés, damés et jalonnés de bancs, annoncés par la station."
+    },
+    {
+     "nom": "Palais des Sports et musée",
+     "texte": "Piscines, patinoire, bowling et musée d'Huez et de l'Oisans."
     }
    ]
   }
@@ -1778,19 +1825,30 @@
     "nom": "Le centre",
     "alt": "environ 1 000 m",
     "texte": "Commerces, restaurants, télécabine du Pléney depuis le village et accès à Super-Morzine.",
-    "pour": "Animation et tout à pied"
+    "pour": "Animation et tout à pied",
+    "pistes": "Certains logements sont tout près de la télécabine du Pléney ; beaucoup demandent la navette.",
+    "soleil": "Au-dessus du village, les pistes boisées du Pléney sont exposées au sud.",
+    "services": "Le plus grand choix de restaurants et de bars, patinoires.",
+    "acces": "Navette gratuite.",
+    "resa": "Morzine centre"
    },
    {
     "nom": "Les Prodains",
     "alt": "au pied d'Avoriaz",
     "texte": "Téléphérique direct vers Avoriaz, à l'écart du centre (navette).",
-    "pour": "Skieurs qui visent Avoriaz"
+    "pour": "Skieurs qui visent Avoriaz",
+    "pistes": "Certains hébergements permettent de rentrer à ski, selon l'enneigement.",
+    "acces": "Navette vers le centre ; téléphérique direct vers Avoriaz.",
+    "resa": "Morzine Les Prodains"
    },
    {
     "nom": "Vallée de la Manche",
     "alt": "au fond de la vallée",
     "texte": "Secteur sauvage, avec torrent et forêt, sans l'animation du centre.",
-    "pour": "Calme et nature"
+    "pour": "Calme et nature",
+    "pistes": "Pas de ski aux pieds à prévoir : voiture ou navette.",
+    "cadre": "Fond de vallée sauvage : torrent, forêt, ski de fond et raquettes.",
+    "resa": "Morzine Vallée de la Manche"
    }
   ],
   "apropos": "Voisines : <a href=\"avoriaz.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Avoriaz</a>, station sans voitures, et <a href=\"les-gets.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Les Gets</a>.",
@@ -1817,6 +1875,14 @@
     {
      "nom": "Lac de Montriond",
      "texte": "tout proche, un tour facile à faire selon l'enneigement."
+    },
+    {
+     "nom": "Sentier du Renard",
+     "texte": "Au départ du centre, le long de la Dranse en direction de Nyon ; vous pouvez croiser des skieurs sur une partie."
+    },
+    {
+     "nom": "Patinoires",
+     "texte": "Une couverte au Palais des Sports, une extérieure au parc des Dérêches."
     }
    ]
   }
@@ -1829,25 +1895,38 @@
     "nom": "Le village",
     "alt": "environ 1 170 m",
     "texte": "Commerces, restaurants et départ vers les deux versants.",
-    "pour": "Tout à pied"
+    "pour": "Tout à pied",
+    "pistes": "Certains logements permettent de partir et rentrer skis aux pieds ; d'autres sont à quelques centaines de mètres.",
+    "services": "Commerces, restaurants, spas, patinoire.",
+    "acces": "Navette gratuite.",
+    "resa": "Les Gets centre"
    },
    {
     "nom": "Les Chavannes",
     "alt": "environ 1 480 m",
     "texte": "Le versant le plus accessible, avec le lac des Écoles en contrebas.",
-    "pour": "Familles et débutants"
+    "pour": "Familles et débutants",
+    "cadre": "Alpages, forêt du lac des Écoles en contrebas.",
+    "acces": "Télécabine, accessible aussi aux piétons.",
+    "resa": "Les Gets Chavannes"
    },
    {
     "nom": "Les Perrières",
     "alt": "en bas des pistes",
     "texte": "Luge sur rail et fromagerie (fruitière) à visiter.",
-    "pour": "Enfants"
+    "pour": "Enfants",
+    "pistes": "Résidences au pied des pistes possibles près du télésiège des Perrières.",
+    "acces": "Navette gratuite.",
+    "resa": "Les Gets Perrières"
    },
    {
     "nom": "Mont Chéry",
     "alt": "environ 1 535 m en haut de la télécabine",
     "texte": "Versant plus calme, au ski plus technique, avec une vue sur le Mont-Blanc.",
-    "pour": "Bons skieurs et amateurs de tranquillité"
+    "pour": "Bons skieurs et amateurs de tranquillité",
+    "pistes": "Quelques chalets au bord des pistes près de la télécabine, à deux pas du village.",
+    "cadre": "Versant plus tranquille.",
+    "resa": "Les Gets Mont Chéry"
    }
   ],
   "apropos": "",
@@ -1874,6 +1953,18 @@
     {
      "nom": "En plus",
      "texte": "luge et chiens de traîneau."
+    },
+    {
+     "nom": "Sentier des Planètes",
+     "texte": "Balade facile et éducative, pour les familles."
+    },
+    {
+     "nom": "Musée de la Musique Mécanique",
+     "texte": "Une visite au chaud, dans le village."
+    },
+    {
+     "nom": "Alta Lumina",
+     "texte": "Parcours nocturne son et lumière dans la forêt du lac des Écoles (renseignez-vous sur l'ouverture)."
     }
    ]
   }
@@ -1943,37 +2034,53 @@
     "nom": "Festival",
     "alt": "cœur de station",
     "texte": "Le centre.",
-    "pour": "Premier séjour"
+    "pour": "Premier séjour",
+    "pistes": "Station conçue pour sortir skis aux pieds.",
+    "resa": "Avoriaz Festival"
    },
    {
     "nom": "Snow",
     "alt": "en station",
     "texte": "Le quartier des bars et des sorties.",
-    "pour": "Ambiance du soir"
+    "pour": "Ambiance du soir",
+    "pistes": "Station conçue pour sortir skis aux pieds.",
+    "resa": "Avoriaz Snow"
    },
    {
     "nom": "Les Ruches",
     "alt": "en station",
     "texte": "Près du Village des Enfants.",
-    "pour": "Familles avec école de ski"
+    "pour": "Familles avec école de ski",
+    "pistes": "Station conçue pour sortir skis aux pieds.",
+    "resa": "Avoriaz Ruches",
+    "services": "Près du Village des Enfants ; commerces, restaurants et bars autour."
    },
    {
     "nom": "Les Dromonts",
     "alt": "quartier historique",
     "texte": "Calme et architecture caractéristique.",
-    "pour": "Calme avec du cachet"
+    "pour": "Calme avec du cachet",
+    "pistes": "Station conçue pour sortir skis aux pieds.",
+    "resa": "Avoriaz Dromonts",
+    "cadre": "Quartier historique, calme, à l'architecture caractéristique."
    },
    {
     "nom": "Crozats et Hauts-Forts",
     "alt": "en hauteur",
     "texte": "Au calme, avec la vue.",
-    "pour": "Vue et tranquillité"
+    "pour": "Vue et tranquillité",
+    "pistes": "Skis aux pieds ; aux Crozats, une piste ramène devant les résidences.",
+    "resa": "Avoriaz Crozats",
+    "cadre": "Sur les hauteurs, au calme."
    },
    {
     "nom": "Falaise et Amara",
     "alt": "à l'entrée",
     "texte": "Les plus proches des parkings.",
-    "pour": "Arrivée en voiture"
+    "pour": "Arrivée en voiture",
+    "pistes": "Skis aux pieds ; depuis l'Amara, accès direct au secteur de Proclou, adapté à l'apprentissage.",
+    "resa": "Avoriaz Falaise",
+    "acces": "Les plus proches des parkings : pratique avec des bagages."
    }
   ],
   "apropos": "",
@@ -1996,6 +2103,14 @@
     {
      "nom": "Au chaud",
      "texte": "le centre aquatique Aquariaz."
+    },
+    {
+     "nom": "Raquettes en forêt",
+     "texte": "Balades dans les forêts enneigées autour de la station, seul ou accompagné."
+    },
+    {
+     "nom": "Patinoire, luge et chiens de traîneau",
+     "texte": "Activités proposées dans la station."
     }
    ]
   }
