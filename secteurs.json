@@ -18620,5 +18620,226 @@
     }
    ]
   }
+ },
+ "Bivio": {
+  "balades": {
+   "resume": "Village de montagne au pied du Julier : hôtels de tradition familiale et locations sur place, au calme. L'espace débutants se trouve au village, avec des descentes qui y reviennent.",
+   "paysage": "Grands paysages ouverts entre les cols du Julier et du Septimer.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Nombreux itinéraires de tous niveaux autour du village."
+    },
+    {
+     "nom": "Sorties guidées",
+     "texte": "Des hôtels proposent des randonnées accompagnées en raquettes."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Réseau de marche annoncé dans la région du Surses."
+    },
+    {
+     "nom": "Jardin de neige",
+     "texte": "Au village, pratique pour les plus petits."
+    }
+   ]
+  }
+ },
+ "Ovronnaz": {
+  "balades": {
+   "resume": "Station-village ensoleillée en balcon sur la vallée du Rhône : chalets, appartements et résidence des Bains. Le télésiège monte à Jorasse ; selon l'adresse, compter quelques minutes en navette ou en voiture.",
+   "paysage": "Chaîne des Muverans d'un côté, plaine du Rhône de l'autre.",
+   "liste": [
+    {
+     "nom": "Bains thermaux",
+     "texte": "Bassins intérieurs et extérieurs d'eau thermale, ouverts toute l'année."
+    },
+    {
+     "nom": "Sentier raquettes",
+     "texte": "D'Ovronnaz vers Jorasse en passant par Odonne."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Balades à pied sur sentiers balisés."
+    },
+    {
+     "nom": "Luge et ski de fond",
+     "texte": "Autres plaisirs de neige à la station."
+    }
+   ]
+  }
+ },
+ "Elsigen-Metsch": {
+  "balades": {
+   "resume": "Deux façons de séjourner : dans les auberges d'altitude, au milieu du domaine et skis aux pieds (téléphérique depuis Elsigbach), ou en vallée vers Frutigen et Achseten, avec un ski-bus depuis la gare de Frutigen.",
+   "paysage": "Alpage ensoleillé au-dessus de Frutigen, entouré de sommets bernois.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Balades et parcours raquettes au départ du Berghaus."
+    },
+    {
+     "nom": "Piste de luge",
+     "texte": "Environ 3,5 km jusqu'à Elsigbach."
+    },
+    {
+     "nom": "Minigolf sur glace",
+     "texte": "Animation originale annoncée par le domaine."
+    },
+    {
+     "nom": "Frutigen",
+     "texte": "Le bourg de la vallée pour les courses et le train."
+    }
+   ]
+  }
+ },
+ "Airolo": {
+  "balades": {
+   "resume": "On loge à Airolo ou dans ses environs, au plus près du téléphérique si l'on veut tout faire à pied ; le départ est tout proche de la sortie d'autoroute et la montée à Pesciüm ne prend que quelques minutes.",
+   "paysage": "Terrasse panoramique sur le massif du Gothard et le val Bedretto.",
+   "liste": [
+    {
+     "nom": "Raquettes à Pesciüm",
+     "texte": "Plusieurs parcours balisés, avec location au départ du téléphérique."
+    },
+    {
+     "nom": "Boucle Pesciüm – Cascina Nuova",
+     "texte": "Itinéraire presque plat d'environ 2,7 km."
+    },
+    {
+     "nom": "Nante – Pesciüm",
+     "texte": "Montée en forêt depuis le joli village de Nante."
+    },
+    {
+     "nom": "Sasso della Boggia",
+     "texte": "Second téléphérique vers un point de vue d'altitude."
+    }
+   ]
+  }
+ },
+ "Sillian": {
+  "balades": {
+   "resume": "On loge à Sillian (centre, commerces) ou à Heinfels, au pied du Thurntaler, où un grand hôtel et des appartements sont tout près de la télécabine. Les domaines de Dolomiti Superski sont faciles à rejoindre.",
+   "paysage": "Haut Pustertal ensoleillé, château de Heinfels et Dolomites toutes proches.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Sentiers préparés autour de Sillian, du bord du ruisseau aux itinéraires raquettes."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes dans le Pustertal jusque vers Innichen."
+    },
+    {
+     "nom": "Famille",
+     "texte": "Winterwichtelland, luge et patin selon l'ouverture."
+    },
+    {
+     "nom": "Château de Heinfels",
+     "texte": "Silhouette emblématique au-dessus du village."
+    }
+   ]
+  }
+ },
+ "Steinach am Brenner": {
+  "balades": {
+   "resume": "Bourg du Wipptal avec gare, au sud d'Innsbruck : hôtels et appartements au village, et des chalets au pied de la Bergeralm, certains skis aux pieds.",
+   "paysage": "Vallée tyrolienne tranquille entre Alpes de Stubai et de Tux.",
+   "liste": [
+    {
+     "nom": "Piste de luge",
+     "texte": "Environ 5 km, éclairée, avec location à la station de départ."
+    },
+    {
+     "nom": "Ski nocturne",
+     "texte": "Plusieurs soirs par semaine, belle ambiance à observer."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Boucle d'altitude et pistes dans les vallées voisines."
+    },
+    {
+     "nom": "Innsbruck",
+     "texte": "Escapade facile en train ou en voiture."
+    }
+   ]
+  }
+ },
+ "Glungezer": {
+  "balades": {
+   "resume": "On loge à Tulfes, village en terrasse au-dessus de l'Inn, ou ailleurs dans la région de Hall-Wattens ; ski-bus gratuit annoncé. Innsbruck est à quelques kilomètres.",
+   "paysage": "Vue sur la vallée de l'Inn et la Nordkette, grande forêt d'arolles.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Deux sentiers préparés sur la montagne."
+    },
+    {
+     "nom": "Luge panoramique",
+     "texte": "Environ 3 km sur une large route forestière."
+    },
+    {
+     "nom": "Klumpern",
+     "texte": "Glisse locale sur un tabouret monté sur patin."
+    },
+    {
+     "nom": "Hall in Tirol",
+     "texte": "Vieille ville à visiter, tout comme les Mondes de cristal Swarovski à Wattens."
+    }
+   ]
+  }
+ },
+ "Golm": {
+  "titre": "Vandans, Tschagguns ou la montagne",
+  "intro": "La Golmerbahn part de Vandans et passe par Latschau et Matschwitz.",
+  "villages": [
+   {
+    "nom": "Vandans",
+    "alt": "648 m",
+    "texte": "Village au pied du Golm, avec des chalets et appartements proches de la télécabine.",
+    "pour": "Accès direct et familles",
+    "pistes": "Golmerbahn au village ; certains chalets skis aux pieds",
+    "acces": "Gare de la Montafonerbahn"
+   },
+   {
+    "nom": "Tschagguns",
+    "alt": "",
+    "texte": "Village voisin avec hôtels, relié au domaine par Latschau.",
+    "pour": "Confort hôtelier",
+    "pistes": "Rejoindre la Golmerbahn à Vandans ou Latschau",
+    "cadre": "Vallée du Montafon",
+    "acces": "Gare de la Montafonerbahn"
+   },
+   {
+    "nom": "Golmerhaus (sur la montagne)",
+    "alt": "",
+    "texte": "Maison de montagne au bord de la piste.",
+    "pour": "Séjour au calme sur les pistes",
+    "pistes": "Directement sur le domaine",
+    "cadre": "Vue sur le Montafon"
+   }
+  ],
+  "balades": {
+   "resume": "Un domaine très agréable aussi pour les non-skieurs.",
+   "paysage": "Panorama sur le Montafon et le Rätikon.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Réseau de sentiers préparés au départ de Matschwitz."
+    },
+    {
+     "nom": "Luge naturelle",
+     "texte": "Environ 3 km de Latschau à Vandans, de jour et certains soirs."
+    },
+    {
+     "nom": "Alpine Coaster",
+     "texte": "Luge sur rail d'environ 2,6 km entre Latschau et Vandans."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "À pratiquer sur le Golm."
+    }
+   ]
+  }
  }
 }
