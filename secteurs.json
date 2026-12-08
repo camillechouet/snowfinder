@@ -19822,5 +19822,288 @@
     }
    ]
   }
+ },
+ "Passo Rolle": {
+  "titre": "Au col ou à San Martino di Castrozza",
+  "intro": "Dormir là-haut au calme, ou en bas avec plus de choix.",
+  "villages": [
+   {
+    "nom": "Passo Rolle",
+    "alt": "env. 1970 m",
+    "texte": "Hébergement au col, au plus près des pistes et des départs de raquettes.",
+    "pour": "Nature et panorama",
+    "cadre": "Face aux Pale di San Martino et au Cimon della Pala",
+    "services": "Offre limitée, refuges et restauration"
+   },
+   {
+    "nom": "San Martino di Castrozza",
+    "alt": "env. 1490 m",
+    "texte": "Station des Dolomites au plus large choix d'hébergements du côté Primiero.",
+    "pour": "Confort et animation",
+    "services": "Hôtels, dont certains avec bien-être",
+    "acces": "Une vingtaine de minutes de route jusqu'au col"
+   }
+  ],
+  "balades": {
+   "resume": "Un haut lieu des raquettes dans les Dolomites.",
+   "paysage": "Parc naturel de Paneveggio – Pale di San Martino.",
+   "liste": [
+    {
+     "nom": "Capanna Cervino",
+     "texte": "Refuge-restaurant à mi-chemin sur l'itinéraire raquettes balisé, qui traverse des pistes : rester prudent."
+    },
+    {
+     "nom": "Baita Segantini",
+     "texte": "Vue célèbre sur les Pale ; environ 3,9 km pour 220 m de montée. Le refuge peut être fermé en hiver."
+    },
+    {
+     "nom": "Val Venegia",
+     "texte": "Descente plus longue vers la malga, pour marcheurs entraînés et selon la neige."
+    },
+    {
+     "nom": "Photos",
+     "texte": "Le Cimon della Pala sous la neige."
+    }
+   ]
+  }
+ },
+ "Zettersfeld": {
+  "titre": "À Lienz ou sur la terrasse ensoleillée",
+  "intro": "Une cabine d'environ 10 minutes relie Lienz au Zettersfeld.",
+  "villages": [
+   {
+    "nom": "Lienz",
+    "alt": "env. 670 m",
+    "texte": "La ville, avec hôtels et services, au pied des remontées.",
+    "pour": "Ville et ski",
+    "cadre": "Face aux Dolomites de Lienz",
+    "services": "Large choix d'hébergements et de commerces",
+    "acces": "Cabine du Zettersfeld"
+   },
+   {
+    "nom": "Sur le Zettersfeld",
+    "alt": "env. 1800 m",
+    "texte": "Quelques hébergements en altitude, avec les pistes devant la porte.",
+    "pour": "Soleil et calme, premiers sur les pistes",
+    "pistes": "Skis aux pieds selon l'adresse",
+    "soleil": "Terrasse très ensoleillée",
+    "services": "Chalets et auberges"
+   }
+  ],
+  "balades": {
+   "resume": "La montagne se profite aussi sans skier.",
+   "paysage": "Panorama sur les Dolomites de Lienz et le massif du Schober.",
+   "liste": [
+    {
+     "nom": "Tour des auberges",
+     "texte": "Boucle d'environ 9,6 km (3 h) depuis le haut de la cabine, avec plusieurs haltes."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Descentes possibles sur certains tronçons, par exemple de la Meckis Alm vers la Faschingalm."
+    },
+    {
+     "nom": "Steinermandl",
+     "texte": "Restaurant panoramique à plus de 2200 m."
+    },
+    {
+     "nom": "Tristacher See",
+     "texte": "Patinage près de Lienz, quand la glace le permet."
+    }
+   ]
+  }
+ },
+ "Kleinarl – Shuttleberg": {
+  "balades": {
+   "resume": "On loge au village : ski-bus vers le Shuttleberg, et certaines adresses sont directement près des pistes ou de la loipe.",
+   "paysage": "Vallée paisible qui se termine au Jägersee.",
+   "liste": [
+    {
+     "nom": "Jägersee",
+     "texte": "La grande balade d'hiver, à pied, en ski de fond ou en traîneau."
+    },
+    {
+     "nom": "Luge de la Kleinarler Hütte",
+     "texte": "Longue descente sur piste naturelle après la montée à pied."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes entre le village et le lac."
+    },
+    {
+     "nom": "Wagrain",
+     "texte": "Espace aquatique dans la commune voisine."
+    }
+   ]
+  }
+ },
+ "Riesneralm": {
+  "titre": "Au village ou au milieu des pistes",
+  "intro": "Un fond de vallée tranquille, avec des adresses très proches du ski.",
+  "villages": [
+   {
+    "nom": "Donnersbachwald",
+    "alt": "env. 970 m",
+    "texte": "Village au pied du domaine : hôtels, pensions et appartements, plusieurs au bord des pistes.",
+    "pour": "Familles, vacances sans voiture",
+    "pistes": "Accès direct depuis certaines adresses",
+    "soleil": "Annoncé au-dessus des brouillards",
+    "services": "Location de skis, école de ski"
+   },
+   {
+    "nom": "Hôtel d'altitude",
+    "alt": "env. 1600 m",
+    "texte": "Le Berghof Riesneralm, au cœur du domaine.",
+    "pour": "Skis aux pieds et calme",
+    "pistes": "Sur le domaine",
+    "acces": "Uniquement par la remontée"
+   }
+  ],
+  "balades": {
+   "resume": "Un village calme, bien pourvu en activités douces.",
+   "paysage": "Vallée latérale de l'Ennstal, région Schladming-Dachstein.",
+   "liste": [
+    {
+     "nom": "Luge de la Mörsbachhütte",
+     "texte": "Piste naturelle avec location, aussi en soirée."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Longue loipe dans la vallée, annoncée jusqu'à 18 km."
+    },
+    {
+     "nom": "Marche et raquettes",
+     "texte": "Sorties au calme dans la neige."
+    },
+    {
+     "nom": "Excursion",
+     "texte": "Château de Trautenfels dans la région."
+    }
+   ]
+  }
+ },
+ "Saas-Almagell": {
+  "balades": {
+   "resume": "Village tranquille avec supermarché et services autour de la place ; hôtels et appartements, certains tout près du télésiège ou des pistes.",
+   "paysage": "Dernier village au sud de la vallée de Saas, mélèzes et vallons.",
+   "liste": [
+    {
+     "nom": "Chemin de Furggstalden",
+     "texte": "Montée douce d'environ 2,9 km en forêt depuis la place du village."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Environ 3 km de Furggstalden au village à travers les mélèzes, avec soirées certains jours."
+    },
+    {
+     "nom": "Chemin de la vallée",
+     "texte": "Marche d'hiver vers Saas-Grund."
+    },
+    {
+     "nom": "Snowtubing et patin",
+     "texte": "Pour les enfants."
+    }
+   ]
+  }
+ },
+ "Unterbäch": {
+  "balades": {
+   "resume": "On loge au village, desservi par le téléphérique depuis Rarogne, avec commerces et restaurants, ou à la Brandalp en auberge de montagne.",
+   "paysage": "Plateau ensoleillé au-dessus de la vallée du Rhône, vue sur le Bietschhorn.",
+   "liste": [
+    {
+     "nom": "Panorama Unterbäch – Eischoll",
+     "texte": "Chemin d'hiver facile d'environ 6,4 km depuis la Brandalp."
+    },
+    {
+     "nom": "Sentier des citations de femmes",
+     "texte": "Raquettes de la Brandalp au village."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Environ 5 km depuis la Brandalp."
+    },
+    {
+     "nom": "Brandalp-Blitz",
+     "texte": "Un engin de glisse original propre au lieu."
+    }
+   ]
+  }
+ },
+ "Brambrüesch": {
+  "balades": {
+   "resume": "On loge à Coire, d'où la télécabine monte directement, ou en altitude dans certaines auberges comme l'Edelweisshütte.",
+   "paysage": "La montagne de la ville, avec vue sur les sommets grisons.",
+   "liste": [
+    {
+     "nom": "Edelweisshütte – Malixer Alp",
+     "texte": "Marche d'hiver facile d'environ 4,9 km avec terrasse ensoleillée."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Du haut vers Känzeli, avec soirées fondue certains samedis."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Itinéraires balisés."
+    },
+    {
+     "nom": "Vieille ville de Coire",
+     "texte": "Présentée comme la plus ancienne de Suisse, à découvrir après la neige."
+    }
+   ]
+  }
+ },
+ "Berwang": {
+  "titre": "Berwang, Rinnen ou Bichlbach",
+  "intro": "Trois points de départ reliés sur le même domaine.",
+  "villages": [
+   {
+    "nom": "Berwang",
+    "alt": "env. 1340 m",
+    "texte": "Village principal, avec plusieurs adresses au bord des pistes.",
+    "pour": "Tout sur place",
+    "pistes": "Ski-in/ski-out selon l'adresse",
+    "cadre": "Face aux Alpes de Lechtal",
+    "services": "Restaurants, bars, école de ski"
+   },
+   {
+    "nom": "Rinnen",
+    "alt": "",
+    "texte": "Hameau paisible, avec des hébergements au pied du téléski relié au domaine.",
+    "pour": "Calme et familles",
+    "pistes": "De 0 à 200 m des pistes pour certaines adresses",
+    "services": "Hôtels et maisons d'hôtes"
+   },
+   {
+    "nom": "Bichlbach",
+    "alt": "env. 1080 m",
+    "texte": "Village de vallée avec la remontée de l'Almkopf.",
+    "pour": "Accès facile",
+    "pistes": "Almkopfbahn au départ du village"
+   }
+  ],
+  "balades": {
+   "resume": "Une station où les non-skieurs montent aussi facilement.",
+   "paysage": "Vallée ensoleillée de la Zugspitz Arena.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Sentiers déneigés accessibles depuis les remontées."
+    },
+    {
+     "nom": "Luge Bärenritt",
+     "texte": "Départ à environ 30 minutes à pied ou par le télésiège, soirées éclairées le jeudi en saison."
+    },
+    {
+     "nom": "Raquettes et ski de fond",
+     "texte": "Parcours autour du village."
+    },
+    {
+     "nom": "Eisstock",
+     "texte": "Le curling bavarois, en soirée ou entre amis."
+    }
+   ]
+  }
  }
 }
