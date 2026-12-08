@@ -8622,5 +8622,165 @@
     }
    ]
   }
+ },
+ "Le Champ du Feu": {
+  "balades": {
+   "resume": "Les hauteurs du Bas-Rhin sous la neige",
+   "paysage": "Une parenthèse nature au sommet des Vosges alsaciennes, à proximité de Strasbourg.",
+   "liste": [
+    {
+     "nom": "Sentier piéton",
+     "texte": "Un sentier balisé et tracé pour profiter des paysages enneigés."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des sentiers dédiés, avec location de raquettes et bâtons sur place."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Des pistes de luge en libre accès, complétées par le tubing."
+    }
+   ]
+  }
+ },
+ "Col de Porte": {
+  "balades": {
+   "resume": "Chamechaude, Charmant Som, Pinéa",
+   "paysage": "Au cœur de la Chartreuse, aux portes de Grenoble, entre forêts et douces prairies d'alpage.",
+   "liste": [
+    {
+     "nom": "Charmant Som",
+     "texte": "La grande classique en raquettes au départ du col : environ 12 km aller-retour et 550 m de dénivelé."
+    },
+    {
+     "nom": "Boucles faciles",
+     "texte": "Deux boucles raquettes accessibles aux familles autour du col de Porte."
+    },
+    {
+     "nom": "La Pinéa",
+     "texte": "Panorama à 360°, pour les habitués de la montagne en hiver."
+    }
+   ]
+  }
+ },
+ "L'Audibergue": {
+  "balades": {
+   "resume": "La neige avec vue sur la Méditerranée",
+   "paysage": "Dans l'arrière-pays de Grasse et Cannes, le massif regarde à la fois vers la côte, les îles de Lérins et les Alpes.",
+   "liste": [
+    {
+     "nom": "Circuits raquettes",
+     "texte": "5 circuits aménagés du côté de La Moulière."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "Des balades guidées, y compris nocturnes, pour découvrir la faune et le ciel : se renseigner auprès de la station."
+    },
+    {
+     "nom": "Luge",
+     "texte": "De quoi partager des descentes en famille."
+    }
+   ]
+  }
+ },
+ "Goulier": {
+  "balades": {
+   "resume": "Un balcon sur la vallée au pied de la Pique d'Endron",
+   "paysage": "Au cœur du Parc naturel régional des Pyrénées ariégeoises, une petite station où tout se trouve autour du front de neige.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Un circuit balisé, avec location sur place."
+    },
+    {
+     "nom": "Les crêtes",
+     "texte": "Au-dessus de la station, de belles vues sur la vallée (selon les conditions)."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste de luge avec tapis couvert, près du front de neige."
+    }
+   ]
+  }
+ },
+ "Espace Alpin Bellefontaine": {
+  "balades": {
+   "resume": "Forêt du Risoux, lacs et tourbières",
+   "paysage": "Un village-station du Haut-Jura, d'où les itinéraires partent directement.",
+   "liste": [
+    {
+     "nom": "Tour du village",
+     "texte": "Sentier piétons et raquettes d'environ 1,5 km au départ du Point Info touristique."
+    },
+    {
+     "nom": "Sentiers raquettes",
+     "texte": "Un large réseau d'itinéraires balisés, avec des départs au village et aux lacs."
+    },
+    {
+     "nom": "Piste multi-activités du Peraillet",
+     "texte": "Ouverte aux piétons, raquettes et chiens tenus en laisse."
+    }
+   ]
+  }
+ },
+ "Beille": {
+  "balades": {
+   "resume": "La petite Scandinavie ariégeoise",
+   "paysage": "Un vaste plateau préservé aux horizons lointains, entre pins à crochets et panoramas sur les Pyrénées. Accès depuis Les Cabannes.",
+   "liste": [
+    {
+     "nom": "Pistes piétons",
+     "texte": "Des pistes balisées pour marcher sans raquettes."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des itinéraires balisés, avec location sur place."
+    },
+    {
+     "nom": "Chiens de traîneau et luge",
+     "texte": "Balades avec le village nordique Angaka et pistes de luge."
+    }
+   ]
+  }
+ },
+ "Col de Marcieu": {
+  "balades": {
+   "resume": "Vue sur le Grésivaudan et Belledonne",
+   "paysage": "Sur le plateau des Petites Roches, en Chartreuse : on se gare ou on descend du car, et on est au pied des activités.",
+   "liste": [
+    {
+     "nom": "Circuit des Dioux",
+     "texte": "Balade en raquettes côté Chartreuse."
+    },
+    {
+     "nom": "Circuit des Mandières",
+     "texte": "Un autre itinéraire raquettes depuis le col."
+    },
+    {
+     "nom": "Luge et tubing",
+     "texte": "Un espace ludique très apprécié des familles, avec restauration rapide sur place."
+    }
+   ]
+  }
+ },
+ "Prabouré": {
+  "balades": {
+   "resume": "Les Hautes-Chaumes du Forez",
+   "paysage": "Des sous-bois de sapins aux vastes plateaux qui dominent la station, avec leurs jasseries (fermes d'estive).",
+   "liste": [
+    {
+     "nom": "Sentier de La Fayolle",
+     "texte": "Boucle raquettes balisée d'environ 4,5 km et 160 m de dénivelé, idéale en famille."
+    },
+    {
+     "nom": "Circuits raquettes",
+     "texte": "D'autres parcours balisés au départ de Prabouré, sur le domaine nordique des Crêtes du Forez."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste sécurisée et gratuite au pied des pistes."
+    }
+   ]
+  }
  }
 }
