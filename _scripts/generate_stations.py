@@ -3278,6 +3278,35 @@ def region_prep(r):
     return "en", r
 
 
+SECTEURS_CSS = """<style>
+.sfs-intro{font-size:.84rem;line-height:1.6;color:#5c4a35;margin-bottom:12px}
+.sfs-grille{display:grid;gap:12px}
+.sfs-carte{background:#fff;border:1px solid #eddcbf;border-left:5px solid #1a5a8a;border-radius:14px;padding:13px 14px;box-shadow:0 3px 12px rgba(90,60,30,.07)}
+.sfs-tete{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;justify-content:space-between}
+.sfs-nom{font-family:"DM Serif Display",serif;font-size:1.08rem;line-height:1.25;color:#2a1f14}
+.sfs-alt{font-size:.68rem;font-weight:700;color:#1a5a8a;background:#e8f3fb;border-radius:20px;padding:3px 9px}
+.sfs-pour{margin-top:8px;font-size:.76rem;line-height:1.45;color:#6b4a24;background:#f7efe2;border-radius:9px;padding:6px 10px}
+.sfs-texte{font-size:.81rem;line-height:1.6;color:#5c4a35;margin-top:8px}
+.sfs-plus{margin-top:10px;border-top:1px solid #f1e6d3}
+.sfs-plus summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:10px 0 1px;font-size:.78rem;font-weight:700;color:#1a5a8a}
+.sfs-plus summary::-webkit-details-marker{display:none}
+.sfs-plus summary::after{content:"+";font-size:1.15rem;line-height:1}
+.sfs-plus[open] summary::after{content:"−"}
+.sfs-plus ul{list-style:none;padding:0;margin:8px 0 0}
+.sfs-plus li{display:flex;gap:10px;margin-top:9px;font-size:.78rem;line-height:1.5;color:#5c4a35}
+.sfs-ico{flex:0 0 30px;height:30px;border-radius:9px;background:#e8f3fb;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.sfs-lib{display:block;font-size:.64rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8a7060}
+.sfs-paysage{background:linear-gradient(135deg,#e8f3fb,#f4f9fd);border-radius:12px;padding:11px 13px;font-size:.8rem;line-height:1.55;color:#33506a}
+.sfs-balades{list-style:none;padding:0;margin:6px 0 0}
+.sfs-balades li{position:relative;padding:11px 0 11px 18px;border-bottom:1px solid #f1e6d3;font-size:.79rem;line-height:1.55;color:#5c4a35}
+.sfs-balades li:last-child{border-bottom:0}
+.sfs-balades li::before{content:"";position:absolute;left:1px;top:17px;width:8px;height:8px;border-radius:50%;background:#c49a6c}
+.sfs-balades strong{display:block;color:#2a1f14;font-size:.83rem}
+.sfs-balades span{display:block}
+.sfs-note{font-size:.72rem;line-height:1.5;color:#8a7060;margin-top:10px}
+</style>"""
+
+
 def render_secteurs_html(s):
     """Bloc « Quel village choisir ? » et « Sans les skis » (paysages, balades) (secteurs.json)."""
     try:
@@ -3288,23 +3317,25 @@ def render_secteurs_html(s):
     if not info:
         return ''
     html = ''
-    reperes = (('pistes', '⛷️ Accès aux pistes'), ('soleil', '☀️ Soleil et orientation'), ('cadre', '🌲 Cadre'),
-               ('services', '🛍️ Sur place'), ('acces', '🚌 Se déplacer'))
+    reperes = (('pistes', '⛷️', 'Accès aux pistes'), ('soleil', '☀️', 'Soleil et orientation'), ('cadre', '🌲', 'Cadre'),
+               ('services', '🛍️', 'Sur place'), ('acces', '🚌', 'Se déplacer'))
+    teintes = ('#1a5a8a', '#c49a6c', '#2f7d6d', '#7a5c99', '#b5654a')
 
-    def _reperes(v):
-        return ''.join(f'<li style="margin-top:3px"><strong>{lib} :</strong> {v[k]}</li>' for k, lib in reperes if v.get(k))
+    def _carte(i, v):
+        lignes = ''.join(
+            f'<li><span class="sfs-ico">{ico}</span><div><span class="sfs-lib">{lib}</span><span>{v[k]}</span></div></li>'
+            for k, ico, lib in reperes if v.get(k))
+        details = f'<details class="sfs-plus"><summary>Les infos pratiques</summary><ul>{lignes}</ul></details>' if lignes else ''
+        return (f'<div class="sfs-carte" style="border-left-color:{teintes[i % len(teintes)]}">'
+                f'<div class="sfs-tete"><div class="sfs-nom">{v["nom"]}</div><span class="sfs-alt">{v["alt"]}</span></div>'
+                f'<div class="sfs-pour"><strong>Pour qui :</strong> {v["pour"]}</div>'
+                f'<p class="sfs-texte">{v["texte"]}</p>{details}</div>')
 
-    cartes = ''.join(
-        '<div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px">'
-        f'<div style="font-weight:700;font-size:.88rem">{v["nom"]} <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· {v["alt"]}</span></div>'
-        f'<p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">{v["texte"]}</p>'
-        + (f'<ul style="list-style:none;padding:0;margin:6px 0 0;font-size:.76rem;line-height:1.5;color:var(--text-mid)">{_reperes(v)}</ul>' if _reperes(v) else '') +
-        f'<p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> {v["pour"]}</p>'
-        '</div>' for v in info.get('villages', []))
+    cartes = ''.join(_carte(i, v) for i, v in enumerate(info.get('villages', [])))
     tableau = ''
     t = info.get('tableau')
     if t:
-        cell = 'padding:7px 8px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top'
+        cell = 'padding:7px 8px;border-bottom:1px solid #eddcbf;text-align:left;vertical-align:top'
         tete = ''.join(f'<th style="{cell}">{c}</th>' for c in t['colonnes'])
         corps = ''.join('<tr>' + ''.join(f'<td style="{cell}">{c}</td>' for c in ligne) + '</tr>' for ligne in t['lignes'])
         tableau = (f'<div style="font-weight:700;font-size:.88rem;margin:16px 0 6px">{t["titre"]}</div>'
@@ -3312,20 +3343,20 @@ def render_secteurs_html(s):
                    f'<thead><tr>{tete}</tr></thead><tbody>{corps}</tbody></table></div>'
                    f'<p style="font-size:.74rem;line-height:1.55;color:var(--text-soft);margin-top:6px">{t["note"]}</p>')
     if info.get('villages'):
+        apropos = f'<p class="sfs-note">{info["apropos"]}</p>' if info.get('apropos') else ''
         html = (f'<div class="section" data-secteurs><div class="section-title">{info["titre"]}</div>'
-                f'<p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">{info["intro"]}</p>'
-                f'<div style="display:grid;gap:10px">{cartes}</div>{tableau}'
-                f'<p style="font-size:.78rem;line-height:1.6;color:var(--text-mid);margin-top:10px">{info.get("apropos","")}</p></div>')
+                f'<p class="sfs-intro">{info["intro"]}</p>'
+                f'<div class="sfs-grille">{cartes}</div>{tableau}{apropos}</div>')
     b = info.get('balades')
     if b:
-        items = ''.join(
-            '<li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)">'
-            f'<strong>{x["nom"]}</strong> : {x["texte"]}</li>' for x in b['liste'])
+        items = ''.join(f'<li><strong>{x["nom"]}</strong><span>{x["texte"]}</span></li>' for x in b['liste'])
         html += ('<div class="section"><div class="section-title">Sans les skis : paysages et balades</div>'
-                 f'<p style="font-size:.83rem;line-height:1.65;color:var(--text-mid)">{b["resume"]}</p>'
-                 f'<p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin:8px 0"><strong>Paysages :</strong> {b["paysage"]}</p>'
-                 f'<ul style="padding-left:18px;margin:0">{items}</ul>'
-                 '<p style="font-size:.72rem;line-height:1.5;color:var(--text-soft)">Les itinéraires d\'hiver dépendent de la neige et de la météo : vérifiez leur ouverture auprès de l\'office de tourisme.</p></div>')
+                 f'<p class="sfs-intro">{b["resume"]}</p>'
+                 f'<div class="sfs-paysage"><span class="sfs-lib">🏔️ Paysages</span>{b["paysage"]}</div>'
+                 f'<ul class="sfs-balades">{items}</ul>'
+                 '<p class="sfs-note">Les itinéraires d\'hiver dépendent de la neige et de la météo : vérifiez leur ouverture auprès de l\'office de tourisme.</p></div>')
+    if html:
+        html = SECTEURS_CSS + html
     return html
 
 
