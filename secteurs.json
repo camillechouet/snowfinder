@@ -3283,6 +3283,30 @@
   }
  },
  "Chamrousse": {
+  "titre": "Le Recoin (1650) ou Roche-Béranger (1750) ?",
+  "intro": "Deux pôles principaux, reliés par une navette gratuite.",
+  "villages": [
+   {
+    "nom": "Chamrousse 1650 - Le Recoin",
+    "alt": "1 650 m",
+    "texte": "Le pôle le plus animé, au départ de la télécabine de la Croix de Chamrousse.",
+    "pour": "Tout faire à pied, familles",
+    "pistes": "Remontées, écoles de ski et commerces proches les uns des autres ; la proximité des pistes est à vérifier selon la résidence.",
+    "cadre": "Cœur historique de la station olympique de 1968.",
+    "services": "Commerces, écoles de ski, office de tourisme.",
+    "acces": "Navette gratuite vers Roche-Béranger."
+   },
+   {
+    "nom": "Chamrousse 1750 - Roche-Béranger",
+    "alt": "1 750 m",
+    "texte": "Des résidences entre les sapins, dans une ambiance plus résidentielle.",
+    "pour": "Le calme et la forêt, les débutants",
+    "pistes": "Télésiège débrayable de Bérangère et espaces faciles pour apprendre.",
+    "cadre": "Forêt de sapins, au calme.",
+    "services": "Centre commercial, office de tourisme.",
+    "acces": "Navette gratuite vers Le Recoin et le plateau nordique de l'Arselle."
+   }
+  ],
   "balades": {
    "resume": "Très agréable sans les skis, avec des sentiers d'hiver entre les niveaux de la station.",
    "paysage": "Massif de Belledonne, plateau de l'Arselle.",
@@ -5633,6 +5657,166 @@
     {
      "nom": "Les Cabanes",
      "texte": "Niveau modéré, environ 3 km (1 h 30) en descente depuis 1700."
+    }
+   ]
+  }
+ },
+ "Peyragudes": {
+  "titre": "Peyresourde, Les Agudes ou Loudenvielle ?",
+  "intro": "Deux villages d'altitude sur deux versants, et un village de vallée relié par le Skyvall.",
+  "villages": [
+   {
+    "nom": "Peyresourde",
+    "alt": "1 600 m",
+    "texte": "Le versant des Hautes-Pyrénées, avec ses résidences au contact des pistes et l'arrivée du Skyvall.",
+    "pour": "Skier dès le matin",
+    "pistes": "Plusieurs résidences au pied des pistes.",
+    "cadre": "Vue panoramique sur la montagne.",
+    "acces": "Relié à Loudenvielle par la télécabine Skyvall."
+   },
+   {
+    "nom": "Les Agudes",
+    "alt": "1 600 m",
+    "texte": "Le versant Haute-Garonne, plus intime, avec des résidences nichées près de la forêt.",
+    "pour": "Familles qui aiment le calme",
+    "pistes": "Hébergements au pied des pistes.",
+    "cadre": "Ambiance forestière, au-dessus de la vallée du Larboust.",
+    "acces": "Accès routier par la vallée du Larboust."
+   },
+   {
+    "nom": "Loudenvielle (vallée)",
+    "alt": "environ 900 m",
+    "texte": "Un village au bord du lac, avec Balnéa, des restaurants et la montée au ski en télécabine.",
+    "pour": "Non-skieurs et séjours variés",
+    "pistes": "La station se rejoint par le Skyvall en une dizaine de minutes.",
+    "cadre": "Lac de Génos-Loudenvielle et montagnes.",
+    "services": "Commerces, restaurants, centre thermoludique Balnéa."
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes gratuites à la station, lac et eaux chaudes dans la vallée.",
+   "paysage": "Forêts de sapins, crêtes ouvertes sur les grands sommets et vallée du Louron.",
+   "liste": [
+    {
+     "nom": "Espace raquettes",
+     "texte": "Environ 10 km balisés et gratuits, départ principal à Balestas, versant Peyresourde."
+    },
+    {
+     "nom": "Chemin de Peyralou",
+     "texte": "Un itinéraire piéton et raquettes à travers la forêt, avec vue vers Génos et Loudenvielle."
+    },
+    {
+     "nom": "Balnéa à Loudenvielle",
+     "texte": "Le centre thermoludique, accessible par le Skyvall, et le tour du lac à côté."
+    }
+   ]
+  }
+ },
+ "Crest-Voland": {
+  "titre": "Le village ou Le Cernix ?",
+  "intro": "Deux points de départ vers l'Espace Diamant : Crest-Voland et le hameau du Cernix (commune de Cohennoz).",
+  "villages": [
+   {
+    "nom": "Crest-Voland village",
+    "alt": "1 230 m",
+    "texte": "Chalets regroupés, commerces proches et départ au cœur du village.",
+    "pour": "Familles qui veulent une ambiance de village",
+    "pistes": "Remontées au départ du village ; la distance aux pistes est à vérifier selon l'adresse.",
+    "cadre": "Village typique du Val d'Arly.",
+    "services": "Commerces, restaurants."
+   },
+   {
+    "nom": "Le Cernix",
+    "alt": "un peu au-dessus de Crest-Voland",
+    "texte": "Un second front de neige, avec le télésiège du Cernix.",
+    "pour": "Être près des pistes, au calme",
+    "pistes": "Certains logements sont à quelques dizaines de mètres du télésiège.",
+    "cadre": "Alpages, forêt et vue sur le mont Charvin.",
+    "services": "École de ski, hébergements.",
+    "acces": "Une promenade d'environ une heure relie le hameau à Crest-Voland ; navette gratuite sur une partie de la saison."
+   }
+  ],
+  "balades": {
+   "resume": "Des sentiers balisés à pied ou en raquettes entre village et hameau.",
+   "paysage": "Forêts, alpages et panoramas du Val d'Arly.",
+   "liste": [
+    {
+     "nom": "De village en village",
+     "texte": "Entre Crest-Voland et Le Cernix : environ 4,5 km, 1 h 15, 100 m de dénivelé, itinéraire facile et balisé."
+    },
+    {
+     "nom": "Le Cernix - Mont Lachat",
+     "texte": "Un itinéraire raquettes vers le sommet emblématique du secteur."
+    }
+   ]
+  }
+ },
+ "Flumet": {
+  "titre": "Le bourg, Les Évettes ou Saint-Nicolas-la-Chapelle ?",
+  "intro": "Un bourg d'origine médiévale, un front de neige et un village voisin.",
+  "villages": [
+   {
+    "nom": "Le bourg de Flumet",
+    "alt": "environ 920 m",
+    "texte": "Le centre ancien, avec ses ruelles, son église et ses commerces.",
+    "pour": "L'authenticité et la vie locale",
+    "pistes": "Le front de neige des Évettes se rejoint par la navette d'hiver ou en voiture.",
+    "cadre": "Bourg perché au-dessus de l'Arly.",
+    "services": "Commerces et boulangeries."
+   },
+   {
+    "nom": "Les Évettes (front de neige)",
+    "alt": "1 000 m",
+    "texte": "Le pied des pistes, avec de nombreux hébergements près des remontées.",
+    "pour": "Skier facilement, en famille",
+    "pistes": "Proximité des remontées et de l'ESF.",
+    "services": "École de ski, hébergements.",
+    "acces": "Navette d'hiver vers le bourg."
+   },
+   {
+    "nom": "Saint-Nicolas-la-Chapelle",
+    "alt": "environ 960 m",
+    "texte": "Un village rural traditionnel, avec son église baroque et le hameau de Chaucisse.",
+    "pour": "Le calme et la randonnée",
+    "cadre": "Au pied du mont Charvin, face au Mont-Blanc.",
+    "acces": "Voiture conseillée pour rejoindre les pistes."
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes, patrimoine et sentier des animaux au départ des Évettes.",
+   "paysage": "Forêts, alpages, mont Charvin et Mont-Blanc.",
+   "liste": [
+    {
+     "nom": "Circuit raquettes des Évettes",
+     "texte": "Itinéraire balisé commun avec Praz-sur-Arly, sans grande difficulté, environ 2 h 30."
+    },
+    {
+     "nom": "Parcours animalier",
+     "texte": "Un sentier familial pour reconnaître les animaux de la région, accessible à pied ou en raquettes depuis Les Évettes."
+    },
+    {
+     "nom": "Le bourg et les églises",
+     "texte": "Une promenade à la découverte du patrimoine baroque de Flumet et de Saint-Nicolas-la-Chapelle."
+    }
+   ]
+  }
+ },
+ "Luz-Ardiden": {
+  "balades": {
+   "resume": "Espaces piétons et raquettes en altitude, thermes au village.",
+   "paysage": "Panoramas sur les Pyrénées et le Pic du Midi, au-dessus du Pays Toy.",
+   "liste": [
+    {
+     "nom": "Espaces piétons-raquettes",
+     "texte": "Des itinéraires balisés à la station."
+    },
+    {
+     "nom": "Luzéa à Luz-Saint-Sauveur",
+     "texte": "L'espace balnéo des thermes, pour se détendre au village."
+    },
+    {
+     "nom": "Luz-Saint-Sauveur",
+     "texte": "La station se rejoint depuis le village par une navette gratuite en saison."
     }
    ]
   }
