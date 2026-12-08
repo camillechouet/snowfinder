@@ -20326,5 +20326,316 @@
     }
    ]
   }
+ },
+ "Monte Alpet": {
+  "titre": "San Giacomo ou Cardini",
+  "intro": "Deux façons de loger au-dessus de Roburent.",
+  "villages": [
+   {
+    "nom": "San Giacomo di Roburent",
+    "alt": "env. 1100 m",
+    "texte": "Village de villégiature avec restaurants et commerces.",
+    "pour": "Vie de village",
+    "cadre": "Montagne douce"
+   },
+   {
+    "nom": "Cardini",
+    "alt": "",
+    "texte": "Au départ des pistes du Monte Alpet, avec la billetterie ; moins de services.",
+    "pour": "Skieurs assidus",
+    "pistes": "Au départ des pistes"
+   }
+  ],
+  "balades": {
+   "resume": "Une station familiale et tranquille.",
+   "paysage": "Sommet arrondi du Monte Alpet, entre prairies et hêtraies.",
+   "liste": [
+    {
+     "nom": "Monte Alpet en télésiège",
+     "texte": "Le sommet est accessible aussi par le télésiège, avec une baita ouverte les jours d'exploitation."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des itinéraires autour du village."
+    },
+    {
+     "nom": "Grottes de Bossea",
+     "texte": "Visite à proximité, selon les ouvertures."
+    },
+    {
+     "nom": "Terme di Lurisia",
+     "texte": "Détente thermale dans les environs, selon les ouvertures."
+    }
+   ]
+  }
+ },
+ "San Colombano": {
+  "titre": "Isolaccia ou Oga",
+  "intro": "Les deux versants du domaine Cima Piazzi – San Colombano, tout près de Bormio.",
+  "villages": [
+   {
+    "nom": "Isolaccia (Valdidentro)",
+    "alt": "env. 1350 m",
+    "texte": "Départ de la télécabine, avec hôtels et appartements autour ; quelques adresses donnent un accès direct aux pistes.",
+    "pour": "Familles",
+    "pistes": "Au pied de la télécabine pour certaines adresses",
+    "services": "Ski de fond et activités nordiques",
+    "acces": "Skibus gratuit vers Bormio"
+   },
+   {
+    "nom": "Oga",
+    "alt": "",
+    "texte": "Village de l'autre versant, près du fort d'Oga, relié au domaine.",
+    "pour": "Calme et proximité de Bormio",
+    "pistes": "Descente vers Le Motte di Oga"
+   }
+  ],
+  "balades": {
+   "resume": "Beaucoup à faire sans skier.",
+   "paysage": "Alta Valtellina, aux portes du parc national du Stelvio.",
+   "liste": [
+    {
+     "nom": "Family Bob",
+     "texte": "Luge sur rail sur le domaine."
+    },
+    {
+     "nom": "Chiens de traîneau",
+     "texte": "Initiation à la conduite d'attelage."
+    },
+    {
+     "nom": "Piste Viola",
+     "texte": "Ski de fond le long de la rivière."
+    },
+    {
+     "nom": "Bormio",
+     "texte": "Ville et thermes tout proches."
+    }
+   ]
+  }
+ },
+ "Colere": {
+  "balades": {
+   "resume": "On loge au village, avec notamment des appartements au centre ; des refuges proposent aussi la nuit en altitude.",
+   "paysage": "Au pied de la grande paroi de la Presolana, dans le Val di Scalve.",
+   "liste": [
+    {
+     "nom": "Baita Cima Bianca",
+     "texte": "Terrasse panoramique accessible aux non-skieurs par les remontées."
+    },
+    {
+     "nom": "Refuge Albani",
+     "texte": "Belle montée en raquettes d'environ deux heures ou plus ; se renseigner auprès du refuge avant de partir."
+    },
+    {
+     "nom": "Via Mala",
+     "texte": "Cascades de glace à admirer."
+    },
+    {
+     "nom": "Val di Scalve",
+     "texte": "Villages et anciennes mines à découvrir, selon les ouvertures."
+    }
+   ]
+  }
+ },
+ "Monte Bondone": {
+  "titre": "Vaneze, Norge ou Vason",
+  "intro": "La montagne de Trente se découvre par étages.",
+  "villages": [
+   {
+    "nom": "Vaneze",
+    "alt": "env. 1300 m",
+    "texte": "Près des pistes, avec hôtel et résidence directement dessus.",
+    "pour": "Familles",
+    "pistes": "Skis aux pieds pour certaines adresses",
+    "acces": "Environ 15 km de Trente"
+   },
+   {
+    "nom": "Norge",
+    "alt": "env. 1400 m",
+    "texte": "Proche des pistes et des remontées, avec vue.",
+    "pour": "Séjour ski au calme",
+    "pistes": "À proximité"
+   },
+   {
+    "nom": "Vason",
+    "alt": "env. 1650 m",
+    "texte": "Au cœur des pistes, avec école de ski, location et commerces.",
+    "pour": "Skieurs et débutants",
+    "pistes": "Certains hébergements sur les pistes",
+    "services": "École de ski, location, alimentation"
+   }
+  ],
+  "balades": {
+   "resume": "Un très bon terrain pour les non-skieurs, à une demi-heure de Trente.",
+   "paysage": "Cuvette des Viote et Tre Cime del Bondone.",
+   "liste": [
+    {
+     "nom": "Viote en raquettes",
+     "texte": "Réserve naturelle avec refuges pour se restaurer."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Environ 35 km de pistes aux Viote."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste facile aux Viote."
+    },
+    {
+     "nom": "Trente",
+     "texte": "La ville historique en excursion."
+    }
+   ]
+  }
+ },
+ "Watles": {
+  "titre": "Prämajur, Slingia ou Burgusio",
+  "intro": "Du pied des remontées aux villages de la vallée, reliés par un skibus gratuit.",
+  "villages": [
+   {
+    "nom": "Prämajur",
+    "alt": "env. 1750 m",
+    "texte": "Hameau ensoleillé au départ des remontées.",
+    "pour": "Skis et luge à la porte",
+    "pistes": "Au pied du domaine",
+    "soleil": "Versant ensoleillé"
+   },
+   {
+    "nom": "Slingia (Schlinig)",
+    "alt": "",
+    "texte": "Village du centre nordique, avec café, restaurant et magasin de sport ; vacances à la ferme possibles.",
+    "pour": "Fondeurs et calme",
+    "services": "Ski de fond et biathlon",
+    "acces": "Skibus gratuit"
+   },
+   {
+    "nom": "Burgusio et Malles",
+    "alt": "",
+    "texte": "Villages en contrebas, près de l'abbaye de Monte Maria.",
+    "pour": "Culture et services",
+    "acces": "Skibus gratuit"
+   }
+  ],
+  "balades": {
+   "resume": "Une montagne familiale et ensoleillée.",
+   "paysage": "Panorama sur le haut Val Venosta et les Alpes de l'Ötztal.",
+   "liste": [
+    {
+     "nom": "Chemin d'hiver",
+     "texte": "Du départ vers les refuges Höfer et Plantapatsch."
+    },
+    {
+     "nom": "Luge",
+     "texte": "4 km à travers les mélèzes, location en haut."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sentiers à travers la neige."
+    },
+    {
+     "nom": "Abbaye de Monte Maria",
+     "texte": "Visite au-dessus de Burgusio, selon les horaires."
+    }
+   ]
+  }
+ },
+ "Hochwang": {
+  "titre": "Sur le domaine ou dans les villages",
+  "intro": "Un domaine calme où l'on peut dormir au pied ou au cœur des pistes.",
+  "villages": [
+   {
+    "nom": "Fatschél",
+    "alt": "env. 1540 m",
+    "texte": "Au départ du télésiège, avec quelques chambres à l'Alp Fatschél.",
+    "pour": "Départ ski immédiat",
+    "pistes": "Directement au domaine",
+    "soleil": "Pente ensoleillée"
+   },
+   {
+    "nom": "Berggasthaus Hochwang",
+    "alt": "env. 1960 m",
+    "texte": "Auberge de montagne au milieu du domaine.",
+    "pour": "Nuit en altitude",
+    "pistes": "Accessible skis aux pieds",
+    "acces": "Chemins d'hiver préparés pour les piétons"
+   },
+   {
+    "nom": "St. Peter et Pagig",
+    "alt": "",
+    "texte": "Villages du Schanfigg, entre Coire et Arosa.",
+    "pour": "Séjour au calme",
+    "acces": "Navette ou voiture vers Fatschél, à vérifier selon la saison"
+   }
+  ],
+  "balades": {
+   "resume": "Idéal pour le calme et la nature.",
+   "paysage": "Terrasse ensoleillée dominant le Schanfigg.",
+   "liste": [
+    {
+     "nom": "Triemel – Fatschél",
+     "texte": "Descente à pied d'environ 3 km, de décembre à mars."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Plusieurs descentes."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Vers le plateau en direction du Fondei."
+    },
+    {
+     "nom": "Restaurant Triemel",
+     "texte": "Vue panoramique en altitude."
+    }
+   ]
+  }
+ },
+ "Fügen – Spieljoch": {
+  "balades": {
+   "resume": "On loge à Fügen : certains hôtels et appartements sont à quelques minutes à pied de la télécabine, d'autres reliés par ski-bus.",
+   "paysage": "Entrée du Zillertal, avec vue sur la vallée depuis le haut.",
+   "liste": [
+    {
+     "nom": "Spieljoch sans skis",
+     "texte": "Télécabine accessible depuis le village jusqu'à 1858 m, avec restaurant."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Itinéraires depuis la gare d'arrivée."
+    },
+    {
+     "nom": "Luge",
+     "texte": "5,5 km jusqu'à la station intermédiaire, location en haut."
+    },
+    {
+     "nom": "Therme Fügen",
+     "texte": "Détente aquatique au village."
+    }
+   ]
+  }
+ },
+ "Zuoz": {
+  "balades": {
+   "resume": "Magnifique village engadinois avec gare et commerces ; certains hébergements sont à distance de marche des remontées ou des pistes de fond.",
+   "paysage": "Maisons à sgraffites et larges paysages de Haute-Engadine.",
+   "liste": [
+    {
+     "nom": "Vieux village",
+     "texte": "Les maisons Planta et les façades décorées."
+    },
+    {
+     "nom": "Chemin de glace Madulain – Zuoz",
+     "texte": "Environ 2,5 km à parcourir quand il est ouvert."
+    },
+    {
+     "nom": "Skyspace",
+     "texte": "L'œuvre de James Turrell à l'hôtel Castell."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes au bord du village, sur le parcours du marathon de l'Engadine."
+    }
+   ]
+  }
  }
 }
