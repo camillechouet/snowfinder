@@ -14131,5 +14131,317 @@
     }
    ]
   }
+ },
+ "Disentis": {
+  "titre": "Disentis village ou Acletta ?",
+  "intro": "Le bourg de l'abbaye, ou le quartier au départ des remontées un peu plus haut.",
+  "villages": [
+   {
+    "nom": "Disentis village",
+    "alt": "1130 m",
+    "texte": "Bourg avec la célèbre abbaye bénédictine, les commerces et la gare.",
+    "pour": "La vie locale et le patrimoine",
+    "cadre": "Surselva, dans les Grisons",
+    "services": "Hôtels, restaurants, commerces",
+    "acces": "Train, bus des sports vers Acletta"
+   },
+   {
+    "nom": "Acletta",
+    "alt": "",
+    "texte": "Quartier juste au-dessus, près du téléphérique, avec des appartements au calme et belle vue ; certains sont en bord de pistes.",
+    "pour": "Familles et accès rapide aux pistes",
+    "pistes": "Pistes toutes proches selon l'adresse",
+    "cadre": "Calme, bien exposé au sud pour plusieurs adresses",
+    "acces": "Téléphérique, bus des sports"
+   }
+  ],
+  "balades": {
+   "resume": "Abbaye, chemins d'hiver et raquettes pour tous les niveaux.",
+   "paysage": "La haute vallée du Rhin et le Piz Medel.",
+   "liste": [
+    {
+     "nom": "Abbaye de Disentis",
+     "texte": "Visite d'un monastère au cœur de l'histoire des Grisons."
+    },
+    {
+     "nom": "Chemin d'hiver",
+     "texte": "Vers la chapelle Sontga Gada, la plus ancienne église de Disentis."
+    },
+    {
+     "nom": "Mompé Medel",
+     "texte": "Hameau avec une jolie vue sur Disentis."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Parcours variés dans la région Disentis Sedrun."
+    }
+   ]
+  }
+ },
+ "Gemsstock (Andermatt)": {
+  "balades": {
+   "resume": "On loge à Andermatt, au pied de la montagne : le vieux village de caractère ou le nouveau quartier Andermatt Reuss, avec appartements et hôtels, certains dotés d'un spa. Le téléphérique du Gemsstock part au sud du village.",
+   "paysage": "La vallée d'Urseren et les sommets du Gothard.",
+   "liste": [
+    {
+     "nom": "Vieux village",
+     "texte": "Flânerie entre les maisons traditionnelles, les boutiques et les restaurants."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Promenades et raquettes dans la vallée."
+    },
+    {
+     "nom": "Bien-être",
+     "texte": "Spas dans plusieurs hôtels."
+    },
+    {
+     "nom": "Culture",
+     "texte": "Concerts organisés au village."
+    }
+   ]
+  }
+ },
+ "San Martino di Castrozza": {
+  "balades": {
+   "resume": "On loge dans le village, au pied des Pale di San Martino ; de nombreux hôtels proposent un espace bien-être et des terrasses au soleil.",
+   "paysage": "Les Pale di San Martino, classées à l'Unesco, qui rosissent au coucher du soleil.",
+   "liste": [
+    {
+     "nom": "Val Venegia",
+     "texte": "Belle sortie à raquettes depuis le Passo Rolle."
+    },
+    {
+     "nom": "Lacs de Colbricon",
+     "texte": "Itinéraire depuis le Passo Rolle."
+    },
+    {
+     "nom": "Malga Civertaghe",
+     "texte": "Balade en forêt au départ du village."
+    },
+    {
+     "nom": "Calaita",
+     "texte": "Pistes de ski de fond près du lac."
+    }
+   ]
+  }
+ },
+ "Bad Kleinkirchheim": {
+  "titre": "Bad Kleinkirchheim ou St. Oswald ?",
+  "intro": "La station thermale animée, ou le village paisible aux maisons de bois.",
+  "villages": [
+   {
+    "nom": "Bad Kleinkirchheim",
+    "alt": "1100 m",
+    "texte": "Deux établissements thermaux, des hôtels et appartements souvent proches des remontées, certains skis aux pieds.",
+    "pour": "Ski et thermes",
+    "pistes": "Quelques adresses skis aux pieds",
+    "services": "Thermes, commerces, restaurants",
+    "acces": "Kaiserburgbahn"
+   },
+   {
+    "nom": "St. Oswald",
+    "alt": "",
+    "texte": "Petit village aux vieilles maisons en bois, relié au même domaine.",
+    "pour": "Le calme et les pentes ensoleillées",
+    "cadre": "Au cœur des Nockberge",
+    "acces": "Environ 10 minutes en voiture du centre"
+   }
+  ],
+  "balades": {
+   "resume": "L'une des meilleures destinations pour mêler neige et eau chaude.",
+   "paysage": "Les sommets arrondis des Nockberge.",
+   "liste": [
+    {
+     "nom": "Römerbad",
+     "texte": "Thermes avec grand espace saunas, près de la Kaiserburgbahn."
+    },
+    {
+     "nom": "St. Kathrein",
+     "texte": "Thermes très appréciés des familles."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Nombreux itinéraires, dont la boucle du Römerbad."
+    },
+    {
+     "nom": "Luge et fond",
+     "texte": "Pistes de luge et loipe dans la vallée."
+    }
+   ]
+  }
+ },
+ "Madesimo": {
+  "titre": "Le village ou l'Alpe Motta ?",
+  "intro": "Le centre et ses services, ou quelques hôtels en pleine montagne sur les pistes.",
+  "villages": [
+   {
+    "nom": "Madesimo centre",
+    "alt": "1550 m",
+    "texte": "Village avec commerces et hôtels, plusieurs à quelques pas des pistes ou rejoignables à skis, certains avec spa ou piscine.",
+    "pour": "Tout faire à pied",
+    "pistes": "Plusieurs adresses près des pistes",
+    "services": "Commerces, restaurants, spa selon l'hôtel",
+    "acces": "Télécabine I Larici"
+   },
+   {
+    "nom": "Alpe Motta",
+    "alt": "env. 1725 m",
+    "texte": "À environ 2 km, au milieu des prés et des bois, avec des hôtels directement sur les pistes.",
+    "pour": "Ski aux pieds et tranquillité",
+    "pistes": "Ski aux pieds",
+    "cadre": "Calme, en altitude",
+    "acces": "Funiculaire depuis Campodolcino"
+   }
+  ],
+  "balades": {
+   "resume": "Promenades en forêt, refuge accessible aux piétons et glace.",
+   "paysage": "La haute vallée Spluga.",
+   "liste": [
+    {
+     "nom": "Rifugio Larici",
+     "texte": "Montée en télécabine depuis le centre, terrasse et marches."
+    },
+    {
+     "nom": "Bois enneigés",
+     "texte": "Promenades et raquettes autour du village."
+    },
+    {
+     "nom": "Patinage",
+     "texte": "Patinoire à Madesimo."
+    },
+    {
+     "nom": "Alpe Motta",
+     "texte": "Anneau de ski de fond et raquettes."
+    }
+   ]
+  }
+ },
+ "Canazei": {
+  "titre": "Canazei, Alba ou Penia ?",
+  "intro": "Le village central du Val di Fassa, ou ses deux hameaux plus tranquilles.",
+  "villages": [
+   {
+    "nom": "Canazei",
+    "alt": "1465 m",
+    "texte": "Le cœur animé, d'où la télécabine monte vers le Belvedere et le Sella Ronda.",
+    "pour": "Animation et Sella Ronda",
+    "services": "Commerces, restaurants, hôtels, spa",
+    "acces": "Télécabine du Belvedere, skibus"
+   },
+   {
+    "nom": "Alba",
+    "alt": "",
+    "texte": "Village voisin avec les remontées du Ciampac et du Col dei Rossi.",
+    "pour": "Les familles",
+    "cadre": "Face à la Marmolada",
+    "acces": "Télécabine du Ciampac, skibus"
+   },
+   {
+    "nom": "Penia",
+    "alt": "",
+    "texte": "Le dernier hameau de la vallée, le plus calme.",
+    "pour": "La tranquillité",
+    "cadre": "Vers le lac de Fedaia",
+    "acces": "Voiture ou bus"
+   }
+  ],
+  "balades": {
+   "resume": "Belles marches, refuges et bien-être au cœur des Dolomites.",
+   "paysage": "Le groupe du Sella et la Marmolada.",
+   "liste": [
+    {
+     "nom": "Canazei – Alba",
+     "texte": "Promenade facile d'environ 40 minutes le long du torrent, en partie en forêt."
+    },
+    {
+     "nom": "Boucle du Ciampac",
+     "texte": "Environ 3 km en altitude, accès par la télécabine d'Alba."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties dans les vallées autour du village."
+    },
+    {
+     "nom": "Détente",
+     "texte": "Spas et refuges gourmands."
+    }
+   ]
+  }
+ },
+ "Passo San Pellegrino": {
+  "balades": {
+   "resume": "On dort au col même, où plusieurs hôtels sont directement sur les pistes, certains avec espace bien-être ; Moena et Falcade offrent une ambiance de village de part et d'autre.",
+   "paysage": "Le col à 1900 m, face aux Dolomites.",
+   "liste": [
+    {
+     "nom": "Rifugio Fuciade",
+     "texte": "Marche facile et très appréciée depuis le col, à pied ou à raquettes selon la neige."
+    },
+    {
+     "nom": "En traîneau",
+     "texte": "Accès au Fuciade en traîneau à chevaux."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Centre Alochet."
+    },
+    {
+     "nom": "Neige en famille",
+     "texte": "Snowtubing et patinage."
+    }
+   ]
+  }
+ },
+ "Wildschönau": {
+  "titre": "Auffach, Oberau ou Niederau ?",
+  "intro": "Une haute vallée tyrolienne de villages, reliés par le skibus.",
+  "villages": [
+   {
+    "nom": "Auffach",
+    "alt": "",
+    "texte": "Au départ du Schatzberg, relié au domaine Ski Juwel avec Alpbach.",
+    "pour": "Le grand domaine",
+    "services": "Hébergements, restaurants",
+    "acces": "Télécabine du Schatzberg"
+   },
+   {
+    "nom": "Oberau",
+    "alt": "",
+    "texte": "Joli village central, avec fermes et auberges tyroliennes.",
+    "pour": "La vie de village",
+    "cadre": "Au milieu de la vallée",
+    "acces": "Skibus"
+   },
+   {
+    "nom": "Niederau",
+    "alt": "828 m",
+    "texte": "Au pied du domaine du Markbachjoch.",
+    "pour": "Familles et débutants",
+    "acces": "Remontées du Markbachjoch, skibus"
+   }
+  ],
+  "balades": {
+   "resume": "Un vrai paradis pour marcher et luger.",
+   "paysage": "Fermes tyroliennes et alpages des Alpes de Kitzbühel.",
+   "liste": [
+    {
+     "nom": "Markbachjoch",
+     "texte": "Marche panoramique en altitude."
+    },
+    {
+     "nom": "Franziskusweg",
+     "texte": "Chemin de Niederau à Oberau."
+    },
+    {
+     "nom": "Vers Thierbach",
+     "texte": "Randonnée depuis le Schatzberg vers un village de carte postale."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Descente du Lanerköpfl vers Niederau, et luge sur rail au Drachental."
+    }
+   ]
+  }
  }
 }
