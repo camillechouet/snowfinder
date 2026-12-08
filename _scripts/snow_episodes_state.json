@@ -2,25 +2,13 @@
   "episodes": {
     "Alpes du Nord_2026-W50": {
       "massif": "Alpes du Nord",
-      "target_date": "2026-12-10",
-      "top_station": "Avoriaz",
-      "snow_cm": 24,
+      "target_date": "2026-12-13",
+      "top_station": "Les Arcs",
+      "snow_cm": 46,
       "stages_sent": [
         "j10",
         "j7",
         "j4"
-      ]
-    },
-    "Massif Central_2026-W50": {
-      "massif": "Massif Central",
-      "target_date": "2026-12-07",
-      "top_station": "Super Besse",
-      "snow_cm": 22,
-      "stages_sent": [
-        "j10",
-        "j7",
-        "j4",
-        "j1"
       ]
     },
     "Alpes du Nord_2026-W51": {
@@ -29,7 +17,8 @@
       "top_station": "Val Thorens",
       "snow_cm": 66,
       "stages_sent": [
-        "j10"
+        "j10",
+        "j7"
       ]
     }
   }
