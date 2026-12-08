@@ -6047,6 +6047,26 @@ if(typeof applyFilters === "function") applyFilters();
 <button class="sf-menu-item" onclick="closeSfMenu();openSfNotif()" type="button"><span class="em">🔔</span><span>Notifications</span></button>
 <a class="sf-menu-item" href="/en/mentions-legales.html"><span class="em">⚖️</span><span>Legal notice</span></a>
 </div>
+<!-- Mobile : « Filtres » flottant à la place du bouton de langue, langue rangée dans le menu ☰ -->
+<style>
+.sf-filtres-float{display:none}
+@media(max-width:1024px){
+  .sf-filtres-float{display:flex;align-items:center;gap:6px;position:fixed;left:10px;bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:590;background:var(--blue-dark,#1a5a8a);color:#fff;border:none;border-radius:22px;padding:10px 16px;font:700 .82rem/1 'DM Sans',system-ui,sans-serif;box-shadow:0 3px 12px rgba(0,0,0,.28);cursor:pointer}
+  .sf-lang-switch{display:none!important}
+}
+</style>
+<button class="sf-filtres-float" onclick="openDrawer()" type="button">🔍 <span>Filters</span></button>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var lien=document.querySelector('.sf-lang-switch'), menu=document.getElementById('sfMenuSheet');
+  if(!lien||!menu) return;
+  var a=document.createElement('a'), em=document.createElement('span'), txt=document.createElement('span');
+  var m=lien.textContent.trim().split(' ');
+  a.className='sf-menu-item notranslate'; a.href=lien.getAttribute('href'); a.lang=lien.lang; a.hreflang=lien.hreflang;
+  em.className='em'; em.textContent=m.shift(); txt.textContent=m.join(' ');
+  a.appendChild(em); a.appendChild(txt); menu.appendChild(a);
+});
+</script>
 <div class="sf-sheet-overlay" id="sfNotifOverlay2" onclick="closeSfNotif()"></div>
 <div class="sf-sheet" id="sfNotifSheet2" style="text-align:center">
 <div class="sf-sheet-handle"></div>
