@@ -1123,19 +1123,32 @@
     "nom": "Le village",
     "alt": "environ 1 100 m",
     "texte": "Église, commerces, restaurants et départ des télécabines, dont Beauregard.",
-    "pour": "Premier séjour, tout à pied"
+    "pour": "Premier séjour, tout à pied",
+    "pistes": "De nombreux logements près du télésiège du Crêt du Merle, certains skis aux pieds.",
+    "soleil": "Orientation variable : des balcons plein sud.",
+    "services": "Commerces, restaurants, office de tourisme, centre aquatique et patinoire.",
+    "acces": "Navettes ; on peut laisser la voiture.",
+    "resa": "La Clusaz"
    },
    {
     "nom": "Les Confins",
     "alt": "environ 4 km du village",
     "texte": "Vallée au pied des Aravis, lac et ski de fond, accessible en navette.",
-    "pour": "Nature et calme"
+    "pour": "Nature et calme",
+    "pistes": "Les remontées se rejoignent en navette.",
+    "cadre": "Prairies, lac et calme au pied des Aravis.",
+    "services": "Espace nordique : ski de fond et raquettes.",
+    "acces": "Navette vers le village.",
+    "resa": "La Clusaz Les Confins"
    },
    {
     "nom": "L'Étale",
     "alt": "hors du centre",
     "texte": "Secteur tranquille et préservé.",
-    "pour": "Skieurs qui fuient la foule"
+    "pour": "Skieurs qui fuient la foule",
+    "pistes": "Au départ du secteur de l'Étale.",
+    "acces": "Navette entre la vallée et le village.",
+    "resa": "La Clusaz"
    }
   ],
   "apropos": "",
@@ -1462,19 +1475,31 @@
     "nom": "Les Saisies (le col)",
     "alt": "environ 1 650 m",
     "texte": "La station s'étire sur 1,5 km, avec commerces et départs de ski.",
-    "pour": "Tout à pied"
+    "pour": "Tout à pied",
+    "pistes": "De nombreux logements skis aux pieds ou à quelques centaines de mètres des pistes.",
+    "services": "Commerces, centre sportif Le Signal et bowling.",
+    "acces": "Navette gratuite.",
+    "resa": "Les Saisies"
    },
    {
     "nom": "Bisanne 1500",
     "alt": "1 500 m",
     "texte": "Petit site ensoleillé et plus calme sur les flancs du mont Bisanne.",
-    "pour": "Tranquillité"
+    "pour": "Tranquillité",
+    "pistes": "Relié skis aux pieds au domaine ; des résidences au bord des pistes.",
+    "soleil": "Hameau ensoleillé.",
+    "cadre": "Au calme, vue sur le Beaufortain et le Mont-Blanc.",
+    "services": "Restaurants, épicerie, location de ski, résidences avec piscine.",
+    "acces": "Navette gratuite vers le centre des Saisies.",
+    "resa": "Bisanne 1500"
    },
    {
     "nom": "Hauteluce",
     "alt": "village en contrebas",
     "texte": "Beau village en balcon du Beaufortain.",
-    "pour": "Authenticité"
+    "pour": "Authenticité",
+    "cadre": "Beau village en balcon du Beaufortain.",
+    "resa": "Hauteluce"
    }
   ],
   "apropos": "Des navettes gratuites desservent la station et les départs de sentiers.",
@@ -2438,19 +2463,33 @@
     "nom": "Samoëns village",
     "alt": "environ 700 m",
     "texte": "Un vrai village, avec commerces et vie locale.",
-    "pour": "Charme, non-skieurs"
+    "pour": "Charme, non-skieurs",
+    "pistes": "On monte au domaine par la télécabine Grand Massif Express.",
+    "cadre": "Village de caractère au patrimoine de pierre, vivant toute l'année.",
+    "services": "Commerces et restaurants.",
+    "acces": "Navettes vers les remontées.",
+    "resa": "Samoëns"
    },
    {
     "nom": "Vercland",
     "alt": "près du village",
     "texte": "Départ d'une télécabine vers le plateau des Saix.",
-    "pour": "Accéder vite aux pistes"
+    "pour": "Accéder vite aux pistes",
+    "pistes": "Près de la télécabine, on part skier à pied ou presque selon l'adresse.",
+    "cadre": "Joli hameau préservé, pâturages et belles vues sur le Criou.",
+    "acces": "Navette depuis le village.",
+    "resa": "Samoëns Vercland"
    },
    {
     "nom": "Samoëns 1600",
     "alt": "environ 1 600 m",
     "texte": "Principal départ des pistes sur le plateau.",
-    "pour": "Priorité au ski"
+    "pour": "Priorité au ski",
+    "pistes": "Départ et retour skis aux pieds pour les logements du plateau.",
+    "cadre": "Plateau d'altitude relativement plat, en pleine montagne.",
+    "services": "Écoles de ski, magasins de sport, restaurants et bars.",
+    "acces": "Accessible en télécabine ou en voiture ; pratique pour retrouver des non-skieurs.",
+    "resa": "Samoëns 1600"
    }
   ],
   "apropos": "Même domaine : <a href=\"morillon.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Morillon</a>, <a href=\"les-carroz.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Les Carroz</a> et <a href=\"flaine.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Flaine</a>.",
@@ -4305,19 +4344,31 @@
     "nom": "Francoz",
     "alt": "890 m",
     "texte": "Le hameau du départ de la télécabine vers Plan Bouchet, avec l'office de tourisme et des commerces.",
-    "pour": "Aller skier à pied"
+    "pour": "Aller skier à pied",
+    "pistes": "Au pied de la télécabine vers Val Thorens et Les 3 Vallées.",
+    "cadre": "Hameau savoyard calme.",
+    "services": "Caisses, école de ski, location de matériel, bar, office de tourisme et poste.",
+    "acces": "Navette skibus entre les villages et la télécabine.",
+    "resa": "Orelle Francoz"
    },
    {
     "nom": "Hameau des Eaux d'Orelle",
     "alt": "Vallée",
     "texte": "Des résidences à environ 5 minutes de la télécabine.",
-    "pour": "Les familles en résidence"
+    "pour": "Les familles en résidence",
+    "pistes": "Télécabine à environ 10 à 15 minutes à pied, ou en navette en hiver.",
+    "cadre": "Résidences avec vue dégagée.",
+    "acces": "Navette gratuite en hiver vers la télécabine.",
+    "resa": "Orelle"
    },
    {
     "nom": "Les hameaux d'altitude",
     "alt": "Jusqu'à 1 200 m environ",
     "texte": "Orelette, Bonvillard et les autres hameaux traditionnels, avec leurs ruelles et fours à pain.",
-    "pour": "Le calme, avec une voiture"
+    "pour": "Le calme, avec une voiture",
+    "cadre": "Hameaux authentiques de Savoie.",
+    "acces": "Navette skibus entre les villages d'Orelle et la télécabine.",
+    "resa": "Orelle"
    }
   ],
   "balades": {
@@ -4347,13 +4398,23 @@
     "nom": "Le village",
     "alt": "1 100 m environ",
     "texte": "Chalets en bois et ruelles : un village authentique entre Megève et La Clusaz.",
-    "pour": "L'ambiance village"
+    "pour": "L'ambiance village",
+    "pistes": "Navette gratuite en hiver vers les pistes du Plan.",
+    "cadre": "Chalets traditionnels et ruelles, au calme.",
+    "services": "Commerces au village.",
+    "acces": "Navette gratuite en hiver ; de nombreuses balades partent à pied.",
+    "resa": "La Giettaz"
    },
    {
     "nom": "Le Plan",
     "alt": "1 200 m environ",
     "texte": "Le hameau d'où partent les pistes.",
-    "pour": "Skier au plus près"
+    "pour": "Skier au plus près",
+    "pistes": "Au front de neige : des logements skis aux pieds près des remontées et de l'école de ski.",
+    "cadre": "Hameau nature au pied du Torraz.",
+    "services": "Restaurant et magasin de sport.",
+    "acces": "Navette en saison vers le village et Flumet.",
+    "resa": "La Giettaz Le Plan"
    }
   ],
   "balades": {
