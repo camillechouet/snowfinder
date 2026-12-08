@@ -22301,5 +22301,298 @@
     }
    ]
   }
+ },
+ "Reutte – Hahnenkamm": {
+  "titre": "Höfen, Reutte ou Wängle : où poser ses valises",
+  "intro": "La télécabine part de Höfen ; Reutte, le bourg voisin, apporte la vie de ville et Wängle le calme d'un village.",
+  "villages": [
+   {
+    "nom": "Höfen",
+    "alt": "",
+    "texte": "Le village de la télécabine du Hahnenkamm.",
+    "pour": "Les skieurs qui veulent être près du départ.",
+    "pistes": "Au pied de la télécabine : espace enfants avec tapis et téléski débutants.",
+    "services": "École de ski et location à la station inférieure."
+   },
+   {
+    "nom": "Reutte",
+    "alt": "",
+    "texte": "Le bourg principal de la région, relié par le train.",
+    "pour": "Ceux qui veulent commerces et animation.",
+    "acces": "Bus entre la gare de Reutte et Höfen."
+   },
+   {
+    "nom": "Wängle",
+    "alt": "",
+    "texte": "Un village voisin avec son église, sur le panoramique chemin de hauteur.",
+    "pour": "Les amateurs de calme et de promenades.",
+    "cadre": "Départ de balades et piste de luge."
+   }
+  ],
+  "balades": {
+   "resume": "Pour skier sans voiture, visez Höfen ; la carte d'hôtes Aktiv-Card, selon l'hébergement, donne des avantages aux non-skieurs (thermes, randonnées hivernales).",
+   "paysage": "La vallée de Reutte, avec des vues jusqu'à la Zugspitze depuis le Hahnenkamm.",
+   "liste": [
+    {
+     "nom": "Boucle de la Hirschbach Alm",
+     "texte": "Environ 4,2 km et 1 h 10, un parcours familial en grande partie sur chemin déneigé."
+    },
+    {
+     "nom": "Télécabine panoramique",
+     "texte": "Pour monter admirer la cuvette de Reutte et profiter des terrasses."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Des pistes de luge au Hahnenkamm et à Wängle."
+    },
+    {
+     "nom": "Randonnées d'hiver et patin",
+     "texte": "Un vaste réseau de chemins d'hiver autour de Reutte, plus patinage et raquettes."
+    }
+   ]
+  }
+ },
+ "Nordkette": {
+  "balades": {
+   "resume": "La Nordkette se vit depuis Innsbruck : on loge en ville et l'on monte depuis le centre avec le funiculaire de la Hungerburg puis le téléphérique. Idéal pour combiner montagne et visites.",
+   "paysage": "Le versant ensoleillé au-dessus d'Innsbruck, aux portes du parc naturel du Karwendel, avec une vue sur la ville et la vallée de l'Inn.",
+   "liste": [
+    {
+     "nom": "Montée panoramique sans ski",
+     "texte": "En une trentaine de minutes depuis le centre, jusqu'à la haute montagne."
+    },
+    {
+     "nom": "Terrasse de la Seegrube",
+     "texte": "À environ 1 900 m, une terrasse au soleil face à la ville."
+    },
+    {
+     "nom": "Hafelekar",
+     "texte": "La gare la plus haute, pour un panorama à 360° ; restez sur les zones ouvertes en hiver."
+    },
+    {
+     "nom": "Hungerburg et Alpenzoo",
+     "texte": "Le quartier le plus haut de la ville, avec un arrêt du funiculaire au zoo alpin."
+    }
+   ]
+  }
+ },
+ "Pruggern – Galsterberg": {
+  "titre": "Chalets sur le Galsterberg ou village de Pruggern",
+  "intro": "On peut dormir dans des chalets au milieu du domaine, ou au village de Pruggern, dans la vallée de l'Enns.",
+  "villages": [
+   {
+    "nom": "Chalets du Galsterberg",
+    "alt": "vers 1 000 m et plus",
+    "texte": "Des hameaux de chalets près de la télécabine, certains avec sauna, avec vue sur le Dachstein.",
+    "pour": "Les familles et les groupes.",
+    "pistes": "Plusieurs chalets sont directement au bord de la piste et de la piste de luge.",
+    "soleil": "Un plateau annoncé comme ensoleillé.",
+    "services": "École de ski avec garderie et location près de la télécabine.",
+    "acces": "Environ 4 à 5 km au-dessus de Pruggern, accessible en voiture."
+   },
+   {
+    "nom": "Pruggern",
+    "alt": "",
+    "texte": "Le village de la vallée.",
+    "pour": "Ceux qui veulent rayonner dans la région de Schladming-Dachstein.",
+    "acces": "Schladming est à environ 14 km."
+   }
+  ],
+  "balades": {
+   "resume": "Pour sortir skis aux pieds, choisissez un chalet sur le Galsterberg et vérifiez sa position par rapport à la piste.",
+   "paysage": "La vallée de l'Enns et le massif du Dachstein en toile de fond.",
+   "liste": [
+    {
+     "nom": "Chemin d'hiver du sommet",
+     "texte": "Une promenade facile et familiale depuis la gare d'arrivée de la télécabine."
+    },
+    {
+     "nom": "Luge éclairée",
+     "texte": "Une piste d'environ 5 km."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Location au magasin de ski de la station inférieure."
+    },
+    {
+     "nom": "Traîneau à chevaux",
+     "texte": "Des promenades dans le paysage enneigé."
+    }
+   ]
+  }
+ },
+ "Grünau – Kasberg": {
+  "balades": {
+   "resume": "On loge à Grünau im Almtal, village de montagne labellisé, dans des hôtels et pensions souvent familiaux, reliés au domaine par ski-bus. Un train dessert aussi Grünau depuis Linz et Wels.",
+   "paysage": "L'Almtal, au pied du massif du Tote Gebirge.",
+   "liste": [
+    {
+     "nom": "Tour de l'Almsee",
+     "texte": "Au fond de la vallée, un lac au décor grandiose et une promenade familiale."
+    },
+    {
+     "nom": "Trois sentiers raquettes",
+     "texte": "Balisés sur le Kasberg, du facile au sommet plus exigeant."
+    },
+    {
+     "nom": "Cumberland Wildpark",
+     "texte": "Un parc animalier de la faune de montagne, à Grünau."
+    },
+    {
+     "nom": "Raquettes et luge accompagnées",
+     "texte": "Des sorties guidées avec descente en mini-luge, sur réservation."
+    }
+   ]
+  }
+ },
+ "Vall de Núria": {
+  "titre": "Au sanctuaire, à Queralbs ou à Ribes de Freser",
+  "intro": "Aucune route ne mène à la vallée : on y monte en train à crémaillère depuis Ribes de Freser ou Queralbs.",
+  "villages": [
+   {
+    "nom": "Núria (sanctuaire)",
+    "alt": "vers 1 960 m",
+    "texte": "Hôtel et appartements au sanctuaire, au bord du lac : les seuls hébergements de la vallée.",
+    "pour": "Ceux qui veulent profiter de la vallée une fois les visiteurs de la journée repartis.",
+    "pistes": "Les pistes sont au bout de la vallée, accessibles à pied depuis le sanctuaire.",
+    "services": "Restaurants, location de ski et de snowboard, animations pour les enfants.",
+    "acces": "Uniquement par la crémaillère ; pas de parking en haut."
+   },
+   {
+    "nom": "Queralbs",
+    "alt": "",
+    "texte": "Un village de montagne de charme sur la ligne de la crémaillère.",
+    "pour": "Les couples et ceux qui veulent un village.",
+    "acces": "Gare de la crémaillère et stationnement."
+   },
+   {
+    "nom": "Ribes de Freser",
+    "alt": "",
+    "texte": "Le point de départ de la crémaillère, dans la vallée.",
+    "pour": "Ceux qui arrivent en train.",
+    "acces": "Correspondance avec la ligne de train R3."
+   }
+  ],
+  "balades": {
+   "resume": "Réservez tôt pour dormir au sanctuaire, l'offre y est limitée ; sinon Queralbs ou Ribes de Freser.",
+   "paysage": "Une haute vallée sans voitures, au cœur du parc naturel des sources du Ter et du Freser.",
+   "liste": [
+    {
+     "nom": "Voyage en crémaillère",
+     "texte": "Un trajet spectaculaire qui est déjà une excursion."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des sentiers balisés et des sorties guidées."
+    },
+    {
+     "nom": "Parc de loisirs neige",
+     "texte": "Tubing et luges, sans savoir skier."
+    },
+    {
+     "nom": "Sanctuaire et lac",
+     "texte": "Visite et promenade dans la vallée, selon l'enneigement."
+    }
+   ]
+  }
+ },
+ "Champex-Lac": {
+  "balades": {
+   "resume": "Un village au calme autour de son lac, dans la commune d'Orsières : les hébergements proches du lac permettent de tout faire à pied, le télésiège de la Breya étant à l'écart du centre.",
+   "paysage": "Un lac de montagne entouré de forêts et de chalets, entre le Catogne et la Breya, au pied du massif du Mont-Blanc.",
+   "liste": [
+    {
+     "nom": "Autour du lac",
+     "texte": "La promenade du village, avec patinoire naturelle sur le lac quand les conditions le permettent."
+    },
+    {
+     "nom": "Bisse de Champex",
+     "texte": "Un itinéraire facile d'environ 3 km, compter 1 h 15."
+    },
+    {
+     "nom": "Tour de Champex",
+     "texte": "Un très beau parcours d'environ 9,4 km autour des chalets et du lac, compter 3 h 35."
+    },
+    {
+     "nom": "Luge et chiens du Saint-Bernard",
+     "texte": "Une piste de luge de près de 6 km depuis la Breya et des balades avec les célèbres chiens."
+    }
+   ]
+  }
+ },
+ "Obertilliach": {
+  "balades": {
+   "resume": "On dort au village, au cœur ancien protégé fait de fermes en bois, certaines de plus de trois siècles. Des hébergements permettent aussi de skier depuis la porte au Golzentipp : à vérifier à la réservation.",
+   "paysage": "Un village de montagne préservé entre Dolomites de Lienz et Alpes carniques.",
+   "liste": [
+    {
+     "nom": "Le veilleur de nuit",
+     "texte": "Obertilliach garde la tradition du veilleur de nuit, avec des rondes spéciales pour les enfants."
+    },
+    {
+     "nom": "Chemin d'hiver du Golzentipp",
+     "texte": "Une promenade panoramique en altitude, en plus des chemins déneigés du village."
+    },
+    {
+     "nom": "Biathlon et ski de fond",
+     "texte": "Un centre réputé, relié à la Grenzlandloipe d'environ 60 km."
+    },
+    {
+     "nom": "Luge et traîneau",
+     "texte": "Une piste de luge d'environ 7 km et des promenades en traîneau à chevaux."
+    }
+   ]
+  }
+ },
+ "Bödele": {
+  "titre": "Au col du Bödele, à Schwarzenberg ou à Dornbirn",
+  "intro": "Le Bödele est un alpage entre Dornbirn et Schwarzenberg : on dort sur place au calme, au village ou en ville.",
+  "villages": [
+   {
+    "nom": "Le Bödele",
+    "alt": "vers 1 140 m",
+    "texte": "Surtout des chalets en bois et quelques hôtels.",
+    "pour": "Ceux qui veulent les activités devant la porte.",
+    "pistes": "Remontées, piste de luge et ski de fond accessibles à pied depuis certains hôtels.",
+    "cadre": "Alpages, forêts et tourbière."
+   },
+   {
+    "nom": "Schwarzenberg",
+    "alt": "",
+    "texte": "Un village du Bregenzerwald.",
+    "pour": "Les amateurs de culture et de village.",
+    "pistes": "La plus longue descente, environ 4,5 km, revient jusqu'au centre quand les conditions le permettent.",
+    "acces": "Environ 5 minutes en voiture jusqu'aux premières remontées."
+   },
+   {
+    "nom": "Dornbirn",
+    "alt": "",
+    "texte": "La ville de la vallée du Rhin, avec un large choix d'hôtels.",
+    "pour": "Les citadins et les séjours à la journée.",
+    "acces": "Environ 8 km du centre au Bödele."
+   }
+  ],
+  "balades": {
+   "resume": "Pour une ambiance d'alpage, logez au Bödele ; pour les services, Schwarzenberg ou Dornbirn.",
+   "paysage": "Des alpages et la haute tourbière du Fohramoos, avec de beaux points de vue.",
+   "liste": [
+    {
+     "nom": "Raquettes dans le Fohramoos",
+     "texte": "Une réserve naturelle de tourbière et de forêts, avec sorties guidées en saison."
+    },
+    {
+     "nom": "Vers le Hochälpele",
+     "texte": "Un itinéraire en raquettes depuis le Bödele."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Des boucles d'environ 3 à 9 km au col du Bödele."
+    },
+    {
+     "nom": "Luge et ski de fond",
+     "texte": "Un chemin de luge avec retour en bus et une piste de fond."
+    }
+   ]
+  }
  }
 }
