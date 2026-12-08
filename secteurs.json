@@ -6896,5 +6896,200 @@
     }
    ]
   }
+ },
+ "Autrans-Méaudre": {
+  "titre": "Autrans ou Méaudre ?",
+  "intro": "Deux villages familiaux du Vercors, une même station, reliés par une navette en hiver.",
+  "villages": [
+   {
+    "nom": "Autrans",
+    "alt": "environ 1 050 m",
+    "texte": "Un village à l'architecture préservée, dans une vallée entourée de forêts.",
+    "pour": "Ski nordique et animation de village",
+    "pistes": "Domaine alpin et grand terrain nordique.",
+    "cadre": "Authenticité, forêts et montagnes douces."
+   },
+   {
+    "nom": "Méaudre",
+    "alt": "environ 1 000 m",
+    "texte": "Un village paisible entre vallons et collines.",
+    "pour": "Débuter et profiter du calme",
+    "pistes": "Son propre domaine alpin, apprécié pour l'initiation.",
+    "cadre": "Ambiance tranquille.",
+    "services": "Grande tyrolienne, selon l'ouverture."
+   }
+  ],
+  "balades": {
+   "resume": "Un paradis pour marcher : itinéraires piétons damés et raquettes.",
+   "paysage": "Plateau et forêts du Vercors.",
+   "liste": [
+    {
+     "nom": "Crêtes de la Molière",
+     "texte": "Le télésiège de la Quoi, à Autrans, accueille piétons et raquettes à la montée sur un créneau le matin : vérifier les horaires."
+    },
+    {
+     "nom": "Sentiers piétons et raquettes",
+     "texte": "De nombreux parcours autour des deux villages."
+    },
+    {
+     "nom": "Chiens de traîneau",
+     "texte": "Une sortie dans l'esprit nordique, selon l'enneigement."
+    }
+   ]
+  }
+ },
+ "Guzet": {
+  "balades": {
+   "resume": "Une station de chalets en forêt, agréable aussi sans skis.",
+   "paysage": "Forêts et panoramas des Pyrénées ariégeoises.",
+   "liste": [
+    {
+     "nom": "Vers le chalet de Beauregard",
+     "texte": "En raquettes, ou en télésiège avec un forfait piéton pour les non-skieurs."
+    },
+    {
+     "nom": "Boucle des fontaines",
+     "texte": "Raquettes en forêt à travers les chalets, de longueur modulable."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "Des demi-journées de découverte en raquettes."
+    }
+   ]
+  }
+ },
+ "Métabief Mont d'Or": {
+  "titre": "Quel village du Mont d'Or choisir ?",
+  "intro": "La station réunit six villages du Haut-Doubs.",
+  "villages": [
+   {
+    "nom": "Métabief",
+    "alt": "environ 900 m",
+    "texte": "Le village du front de neige principal.",
+    "pour": "Skier au plus près",
+    "pistes": "Le pied des pistes est dans le village ; distance à vérifier selon l'adresse.",
+    "services": "Loueurs, luge, salle hors-sac."
+   },
+   {
+    "nom": "Les Hôpitaux-Neufs et Hôpitaux-Vieux",
+    "alt": "villages voisins",
+    "texte": "Des villages de plateau proches de la station.",
+    "pour": "Vie de village",
+    "cadre": "Paysages ouverts du Haut-Doubs."
+   },
+   {
+    "nom": "Jougne",
+    "alt": "près de la Suisse",
+    "texte": "Un village perché, aux portes de la frontière.",
+    "pour": "Charme et vues",
+    "cadre": "Village en hauteur."
+   },
+   {
+    "nom": "Les Longevilles-Mont-d'Or et Rochejean",
+    "alt": "de l'autre côté du massif",
+    "texte": "Des villages au calme, avec des accès au ski de fond sur les hauteurs.",
+    "pour": "Fondeurs et nature",
+    "acces": "Voiture pratique."
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes et sentiers piétons sur un massif aux belles vues.",
+   "paysage": "Crêtes du Mont d'Or et, par temps clair, la chaîne des Alpes.",
+   "liste": [
+    {
+     "nom": "Crêtes du Mont d'Or",
+     "texte": "Raquettes depuis le pied des pistes ; prudence sur les crêtes et conditions à vérifier."
+    },
+    {
+     "nom": "De Métabief aux Hôpitaux-Neufs",
+     "texte": "Une balade facile entre les deux villages."
+    },
+    {
+     "nom": "Lac Saint-Point",
+     "texte": "Une belle sortie à proximité."
+    }
+   ]
+  }
+ },
+ "Val-Louron": {
+  "balades": {
+   "resume": "Une station douce, entre neige, lac et détente dans la vallée du Louron.",
+   "paysage": "Vallée du Louron et lac de Génos-Loudenvielle.",
+   "liste": [
+    {
+     "nom": "Raquettes en station",
+     "texte": "Balades en forêt, seul ou avec un accompagnateur."
+    },
+    {
+     "nom": "Tour du lac de Génos-Loudenvielle",
+     "texte": "Environ 5 km à plat, dans la vallée."
+    },
+    {
+     "nom": "Balnéa",
+     "texte": "Un centre de détente à Loudenvielle, après le ski ou à la place."
+    }
+   ]
+  }
+ },
+ "Formiguères": {
+  "balades": {
+   "resume": "Un vrai village catalan, à quelques kilomètres de sa station en forêt.",
+   "paysage": "Plateau du Capcir et forêts du parc des Pyrénées catalanes.",
+   "liste": [
+    {
+     "nom": "Lac de l'Olive",
+     "texte": "Un petit plateau agréable pour le nordique et la découverte."
+    },
+    {
+     "nom": "Site des Camporells",
+     "texte": "Lacs d'altitude accessibles en raquettes ou ski de randonnée depuis la station : sortie de montagne, à préparer."
+    },
+    {
+     "nom": "Le village",
+     "texte": "Maisons de pierre, ruelles et église ancienne."
+    }
+   ]
+  }
+ },
+ "Cambre d'Aze": {
+  "titre": "Eyne ou Saint-Pierre-dels-Forcats ?",
+  "intro": "Deux villages catalans, deux portes d'entrée sur le même domaine.",
+  "villages": [
+   {
+    "nom": "Eyne",
+    "alt": "village d'accès",
+    "texte": "Un village catalan avec un front de neige accueillant.",
+    "pour": "Familles et débutants, nature",
+    "pistes": "Accès direct au domaine depuis le secteur d'Eyne.",
+    "soleil": "Front de neige ensoleillé.",
+    "cadre": "À proximité de la réserve naturelle d'Eyne."
+   },
+   {
+    "nom": "Saint-Pierre-dels-Forcats",
+    "alt": "village d'accès",
+    "texte": "Un village authentique donnant sur un secteur familial.",
+    "pour": "L'authenticité en famille",
+    "pistes": "Accès direct au domaine depuis Saint-Pierre.",
+    "cadre": "Ambiance montagnarde pyrénéenne."
+   }
+  ],
+  "balades": {
+   "resume": "Des raquettes balisées au départ des deux villages.",
+   "paysage": "Cirque glaciaire du Cambre d'Aze, Cerdagne et Capcir.",
+   "liste": [
+    {
+     "nom": "Boucle dans les bois côté Eyne",
+     "texte": "Un circuit raquettes balisé depuis le pied des pistes."
+    },
+    {
+     "nom": "Circuits raquettes",
+     "texte": "Au départ des deux villages."
+    },
+    {
+     "nom": "Chiens de traîneau",
+     "texte": "Une autre façon de découvrir la neige, selon la saison."
+    }
+   ]
+  }
  }
 }
