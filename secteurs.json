@@ -23474,5 +23474,249 @@
     }
    ]
   }
+ },
+ "Cerkno": {
+  "balades": {
+   "resume": "On peut dormir tout en haut du domaine, aux appartements Alpska Perla, au calme de la nature. La ville de Cerkno est à environ 10 km : vérifiez la réouverture de son hôtel thermal, annoncé fermé pour rénovation.",
+   "paysage": "Le Črni vrh, entre collines boisées et vue sur les Alpes juliennes.",
+   "liste": [
+    {
+     "nom": "Terrasses au sommet",
+     "texte": "Deux adresses avec grandes terrasses et chaises longues en haut des pistes."
+    },
+    {
+     "nom": "Vue sur le Triglav",
+     "texte": "Par beau temps, le plus haut sommet slovène se découvre depuis le haut du domaine."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Environ 5 km de pistes nordiques."
+    },
+    {
+     "nom": "Soirée en altitude",
+     "texte": "Depuis l'Alpska Perla, un ciel étoilé loin des lumières."
+    }
+   ]
+  }
+ },
+ "Les Rasses": {
+  "titre": "Les Rasses ou Sainte-Croix : où loger",
+  "intro": "Les Rasses sont au pied des pistes ; Sainte-Croix, village de la boîte à musique, est un peu plus bas.",
+  "villages": [
+   {
+    "nom": "Les Rasses",
+    "alt": "vers 1 180 m",
+    "texte": "Hôtels, dont un grand hôtel avec espace bien-être, et hébergements de vacances.",
+    "pour": "Les familles et les amateurs de calme.",
+    "pistes": "Le Grand Hôtel est à quelques mètres des pistes.",
+    "services": "Magasins de sport et location de raquettes.",
+    "cadre": "Balcon du Jura."
+   },
+   {
+    "nom": "Sainte-Croix",
+    "alt": "",
+    "texte": "Le village, avec hôtel et chambres d'hôtes.",
+    "pour": "Ceux qui veulent commerces et découvertes.",
+    "cadre": "Savoir-faire des boîtes à musique.",
+    "acces": "Voiture ou transports pour rejoindre les pistes."
+   }
+  ],
+  "balades": {
+   "resume": "Pour skier à pied, logez aux Rasses, près des pistes.",
+   "paysage": "Les forêts et crêtes du Jura vaudois, avec par temps clair la chaîne des Alpes à l'horizon.",
+   "liste": [
+    {
+     "nom": "Chasseron",
+     "texte": "Le sommet emblématique et son panorama, accessible à raquettes depuis Les Rasses."
+    },
+    {
+     "nom": "Réseau raquettes",
+     "texte": "11 sentiers balisés, plus de 65 km entre L'Auberson et Mauborget."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Environ 12 km de randonnées hivernales."
+    },
+    {
+     "nom": "Luge, patin et fond",
+     "texte": "Piste de luge, patinoire naturelle à L'Auberson et grand domaine nordique."
+    }
+   ]
+  }
+ },
+ "Wasserngrat (Gstaad)": {
+  "balades": {
+   "resume": "On loge à Gstaad ou dans le Saanenland : le télésiège quatre places part au-dessus du village. Un secteur au calme, apprécié pour sa table.",
+   "paysage": "Un belvédère au-dessus de Gstaad.",
+   "liste": [
+    {
+     "nom": "Restaurant d'altitude",
+     "texte": "Cuisine de produits régionaux et terrasses avec vue, accessible par le télésiège."
+    },
+    {
+     "nom": "Itinéraire raquettes",
+     "texte": "Une route paisible autour du Wasserngrat."
+    },
+    {
+     "nom": "Tiger Trail",
+     "texte": "Une montée à raquettes ou à pied selon conditions, de la station basse à la station haute, pour les plus sportifs."
+    },
+    {
+     "nom": "Gstaad",
+     "texte": "Flâner dans le village avant ou après la montagne."
+    }
+   ]
+  }
+ },
+ "Kandersteg": {
+  "balades": {
+   "resume": "On loge au village, en hôtel de charme, hôtel avec spa ou appartement. La télécabine d'Oeschinen part de l'est du village ; la gare permet de venir en train.",
+   "paysage": "Une vallée de montagne et le lac d'Oeschinen, dans le patrimoine mondial UNESCO Jungfrau-Aletsch.",
+   "liste": [
+    {
+     "nom": "Vers l'Oeschinensee",
+     "texte": "Depuis le haut de la télécabine, un chemin d'hiver facile à travers la forêt jusqu'au lac gelé."
+    },
+    {
+     "nom": "Sur le lac",
+     "texte": "Visite guidée sur la glace et pêche, uniquement quand les conditions sont déclarées sûres."
+    },
+    {
+     "nom": "Sunnbüel et Allmenalp",
+     "texte": "Deux téléphériques pour marcher ou chausser les raquettes en hauteur."
+    },
+    {
+     "nom": "Luge et patinoire",
+     "texte": "Piste de luge d'Oeschinen et patinoire couverte au village."
+    }
+   ]
+  }
+ },
+ "Axalp": {
+  "balades": {
+   "resume": "Plusieurs chalets et maisons sont au bord des pistes ou tout près du télésiège : idéal pour les familles et les groupes. Le car postal permet de monter.",
+   "paysage": "Une terrasse haut au-dessus du lac de Brienz, face à l'Oberland bernois.",
+   "liste": [
+    {
+     "nom": "Hinterburgseeli",
+     "texte": "Une randonnée raquettes balisée vers un petit lac dans la forêt, environ 5 km."
+    },
+    {
+     "nom": "Trois parcours raquettes",
+     "texte": "Au départ de l'arrêt Axalp-Sportbahnen."
+    },
+    {
+     "nom": "Chemins d'hiver et fond",
+     "texte": "Promenades damées et courtes boucles nordiques."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Location à la caisse du télésiège."
+    }
+   ]
+  }
+ },
+ "Ofterschwang": {
+  "balades": {
+   "resume": "La commune regroupe dix hameaux sur une terrasse ensoleillée. Certains appartements sont à une centaine de mètres du Weltcup-Express : regardez l'adresse avant de réserver.",
+   "paysage": "Les Hörnerdörfer, au-dessus de la vallée de l'Iller, dans l'Allgäu.",
+   "liste": [
+    {
+     "nom": "Tour de l'Ofterschwanger Horn",
+     "texte": "Un large chemin d'hiver préparé, un peu plus d'une heure, au départ de la station haute."
+    },
+    {
+     "nom": "Weltcup-Hütte",
+     "texte": "Terrasse plein sud à une centaine de mètres du télésiège."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Des descentes, avec des soirées de luge nocturne selon le programme."
+    },
+    {
+     "nom": "Chemins et fond",
+     "texte": "Promenades hivernales et pistes nordiques autour des hameaux."
+    }
+   ]
+  }
+ },
+ "Winterberg": {
+  "titre": "Centre de Winterberg ou villages voisins : où loger",
+  "intro": "La ville et ses villages se partagent les pistes du Sauerland : choisissez selon le versant et l'ambiance.",
+  "villages": [
+   {
+    "nom": "Winterberg centre",
+    "alt": "vers 670 m",
+    "texte": "Hôtels, auberge de jeunesse, parcs de vacances et appartements.",
+    "pour": "Ceux qui veulent animation et services.",
+    "pistes": "Certaines adresses sont à quelques centaines de mètres des remontées.",
+    "services": "Location de matériel, restaurants, bien-être."
+   },
+   {
+    "nom": "Neuastenberg",
+    "alt": "",
+    "texte": "Village voisin avec le domaine de la Postwiese.",
+    "pour": "Les familles."
+   },
+   {
+    "nom": "Altastenberg",
+    "alt": "",
+    "texte": "Village d'altitude avec son propre secteur.",
+    "pour": "Les amateurs de calme."
+   },
+   {
+    "nom": "Niedersfeld",
+    "alt": "",
+    "texte": "Village avec les petites remontées de l'Eschenberg et une piste de luge.",
+    "pour": "Les séjours tranquilles en résidence.",
+    "pistes": "Un parc de vacances jouxte l'Eschenberg."
+   }
+  ],
+  "balades": {
+   "resume": "Vérifiez la distance entre le logement et la remontée la plus proche : elle varie de quelques mètres à plus d'un kilomètre.",
+   "paysage": "Les moyennes montagnes boisées du Rothaargebirge.",
+   "liste": [
+    {
+     "nom": "Kahler Asten",
+     "texte": "Une randonnée d'hiver variée autour de ce sommet emblématique."
+    },
+    {
+     "nom": "Chemins préparés",
+     "texte": "Plusieurs promenades hivernales autour de la ville."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Des pistes pour toute la famille."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Des boucles nordiques dans les environs."
+    }
+   ]
+  }
+ },
+ "Palumbosila": {
+  "balades": {
+   "resume": "Le village réunit hôtels, résidences et villas dans la forêt, avec des appartements à la semaine : restaurants, commerces et location de matériel sur place.",
+   "paysage": "La Sila Piccola : forêts de pins et de hêtres au bord du lac Ampollino.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Des sentiers dans les bois."
+    },
+    {
+     "nom": "Motoneige et dameuse",
+     "texte": "Des excursions encadrées, parfois en soirée."
+    },
+    {
+     "nom": "Piste de bob",
+     "texte": "Environ 1 km de glisse."
+    },
+    {
+     "nom": "Patinoire",
+     "texte": "Un palais de glace au village."
+    }
+   ]
+  }
  }
 }
