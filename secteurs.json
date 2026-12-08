@@ -23718,5 +23718,274 @@
     }
    ]
   }
+ },
+ "Corno alle Scale": {
+  "titre": "Vidiciatico, Lizzano ou Porretta : où loger",
+  "intro": "On dort dans les villages sous les pistes, au sein de la commune de Lizzano in Belvedere, ou plus bas à Porretta.",
+  "villages": [
+   {
+    "nom": "Vidiciatico",
+    "alt": "",
+    "texte": "Un village de montagne avec hôtels familiaux à la cuisine maison.",
+    "pour": "Les familles et les amateurs de calme.",
+    "cadre": "Apennin bolonais.",
+    "acces": "Voiture conseillée pour monter au domaine."
+   },
+   {
+    "nom": "Lizzano in Belvedere",
+    "alt": "",
+    "texte": "Le chef-lieu, avec hôtels, agritourisme et refuges.",
+    "pour": "Ceux qui veulent un peu d'animation.",
+    "services": "Choix d'hébergements variés."
+   },
+   {
+    "nom": "Porretta Terme",
+    "alt": "",
+    "texte": "Une petite ville thermale, plus éloignée.",
+    "pour": "Ceux qui veulent combiner neige et thermes.",
+    "services": "Thermes et commerces."
+   }
+  ],
+  "balades": {
+   "resume": "Pour être au plus près des pistes, choisissez Vidiciatico ou Lizzano.",
+   "paysage": "Le parc régional du Corno alle Scale : bois enneigés puis prairies d'altitude.",
+   "liste": [
+    {
+     "nom": "Raquettes guidées",
+     "texte": "Des sorties du parc entre forêts, traces d'animaux et panoramas."
+    },
+    {
+     "nom": "Soirée vers le lac Scaffaiolo",
+     "texte": "Des randonnées nocturnes encadrées avec dîner au refuge, selon le programme."
+    },
+    {
+     "nom": "Refuges",
+     "texte": "Une pause cuisine de montagne."
+    },
+    {
+     "nom": "Détente à Porretta",
+     "texte": "Une journée thermale pour changer."
+    }
+   ]
+  }
+ },
+ "Hochficht": {
+  "balades": {
+   "resume": "On loge à Klaffer am Hochficht, avec des appartements à environ 500 m des pistes, ou à Ulrichsberg, à environ 8 km, en hôtel avec sauna.",
+   "paysage": "La forêt de Bohême, à la rencontre de l'Autriche, de l'Allemagne et de la Tchéquie.",
+   "liste": [
+    {
+     "nom": "Schöneben – Hochficht",
+     "texte": "Une longue randonnée d'hiver d'environ 12 km, non damée."
+    },
+    {
+     "nom": "Centre nordique de Schöneben",
+     "texte": "Le ski de fond au cœur de la forêt."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une piste de luge sur le domaine."
+    },
+    {
+     "nom": "Soirées sur la neige",
+     "texte": "Ski nocturne certains soirs selon le calendrier."
+    }
+   ]
+  }
+ },
+ "Jaun": {
+  "balades": {
+   "resume": "On loge à Jaun ou Im Fang, en hôtel de village, chambre d'hôtes ou chalet. L'hôtel Wasserfall est à quelques minutes en voiture du télésiège.",
+   "paysage": "Les Gastlosen, chaîne calcaire spectaculaire au-dessus de la vallée de la Jogne.",
+   "liste": [
+    {
+     "nom": "Cascade et village",
+     "texte": "La célèbre cascade de Jaun et son cimetière original."
+    },
+    {
+     "nom": "Sentiers raquettes",
+     "texte": "Quatre itinéraires autour de Jaun et Im Fang, dont le parcours de la cascade (environ 1 h 30)."
+    },
+    {
+     "nom": "Chemin d'hiver et luge",
+     "texte": "Depuis le haut du télésiège : randonnée face aux Gastlosen et piste de luge d'environ 6 km."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Des pistes dans la vallée, dont une éclairée."
+    }
+   ]
+  }
+ },
+ "Wispile (Gstaad)": {
+  "balades": {
+   "resume": "On loge à Gstaad, d'où part la télécabine. La Wispile n'ouvre pas tous les jours selon la période : vérifiez le calendrier avant de venir.",
+   "paysage": "La montagne familiale de Gstaad, avec une vue à 360° depuis le haut.",
+   "liste": [
+    {
+     "nom": "Panorama de la Wispile",
+     "texte": "Une boucle d'hiver d'environ 7,7 km (2 h 30), de niveau moyen."
+    },
+    {
+     "nom": "Berghaus Wispile",
+     "texte": "Grande terrasse au soleil avec chaises longues et spécialités locales."
+    },
+    {
+     "nom": "Luge vers Gsteig",
+     "texte": "Une descente sportive jusqu'au village de chalets, retour en car postal."
+    },
+    {
+     "nom": "Gstaad",
+     "texte": "Le village à découvrir au pied de la télécabine."
+    }
+   ]
+  }
+ },
+ "Lurisia": {
+  "balades": {
+   "resume": "Dans le village thermal, des appartements sont à quelques pas de la télécabine. Pour profiter des thermes, vérifiez leurs dates d'ouverture.",
+   "paysage": "Les Alpes ligures, au pied du Monte Pigna, avec des pentes ensoleillées.",
+   "liste": [
+    {
+     "nom": "Télécabine d'époque",
+     "texte": "Une montée au charme rétro et au panorama ouvert."
+    },
+    {
+     "nom": "Baita Monte Pigna",
+     "texte": "Restaurant et solarium en altitude."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des sentiers autour du domaine."
+    },
+    {
+     "nom": "Roccaforte Mondovì",
+     "texte": "Le village voisin, à quelques minutes en voiture."
+    }
+   ]
+  }
+ },
+ "Monte Pora": {
+  "titre": "Sur le plateau ou à Castione : où loger",
+  "intro": "On peut dormir au bord des pistes ou dans la conque de la Presolana, en contrebas.",
+  "villages": [
+   {
+    "nom": "Monte Pora",
+    "alt": "vers 1 350 m",
+    "texte": "Des appartements, certains directement sur les pistes.",
+    "pour": "Les skieurs qui veulent partir à pied.",
+    "pistes": "Vérifiez que l'annonce précise « sur les pistes ».",
+    "soleil": "Versant réputé ensoleillé.",
+    "cadre": "Larges panoramas."
+   },
+   {
+    "nom": "Castione della Presolana",
+    "alt": "",
+    "texte": "Le village, avec hôtels, résidences et appartements.",
+    "pour": "Les familles.",
+    "services": "Adresses avec espaces de jeux pour enfants, commerces.",
+    "acces": "Environ 10 à 15 minutes en voiture du Monte Pora."
+   }
+  ],
+  "balades": {
+   "resume": "Skis aux pieds sur le plateau, plus de services à Castione.",
+   "paysage": "La conque de la Presolana, entre le Monte Pora et la paroi du Pizzo della Presolana.",
+   "liste": [
+    {
+     "nom": "Rifugio Magnolini",
+     "texte": "Un but apprécié de sortie à raquettes."
+    },
+    {
+     "nom": "Passo della Presolana",
+     "texte": "Des itinéraires à raquettes dans une cuvette ouverte et ensoleillée."
+    },
+    {
+     "nom": "Rifugi du plateau",
+     "texte": "Des pauses au soleil près des remontées."
+    },
+    {
+     "nom": "Castione",
+     "texte": "Flâner dans le village et ses environs."
+    }
+   ]
+  }
+ },
+ "Laceno": {
+  "balades": {
+   "resume": "On loge sur le plateau du Laceno ou à Bagnoli Irpino, à environ 8 km. Les remontées sont neuves et leur réouverture était attendue pour l'hiver 2026/27 : vérifiez qu'elles tournent avant de réserver pour skier.",
+   "paysage": "Un haut plateau avec son lac, entouré de hêtraies, dans les monts Picentini.",
+   "liste": [
+    {
+     "nom": "Raquettes dans les hêtres",
+     "texte": "Des sorties organisées par les associations locales."
+    },
+    {
+     "nom": "Jeux de neige",
+     "texte": "Luge et mini-sorties raquettes pour les enfants selon l'enneigement."
+    },
+    {
+     "nom": "Balade à cheval",
+     "texte": "Des promenades sur la neige proposées sur le plateau."
+    },
+    {
+     "nom": "Bagnoli Irpino",
+     "texte": "Le bourg, ses fontaines et sa collégiale."
+    }
+   ]
+  }
+ },
+ "Hoch-Imst": {
+  "titre": "Hoch-Imst, Imst ou l'alpage : où loger",
+  "intro": "Les remontées partent de Hoch-Imst, au-dessus de la ville d'Imst.",
+  "villages": [
+   {
+    "nom": "Hoch-Imst",
+    "alt": "",
+    "texte": "Hôtel et appartements près des remontées.",
+    "pour": "Les familles.",
+    "pistes": "Hébergements proches du départ.",
+    "services": "Alpine Coaster, luge.",
+    "acces": "Bus de ski."
+   },
+   {
+    "nom": "Imst",
+    "alt": "vers 828 m",
+    "texte": "La ville, avec hôtels et appartements.",
+    "pour": "Ceux qui veulent commerces et vie locale.",
+    "services": "Commerces, patinage.",
+    "acces": "Montée à Hoch-Imst en bus ou en voiture."
+   },
+   {
+    "nom": "Untermarkter Alm",
+    "alt": "vers 1 500 m",
+    "texte": "Un chalet d'alpage avec chambres, à la station intermédiaire.",
+    "pour": "Ceux qui rêvent d'une nuit en altitude.",
+    "pistes": "Au bord de la piste.",
+    "soleil": "Grande terrasse ensoleillée.",
+    "cadre": "Panorama de montagne."
+   }
+  ],
+  "balades": {
+   "resume": "Près des remontées à Hoch-Imst, ou à Imst pour la ville.",
+   "paysage": "L'Oberland tyrolien, entre alpages et sommets au-dessus d'Imst.",
+   "liste": [
+    {
+     "nom": "Luge",
+     "texte": "Environ 4 km depuis l'Untermarkter Alm, éclairée certains soirs."
+    },
+    {
+     "nom": "Alpine Coaster",
+     "texte": "Une longue luge sur rail, ouverte selon les conditions."
+    },
+    {
+     "nom": "Chemins et raquettes",
+     "texte": "Promenades d'hiver pour découvrir le calme de la montagne."
+    },
+    {
+     "nom": "Calèche et fond",
+     "texte": "Balades attelées et ski nordique dans le Gurgltal."
+    }
+   ]
+  }
  }
 }
