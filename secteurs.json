@@ -18085,5 +18085,270 @@
     }
    ]
   }
+ },
+ "Sella Nevea": {
+  "balades": {
+   "resume": "Petite station de col, calme, entre le Monte Canin et le Jôf di Montasio. Hôtels, refuge et appartements, certains directement sur les pistes ou à quelques minutes à pied du téléphérique du Canin.",
+   "paysage": "Cuvette très enneigée des Alpes juliennes, bois et alpages du Montasio.",
+   "liste": [
+    {
+     "nom": "Plateau du Montasio",
+     "texte": "Sortie raquettes classique vers les alpages ; tenir compte du risque d'avalanche après de fortes chutes."
+    },
+    {
+     "nom": "Téléphérique du Canin",
+     "texte": "Montée vers la haute altitude."
+    },
+    {
+     "nom": "Lac du Predil",
+     "texte": "À environ 10 km, avec son site minier à proximité."
+    },
+    {
+     "nom": "Tarvisio",
+     "texte": "La ville voisine pour une journée hors neige."
+    }
+   ]
+  }
+ },
+ "St. Johann in Tirol": {
+  "titre": "St. Johann ou Oberndorf",
+  "intro": "Le Harschbichl se rejoint depuis St. Johann, le secteur d'Eichenhof ou Oberndorf, avec des hébergements près des départs.",
+  "villages": [
+   {
+    "nom": "St. Johann",
+    "alt": "659 m",
+    "texte": "Bourg animé qui concentre la plus grande partie des hébergements, avec bars et après-ski.",
+    "pour": "Vie de bourg et choix",
+    "pistes": "Départs du Harschbichl et d'Eichenhof, plusieurs adresses au bord des pistes ou à pied",
+    "services": "Commerces, restaurants, bars"
+   },
+   {
+    "nom": "Oberndorf",
+    "alt": "",
+    "texte": "Village avec ses propres remontées et des pistes qui descendent jusqu'en bordure du village.",
+    "pour": "Séjour plus tranquille",
+    "pistes": "Accès direct depuis Oberndorf ; vérifier la distance ou l'arrêt de ski-bus",
+    "acces": "Ski-bus"
+   }
+  ],
+  "balades": {
+   "resume": "Une station qui se vit très bien sans skis.",
+   "paysage": "Kitzbüheler Horn et massif du Kaiser.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Balades à St. Johann, Oberndorf, Kirchdorf et Erpfendorf."
+    },
+    {
+     "nom": "Luge",
+     "texte": "De jour comme en soirée selon les pistes."
+    },
+    {
+     "nom": "Calèche et traîneau",
+     "texte": "Promenades tirées par des chevaux."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes labellisées dans la région."
+    }
+   ]
+  }
+ },
+ "Sportgastein": {
+  "balades": {
+   "resume": "Haut de vallée avec très peu d'hébergement sur place : on loge le plus souvent à Böckstein, à mi-chemin, à Bad Gastein ou à Bad Hofgastein, et on monte en bus ou en voiture (route à péage).",
+   "paysage": "Large fond de vallée ensoleillé face aux 3000 du parc national des Hohe Tauern.",
+   "liste": [
+    {
+     "nom": "Boucle du Nassfeld",
+     "texte": "Chemin d'hiver d'environ 5,2 km (1 h 30), quasiment plat."
+    },
+    {
+     "nom": "Ski de fond d'altitude",
+     "texte": "Pistes vers 1600 m."
+    },
+    {
+     "nom": "Promenade Kaiserin-Elisabeth",
+     "texte": "Balade au bord de l'Ache au départ de Böckstein."
+    },
+    {
+     "nom": "Auberges",
+     "texte": "Pauses gourmandes au fond de la vallée."
+    }
+   ]
+  }
+ },
+ "Bürchen-Moosalp": {
+  "balades": {
+   "resume": "Domaine familial au calme. On loge surtout à Bürchen (appartements, chalets, quelques hôtels près des pistes) ou à Törbel ; cars postaux depuis Visp et Stalden.",
+   "paysage": "Forêts de mélèzes enneigées et vues sur les sommets du Haut-Valais.",
+   "liste": [
+    {
+     "nom": "Chalte Bodu – Moosalp",
+     "texte": "Marche d'hiver d'environ 50 minutes jusqu'à la Moosalp et ses restaurants."
+    },
+    {
+     "nom": "Panoramaweg",
+     "texte": "Itinéraire large et peu pentu de Törbel vers Bürchen et la Brandalp."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste d'environ 5 km de la Moosalp vers Bürchen."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Parcours balisés dans la région."
+    }
+   ]
+  }
+ },
+ "Splügen": {
+  "balades": {
+   "resume": "Ancien village de col aux maisons walser, dans le Rheinwald ; on loge au village (hôtels) et la télécabine de Splügen-Tambo est à proximité, avec parking au départ.",
+   "paysage": "Village walser, Piz Tambo et vallée du Rhin postérieur.",
+   "liste": [
+    {
+     "nom": "Boucle du Tamboboden",
+     "texte": "Environ 3,5 km (1 h) depuis Splügen."
+    },
+    {
+     "nom": "Römerweg",
+     "texte": "De Splügen à Sufers, environ 4,7 km."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Plusieurs pistes dans le Rheinwald, dont celles accessibles en télécabine."
+    },
+    {
+     "nom": "Patinoire naturelle",
+     "texte": "Au village, en accès gratuit."
+    }
+   ]
+  }
+ },
+ "Klewenalp": {
+  "titre": "Sur l'alpe, à Beckenried ou à Emmetten",
+  "intro": "Le domaine se rejoint par le téléphérique de Beckenried ou la télécabine d'Emmetten, au-dessus du lac des Quatre-Cantons.",
+  "villages": [
+   {
+    "nom": "Klewenalp",
+    "alt": "env. 1600 m",
+    "texte": "Auberges de montagne et hébergements en altitude, au-dessus du lac.",
+    "pour": "Soirées au calme et premières traces",
+    "pistes": "Au cœur du domaine",
+    "cadre": "Balcon sur le lac",
+    "acces": "Téléphérique depuis Beckenried (une dizaine de minutes)"
+   },
+   {
+    "nom": "Beckenried",
+    "alt": "",
+    "texte": "Village au bord du lac, au départ du téléphérique.",
+    "pour": "Combiner lac et ski",
+    "pistes": "Téléphérique vers la Klewenalp",
+    "services": "Hôtels et commerces",
+    "acces": "En bordure de l'autoroute A2, bateau sur le lac"
+   },
+   {
+    "nom": "Emmetten",
+    "alt": "",
+    "texte": "Village en hauteur avec la télécabine de la Stockhütte.",
+    "pour": "Familles",
+    "pistes": "Télécabine vers la Stockhütte",
+    "cadre": "Village au-dessus du lac"
+   }
+  ],
+  "balades": {
+   "resume": "Belle montagne pour les promeneurs et les lugeurs.",
+   "paysage": "Vues plongeantes sur le lac des Quatre-Cantons.",
+   "liste": [
+    {
+     "nom": "Klewenalp – Stockhütte",
+     "texte": "Randonnée d'hiver facile d'environ 1 h 30, adaptée aux familles."
+    },
+    {
+     "nom": "Longue luge vers Emmetten",
+     "texte": "Descente par Twäregg et la Stockhütte, selon les conditions."
+    },
+    {
+     "nom": "Circuit d'hiver",
+     "texte": "Téléphérique, télécabine, car postal et bateau en boucle."
+    },
+    {
+     "nom": "Chapelle de la Klewenalp",
+     "texte": "Petite halte patrimoniale en altitude."
+    }
+   ]
+  }
+ },
+ "Santa Caterina Valfurva": {
+  "balades": {
+   "resume": "Village d'altitude dans le parc national du Stelvio. Plusieurs hôtels et appartements sont ski aux pieds ou à quelques pas des remontées ; Bormio et ses thermes sont proches.",
+   "paysage": "Pinède, forêts de conifères et massif Ortles-Cevedale.",
+   "liste": [
+    {
+     "nom": "Vallée des Forni",
+     "texte": "Marche ou raquettes vers le secteur des Forni, selon les conditions."
+    },
+    {
+     "nom": "Percorso dei Fiocchi",
+     "texte": "Itinéraire sur neige le long de la piste de fond."
+    },
+    {
+     "nom": "Ski de fond et patinoire",
+     "texte": "Anneaux de 5 et 10 km en forêt et glace naturelle."
+    },
+    {
+     "nom": "Thermes de Bormio",
+     "texte": "Détente à quelques kilomètres."
+    }
+   ]
+  }
+ },
+ "Alpe Lusia": {
+  "titre": "Moena ou Bellamonte",
+  "intro": "Deux versants et deux bases : Moena côté Val di Fassa, Bellamonte côté Val di Fiemme.",
+  "villages": [
+   {
+    "nom": "Moena",
+    "alt": "1184 m",
+    "texte": "Bourg de la Val di Fassa, à environ 4 km du départ de Ronchi.",
+    "pour": "Vie de village et pistes plus techniques",
+    "pistes": "Versant nord ; accès en voiture ou ski-bus",
+    "services": "Commerces, hôtels, spas",
+    "acces": "Ski-bus vers Lusia et le passo San Pellegrino",
+    "soleil": "Versant nord"
+   },
+   {
+    "nom": "Bellamonte",
+    "alt": "",
+    "texte": "Village de la Val di Fiemme, près de Predazzo.",
+    "pour": "Familles et débutants",
+    "pistes": "Versant de pistes douces ; ski-bus",
+    "soleil": "Versant ensoleillé",
+    "cadre": "Pentes ondulées"
+   }
+  ],
+  "balades": {
+   "resume": "Les remontées permettent aussi de monter admirer les Dolomites sans skier.",
+   "paysage": "Catinaccio et Pale di San Martino depuis les terrasses d'altitude.",
+   "liste": [
+    {
+     "nom": "La Morea – Malga Bocche",
+     "texte": "Sentier nature en hiver, à pied ou en raquettes côté Bellamonte."
+    },
+    {
+     "nom": "Piste de luge Fraina",
+     "texte": "Environ 2,1 km."
+    },
+    {
+     "nom": "Specchio delle Fate",
+     "texte": "Sortie raquettes autour d'un petit lac gelé au passo San Pellegrino."
+    },
+    {
+     "nom": "Centre de Moena",
+     "texte": "Promenade et pause au village."
+    }
+   ]
+  }
  }
 }
