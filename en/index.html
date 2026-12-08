@@ -6050,6 +6050,8 @@ if(typeof applyFilters === "function") applyFilters();
 <!-- Mobile : « Filtres » flottant à la place du bouton de langue, langue rangée dans le menu ☰ -->
 <style>
 .sf-filtres-float{display:none}
+.sf-flag-top{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border:1.5px solid var(--wood-light,#e5d5c0);border-radius:9px;background:#fff;font-size:1.1rem;line-height:1;text-decoration:none;flex-shrink:0}
+@media(min-width:1025px){.sf-flag-top{display:none}}
 @media(max-width:1024px){
   .sf-filtres-float{display:flex;align-items:center;gap:6px;position:fixed;left:10px;bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:590;background:var(--blue-dark,#1a5a8a);color:#fff;border:none;border-radius:22px;padding:10px 16px;font:700 .82rem/1 'DM Sans',system-ui,sans-serif;box-shadow:0 3px 12px rgba(0,0,0,.28);cursor:pointer}
   .sf-lang-switch{display:none!important}
@@ -6065,6 +6067,19 @@ document.addEventListener('DOMContentLoaded',function(){
   a.className='sf-menu-item notranslate'; a.href=lien.getAttribute('href'); a.lang=lien.lang; a.hreflang=lien.hreflang;
   em.className='em'; em.textContent=m.shift(); txt.textContent=m.join(' ');
   a.appendChild(em); a.appendChild(txt); menu.appendChild(a);
+  /* téléphone non francophone sur la page française : petit drapeau visible en haut */
+  var droite=document.querySelector('#sfTopbar .sf-topbar-right');
+  var tel=String(navigator.language||'fr').toLowerCase();
+  if(droite&&lien.lang==='en'&&tel.indexOf('fr')!==0){
+    var d=document.createElement('a');
+    d.className='sf-flag-top notranslate'; d.href=lien.getAttribute('href'); d.lang='en'; d.hreflang='en';
+    d.textContent=a.querySelector('.em').textContent; d.setAttribute('aria-label','English version');
+    droite.insertBefore(d,droite.firstChild);
+    /* pour que tout tienne sur un petit écran : bouton de l'appli raccourci */
+    var appli=document.querySelector('#sfTopbar .sf-topbar-app');
+    if(appli&&window.innerWidth<=1024){appli.textContent='\ud83d\udcf2 App';appli.style.left='0';
+      var cmp=droite.querySelector('a[href="comparateur.html"]'); if(cmp) cmp.style.left='0';}
+  }
 });
 </script>
 <div class="sf-sheet-overlay" id="sfNotifOverlay2" onclick="closeSfNotif()"></div>
