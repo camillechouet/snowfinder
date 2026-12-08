@@ -13157,5 +13157,329 @@
     }
    ]
   }
+ },
+ "Sesto – 3 Zinnen": {
+  "titre": "Sesto, Moso ou les Prés de la Croda Rossa ?",
+  "intro": "Le village au pied du Monte Elmo, le hameau de Moso à l'entrée du val Fiscalina, ou la nuit en altitude.",
+  "villages": [
+   {
+    "nom": "Sesto",
+    "alt": "1310 m",
+    "texte": "Le village, avec la télécabine du Monte Elmo ; certains hôtels sont directement au bord de la piste.",
+    "pour": "Ski et vie de village",
+    "pistes": "Ski aux pieds possible",
+    "acces": "Télécabine du Monte Elmo (Helm)"
+   },
+   {
+    "nom": "Moso (Moos)",
+    "alt": "",
+    "texte": "Hameau au calme à l'entrée du val Fiscalina, avec la télécabine de la Croda Rossa et le ski de fond à portée.",
+    "pour": "La nature, le fond et la marche",
+    "cadre": "Porte du val Fiscalina",
+    "acces": "Télécabine de la Croda Rossa"
+   },
+   {
+    "nom": "Prés de la Croda Rossa",
+    "alt": "env. 1900 m",
+    "texte": "Quelques chalets sur la terrasse d'altitude, avec accès direct aux pistes.",
+    "pour": "Dormir en pleine montagne",
+    "pistes": "Ski aux pieds",
+    "cadre": "Face aux Dolomites de Sesto",
+    "acces": "Près de la station haute de la télécabine"
+   }
+  ],
+  "balades": {
+   "resume": "Un des plus beaux décors des Dolomites pour marcher sans skier.",
+   "paysage": "Les sommets des Dolomites de Sesto, en bordure du parc naturel des Trois Cimes.",
+   "liste": [
+    {
+     "nom": "Val Fiscalina",
+     "texte": "Chemin n° 102, facile et presque plat, jusqu'au refuge du fond de vallée."
+    },
+    {
+     "nom": "Croda Rossa à pied",
+     "texte": "Montée en télécabine puis descente vers le val Fiscalina, environ 8 km."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sur les prés d'altitude et dans le val Fiscalina."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes classiques et skating dans la vallée."
+    }
+   ]
+  }
+ },
+ "St. Johann-Alpendorf": {
+  "titre": "Alpendorf ou St. Johann ?",
+  "intro": "Le quartier hôtelier au pied des télécabines, ou la petite ville en contrebas.",
+  "villages": [
+   {
+    "nom": "Alpendorf",
+    "alt": "850 m",
+    "texte": "Hôtels, chalets et appartements au pied des remontées, plusieurs directement au bord des pistes.",
+    "pour": "Le ski aux pieds et les hôtels avec spa",
+    "pistes": "Ski aux pieds ou quelques minutes à pied",
+    "cadre": "Vue sur la vallée de la Salzach",
+    "services": "Location, restaurants",
+    "acces": "Télécabines, skibus"
+   },
+   {
+    "nom": "St. Johann im Pongau",
+    "alt": "",
+    "texte": "La ville, dominée par sa « cathédrale du Pongau », avec ses commerces et des hébergements souvent plus abordables.",
+    "pour": "Maîtriser son budget et profiter de la ville",
+    "services": "Commerces, gare",
+    "acces": "Skibus gratuit vers Alpendorf"
+   }
+  ],
+  "balades": {
+   "resume": "Des promenades d'hiver au départ des hôtels et une ville à visiter.",
+   "paysage": "La vallée de la Salzach et le Pongau.",
+   "liste": [
+    {
+     "nom": "Promenades d'Alpendorf",
+     "texte": "Chemins d'hiver autour des hôtels."
+    },
+    {
+     "nom": "Vers le Sternhof",
+     "texte": "Montée à pied jusqu'à l'auberge et sa terrasse."
+    },
+    {
+     "nom": "En altitude sans skis",
+     "texte": "Montée en télécabine pour profiter des restaurants et du paysage."
+    },
+    {
+     "nom": "St. Johann",
+     "texte": "Flânerie en ville et visite de la cathédrale du Pongau."
+    }
+   ]
+  }
+ },
+ "Zell am See": {
+  "titre": "Zell centre ou Schüttdorf ?",
+  "intro": "La vieille ville au bord du lac, ou le quartier sud au pied d'une grande télécabine.",
+  "villages": [
+   {
+    "nom": "Zell am See centre",
+    "alt": "757 m",
+    "texte": "Ruelles piétonnes, restaurants et promenade au bord du lac, avec la télécabine cityXpress en pleine ville.",
+    "pour": "Les non-skieurs et ceux qui aiment l'animation",
+    "cadre": "Au bord du lac",
+    "services": "Commerces, restaurants, gare",
+    "acces": "cityXpress"
+   },
+   {
+    "nom": "Schüttdorf",
+    "alt": "",
+    "texte": "Au sud du lac, avec la télécabine areitXpress et des pistes pour débutants à son pied.",
+    "pour": "Rejoindre vite les pistes, familles",
+    "cadre": "Entre lac et montagne",
+    "services": "Hôtels, appartements, bus",
+    "acces": "areitXpress, train local"
+   }
+  ],
+  "balades": {
+   "resume": "L'une des destinations les plus agréables d'Autriche quand on ne skie pas.",
+   "paysage": "Le lac de Zell entouré de montagnes.",
+   "liste": [
+    {
+     "nom": "Promenade du lac",
+     "texte": "Balade au bord de l'eau depuis la vieille ville."
+    },
+    {
+     "nom": "Patinage sur le lac",
+     "texte": "Quand la glace le permet."
+    },
+    {
+     "nom": "Marche d'hiver",
+     "texte": "Dans la vallée et en altitude."
+    },
+    {
+     "nom": "Vieille ville",
+     "texte": "Boutiques, cafés et architecture traditionnelle."
+    }
+   ]
+  }
+ },
+ "Pichl – Reiteralm": {
+  "balades": {
+   "resume": "Hameaux de Pichl, Preunegg et Gleiming : plusieurs hôtels, fermes et appartements sont au pied des remontées ou le long des pistes de la Reiteralm, d'autres à quelques minutes de la télécabine.",
+   "paysage": "La Reiteralm et la vallée de l'Enns, dans un cadre rural paisible.",
+   "liste": [
+    {
+     "nom": "Marche d'hiver",
+     "texte": "Chemins dans la neige autour des hameaux."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties en pleine nature."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Pour petits et grands."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Possible dans les environs."
+    }
+   ]
+  }
+ },
+ "Heiligenblut": {
+  "balades": {
+   "resume": "Village de montagne dont la télécabine part du bourg vers le Schareck ; certaines adresses permettent de partir skis aux pieds.",
+   "paysage": "Le Grossglockner, plus haut sommet d'Autriche, au cœur du parc national des Hohe Tauern.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Une quinzaine de kilomètres balisés."
+    },
+    {
+     "nom": "Luge éclairée",
+     "texte": "Piste de Winkl, à environ 500 m du centre."
+    },
+    {
+     "nom": "Sensations",
+     "texte": "Escalade sur cascades de glace et raquettes."
+    },
+    {
+     "nom": "Détente",
+     "texte": "Patinage, ski de fond et piscine couverte."
+    }
+   ]
+  }
+ },
+ "Grächen": {
+  "balades": {
+   "resume": "Village valaisan en grande partie sans voitures, sur une terrasse ensoleillée. Le choix du chalet compte : certains sont près de la télécabine de la Hannigalp, d'autres plus à l'écart dans un grand calme.",
+   "paysage": "Terrasse au-dessus de la vallée de Zermatt (Mattertal), forêts et sommets valaisans.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Environ 25 km entretenus, en forêt et en clairières."
+    },
+    {
+     "nom": "Lac de Grächen",
+     "texte": "Boucle à pied avec restaurant au bord du lac."
+    },
+    {
+     "nom": "Luge de la Hannigalp",
+     "texte": "Descente jusqu'au village, à refaire grâce à la télécabine."
+    },
+    {
+     "nom": "Familles",
+     "texte": "Parc enfants sur la Hannigalp et ski de fond."
+    }
+   ]
+  }
+ },
+ "Diavolezza": {
+  "titre": "Dormir là-haut ou à Pontresina ?",
+  "intro": "Une auberge d'altitude face aux glaciers, ou le village de la vallée.",
+  "villages": [
+   {
+    "nom": "Berghaus Diavolezza",
+    "alt": "env. 3000 m",
+    "texte": "Auberge de montagne à l'arrivée du téléphérique : chambres doubles ou dortoirs, restaurant, terrasse et jacuzzi extérieur.",
+    "pour": "Les couchers de soleil et le ski dès le matin",
+    "pistes": "Ski aux pieds",
+    "cadre": "Face au Piz Bernina et au Piz Palü",
+    "services": "Restaurant",
+    "acces": "Téléphérique"
+   },
+   {
+    "nom": "Pontresina",
+    "alt": "",
+    "texte": "Village de Haute-Engadine, avec plus de choix d'hébergements et de services.",
+    "pour": "Un séjour confortable en vallée",
+    "services": "Hôtels, commerces",
+    "acces": "Chemin de fer de la Bernina vers le téléphérique"
+   }
+  ],
+  "balades": {
+   "resume": "Même sans skier, la montée vaut le voyage.",
+   "paysage": "Piz Palü, Piz Bernina et les glaciers de Pers et Morteratsch.",
+   "liste": [
+    {
+     "nom": "Téléphérique",
+     "texte": "Accès sans effort à environ 3000 m."
+    },
+    {
+     "nom": "Terrasse panoramique",
+     "texte": "Vue sur la chaîne glaciaire."
+    },
+    {
+     "nom": "Soirée en altitude",
+     "texte": "Calme et ciel étoilé pour qui dort à l'auberge."
+    },
+    {
+     "nom": "Chemin de fer de la Bernina",
+     "texte": "Trajet en train à travers les paysages enneigés."
+    }
+   ]
+  }
+ },
+ "Champéry - Les Crosets - Champoussin - Morgins": {
+  "titre": "Quel village choisir ?",
+  "intro": "Quatre ambiances sur le versant suisse des Portes du Soleil.",
+  "villages": [
+   {
+    "nom": "Champéry",
+    "alt": "1050 m",
+    "texte": "Village de chalets vivant à l'année, face aux Dents du Midi, avec le téléphérique et des casiers à skis à la gare de départ.",
+    "pour": "Le charme d'un vrai village",
+    "cadre": "Face aux Dents du Midi",
+    "services": "Commerces, location",
+    "acces": "Téléphérique, skibus gratuit, train"
+   },
+   {
+    "nom": "Les Crosets",
+    "alt": "env. 1700 m",
+    "texte": "Station d'altitude sportive au carrefour du domaine, où l'on chausse au pied de l'hébergement.",
+    "pour": "Les bons skieurs et le snowpark",
+    "pistes": "Ski aux pieds",
+    "services": "Écoles de ski, location"
+   },
+   {
+    "nom": "Champoussin",
+    "alt": "",
+    "texte": "Petite station paisible et familiale, au milieu des pistes.",
+    "pour": "Les familles",
+    "pistes": "Ski aux pieds ou presque",
+    "cadre": "Calme, vue sur les Dents du Midi"
+   },
+   {
+    "nom": "Morgins",
+    "alt": "",
+    "texte": "Village à la frontière française, familial et agréable à vivre.",
+    "pour": "Familles et liaison vers la France",
+    "cadre": "Décor de montagne",
+    "acces": "Télécabine, skibus gratuit"
+   }
+  ],
+  "balades": {
+   "resume": "Des balades pour tous les âges face aux Dents du Midi.",
+   "paysage": "Les Dents du Midi.",
+   "liste": [
+    {
+     "nom": "Chemin des Poussettes",
+     "texte": "Balade douce à Champéry."
+    },
+    {
+     "nom": "Chemin de l'Aiguille",
+     "texte": "Entre Champoussin et Les Crosets."
+    },
+    {
+     "nom": "Sentier Familles",
+     "texte": "À Champoussin."
+    },
+    {
+     "nom": "Raquettes et ski de fond",
+     "texte": "Sorties dans la neige, fond à Champéry."
+    }
+   ]
+  }
  }
 }
