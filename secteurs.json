@@ -16536,5 +16536,390 @@
     }
    ]
   }
+ },
+ "Paganella": {
+  "titre": "Andalo, Fai ou Molveno ?",
+  "intro": "Trois villages du plateau, entre vie de station, calme et lac.",
+  "villages": [
+   {
+    "nom": "Andalo",
+    "alt": "1042 m",
+    "texte": "Le cœur de la station, avec commerces et services au pied du domaine.",
+    "pour": "Animation et familles",
+    "services": "Hôtels, appartements, commerces"
+   },
+   {
+    "nom": "Fai della Paganella",
+    "alt": "env. 960 m",
+    "texte": "Village plus paisible avec son propre départ de remontées au Santel.",
+    "pour": "Calme et nature",
+    "cadre": "Pinèdes",
+    "acces": "Remontées au Santel"
+   },
+   {
+    "nom": "Molveno",
+    "alt": "",
+    "texte": "Village au bord de son lac, au pied des Dolomites de Brenta.",
+    "pour": "Charme du lac",
+    "cadre": "Lac et Brenta"
+   }
+  ],
+  "balades": {
+   "resume": "De nombreuses promenades pour tous, face aux Dolomites de Brenta.",
+   "paysage": "Les Dolomites de Brenta, au patrimoine mondial de l'Unesco.",
+   "liste": [
+    {
+     "nom": "Passeggiata delle Villette",
+     "texte": "Boucle facile entre les anciennes fermes d'Andalo."
+    },
+    {
+     "nom": "Sentiero dell'Otto",
+     "texte": "À Fai, praticable aussi avec une poussette."
+    },
+    {
+     "nom": "Passeggiata del Ciclamino",
+     "texte": "Montée entre les sapins depuis Molveno."
+    },
+    {
+     "nom": "Parcs de neige",
+     "texte": "Espaces de jeux pour enfants à Andalo, Fai et Pradel."
+    }
+   ]
+  }
+ },
+ "Brand – Brandnertal": {
+  "titre": "Brand ou Bürserberg ?",
+  "intro": "Deux villages reliés par une télécabine panoramique.",
+  "villages": [
+   {
+    "nom": "Brand",
+    "alt": "1037 m",
+    "texte": "Village avec des télécabines au départ du centre.",
+    "pour": "Tout à pied",
+    "pistes": "Ski aux pieds possible selon l'adresse",
+    "services": "Hôtels, location de ski",
+    "acces": "Dorfbahn au centre, bus"
+   },
+   {
+    "nom": "Bürserberg",
+    "alt": "",
+    "texte": "Village en balcon, avec des chalets au bord de la piste et ses propres remontées.",
+    "pour": "Familles et calme",
+    "pistes": "Ski-in ski-out pour certaines adresses",
+    "services": "Chalets, hôtels",
+    "acces": "Remontées Einhorn"
+   }
+  ],
+  "balades": {
+   "resume": "L'hiver se vit aussi à pied, en luge et en calèche.",
+   "paysage": "La vallée au pied de la Schesaplana.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Marche et raquettes dans les forêts enneigées."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Quatre pistes et des soirées de luge nocturne."
+    },
+    {
+     "nom": "Calèche et patin",
+     "texte": "Des loisirs tranquilles dans la vallée."
+    },
+    {
+     "nom": "Bludenz",
+     "texte": "Petite ville toute proche avec sa vieille ville."
+    }
+   ]
+  }
+ },
+ "Schoppernau – Diedamskopf": {
+  "titre": "Schoppernau ou Au ?",
+  "intro": "Deux villages voisins du Bregenzerwald, reliés par skibus.",
+  "villages": [
+   {
+    "nom": "Schoppernau",
+    "alt": "",
+    "texte": "Village de la télécabine, avec quelques adresses à deux pas du départ.",
+    "pour": "Accès rapide au ski",
+    "services": "Hôtels, pensions, location de ski",
+    "acces": "Skibus, à pied selon l'adresse"
+   },
+   {
+    "nom": "Au",
+    "alt": "",
+    "texte": "Village voisin avec son petit téléski d'initiation.",
+    "pour": "Tranquillité",
+    "services": "Hébergements familiaux",
+    "acces": "Skibus"
+   }
+  ],
+  "balades": {
+   "resume": "Une très belle destination pour les marcheurs.",
+   "paysage": "Le Bregenzerwald et, au sommet, une vue jusqu'au lac de Constance.",
+   "liste": [
+    {
+     "nom": "Sommet du Diedamskopf",
+     "texte": "Courte promenade panoramique d'environ 15 minutes depuis le haut."
+    },
+    {
+     "nom": "Chemins de la vallée",
+     "texte": "Environ 40 km préparés."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Un vaste réseau d'une soixantaine de kilomètres."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Pistes naturelles dans la vallée."
+    }
+   ]
+  }
+ },
+ "Tauplitz": {
+  "titre": "Au village, sur l'alpage ou à Bad Mitterndorf ?",
+  "intro": "Le pied du télésiège, la neige à la porte ou la ville thermale.",
+  "villages": [
+   {
+    "nom": "Tauplitz village",
+    "alt": "896 m",
+    "texte": "Village calme au départ du télésiège, avec des appartements tout à côté.",
+    "pour": "Calme et accès direct",
+    "services": "Hôtels, appartements"
+   },
+   {
+    "nom": "Tauplitzalm",
+    "alt": "env. 1600 m",
+    "texte": "Auberges et refuges sur le plateau, au milieu du domaine.",
+    "pour": "Skier dès le réveil",
+    "pistes": "Au cœur du domaine",
+    "cadre": "Plateau d'altitude"
+   },
+   {
+    "nom": "Bad Mitterndorf",
+    "alt": "",
+    "texte": "Bourg voisin avec la GrimmingTherme.",
+    "pour": "Ski et bien-être",
+    "services": "Hôtels, commerces, thermes",
+    "acces": "Skibus, voiture"
+   }
+  ],
+  "balades": {
+   "resume": "Thermes, neige et excursions complètent le ski.",
+   "paysage": "Le plateau et la silhouette du Grimming, dans l'Ausseerland.",
+   "liste": [
+    {
+     "nom": "GrimmingTherme",
+     "texte": "Bassins et saunas à Bad Mitterndorf."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties sur le plateau et autour."
+    },
+    {
+     "nom": "Ski de fond et patin",
+     "texte": "Une région très appréciée des fondeurs."
+    },
+    {
+     "nom": "Salzwelten Altaussee",
+     "texte": "Visite d'une mine de sel, idéale par mauvais temps."
+    }
+   ]
+  }
+ },
+ "Brigels": {
+  "titre": "Brigels, Waltensburg ou Andiast ?",
+  "intro": "Trois villages traditionnels sur un versant ensoleillé.",
+  "villages": [
+   {
+    "nom": "Brigels",
+    "alt": "1290 m",
+    "texte": "Le principal village, avec des appartements à côté du télésiège.",
+    "pour": "Familles",
+    "soleil": "Versant sud",
+    "pistes": "Ski-in ski-out pour certaines adresses",
+    "services": "Appartements, hôtels, école de ski"
+   },
+   {
+    "nom": "Waltensburg",
+    "alt": "",
+    "texte": "Village avec sa station aval et la location de luges.",
+    "pour": "Authenticité",
+    "acces": "Télésiège à la station aval"
+   },
+   {
+    "nom": "Andiast",
+    "alt": "",
+    "texte": "Troisième village du domaine, paisible.",
+    "pour": "Grand calme"
+   }
+  ],
+  "balades": {
+   "resume": "Une montagne douce et ensoleillée, idéale à pied ou en luge.",
+   "paysage": "La Surselva et la vallée du Rhin antérieur.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Itinéraires préparés au soleil."
+    },
+    {
+     "nom": "Luge Crest Falla",
+     "texte": "Environ 3 km vers Brigels ou 6 km vers Waltensburg."
+    },
+    {
+     "nom": "Snowtubing",
+     "texte": "Descentes en bouée à la station aval de Brigels."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Des boucles dont une éclairée le soir."
+    }
+   ]
+  }
+ },
+ "Toggenburg Chäserrugg": {
+  "titre": "Unterwasser, Alt St. Johann ou Wildhaus ?",
+  "intro": "Trois villages au pied des Churfirsten.",
+  "villages": [
+   {
+    "nom": "Unterwasser",
+    "alt": "env. 900 m",
+    "texte": "Départ du funiculaire vers Iltios et le Chäserrugg.",
+    "pour": "Accès direct",
+    "acces": "Funiculaire, car postal"
+   },
+   {
+    "nom": "Alt St. Johann",
+    "alt": "",
+    "texte": "Village voisin avec la remontée vers Sellamatt.",
+    "pour": "Calme et nature",
+    "acces": "Remontée de Sellamatt"
+   },
+   {
+    "nom": "Wildhaus",
+    "alt": "env. 1090 m",
+    "texte": "Village sur le col, à quelques kilomètres, avec hôtels et bien-être.",
+    "pour": "Confort",
+    "services": "Hôtels, wellness",
+    "acces": "Skibus"
+   }
+  ],
+  "balades": {
+   "resume": "De superbes promenades, à pied comme sans skis.",
+   "paysage": "Les sept Churfirsten et la chaîne du Säntis.",
+   "liste": [
+    {
+     "nom": "Panorama du Chäserrugg",
+     "texte": "Chemin d'hiver au départ du sommet."
+    },
+    {
+     "nom": "Restaurant du sommet",
+     "texte": "Architecture en bois signée Herzog & de Meuron."
+    },
+    {
+     "nom": "Klangweg",
+     "texte": "D'Iltios à Sellamatt, environ 40 minutes."
+    },
+    {
+     "nom": "Unterwasser – Alt St. Johann",
+     "texte": "Promenade d'environ une demi-heure."
+    }
+   ]
+  }
+ },
+ "Folgaria": {
+  "titre": "Folgaria, les hameaux des pistes ou Serrada ?",
+  "intro": "Le bourg animé ou la neige à la porte.",
+  "villages": [
+   {
+    "nom": "Folgaria centre",
+    "alt": "1166 m",
+    "texte": "Le bourg principal, avec commerces et patinoire.",
+    "pour": "Vie de village",
+    "services": "Hôtels, commerces"
+   },
+   {
+    "nom": "Fondo Grande, Fondo Piccolo, Costa",
+    "alt": "",
+    "texte": "Hameaux près des remontées, avec des hôtels et appartements au bord des pistes.",
+    "pour": "Skieurs et familles",
+    "pistes": "Accès direct selon l'adresse",
+    "acces": "Quelques minutes du centre"
+   },
+   {
+    "nom": "Serrada",
+    "alt": "",
+    "texte": "Village tranquille proche du télésiège vers le Dosso delle Somme.",
+    "pour": "Calme"
+   }
+  ],
+  "balades": {
+   "resume": "Le haut plateau se découvre aussi très bien à pied.",
+   "paysage": "L'Alpe Cimbra, ses prairies et ses forêts.",
+   "liste": [
+    {
+     "nom": "Malga Parisa",
+     "texte": "Boucle en raquettes adaptée aux familles depuis Fondo Grande."
+    },
+    {
+     "nom": "Rifugio Baita Tonda",
+     "texte": "Repas en altitude, avec des télésièges accessibles aux piétons."
+    },
+    {
+     "nom": "Palais de glace",
+     "texte": "Patinage près du centre."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "De belles boucles sur le plateau."
+    }
+   ]
+  }
+ },
+ "Meran 2000": {
+  "titre": "Avelengo ou Merano ?",
+  "intro": "La terrasse ensoleillée au-dessus ou la ville thermale en bas.",
+  "villages": [
+   {
+    "nom": "Avelengo et Falzeben",
+    "alt": "",
+    "texte": "Plateau ensoleillé ; à Falzeben, la télécabine monte au domaine et un hôtel est directement au départ.",
+    "pour": "Nature et familles",
+    "soleil": "Terrasse ensoleillée",
+    "pistes": "Ski aux pieds possible à Falzeben",
+    "acces": "Télécabine, bus 225"
+   },
+   {
+    "nom": "Merano",
+    "alt": "",
+    "texte": "Ville avec ses commerces et ses thermes, reliée au domaine par téléphérique depuis Val di Nova.",
+    "pour": "Ville et ski",
+    "services": "Nombreux hôtels, commerces, thermes",
+    "acces": "Téléphérique"
+   }
+  ],
+  "balades": {
+   "resume": "Un vrai terrain de jeu pour les non-skieurs.",
+   "paysage": "Un haut plateau lumineux au-dessus de Merano.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Environ 25 km de sentiers à pied ou en raquettes."
+    },
+    {
+     "nom": "Alpin Bob",
+     "texte": "Luge sur rail de 1,1 km, ouverte aussi l'hiver (jours variables)."
+    },
+    {
+     "nom": "Refuges",
+     "texte": "Pauses au soleil avec la cuisine locale."
+    },
+    {
+     "nom": "Thermes de Merano",
+     "texte": "Détente en ville."
+    }
+   ]
+  }
  }
 }
