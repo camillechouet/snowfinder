@@ -6730,5 +6730,171 @@
     }
    ]
   }
+ },
+ "Valberg": {
+  "balades": {
+   "resume": "Beaucoup à faire sans skis : sentiers, pôle nordique et loisirs en station.",
+   "paysage": "Mélèzes et panoramas sur la haute vallée du Var et le Haut-Cians.",
+   "liste": [
+    {
+     "nom": "Pôle nordique",
+     "texte": "À quelques minutes du centre, accessible en voiture ou en navette : balades à pied ou raquettes et luge."
+    },
+    {
+     "nom": "Chemin des neiges",
+     "texte": "Raquettes, environ 4,6 km, avec de larges vues."
+    },
+    {
+     "nom": "Sentier « Nine »",
+     "texte": "Environ 3 km facile à travers les mélèzes, sur le thème du système solaire."
+    },
+    {
+     "nom": "Les jours sans ski",
+     "texte": "Piscine, cinéma et patinoire en station."
+    }
+   ]
+  }
+ },
+ "La Pierre-Saint-Martin": {
+  "balades": {
+   "resume": "Une forêt de pins à crochets remarquable pour la raquette.",
+   "paysage": "Forêt du Braca, pins à crochets centenaires et lapiaz.",
+   "liste": [
+    {
+     "nom": "Espace nordique du Braca",
+     "texte": "Pistes balisées pour raquettes et piétons ; navette depuis la station à certaines périodes."
+    },
+    {
+     "nom": "Sentier de découverte du Braca",
+     "texte": "Un parcours à panneaux thématiques, en raquettes l'hiver."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "Des balades en raquettes avec un professionnel, et du traîneau à chiens."
+    }
+   ]
+  }
+ },
+ "Gavarnie-Gèdre": {
+  "balades": {
+   "resume": "Un des plus beaux décors des Pyrénées, à découvrir aussi à pied.",
+   "paysage": "Cirque de Gavarnie, site inscrit à l'UNESCO, et Brèche de Roland.",
+   "liste": [
+    {
+     "nom": "Vers le cirque",
+     "texte": "En raquettes selon les conditions : consulter le risque d'avalanche et se renseigner avant de partir."
+    },
+    {
+     "nom": "Circuits raquettes",
+     "texte": "Des parcours balisés autour des villages de Gavarnie et Gèdre, de niveaux variés."
+    },
+    {
+     "nom": "Espace luge de la station",
+     "texte": "En accès libre."
+    }
+   ]
+  }
+ },
+ "Abriès-en-Queyras": {
+  "titre": "Abriès ou le côté Ristolas ?",
+  "intro": "Un bourg commerçant du Queyras et, en remontant le Guil, des hameaux en pleine nature.",
+  "villages": [
+   {
+    "nom": "Abriès",
+    "alt": "environ 1 550 m",
+    "texte": "Un bourg commerçant autour de son église, au cœur du parc du Queyras.",
+    "pour": "Avoir les commerces sur place",
+    "pistes": "Côté ski alpin ; distance aux remontées à vérifier selon l'adresse.",
+    "cadre": "Village-station authentique."
+   },
+   {
+    "nom": "Ristolas, La Monta, L'Échalp",
+    "alt": "en amont d'Abriès",
+    "texte": "Des hameaux paisibles dans le haut Guil.",
+    "pour": "Raquettes, ski de fond et grand calme",
+    "cadre": "Grande nature en direction du Viso.",
+    "acces": "Voiture pratique."
+   }
+  ],
+  "balades": {
+   "resume": "Un terrain de choix pour la raquette et le ski de fond.",
+   "paysage": "Vallée du Guil et haute montagne du Queyras.",
+   "liste": [
+    {
+     "nom": "La Viso",
+     "texte": "Balade familiale en raquettes depuis L'Échalp, le long du torrent jusqu'à la Roche Écroulée."
+    },
+    {
+     "nom": "Combe Morelle",
+     "texte": "Un peu plus soutenue, entre La Monta et L'Échalp."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "Observation de la faune et découverte de la montagne en hiver."
+    }
+   ]
+  }
+ },
+ "La Grave - La Meije": {
+  "titre": "Au village ou dans les hameaux ?",
+  "intro": "Un village face à la Meije et des hameaux étagés sur les versants. Le domaine du téléphérique est de la haute montagne pour skieurs experts, idéalement avec un guide.",
+  "villages": [
+   {
+    "nom": "Le village de La Grave",
+    "alt": "environ 1 500 m",
+    "texte": "Village perché plein sud face à la Meije, avec ses ruelles.",
+    "pour": "Le téléphérique et la vie de village",
+    "pistes": "Le téléphérique des glaciers part en contrebas du village.",
+    "soleil": "Exposition plein sud.",
+    "cadre": "Vue directe sur la Meije."
+   },
+   {
+    "nom": "Les hameaux d'en haut",
+    "alt": "environ 1 800 m",
+    "texte": "Le Chazelet, Les Terrasses, Ventelon, Les Hières : maisons traditionnelles et grande vue.",
+    "pour": "Le calme et le panorama",
+    "pistes": "Le Chazelet possède sa petite station de ski.",
+    "cadre": "Balcon face à la Meije.",
+    "acces": "Voiture pratique."
+   }
+  ],
+  "balades": {
+   "resume": "La montagne se découvre ici aussi sans skis.",
+   "paysage": "La Meije et les grands sommets des Écrins.",
+   "liste": [
+    {
+     "nom": "Les hameaux en raquettes",
+     "texte": "Une balade accessible vers Les Terrasses, avec la Meije en face."
+    },
+    {
+     "nom": "Vallon de la Buffe",
+     "texte": "Départ du Chazelet ; itinéraire balisé non sécurisé, se renseigner sur les conditions."
+    },
+    {
+     "nom": "Téléphérique en piéton",
+     "texte": "Des billets piétons permettent de monter admirer les glaciers, selon l'ouverture."
+    }
+   ]
+  }
+ },
+ "Vallouise": {
+  "balades": {
+   "resume": "Des itinéraires balisés entre forêt et hameaux.",
+   "paysage": "Massif des Écrins et vue sur le Pelvoux.",
+   "liste": [
+    {
+     "nom": "Le long du Gyr",
+     "texte": "Balade facile entre Vallouise et Pelvoux, à pied ou en raquettes."
+    },
+    {
+     "nom": "Vers Puy-Saint-Vincent",
+     "texte": "Environ 2 km, facile, jusqu'à la station voisine."
+    },
+    {
+     "nom": "Les Eyssarts",
+     "texte": "Environ 8 km, de niveau moyen, entre crête et vallons boisés."
+    }
+   ]
+  }
  }
 }
