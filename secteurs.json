@@ -424,19 +424,30 @@
     "nom": "Le Grand-Bornand Village",
     "alt": "1 000 m",
     "texte": "Le chef-lieu : église au clocher à bulbe, ateliers d'artistes, commerces, hôtels et restaurants. On monte au domaine par les télécabines du Rosay et de la Joyère.",
-    "pour": "Qui veut une vraie vie de village"
+    "pour": "Qui veut une vraie vie de village",
+    "pistes": "Accès au domaine par les télécabines ; navette gratuite pour le Chinaillon.",
+    "cadre": "Bourg vivant, au cœur de la vie locale.",
+    "services": "Commerces, marché, hôtels et restaurants.",
+    "acces": "Navettes gratuites en hiver, y compris vers La Clusaz.",
+    "resa": "Le Grand-Bornand village"
    },
    {
     "nom": "Le Chinaillon",
     "alt": "1 300 m",
     "texte": "Six kilomètres plus haut, sur la route de la Colombière : le principal pied de pistes, de grands espaces et des chalets centenaires autour du vieux village.",
-    "pour": "Qui vient d'abord pour skier"
+    "pour": "Qui vient d'abord pour skier",
+    "pistes": "Le meilleur choix pour partir skis aux pieds : de nombreux logements au bord des pistes (à vérifier selon l'adresse).",
+    "cadre": "Chalets anciens et ambiance station familiale, calme le soir.",
+    "acces": "Navettes gratuites vers le village.",
+    "resa": "Le Chinaillon"
    },
    {
     "nom": "Vallée du Bouchet",
     "alt": "près du village",
     "texte": "Un fond de vallée paisible au pied de la chaîne des Aravis, tourné vers le ski nordique.",
-    "pour": "Calme, ski de fond, balades"
+    "pour": "Calme, ski de fond, balades",
+    "cadre": "Fond de vallée au pied des Aravis.",
+    "acces": "Arrêts de navette selon l'adresse."
    }
   ],
   "apropos": "Des navettes gratuites relient le Village et le Chinaillon en hiver.",
@@ -3029,13 +3040,22 @@
     "nom": "Villard-de-Lans",
     "alt": "1 050 m au bourg",
     "texte": "Un bourg animé : commerces, vie à l'année, piscine et patinoire. Télécabine de Côte 2000 pour le ski.",
-    "pour": "Vie de village, non-skieurs"
+    "pour": "Vie de village, non-skieurs",
+    "pistes": "Skis aux pieds au Balcon de Villard / Côte 2000 et aux Glovettes ; depuis le bourg, navette gratuite.",
+    "cadre": "Bourg joyeux au pied des sommets du Vercors.",
+    "services": "Commerces, piscine, patinoire, marché.",
+    "acces": "Navettes gratuites ; le Balcon de Villard est à environ 5 km du centre.",
+    "resa": "Villard-de-Lans"
    },
    {
     "nom": "Corrençon-en-Vercors",
     "alt": "environ 1 100 m",
     "texte": "Village plus tranquille, porte des grands espaces sauvages, avec l'accès au domaine par le Clos de la Balme.",
-    "pour": "Calme, nature, ski de fond"
+    "pour": "Calme, nature, ski de fond",
+    "pistes": "Accès au domaine côté Corrençon, avec des possibilités skis aux pieds.",
+    "cadre": "Petit village de charme, au calme.",
+    "acces": "Navettes entre les pôles d'activités.",
+    "resa": "Corrençon-en-Vercors"
    }
   ],
   "apropos": "Voir aussi <a href=\"correncon-en-vercors.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Corrençon-en-Vercors</a>.",
@@ -3066,13 +3086,22 @@
     "nom": "Corrençon-en-Vercors",
     "alt": "environ 1 100 m",
     "texte": "Village plus tranquille, porte des grands espaces sauvages, avec l'accès au domaine par le Clos de la Balme.",
-    "pour": "Calme, nature, ski de fond"
+    "pour": "Calme, nature, ski de fond",
+    "pistes": "Accès au domaine par le village ou le Clos de la Balme ; skis aux pieds possible selon l'adresse.",
+    "cadre": "Petit village de charme, au calme.",
+    "acces": "Navettes entre les pôles d'activités.",
+    "resa": "Corrençon-en-Vercors"
    },
    {
     "nom": "Villard-de-Lans",
     "alt": "1 050 m au bourg",
     "texte": "Un bourg animé : commerces, vie à l'année, piscine et patinoire. Télécabine de Côte 2000 pour le ski.",
-    "pour": "Vie de village, non-skieurs"
+    "pour": "Vie de village, non-skieurs",
+    "pistes": "Skis aux pieds au Balcon de Villard / Côte 2000 et aux Glovettes ; depuis le bourg, navette gratuite.",
+    "cadre": "Bourg joyeux au pied des sommets du Vercors.",
+    "services": "Commerces, piscine, patinoire, marché.",
+    "acces": "Navettes gratuites vers le domaine.",
+    "resa": "Villard-de-Lans"
    }
   ],
   "apropos": "Voir aussi <a href=\"villard-de-lans.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Villard-de-Lans</a>.",
@@ -3099,22 +3128,51 @@
     "nom": "Prapoutel",
     "alt": "1 350 m",
     "texte": "Le pôle principal, avec résidences, commerces et écoles de ski ; soleil l'après-midi.",
-    "pour": "Familles"
+    "pour": "Familles",
+    "pistes": "Nombreux logements au pied des pistes ou en front de neige.",
+    "soleil": "Versant ouest : soleil couchant.",
+    "cadre": "Face à la Chartreuse, avec les lumières de la vallée le soir.",
+    "services": "Commerces, restaurants, écoles de ski, espace bien-être.",
+    "acces": "Environ 25 à 40 minutes de Grenoble selon le trafic.",
+    "resa": "Prapoutel Les 7 Laux"
    },
    {
     "nom": "Pipay",
     "alt": "environ 1 500 m",
     "texte": "Site plus nature, en balcon sur la vallée du Grésivaudan.",
-    "pour": "Vue et ski sportif"
+    "pour": "Vue et ski sportif",
+    "pistes": "Départ direct au cœur du domaine ; logements au calme à vérifier selon l'adresse.",
+    "soleil": "Versant ouest : soleil couchant.",
+    "cadre": "Site nature surplombant le Grésivaudan.",
+    "resa": "Pipay Les 7 Laux"
    },
    {
     "nom": "Le Pleynet",
     "alt": "1 450 m",
     "texte": "Côté vallée du Haut-Bréda : plus intime et sauvage, soleil du matin.",
-    "pour": "Calme et grands espaces"
+    "pour": "Calme et grands espaces",
+    "pistes": "Des locations au pied des pistes.",
+    "soleil": "Versant est : soleil levant.",
+    "cadre": "Pleine montagne, au-dessus de la vallée du Haut-Bréda, face à la Belle Étoile.",
+    "services": "Front de neige, location de matériel, école de ski.",
+    "resa": "Le Pleynet Les 7 Laux"
    }
   ],
-  "apropos": ""
+  "apropos": "",
+  "balades": {
+   "resume": "On peut profiter des sommets sans skier, grâce aux télésièges piétons et aux raquettes.",
+   "paysage": "Massif de Belledonne, vallée du Grésivaudan et Chartreuse.",
+   "liste": [
+    {
+     "nom": "Télésièges piétons",
+     "texte": "La Pincerie au Pleynet, les Bouquetins à Prapoutel et le Grand Cerf à Pipay (forfait piéton)."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des départs de randonnée en raquettes depuis les sites, notamment Prapoutel."
+    }
+   ]
+  }
  },
  "Chamrousse": {
   "balades": {
@@ -3144,31 +3202,50 @@
     "nom": "Centre station · Prairie des Sagnes",
     "alt": "cœur de la station",
     "texte": "Le cœur de la station, autour de la Prairie des Sagnes : front de neige, école de ski, location et départ du téléphérique du Plomb du Cantal.",
-    "pour": "Tout faire à pied, familles"
+    "pour": "Tout faire à pied, familles",
+    "pistes": "Au pied des pistes, avec de nombreux hébergements proches du front de neige.",
+    "services": "Commerces et services, école de ski, location, patinoire.",
+    "acces": "Navettes gratuites en hiver vers Font d'Alagnon.",
+    "resa": "Super Lioran"
    },
    {
     "nom": "Rocher du Cerf",
     "alt": "sur les hauteurs du centre",
     "texte": "Un quartier résidentiel calme qui surplombe la station, à quelques minutes du centre et relié par la piste bleue du Rocher du Cerf. Des logements tournés vers l'ouest profitent des couchers de soleil (l'orientation varie d'un appartement à l'autre : vérifiez-la en réservant).",
-    "pour": "Le calme près du centre, les couchers de soleil"
+    "pour": "Le calme près du centre, les couchers de soleil",
+    "pistes": "Relié par la piste bleue du Rocher du Cerf (selon l'enneigement).",
+    "soleil": "Couchers de soleil depuis les logements orientés à l'ouest.",
+    "cadre": "Résidentiel et calme, en surplomb de la station.",
+    "resa": "Le Lioran Rocher du Cerf"
    },
    {
     "nom": "Masseboeuf",
     "alt": "près du centre",
     "texte": "Un secteur de résidences calme, côté Masseboeuf et Rombière, avec des logements au pied des pistes et près des sentiers.",
-    "pour": "Skis aux pieds au calme"
+    "pour": "Skis aux pieds au calme",
+    "pistes": "Des logements au pied des pistes.",
+    "cadre": "Résidences au calme, près des sentiers.",
+    "resa": "Le Lioran Masseboeuf"
    },
    {
     "nom": "Font d'Alagnon",
     "alt": "environ 1 200 m",
     "texte": "Un hameau au pied d'un cirque glaciaire, avec son parking, son départ de télésiège et un loueur de skis. C'est le côté le plus nature : forêt, voie blanche et départ vers les crêtes.",
-    "pour": "Les amoureux de nature, les balades dans les bois"
+    "pour": "Les amoureux de nature, les balades dans les bois",
+    "pistes": "Des logements à proximité du télésiège ; certains avec accès direct aux pistes, à vérifier.",
+    "cadre": "Cirque glaciaire et forêt, le côté nature de la station.",
+    "services": "Location de skis et de raquettes.",
+    "acces": "Environ 800 m en contrebas du centre ; navettes gratuites en hiver.",
+    "resa": "Font d'Alagnon"
    },
    {
     "nom": "Secteur de la gare",
     "alt": "en contrebas, à environ 1,5 km du centre",
     "texte": "Nettement plus bas que le centre, près de la gare SNCF du Lioran. Un téléski part de la gare, puis une piste verte emmène directement à la station : on peut rejoindre le domaine skis aux pieds (selon l'enneigement).",
-    "pour": "Venir en train, rester au calme"
+    "pour": "Venir en train, rester au calme",
+    "cadre": "Au calme, en fond de vallée.",
+    "acces": "Gare SNCF du Lioran sur place : un vrai atout pour venir sans voiture.",
+    "resa": "Le Lioran"
    }
   ],
   "apropos": "La gare du Lioran est l'un des atouts rares de la station : on peut arriver en train et rejoindre les pistes. Avant de réserver, vérifiez la distance exacte du logement jusqu'aux pistes et les horaires des navettes.",
@@ -4862,13 +4939,21 @@
     "nom": "La Norma station",
     "alt": "1 350 – 1 450 m",
     "texte": "Centre entièrement piéton au pied des pistes, entouré de forêt.",
-    "pour": "Les familles avec jeunes enfants"
+    "pour": "Les familles avec jeunes enfants",
+    "pistes": "La plupart des résidences sont au pied des pistes ; on chausse souvent devant la porte.",
+    "cadre": "Station piétonne boisée, face à la Vanoise ; bâtiments en bois à taille humaine.",
+    "services": "Parking couvert gratuit, luge sur rails Norma Loops, jardins d'enfants.",
+    "acces": "À environ 5 km et 10 minutes de la gare de Modane et de l'autoroute A43.",
+    "resa": "La Norma"
    },
    {
     "nom": "Villarodin-Bourget et Avrieux",
     "alt": "Vallée",
     "texte": "Les villages de la commune et voisins, avec leur patrimoine, reliés par navette.",
-    "pour": "Le calme et un budget village"
+    "pour": "Le calme et un budget village",
+    "pistes": "La station est à quelques minutes ; à Avrieux, vérifiez le trajet jusqu'aux pistes.",
+    "cadre": "Villages de montagne (Avrieux vers 1 150 m).",
+    "resa": "Avrieux"
    }
   ],
   "balades": {
@@ -4882,6 +4967,10 @@
     {
      "nom": "Le Beisseil",
      "texte": "Une boucle piétons et raquettes facile d'environ 6,6 km (2 h 45)."
+    },
+    {
+     "nom": "Norma Loops",
+     "texte": "La luge sur rails, ouverte toute l'année : un bon moment même sans skier."
     }
    ]
   }
@@ -4914,19 +5003,33 @@
     "nom": "Le village",
     "alt": "1 150 m",
     "texte": "Le chef-lieu à l'architecture savoyarde, avec église et commerces.",
-    "pour": "La vie de village"
+    "pour": "La vie de village",
+    "pistes": "Des résidences skis aux pieds, dont certaines au bord de la piste principale.",
+    "cadre": "Village typiquement savoyard, familial et chaleureux.",
+    "services": "Commerces, patinoire, pistes de luge.",
+    "acces": "Navette gratuite entre les hameaux.",
+    "resa": "Notre-Dame-de-Bellecombe village"
    },
    {
     "nom": "Le Mont Rond",
     "alt": "1 350 m",
     "texte": "Départ du télésiège du Mont Rond et boucle de ski de fond gratuite.",
-    "pour": "Skieurs et fondeurs"
+    "pour": "Skieurs et fondeurs",
+    "cadre": "Au-dessus du village, entre bois et alpages.",
+    "services": "Caisses des remontées, école de ski, quelques commerces.",
+    "acces": "Navette gratuite vers le village (environ 2 km) et La Boulangère.",
+    "resa": "Notre-Dame-de-Bellecombe Mont Rond"
    },
    {
     "nom": "La Boulangère",
     "alt": "1 450 m",
     "texte": "Le niveau le plus haut, côté domaine.",
-    "pour": "Skier dès le matin"
+    "pour": "Skier dès le matin",
+    "pistes": "Porte d'entrée sur l'Espace Diamant ; certains logements partent skis aux pieds.",
+    "soleil": "Le secteur des Frasses est très ensoleillé.",
+    "cadre": "Hameau avec vue sur le mont Charvin.",
+    "acces": "Navette gratuite vers le village et le Mont Rond.",
+    "resa": "Les Frasses Notre-Dame-de-Bellecombe"
    }
   ],
   "balades": {
@@ -4956,13 +5059,23 @@
     "nom": "Bonascre",
     "alt": "1 400 m",
     "texte": "Le plateau au pied des pistes, avec résidences et départ des sentiers raquettes.",
-    "pour": "Le ski aux pieds"
+    "pour": "Le ski aux pieds",
+    "pistes": "Des résidences au pied des pistes, certaines à quelques dizaines de mètres de la télécabine.",
+    "cadre": "Plateau d'altitude, première porte du domaine.",
+    "services": "Garderies pour les tout-petits, location de skis, commerces selon le secteur.",
+    "acces": "Télécabine directe vers Ax-les-Thermes.",
+    "resa": "Ax 3 Domaines Bonascre"
    },
    {
     "nom": "Ax-les-Thermes",
     "alt": "Vallée",
     "texte": "Ville thermale animée, avec la gare de la télécabine en centre-ville.",
-    "pour": "Les non-skieurs et les soirées"
+    "pour": "Les non-skieurs et les soirées",
+    "pistes": "Télécabine au départ du centre ; se loger près d'elle est un vrai plus.",
+    "cadre": "Ville thermale animée à 720 m.",
+    "services": "Thermes, casino, cinéma, commerces, restaurants.",
+    "acces": "Navette gratuite en hiver.",
+    "resa": "Ax-les-Thermes centre"
    }
   ],
   "balades": {
