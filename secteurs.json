@@ -7,31 +7,36 @@
     "nom": "Arc 1600",
     "alt": "1 600 m",
     "texte": "Le premier village, né en 1968 : petit, calme, avec l'architecture d'origine classée « Patrimoine du XXe siècle ». C'est ici qu'arrive le funiculaire (environ 7 minutes depuis Bourg-Saint-Maurice) et le parking extérieur est gratuit.",
-    "pour": "Familles qui veulent du calme, séjour en train"
+    "pour": "Familles qui veulent du calme, séjour en train",
+    "resa": "Arc 1600"
    },
    {
     "nom": "Arc 1800",
     "alt": "1 800 m",
     "texte": "Le plus grand et le plus animé, en quatre quartiers piétons : les Villards (le cœur commerçant), le Charvet (juste à côté, très vivant), Charmettoger (plus calme, au milieu des arbres) et le Chantel (le plus en hauteur, avec la vue).",
-    "pour": "Qui veut des commerces, des activités et de l'ambiance"
+    "pour": "Qui veut des commerces, des activités et de l'ambiance",
+    "resa": "Arc 1800"
    },
    {
     "nom": "Arc 1950",
     "alt": "1 950 m",
     "texte": "Le plus récent (années 2000) : un village piéton au style montagnard, très différent du reste de la station, avec des résidences haut de gamme et le départ skis aux pieds.",
-    "pour": "Familles et couples qui veulent du confort et flâner"
+    "pour": "Familles et couples qui veulent du confort et flâner",
+    "resa": "Arc 1950"
    },
    {
     "nom": "Arc 2000",
     "alt": "2 000 m",
     "texte": "Le plus haut, au pied du massif de l'Aiguille Rouge, skis aux pieds. L'esprit y est plus sportif que village.",
-    "pour": "Bons skieurs, priorité à la neige et à la haute altitude"
+    "pour": "Bons skieurs, priorité à la neige et à la haute altitude",
+    "resa": "Arc 2000"
    },
    {
     "nom": "Bourg-Saint-Maurice",
     "alt": "850 m",
     "texte": "La ville en vallée, vivante toute l'année, avec la gare TGV et le funiculaire vers Arc 1600.",
-    "pour": "Dormir en vallée et monter skier"
+    "pour": "Dormir en vallée et monter skier",
+    "resa": "Bourg-Saint-Maurice"
    }
   ],
   "apropos": "Des navettes gratuites relient Arc 1600, 1800, 1950 et 2000 (environ toutes les 20 à 30 minutes, de 7 h à 23 h en hiver). À Arc 1800, 1950 et 2000, le stationnement se réserve. Le domaine comprend aussi <a href=\"peisey-vallandry.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Peisey-Vallandry</a>, côté forêt, d'où part le Vanoise Express vers <a href=\"la-plagne.html\" style=\"color:var(--blue-mid);text-decoration:underline\">La Plagne</a>.",
@@ -240,25 +245,29 @@
     "nom": "Plagne Centre",
     "alt": "environ 1 970 m",
     "texte": "Le village d'origine (1961), avec commerces, services et animation.",
-    "pour": "Tout avoir sous la main"
+    "pour": "Tout avoir sous la main",
+    "resa": "Plagne Centre"
    },
    {
     "nom": "Plagne Aime 2000",
     "alt": "2 100 m",
     "texte": "Le plus haut, reconnaissable à son grand immeuble surnommé le « Paquebot des neiges », avec vue panoramique.",
-    "pour": "Skieurs, amateurs de vue"
+    "pour": "Skieurs, amateurs de vue",
+    "resa": "Aime 2000 La Plagne"
    },
    {
     "nom": "Belle Plagne",
     "alt": "2 050 m",
     "texte": "Entièrement piétonne, en deux quartiers (haut et bas), avec une ambiance de village.",
-    "pour": "Familles"
+    "pour": "Familles",
+    "resa": "Belle Plagne"
    },
    {
     "nom": "Plagne Bellecôte",
     "alt": "1 930 m",
     "texte": "Un carrefour du domaine, reliée à Belle Plagne par télécabine et point de départ vers le secteur des glaciers.",
-    "pour": "Skier beaucoup et partir vite"
+    "pour": "Skier beaucoup et partir vite",
+    "resa": "Plagne Bellecôte"
    },
    {
     "nom": "Plagne Villages et Plagne Soleil",
@@ -270,13 +279,15 @@
     "nom": "Plagne 1800",
     "alt": "1 800 m",
     "texte": "Ancien village de mineurs, calme, avec chalets et résidences au style montagnard.",
-    "pour": "Cocooning"
+    "pour": "Cocooning",
+    "resa": "Plagne 1800"
    },
    {
     "nom": "Montalbert",
     "alt": "1 350 m",
     "texte": "Village familial plus bas, avec des pistes en forêt.",
-    "pour": "Familles, jours de mauvaise visibilité"
+    "pour": "Familles, jours de mauvaise visibilité",
+    "resa": "Montalbert"
    },
    {
     "nom": "<a href=\"montchavin-les-coches.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Montchavin-Les Coches</a>",
@@ -421,31 +432,36 @@
     "nom": "Courchevel 1850",
     "alt": "1 850 m",
     "texte": "La vitrine de la station : hôtels de luxe, tables étoilées, commerces et animation.",
-    "pour": "Qui veut le haut de gamme et être au centre"
+    "pour": "Qui veut le haut de gamme et être au centre",
+    "resa": "Courchevel 1850"
    },
    {
     "nom": "Courchevel Moriond (1650)",
     "alt": "1 650 m",
     "texte": "Ensoleillé et plus détendu que 1850, avec un front de neige et des prix généralement plus doux.",
-    "pour": "Familles et skieurs qui veulent du soleil"
+    "pour": "Familles et skieurs qui veulent du soleil",
+    "resa": "Courchevel Moriond"
    },
    {
     "nom": "Courchevel Village (1550)",
     "alt": "1 550 m",
     "texte": "Quartier calme et familial, relié à 1850 par télécabine.",
-    "pour": "Familles, budget plus serré"
+    "pour": "Familles, budget plus serré",
+    "resa": "Courchevel Village 1550"
    },
    {
     "nom": "Courchevel Le Praz (1300)",
     "alt": "1 300 m",
     "texte": "Un vrai village savoyard avec son lac et les tremplins olympiques de 1992.",
-    "pour": "Charme, calme, balades"
+    "pour": "Charme, calme, balades",
+    "resa": "Courchevel Le Praz"
    },
    {
     "nom": "La Tania",
     "alt": "1 400 m",
     "texte": "Petit village piéton au milieu de la forêt d'épicéas.",
-    "pour": "Tranquillité et nature"
+    "pour": "Tranquillité et nature",
+    "resa": "La Tania"
    }
   ],
   "apropos": "Des télécabines et des navettes gratuites relient les villages. La Tania a aussi sa <a href=\"la-tania.html\" style=\"color:var(--blue-mid);text-decoration:underline\">propre fiche</a>.",
@@ -480,25 +496,29 @@
     "nom": "Méribel Centre",
     "alt": "environ 1 450 m",
     "texte": "Le cœur animé : commerces, bars, parc olympique et front de neige de la Chaudanne.",
-    "pour": "Premier séjour, groupes, non-skieurs"
+    "pour": "Premier séjour, groupes, non-skieurs",
+    "resa": "Méribel Centre"
    },
    {
     "nom": "Méribel-Mottaret",
     "alt": "environ 1 750 m",
     "texte": "Le plus haut, presque entièrement skis aux pieds, au pied du Mont Vallon. Soirées plus tranquilles.",
-    "pour": "Qui vient d'abord pour skier"
+    "pour": "Qui vient d'abord pour skier",
+    "resa": "Méribel Mottaret"
    },
    {
     "nom": "Méribel Village",
     "alt": "environ 1 400 m",
     "texte": "Petit hameau de chalets en bois et pierre, relié au domaine par le télésiège du Golf.",
-    "pour": "Calme et charme"
+    "pour": "Calme et charme",
+    "resa": "Méribel Village"
    },
    {
     "nom": "Les Allues",
     "alt": "environ 1 100 m",
     "texte": "Le village historique, relié au domaine par la télécabine de l'Olympe.",
-    "pour": "Budget plus doux, vie de village"
+    "pour": "Budget plus doux, vie de village",
+    "resa": "Les Allues"
    }
   ],
   "apropos": "Des navettes gratuites (Méribus) relient les villages.",
@@ -533,31 +553,36 @@
     "nom": "Val Claret",
     "alt": "environ 2 100 m",
     "texte": "Le plus haut et le plus animé, au pied du glacier de la Grande Motte.",
-    "pour": "Skieurs passionnés, soirées"
+    "pour": "Skieurs passionnés, soirées",
+    "resa": "Tignes Val Claret"
    },
    {
     "nom": "Tignes le Lac",
     "alt": "2 100 m",
     "texte": "Le centre de la station, autour du lac, avec le plus de commerces.",
-    "pour": "Qui veut tout sous la main"
+    "pour": "Qui veut tout sous la main",
+    "resa": "Tignes le Lac"
    },
    {
     "nom": "Le Lavachet",
     "alt": "environ 2 050 m",
     "texte": "Petit quartier voisin du Lac, plus calme.",
-    "pour": "Calme sans s'éloigner"
+    "pour": "Calme sans s'éloigner",
+    "resa": "Tignes Lavachet"
    },
    {
     "nom": "Tignes 1800 (Les Boisses)",
     "alt": "1 800 m",
     "texte": "Village de chalets plus récent, familial, avec vue sur le lac du Chevril.",
-    "pour": "Familles"
+    "pour": "Familles",
+    "resa": "Tignes 1800"
    },
    {
     "nom": "Les Brévières",
     "alt": "1 550 m",
     "texte": "Le village traditionnel sous le barrage, plus petit et peu animé, relié par télécabine.",
-    "pour": "Authenticité et calme"
+    "pour": "Authenticité et calme",
+    "resa": "Tignes Les Brévières"
    }
   ],
   "apropos": "Des navettes gratuites desservent les villages ; la télécabine des Brévières relie ce village à Tignes 1800.",
@@ -592,25 +617,29 @@
     "nom": "Briançon",
     "alt": "environ 1 200 à 1 300 m",
     "texte": "Une vraie ville avec sa cité fortifiée Vauban, classée à l'Unesco, reliée au domaine par téléphérique.",
-    "pour": "Non-skieurs, patrimoine, budget"
+    "pour": "Non-skieurs, patrimoine, budget",
+    "resa": "Briançon"
    },
    {
     "nom": "Chantemerle (Saint-Chaffrey)",
     "alt": "environ 1 350 m",
     "texte": "Pied de pistes et accès rapide au secteur historique.",
-    "pour": "Skier sans perdre de temps"
+    "pour": "Skier sans perdre de temps",
+    "resa": "Serre Chevalier Chantemerle"
    },
    {
     "nom": "Villeneuve (La Salle-les-Alpes)",
     "alt": "1 400 m",
     "texte": "Position centrale sur le domaine, accès direct aux pistes.",
-    "pour": "Familles et groupes"
+    "pour": "Familles et groupes",
+    "resa": "Serre Chevalier Villeneuve"
    },
    {
     "nom": "Le Monêtier-les-Bains",
     "alt": "environ 1 500 m",
     "texte": "Le village le plus haut et le plus calme, avec les bains thermaux des Grands Bains.",
-    "pour": "Détente, charme, non-skieurs"
+    "pour": "Détente, charme, non-skieurs",
+    "resa": "Le Monêtier-les-Bains"
    }
   ],
   "apropos": "Les quatre secteurs sont reliés par le domaine skiable.",
@@ -749,7 +778,8 @@
     "nom": "Chamonix centre",
     "alt": "environ 1 035 m",
     "texte": "La ville : commerces, restaurants, téléphérique de l'Aiguille du Midi, accès au Brévent.",
-    "pour": "Premier séjour, sans voiture, non-skieurs"
+    "pour": "Premier séjour, sans voiture, non-skieurs",
+    "resa": "Chamonix centre"
    },
    {
     "nom": "Les Praz",
@@ -761,7 +791,8 @@
     "nom": "Argentière",
     "alt": "environ 1 250 m",
     "texte": "Village de montagne au pied des Grands Montets.",
-    "pour": "Bons skieurs"
+    "pour": "Bons skieurs",
+    "resa": "Argentière Chamonix"
    },
    {
     "nom": "Le Tour et Vallorcine",
@@ -773,7 +804,8 @@
     "nom": "Les Houches",
     "alt": "environ 1 000 m",
     "texte": "Domaine plus forestier et séparé, à l'entrée de la vallée.",
-    "pour": "Familles"
+    "pour": "Familles",
+    "resa": "Les Houches"
    },
    {
     "nom": "Les Bossons",
@@ -3929,13 +3961,18 @@
     "nom": "La station (Bonconseil)",
     "alt": "1 550 m",
     "texte": "Le départ des remontées et de plusieurs itinéraires raquettes, avec hébergements et commerces.",
-    "pour": "Skier au départ du logement"
+    "pour": "Skier au départ du logement",
+    "pistes": "Au départ des remontées.",
+    "cadre": "En lisière de forêt.",
+    "services": "Supérette, loueurs et spa d'altitude.",
+    "resa": "Sainte-Foy-Tarentaise station"
    },
    {
     "nom": "Le chef-lieu et les hameaux",
     "alt": "En contrebas",
     "texte": "Le village et ses hameaux traditionnels, comme La Masure ou Le Miroir.",
-    "pour": "Le patrimoine et le calme"
+    "pour": "Le patrimoine et le calme",
+    "pistes": "Pas au pied des pistes : la station est quelques kilomètres plus haut."
    }
   ],
   "balades": {
@@ -3969,19 +4006,24 @@
     "nom": "Le vieux village",
     "alt": "1 800 m",
     "texte": "Le cœur ancien préservé, avec ses maisons de pierre.",
-    "pour": "Le charme authentique"
+    "pour": "Le charme authentique",
+    "pistes": "Le ski part du secteur voisin de Tralenta.",
+    "cadre": "Maisons de pierre et toits de lauze."
    },
    {
     "nom": "Tralenta",
     "alt": "Juste en amont",
     "texte": "Le hameau où la station a été créée en 1968, au départ du ski.",
-    "pour": "Être près des pistes"
+    "pour": "Être près des pistes",
+    "pistes": "Le secteur de la station, au départ du domaine.",
+    "services": "L'essentiel des équipements touristiques."
    },
    {
     "nom": "L'Écot",
     "alt": "Environ 2 000 m",
     "texte": "Hameau classé tout au bout de la vallée ; en hiver on le rejoint à pied ou en raquettes.",
-    "pour": "But de balade"
+    "pour": "But de balade",
+    "acces": "En hiver, uniquement à pied ou en raquettes."
    }
   ],
   "balades": {
@@ -4031,13 +4073,21 @@
     "nom": "Piau-Engaly",
     "alt": "1 850 m",
     "texte": "Station piétonne au pied des pistes, dans un cirque, avec commerces, restaurants et espace aqualudique.",
-    "pour": "Le ski aux pieds"
+    "pour": "Le ski aux pieds",
+    "pistes": "Station au pied des pistes : on peut loger skis aux pieds.",
+    "cadre": "Cirque de haute montagne, bien abrité du vent.",
+    "services": "Commerces, restaurants et espace aqualudique.",
+    "acces": "Station entièrement piétonne.",
+    "resa": "Piau-Engaly"
    },
    {
     "nom": "Les villages d'Aragnouet",
     "alt": "Dans la vallée",
     "texte": "Le Plan, Eget et Fabian : des hameaux au caractère préservé, avec la chapelle des Templiers au Plan.",
-    "pour": "Le patrimoine et le calme, avec une voiture"
+    "pour": "Le patrimoine et le calme, avec une voiture",
+    "pistes": "À distance des pistes : il faut rejoindre la station.",
+    "cadre": "Hameaux de vallée.",
+    "resa": "Aragnouet"
    }
   ],
   "balades": {
@@ -4115,19 +4165,34 @@
     "nom": "1400",
     "alt": "1 400 m",
     "texte": "Le village d'origine et ses hameaux (Les Prés, Les Alberts, Le Puy), avec accès au domaine par le télésiège des Prés.",
-    "pour": "L'ambiance village"
+    "pour": "L'ambiance village",
+    "pistes": "Accès au domaine par le télésiège des Prés.",
+    "soleil": "Station côté ubac (versant nord) de la vallée : la neige se conserve bien.",
+    "cadre": "Village traditionnel, pistes dans les mélèzes.",
+    "services": "Commerces aux Prés.",
+    "acces": "Navettes entre les niveaux.",
+    "resa": "Puy-Saint-Vincent 1400"
    },
    {
     "nom": "1600",
     "alt": "1 600 m",
     "texte": "La station des années 1970, avec son grand front de neige et les écoles de ski.",
-    "pour": "L'animation et les familles"
+    "pour": "L'animation et les familles",
+    "pistes": "Au bord du front de neige principal.",
+    "soleil": "Côté ubac (versant nord) de la vallée.",
+    "services": "Écoles de ski et complexe de loisirs couvert.",
+    "acces": "Navettes entre les niveaux.",
+    "resa": "Puy-Saint-Vincent 1600"
    },
    {
     "nom": "1800",
     "alt": "1 800 m",
     "texte": "Le quartier le plus récent et le plus haut.",
-    "pour": "Skier au pied du logement"
+    "pour": "Skier au pied du logement",
+    "soleil": "Côté ubac (versant nord) de la vallée.",
+    "cadre": "Quartier construit à partir de 2005.",
+    "acces": "Navettes entre les niveaux.",
+    "resa": "Puy-Saint-Vincent 1800"
    }
   ],
   "balades": {
@@ -4173,13 +4238,20 @@
     "nom": "Le Sauze",
     "alt": "1 400 m",
     "texte": "Le village-station historique, où l'on skie depuis les années 1930, au-dessus de Barcelonnette.",
-    "pour": "L'ambiance village"
+    "pour": "L'ambiance village",
+    "pistes": "Accès direct au domaine skiable.",
+    "cadre": "Village-station entre forêts et alpages.",
+    "acces": "Navette gratuite vers Barcelonnette.",
+    "resa": "Le Sauze Enchastrayes"
    },
    {
     "nom": "Super-Sauze",
     "alt": "1 700 m",
     "texte": "Plus haut, au contact des pistes, avec un front de neige réservé aux piétons.",
-    "pour": "Le ski aux pieds"
+    "pour": "Le ski aux pieds",
+    "pistes": "Au contact des pistes, accès direct au domaine.",
+    "cadre": "Front de neige réservé aux piétons.",
+    "resa": "Super Sauze"
    }
   ],
   "balades": {
