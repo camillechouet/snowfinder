@@ -2921,19 +2921,32 @@
     "nom": "Les Orres 1650",
     "alt": "1 650 m",
     "texte": "Le cœur historique : commerces, services, activités et départs de remontées. Architecture des années 1970.",
-    "pour": "Animation et services"
+    "pour": "Animation et services",
+    "pistes": "De nombreuses résidences au pied des pistes ou skis aux pieds ; à vérifier selon l'adresse.",
+    "cadre": "Cœur animé ; le quartier calme de Prébois est niché dans les mélèzes.",
+    "services": "Galerie commerçante, écoles de ski, garderie.",
+    "acces": "Navettes gratuites avec Champ Lacas, Pramouton et Bois Méan.",
+    "resa": "Les Orres 1650"
    },
    {
     "nom": "Les Orres 1800 (Bois Méan)",
     "alt": "1 800 m",
     "texte": "Plus récent et plus petit, avec un accès direct aux pistes.",
-    "pour": "Skis aux pieds"
+    "pour": "Skis aux pieds",
+    "pistes": "Plusieurs résidences avec départ et retour skis aux pieds.",
+    "cadre": "Au milieu des mélèzes, panorama sur la vallée.",
+    "services": "Commerces, restaurants, clubs enfants, aires de jeux ; certaines résidences ont piscine et sauna.",
+    "acces": "Navette gratuite ou chemin piéton éclairé en forêt vers 1650.",
+    "resa": "Les Orres 1800 Bois Méan"
    },
    {
     "nom": "Le chef-lieu",
     "alt": "en dessous de la station",
     "texte": "Le village ancien, ensoleillé.",
-    "pour": "Calme et vues"
+    "pour": "Calme et vues",
+    "cadre": "Village au calme, vues sur les sommets et les mélèzes.",
+    "acces": "Navette gratuite d'hiver vers la station.",
+    "resa": "Les Orres village"
    }
   ],
   "apropos": "",
@@ -2964,13 +2977,24 @@
     "nom": "Superdévoluy",
     "alt": "environ 1 500 m",
     "texte": "Station intégrée, organisée autour d'un grand ensemble pratique.",
-    "pour": "Tout sur place"
+    "pour": "Tout sur place",
+    "pistes": "Conçue pour le ski aux pieds : la grande résidence du front de neige permet départs et retours à ski.",
+    "soleil": "Bien ensoleillée durant la saison.",
+    "cadre": "Vue sur le massif du Dévoluy et le pic de Bure.",
+    "services": "Commerces et services, centre sportif, Dévoluge.",
+    "acces": "Navettes vers La Joue du Loup, aussi reliée skis aux pieds.",
+    "resa": "Superdévoluy"
    },
    {
     "nom": "La Joue du Loup",
     "alt": "environ 1 500 m",
     "texte": "Chalets, ambiance plus calme et intimiste ; certains logements demandent de marcher un peu.",
-    "pour": "Familles, charme"
+    "pour": "Familles, charme",
+    "pistes": "Plusieurs résidences skis aux pieds ; pour les autres, quelques minutes de marche à vérifier.",
+    "cadre": "Chalets de bois et de pierre à taille humaine.",
+    "services": "Commerces, espace débutants, bains O'dycéa.",
+    "acces": "Navettes vers Superdévoluy, aussi reliée skis aux pieds.",
+    "resa": "La Joue du Loup"
    }
   ],
   "apropos": "",
@@ -2989,6 +3013,10 @@
     {
      "nom": "Sorties thématiques",
      "texte": "raquettes au clair de lune, faune, géologie."
+    },
+    {
+     "nom": "Les Bains du Dévoluy",
+     "texte": "O'dycéa, à La Joue du Loup, pour une pause détente."
     }
    ]
   }
@@ -4690,13 +4718,22 @@
     "nom": "Auron",
     "alt": "1 600 m",
     "texte": "Station-village aux chalets en bois et rues commerçantes, au pied des pistes.",
-    "pour": "Les familles et le ski aux pieds"
+    "pour": "Les familles et le ski aux pieds",
+    "pistes": "Des hébergements skis aux pieds, écoles de ski regroupées et pistes débutants près du centre ; les résidences des hauteurs rejoignent les pistes en navette.",
+    "soleil": "Station réputée pour son ensoleillement.",
+    "cadre": "Centre piéton, chalets en bois, forêts de mélèzes.",
+    "services": "Boutiques, restaurants, patinoire sur la place, spas.",
+    "acces": "Environ 1h30 de Nice ; navette gratuite dans la station.",
+    "resa": "Auron"
    },
    {
     "nom": "Saint-Étienne-de-Tinée",
     "alt": "1 140 m",
     "texte": "Village typique de la vallée, relié au domaine par la télécabine de la Pinatelle.",
-    "pour": "Le patrimoine et une ambiance de vrai village"
+    "pour": "Le patrimoine et une ambiance de vrai village",
+    "pistes": "Accès au domaine par la télécabine de la Pinatelle.",
+    "services": "Commerces au centre du village.",
+    "resa": "Saint-Étienne-de-Tinée"
    }
   ],
   "balades": {
@@ -4710,6 +4747,10 @@
     {
      "nom": "Saint-Étienne-de-Tinée",
      "texte": "Une visite à pied du village et de son patrimoine."
+    },
+    {
+     "nom": "Patinoire",
+     "texte": "Au centre d'Auron, avec des animations en saison."
     }
    ]
   }
@@ -4722,19 +4763,30 @@
     "nom": "Hauteluce village",
     "alt": "1 150 m",
     "texte": "Village fleuri et authentique avec église baroque, écomusée, commerces et navettes gratuites.",
-    "pour": "Le charme et le calme"
+    "pour": "Le charme et le calme",
+    "pistes": "Liaison vers Les Saisies par télésiège (pour les bons skieurs) ou par navette gratuite.",
+    "cadre": "Prairies et vue dégagée sur la vallée.",
+    "services": "Commerces, restaurants, écomusée.",
+    "acces": "Navette gratuite vers les domaines ; Val Joly est à environ 5 km.",
+    "resa": "Hauteluce"
    },
    {
     "nom": "Belleville – Val Joly",
     "alt": "Fond de vallée",
     "texte": "Un vaste hameau au pied du col du Joly, d'où l'on accède au domaine des Contamines.",
-    "pour": "Skier côté Contamines"
+    "pour": "Skier côté Contamines",
+    "pistes": "Certains chalets sont à quelques centaines de mètres de la télécabine ; à vérifier selon l'adresse.",
+    "cadre": "Hameau en pleine nature, au cœur du Beaufortain.",
+    "acces": "Navette d'hiver.",
+    "resa": "Hauteluce Val Joly"
    },
    {
     "nom": "Les Saisies",
     "alt": "1 650 m",
     "texte": "La station d'altitude de la commune, sur l'Espace Diamant.",
-    "pour": "Le ski aux pieds et le ski de fond"
+    "pour": "Le ski aux pieds et le ski de fond",
+    "services": "Domaine nordique réputé et centre aquasportif Le Signal.",
+    "resa": "Les Saisies"
    }
   ],
   "balades": {
@@ -4764,13 +4816,23 @@
     "nom": "Saint-Jean-d'Aulps village",
     "alt": "Vallée",
     "texte": "Le village au cœur de la vallée d'Aulps, près de l'ancienne abbaye.",
-    "pour": "La vie de village"
+    "pour": "La vie de village",
+    "pistes": "La Grande Terche est à environ 2 km ; navettes en hiver.",
+    "cadre": "Bourg de vallée à l'esprit familial, au calme.",
+    "services": "Petits commerces.",
+    "acces": "Navettes d'hiver vers les pistes.",
+    "resa": "Saint-Jean-d'Aulps"
    },
    {
     "nom": "La Grande Terche",
     "alt": "Station",
     "texte": "Le départ de la télécabine, avec l'espace débutants à son arrivée et l'accès au Roc d'Enfer.",
-    "pour": "Les familles qui veulent skier sur place"
+    "pour": "Les familles qui veulent skier sur place",
+    "pistes": "Au pied du domaine du Roc d'Enfer ; vérifiez la distance du logement aux remontées.",
+    "soleil": "Le plateau de départ des pistes est bien ensoleillé.",
+    "cadre": "Station-village familiale avec vue sur la vallée d'Aulps.",
+    "services": "Location de skis, restaurants avec terrasse.",
+    "resa": "La Grande Terche"
    }
   ],
   "balades": {
