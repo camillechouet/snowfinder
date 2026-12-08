@@ -10603,5 +10603,302 @@
     }
    ]
   }
+ },
+ "Gaschurn": {
+  "titre": "Gaschurn ou Partenen : où loger ?",
+  "intro": "La commune réunit deux villages du haut Montafon : Gaschurn, avec sa télécabine au cœur du village, et Partenen, au pied de la Silvretta.",
+  "villages": [
+   {
+    "nom": "Gaschurn village",
+    "alt": "979 m",
+    "texte": "La télécabine Versettla part du village et monte dans le domaine Silvretta Montafon ; une descente retour ramène jusqu'à Gaschurn. L'église et le musée du tourisme complètent la vie de village.",
+    "pour": "Skieurs, familles, séjour sans voiture",
+    "pistes": "Télécabine Versettla au village, retour à ski par la descente de vallée.",
+    "cadre": "Haut Montafon, forêts et bords de l'Ill.",
+    "acces": "Bus depuis Schruns avec arrêt à la Versettla Bahn."
+   },
+   {
+    "nom": "Partenen",
+    "alt": "1051 m",
+    "texte": "Le dernier village de la vallée : la Vermuntbahn puis le taxi-tunnel mènent à la Bielerhöhe et aux grands paysages de la Silvretta.",
+    "pour": "Amoureux de neige et de calme, raquettes",
+    "cadre": "Au fond du Montafon, porte de la Silvretta."
+   }
+  ],
+  "balades": {
+   "resume": "Chemins damés le long de l'Ill, en forêt et en altitude depuis la télécabine.",
+   "paysage": "Vallée boisée de l'Ill et panoramas sur la Silvretta.",
+   "liste": [
+    {
+     "nom": "Vier Barga (Versettla)",
+     "texte": "Environ 2,5 km, 1 h 30, au départ du haut de la télécabine Versettla."
+    },
+    {
+     "nom": "Gantekopf",
+     "texte": "Environ 2 km, 1 h, accessible avec la télécabine Versettla."
+    },
+    {
+     "nom": "Bords de l'Ill",
+     "texte": "Promenade au départ du village, le long de la rivière."
+    },
+    {
+     "nom": "Bielerhöhe",
+     "texte": "Depuis Partenen par la Vermuntbahn puis le taxi-tunnel."
+    }
+   ]
+  }
+ },
+ "Bormio": {
+  "titre": "Centre historique, remontées ou thermes : où loger à Bormio ?",
+  "intro": "Bormio est une vraie ville de montagne : on choisit entre l'ambiance du vieux centre, la proximité de la télécabine ou un séjour tourné vers les bains.",
+  "villages": [
+   {
+    "nom": "Centre historique",
+    "alt": "1225 m",
+    "texte": "Autour de la place du Kuerc et de la via Roma : ruelles anciennes, boutiques, restaurants et le centre thermal Bormio Terme à pied.",
+    "pour": "Couples, non-skieurs, vie sans voiture",
+    "cadre": "Vieille ville.",
+    "services": "Commerces, restaurants, Bormio Terme."
+   },
+   {
+    "nom": "Secteur de la télécabine",
+    "alt": "",
+    "texte": "Près du départ vers Bormio 2000 et de l'arrivée de la piste Stelvio : le choix le plus pratique pour les skis, avec le centre accessible à pied depuis plusieurs hôtels.",
+    "pour": "Skieurs, familles",
+    "pistes": "Télécabine Bormio–Bormio 2000, puis téléphérique vers la Cima Bianca.",
+    "services": "Location de matériel, écoles de ski."
+   },
+   {
+    "nom": "Bagni Vecchi et Bagni Nuovi",
+    "alt": "",
+    "texte": "À quelques minutes de voiture, côté Valdidentro : les bains historiques QC Terme et leurs bassins extérieurs panoramiques, avec hôtels sur place.",
+    "pour": "Séjour bien-être",
+    "cadre": "Au-dessus de la conque de Bormio.",
+    "acces": "Environ 3 km du centre ; les Bagni Vecchi sont réservés aux 14 ans et plus."
+   }
+  ],
+  "balades": {
+   "resume": "Un des meilleurs choix pour les non-skieurs : thermes, vieille ville et sorties en raquettes.",
+   "paysage": "Vieille ville, bois enneigés et montagnes du parc national du Stelvio.",
+   "liste": [
+    {
+     "nom": "Centre historique",
+     "texte": "Balade autour de la place du Kuerc et des ruelles anciennes."
+    },
+    {
+     "nom": "Bormio Terme",
+     "texte": "Bassins intérieurs et extérieurs en ville, aussi pour les familles."
+    },
+    {
+     "nom": "QC Terme Bagni Vecchi et Bagni Nuovi",
+     "texte": "Bains connus depuis l'époque romaine, avec vasques en plein air."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Itinéraires dans les bois et sur les pentes panoramiques, location possible."
+    }
+   ]
+  }
+ },
+ "Santa Cristina": {
+  "titre": "Village ou Monte Pana : où loger à Santa Cristina ?",
+  "intro": "Au centre du Val Gardena, Santa Cristina donne accès aux deux versants : Seceda d'un côté, Ciampinoi et Sellaronda de l'autre.",
+  "villages": [
+   {
+    "nom": "Village et Ruacia",
+    "alt": "1428 m",
+    "texte": "Le village, au pied de la Saslong. Le train souterrain Gardena Ronda Express relie Ruacia à la télécabine du Col Raiser sans traverser le village en chaussures de ski.",
+    "pour": "Skieurs, familles",
+    "pistes": "Départ de Ruacia, ou ski-bus vers le Col Raiser.",
+    "services": "Commerces, aires de jeux pour enfants.",
+    "cadre": "Face au Sassolungo."
+   },
+   {
+    "nom": "Monte Pana",
+    "alt": "Env. 1 650 m",
+    "texte": "Plateau au-dessus du village : plusieurs hébergements skis aux pieds, pistes pour débutants et centre de ski de fond au pied du Sassolungo.",
+    "pour": "Calme, débutants, fondeurs",
+    "pistes": "Télésiège depuis le village, liaison vers le Ciampinoi.",
+    "cadre": "Prairies et forêts.",
+    "acces": "Quelques hôtels et appartements ski-in ski-out."
+   }
+  ],
+  "balades": {
+   "resume": "Belles promenades au village comme sur le plateau de Monte Pana.",
+   "paysage": "Sassolungo, Sassopiatto, forêts de conifères et groupe des Odle.",
+   "liste": [
+    {
+     "nom": "Promenade de l'ancien train du Val Gardena",
+     "texte": "L'ancienne voie ferrée traverse le village, avec des panneaux sur son histoire."
+    },
+    {
+     "nom": "Monte Pana",
+     "texte": "Plateau accessible en télésiège, balades et raquettes en forêt."
+    },
+    {
+     "nom": "Luge à Monte Pana",
+     "texte": "Glissades en famille au pied du Sassolungo."
+    },
+    {
+     "nom": "Église et crèche géante",
+     "texte": "Église Sainte-Christine et la grande crèche visible toute l'année."
+    }
+   ]
+  }
+ },
+ "Finkenberg": {
+  "balades": {
+   "resume": "La télécabine Finkenberger Almbahn part du village vers le Penken ; plusieurs hébergements sont tout près et le sport-bus gratuit dessert le village. La région Tux-Finkenberg annonce environ 68 km de chemins d'hiver.",
+   "paysage": "Village d'entrée de la vallée de Tux, entre prairies, forêts et gorge du Tuxbach.",
+   "liste": [
+    {
+     "nom": "Pont du Diable (Teufelsbrücke)",
+     "texte": "Pont couvert en bois du XIXe siècle au-dessus de la gorge, départ de plusieurs balades."
+    },
+    {
+     "nom": "Promenade de la Glocke",
+     "texte": "Chemins faciles de l'autre côté du pont, praticables en hiver."
+    },
+    {
+     "nom": "Dornau – Brunnhaus",
+     "texte": "Itinéraire d'hiver balisé au départ du pont du Diable."
+    },
+    {
+     "nom": "Dornau – Jochberg",
+     "texte": "Autre boucle d'hiver au départ du pont du Diable."
+    }
+   ]
+  }
+ },
+ "Cortina d'Ampezzo": {
+  "titre": "Centre, Zuel, Pocol ou Fiames : où loger à Cortina ?",
+  "intro": "Station-ville étendue : le centre piéton concentre l'animation, les quartiers autour offrent calme et vues.",
+  "villages": [
+   {
+    "nom": "Centre et Corso Italia",
+    "alt": "1224 m",
+    "texte": "La grande rue piétonne, ses boutiques, cafés et restaurants. Le meilleur choix sans voiture, avec les téléphériques accessibles depuis le centre.",
+    "pour": "Couples, non-skieurs, sans voiture",
+    "services": "Boutiques, restaurants, patinoire olympique à proximité.",
+    "acces": "Idéal en hiver sans voiture."
+   },
+   {
+    "nom": "Zuel",
+    "alt": "",
+    "texte": "Quartier calme à une douzaine de minutes à pied du Corso Italia, proche du départ du téléphérique Faloria.",
+    "pour": "Calme, skieurs",
+    "pistes": "Proche de la base du Faloria.",
+    "cadre": "Vues sur les montagnes."
+   },
+   {
+    "nom": "Pocol",
+    "alt": "",
+    "texte": "Au-dessus de la ville, au calme, avec des hébergements au bord des pistes.",
+    "pour": "Skis aux pieds, calme",
+    "pistes": "Certains hôtels ski-in ski-out.",
+    "acces": "Voiture ou ski-bus pour sortir le soir."
+   },
+   {
+    "nom": "Fiames",
+    "alt": "",
+    "texte": "Au nord de la ville, à côté du stade de ski de fond, souvent plus abordable.",
+    "pour": "Fondeurs, budget",
+    "acces": "Environ 20 minutes à pied ou court trajet en voiture jusqu'au centre."
+   }
+  ],
+  "balades": {
+   "resume": "Station très agréable sans skis : shopping, téléphériques panoramiques et balades.",
+   "paysage": "Au cœur des Dolomites classées à l'UNESCO : Tofane, Faloria, forêts et lacs.",
+   "liste": [
+    {
+     "nom": "Corso Italia",
+     "texte": "Flânerie dans la rue piétonne, boutiques et terrasses."
+    },
+    {
+     "nom": "Téléphérique Freccia nel Cielo",
+     "texte": "Accessible aux piétons, jusqu'à 3 244 m et un panorama sur les Dolomites."
+    },
+    {
+     "nom": "Lac Ghedina",
+     "texte": "Petit lac en forêt, cadre apprécié en raquettes."
+    },
+    {
+     "nom": "Faloria",
+     "texte": "Montée en téléphérique depuis la ville et refuge avec vue sur Cortina."
+    }
+   ]
+  }
+ },
+ "Zell am Ziller": {
+  "balades": {
+   "resume": "Village de vallée animé : la Rosenalmbahn mène à la Zillertal Arena et le ski-bus est gratuit avec le forfait. Loger près de la télécabine ou d'un arrêt de bus facilite le séjour.",
+   "paysage": "Fond du Zillertal, prairies et versants boisés.",
+   "liste": [
+    {
+     "nom": "Grande boucle autour de Zell",
+     "texte": "Environ 6,6 km, 2 h, peu de dénivelé."
+    },
+    {
+     "nom": "Promenade de la Rosenalm",
+     "texte": "Environ 2,5 km, 1 h, autour de la gare haute de la télécabine."
+    },
+    {
+     "nom": "Luge de 7 km et Arena Coaster",
+     "texte": "Piste de luge naturelle éclairée ; le coaster de 1 450 m part près de la Rosenalmbahn."
+    },
+    {
+     "nom": "Krauspromenade",
+     "texte": "Environ 3 km, 1 h, depuis la Rosenalmbahn."
+    }
+   ]
+  }
+ },
+ "Gerlos": {
+  "balades": {
+   "resume": "Deux télécabines au village (Dorfbahn et Isskogelbahn) ; près de la station aval de l'Isskogel, certains hébergements profitent de la descente retour et sont presque skis aux pieds.",
+   "paysage": "Village de montagne entouré de vallées latérales : Schwarzachtal, Wimmertal, Wildgerlostal.",
+   "liste": [
+    {
+     "nom": "Gerlos – Gmünd",
+     "texte": "Environ 4 km, 1 h 30, quasiment à plat."
+    },
+    {
+     "nom": "Schwarzachtal",
+     "texte": "Environ 5 km, 1 h 30, depuis Gerlos-Gmünd."
+    },
+    {
+     "nom": "Wildgerlostal et Durlaßboden",
+     "texte": "Environ 6,9 km aller-retour, 2 h 15, vers le lac de barrage."
+    },
+    {
+     "nom": "Wimmertal",
+     "texte": "Vallée tranquille au départ de Gerlos-Gmünd."
+    }
+   ]
+  }
+ },
+ "Königsleiten": {
+  "balades": {
+   "resume": "Alpage-village de chalets à 1 600 m, le plus haut de la Zillertal Arena : plusieurs hébergements sont skis aux pieds et la Dorfbahn part du village.",
+   "paysage": "Chalets et panoramas sur les Alpes de Zillertal et les Hohe Tauern.",
+   "liste": [
+    {
+     "nom": "Panoramaweg",
+     "texte": "15 minutes faciles au sommet de la Dorfbahn, le long du lac réservoir."
+    },
+    {
+     "nom": "Königsleiten – Finkau",
+     "texte": "Environ 7 km, 1 h 55, le long de la route vers le Wildgerlostal."
+    },
+    {
+     "nom": "Königsleiten – Filzstein",
+     "texte": "Environ 5,2 km, 1 h 30, avec de belles vues."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste de luge naturelle avec location."
+    }
+   ]
+  }
  }
 }
