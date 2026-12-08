@@ -9670,5 +9670,294 @@
     }
    ]
   }
+ },
+ "Lenzerheide": {
+  "titre": "Lenzerheide, Valbella ou Parpan ?",
+  "intro": "Trois villages sur un haut plateau, autour du lac de Heidsee.",
+  "villages": [
+   {
+    "nom": "Lenzerheide",
+    "alt": "environ 1 470 m",
+    "texte": "Le village principal, au centre de la vallée.",
+    "pour": "Séjour avec commerces et restaurants",
+    "pistes": "Selon les adresses : certains hôtels ont pistes et sentiers qui passent devant la porte.",
+    "services": "Restaurants, commerces, activités."
+   },
+   {
+    "nom": "Valbella",
+    "alt": "près du lac",
+    "texte": "Un village proche du Heidsee et du Rothornbahn.",
+    "pour": "Familles et amateurs de lac et de nature",
+    "pistes": "Plusieurs hôtels et appartements annoncés skis aux pieds.",
+    "cadre": "Lac de Heidsee et forêt en direction de Parpan.",
+    "services": "École de ski, restaurants, supermarché à proximité."
+   },
+   {
+    "nom": "Parpan",
+    "alt": "côté Churwalden",
+    "texte": "Un village au calme, au bout du plateau.",
+    "pour": "Ski au départ du logement et tranquillité",
+    "pistes": "Des appartements skis aux pieds près de la remontée Heimberg.",
+    "cadre": "Sentiers d'hiver dans la forêt du Vazerwald vers Valbella."
+   }
+  ],
+  "balades": {
+   "resume": "Un plateau très riche pour les non-skieurs : lac, forêts, hameaux.",
+   "paysage": "Haut plateau boisé autour du Heidsee, entre villages grisons.",
+   "liste": [
+    {
+     "nom": "Le lac de Heidsee",
+     "texte": "Une promenade sur le lac lorsqu'il est gelé, uniquement quand le passage est ouvert ; ski de fond autour."
+    },
+    {
+     "nom": "De Parpan à Valbella par le Vazerwald",
+     "texte": "Une courte balade d'hiver en forêt."
+    },
+    {
+     "nom": "Par les villages de Vaz",
+     "texte": "Randonnée d'hiver le long du canal, via Lain, Muldain et Zorten."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Plus de 50 km de pistes classiques et skating entre Lantsch et Parpan."
+    }
+   ]
+  }
+ },
+ "Grimentz-Zinal": {
+  "titre": "Grimentz ou Zinal ?",
+  "intro": "Deux villages du Val d'Anniviers reliés par téléphérique.",
+  "villages": [
+   {
+    "nom": "Grimentz",
+    "alt": "environ 1 570 m",
+    "texte": "Un village de carte postale aux ruelles pavées et aux raccards en bois.",
+    "pour": "Charme, patrimoine et familles",
+    "cadre": "Vieux village, forêts et alpages.",
+    "services": "Hôtels, restaurants, visites guidées.",
+    "acces": "Téléphérique vers Zinal en quelques minutes."
+   },
+   {
+    "nom": "Zinal",
+    "alt": "plus de 1 600 m",
+    "texte": "Un village de montagne au fond de la vallée, face à de grands sommets.",
+    "pour": "Montagnards, freeride et grands panoramas",
+    "cadre": "Au pied de la Couronne impériale.",
+    "services": "Hébergements, location de matériel.",
+    "acces": "Téléphérique vers Grimentz en quelques minutes."
+   }
+  ],
+  "balades": {
+   "resume": "Un vrai paradis sans les skis : village ancien, luge, sentiers et raquettes.",
+   "paysage": "Mélèzes, alpages et sommets de plus de 4 000 m.",
+   "liste": [
+    {
+     "nom": "Le vieux village de Grimentz",
+     "texte": "Ruelles, maison d'autrefois et Vin du Glacier, avec des visites guidées."
+    },
+    {
+     "nom": "Luge de Bendolla",
+     "texte": "Une longue descente en luge jusqu'au village de Grimentz."
+    },
+    {
+     "nom": "De Zinal à Mottec",
+     "texte": "Une promenade au bord de la rivière."
+    },
+    {
+     "nom": "Raquettes à Grimentz",
+     "texte": "Plusieurs parcours balisés, dont celui de Bendolla, classé facile. Rester sur les itinéraires balisés."
+    }
+   ]
+  }
+ },
+ "Ponte di Legno": {
+  "balades": {
+   "resume": "Un village avec centre historique, très agréable pour les non-skieurs.",
+   "paysage": "Forêts du haut Val Camonica, face aux sommets de l'Adamello.",
+   "liste": [
+    {
+     "nom": "La Val Sozzine",
+     "texte": "Un parcours facile au départ de Ponte di Legno, en forêt, à pied ou en raquettes ; ski de fond sur place."
+    },
+    {
+     "nom": "Valbione",
+     "texte": "Un belvédère sur le village, accessible aussi en télésiège quand il fonctionne."
+    },
+    {
+     "nom": "Case di Viso",
+     "texte": "Un hameau de pierre et de bois, au but de sorties en raquettes ; partir accompagné ou se renseigner sur les conditions."
+    },
+    {
+     "nom": "Raquettes au clair de lune",
+     "texte": "Des sorties nocturnes et des événements organisés dans la vallée."
+    }
+   ]
+  }
+ },
+ "Passo del Tonale": {
+  "balades": {
+   "resume": "Une station d'altitude pratique : de nombreux hôtels sont au bord des pistes.",
+   "paysage": "Col d'altitude entre Adamello et Presanella.",
+   "liste": [
+    {
+     "nom": "Le glacier Presena en télécabine",
+     "texte": "Accessible aux piétons, pour la vue autour de 3 000 m (selon ouverture)."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des sorties guidées, parfois avec dîner en refuge."
+    },
+    {
+     "nom": "Chiens de traîneau",
+     "texte": "Des balades avec l'école de sleddog du Tonale."
+    },
+    {
+     "nom": "Histoire de la Grande Guerre",
+     "texte": "Des visites guidées des vestiges du secteur ; se renseigner sur les dates en hiver."
+    }
+   ]
+  }
+ },
+ "Ladis": {
+  "balades": {
+   "resume": "Le plus petit et le plus calme des trois villages du domaine, avec un beau patrimoine.",
+   "paysage": "Maisons anciennes à fresques, étang et château de Laudeck sur son rocher.",
+   "liste": [
+    {
+     "nom": "Dans le vieux village",
+     "texte": "Une flânerie entre les anciennes fermes, certaines décorées de fresques."
+    },
+    {
+     "nom": "L'étang du château",
+     "texte": "Un cadre superbe sous Burg Laudeck ; patinage quand la glace le permet."
+    },
+    {
+     "nom": "De l'étang à Neuegg",
+     "texte": "Un sentier d'hiver facile en montée douce, environ 1 h 10, jusqu'à une tour panoramique."
+    },
+    {
+     "nom": "La Sonnenbahn",
+     "texte": "La télécabine relie Ladis à Fiss et au reste du domaine."
+    }
+   ]
+  }
+ },
+ "Mayrhofen": {
+  "titre": "Mayrhofen centre ou Hippach ?",
+  "intro": "Une grande station de vallée avec deux montagnes, le Penken et l'Ahorn.",
+  "villages": [
+   {
+    "nom": "Mayrhofen",
+    "alt": "environ 630 m",
+    "texte": "Un bourg animé avec les départs du Penkenbahn et de l'Ahornbahn.",
+    "pour": "Ambiance, restaurants et non-skieurs",
+    "pistes": "On skie en altitude : les remontées se rejoignent à pied ou en ski-bus.",
+    "services": "Hôtels, nombreux restaurants et bars, commerces.",
+    "acces": "Ski-bus compris avec la carte d'hôte."
+   },
+   {
+    "nom": "Hippach et Horberg",
+    "alt": "dans la vallée",
+    "texte": "Un côté plus tranquille, avec la télécabine Horbergbahn.",
+    "pour": "Familles et premiers pas à ski",
+    "pistes": "Départ de la Horbergbahn, avec l'espace enfants à son pied.",
+    "acces": "Bus vers Mayrhofen pour l'Ahornbahn."
+   }
+  ],
+  "balades": {
+   "resume": "Excellent pour les non-skieurs : les télécabines acceptent les piétons.",
+   "paysage": "Fond de vallée du Zillertal et plateaux panoramiques vers 2 000 m.",
+   "liste": [
+    {
+     "nom": "Filzenkogel, sur l'Ahorn",
+     "texte": "Un sentier d'hiver paisible depuis l'arrivée de l'Ahornbahn."
+    },
+    {
+     "nom": "Sentier du Penken",
+     "texte": "Environ 1 h 30 de marche vers la station intermédiaire des Finkenberger Almbahnen."
+    },
+    {
+     "nom": "L'Ahorn sans skis",
+     "texte": "Plateau ensoleillé, terrasses et rapaces à l'Adler Bühne selon ouverture."
+    },
+    {
+     "nom": "Dans la vallée",
+     "texte": "D'autres chemins d'hiver autour de Mayrhofen et Hippach."
+    }
+   ]
+  }
+ },
+ "Glacier de Hintertux": {
+  "titre": "Hintertux ou Lanersbach ?",
+  "intro": "La vallée de Tux aligne plusieurs villages jusqu'au glacier.",
+  "villages": [
+   {
+    "nom": "Hintertux",
+    "alt": "environ 1 500 m",
+    "texte": "Le dernier village, au pied du glacier.",
+    "pour": "Skieurs passionnés de neige d'altitude",
+    "pistes": "Au plus près des télécabines du glacier ; vérifier la distance exacte du logement."
+   },
+   {
+    "nom": "Tux-Lanersbach",
+    "alt": "environ 1 300 m",
+    "texte": "Le cœur du village et des commerces de la vallée de Tux.",
+    "pour": "Familles et séjour vivant",
+    "cadre": "Église baroque et secteur de l'Eggalm.",
+    "services": "Commerces et hébergements."
+   },
+   {
+    "nom": "Tux-Vorderlanersbach",
+    "alt": "environ 1 300 m",
+    "texte": "Le premier village en arrivant de Finkenberg.",
+    "pour": "Séjour dans la vallée, entre plusieurs secteurs"
+   }
+  ],
+  "balades": {
+   "resume": "De superbes expériences sans skis, jusqu'à l'intérieur du glacier.",
+   "paysage": "Haute vallée de Tux, glacier et panorama jusqu'à 3 250 m.",
+   "liste": [
+    {
+     "nom": "Natur Eis Palast",
+     "texte": "Visite guidée sous la piste, dans le glacier, à quelques minutes de l'arrivée du Gletscherbus 3 (dès 6 ans)."
+    },
+    {
+     "nom": "Terrasse panoramique",
+     "texte": "Au sommet, à 3 250 m, accessible en télécabine."
+    },
+    {
+     "nom": "De l'Eggalm à Lanersbach",
+     "texte": "Une randonnée d'hiver par la Lattenalm."
+    },
+    {
+     "nom": "Sentiers et luge",
+     "texte": "68 km de chemins d'hiver annoncés dans la région Tux-Finkenberg, avec luge et patinage."
+    }
+   ]
+  }
+ },
+ "Grau Roig": {
+  "balades": {
+   "resume": "Un secteur nature et très calme, avec un hôtel au pied des pistes et son spa.",
+   "paysage": "Cirque de montagne sans village, vers le lac de Pessons.",
+   "liste": [
+    {
+     "nom": "Chiens de traîneau",
+     "texte": "Une activité proposée à Grau Roig."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des sorties dans un paysage préservé."
+    },
+    {
+     "nom": "Refuge du lac de Pessons",
+     "texte": "Un restaurant d'altitude réputé près du lac ; se renseigner sur l'accès sans skis."
+    },
+    {
+     "nom": "Motoneige et igloo",
+     "texte": "D'autres activités de neige proposées dans le secteur."
+    }
+   ]
+  }
  }
 }
