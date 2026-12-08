@@ -3556,5 +3556,349 @@
     }
    ]
   }
+ },
+ "Les Bottières": {
+  "balades": {
+   "resume": "Un petit village calme qui se prête très bien aux raquettes.",
+   "paysage": "Forêts, prairies et crêtes avec vue ouverte au-dessus de la Maurienne.",
+   "liste": [
+    {
+     "nom": "Forêt des Bottières",
+     "texte": "Une boucle en raquettes d'environ 2 h, facile et avec peu de dénivelé, idéale pour débuter."
+    },
+    {
+     "nom": "Autour du village",
+     "texte": "Des itinéraires raquettes balisés au départ du village."
+    },
+    {
+     "nom": "Vers La Toussuire",
+     "texte": "Des randonnées relient les deux secteurs, à préparer selon la neige."
+    }
+   ]
+  }
+ },
+ "Val d'Allos": {
+  "titre": "Village, Seignus ou La Foux ?",
+  "intro": "Le Val d'Allos se partage en trois sites, à trois altitudes et avec trois ambiances.",
+  "villages": [
+   {
+    "nom": "Allos, le village",
+    "alt": "1 400 m",
+    "texte": "Le village de montagne à l'habitat traditionnel.",
+    "pour": "L'ambiance village et les balades"
+   },
+   {
+    "nom": "Le Seignus",
+    "alt": "1 500 m",
+    "texte": "Une station-village familiale, reliée au village par une télécabine, avec un domaine plutôt sportif.",
+    "pour": "Les familles et les bons skieurs"
+   },
+   {
+    "nom": "La Foux d'Allos",
+    "alt": "1 800 m",
+    "texte": "La plus haute station, au pied du col d'Allos, reliée à Pra-Loup (Espace Lumière).",
+    "pour": "Ceux qui veulent le grand domaine"
+   }
+  ],
+  "balades": {
+   "resume": "Des sentiers balisés et gratuits sur les trois sites, à pied ou en raquettes.",
+   "paysage": "Forêts de mélèzes, bords du Verdon et montagnes du Mercantour.",
+   "liste": [
+    {
+     "nom": "Depuis le village",
+     "texte": "Des parcours piétons et raquettes le long du Verdon et dans les mélèzes."
+    },
+    {
+     "nom": "Au Seignus",
+     "texte": "Un long parcours raquettes en forêt (environ 12 km au total)."
+    },
+    {
+     "nom": "À La Foux",
+     "texte": "Un sentier piétons et raquettes d'environ 3 km et un sentier raquettes."
+    }
+   ]
+  }
+ },
+ "Saint-Lary-Soulan": {
+  "titre": "Village, 1700 ou 1900 ?",
+  "intro": "Loger en bas, au village, ou en haut, au plus près des pistes.",
+  "villages": [
+   {
+    "nom": "Saint-Lary village",
+    "alt": "830 m",
+    "texte": "Village de la vallée d'Aure en pierre et bois, avec commerces, balnéo Sensoria et télécabine vers le domaine.",
+    "pour": "Les non-skieurs et l'après-ski"
+   },
+   {
+    "nom": "Le Pla d'Adet (1700)",
+    "alt": "1 700 m",
+    "texte": "Station d'altitude au pied des pistes, orientée famille, avec garderie.",
+    "pour": "Les familles qui veulent skier dès la porte"
+   },
+   {
+    "nom": "Espiaube (1900)",
+    "alt": "1 600 m environ",
+    "texte": "Le secteur apprécié des skieurs confirmés, avec un grand panorama sur les Pyrénées.",
+    "pour": "Les bons skieurs"
+   }
+  ],
+  "balades": {
+   "resume": "Une bonne station pour les non-skieurs : remontées piétonnes, raquettes et balnéo.",
+   "paysage": "La vallée d'Aure et la chaîne des Pyrénées.",
+   "liste": [
+    {
+     "nom": "Monter à pied",
+     "texte": "La télécabine emmène les piétons depuis le village vers Espiaube, au départ de deux itinéraires."
+    },
+    {
+     "nom": "Les Merlans",
+     "texte": "Un itinéraire piéton jusqu'à ce restaurant d'altitude vers 2 000 m."
+    },
+    {
+     "nom": "Sensoria Rio",
+     "texte": "La balnéo du village, qui peut être combinée avec le forfait piétons (Pass Contemplation)."
+    }
+   ]
+  }
+ },
+ "Auron": {
+  "titre": "Auron ou Saint-Étienne-de-Tinée ?",
+  "intro": "Deux portes d'entrée sur le même domaine.",
+  "villages": [
+   {
+    "nom": "Auron",
+    "alt": "1 600 m",
+    "texte": "Station-village aux chalets en bois et rues commerçantes, au pied des pistes.",
+    "pour": "Les familles et le ski aux pieds"
+   },
+   {
+    "nom": "Saint-Étienne-de-Tinée",
+    "alt": "1 140 m",
+    "texte": "Village typique de la vallée, relié au domaine par la télécabine de la Pinatelle.",
+    "pour": "Le patrimoine et une ambiance de vrai village"
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes, balades enneigées, patinoire et chiens de traîneau.",
+   "paysage": "Les portes du Mercantour, avec des sommets proches de 3 000 m.",
+   "liste": [
+    {
+     "nom": "Balades et raquettes",
+     "texte": "Des parcours autour de la station (à vérifier selon l'enneigement)."
+    },
+    {
+     "nom": "Saint-Étienne-de-Tinée",
+     "texte": "Une visite à pied du village et de son patrimoine."
+    }
+   ]
+  }
+ },
+ "Hauteluce": {
+  "titre": "Village, Belleville ou Les Saisies ?",
+  "intro": "La commune s'étend du Val Joly au col des Saisies.",
+  "villages": [
+   {
+    "nom": "Hauteluce village",
+    "alt": "1 150 m",
+    "texte": "Village fleuri et authentique avec église baroque, écomusée, commerces et navettes gratuites.",
+    "pour": "Le charme et le calme"
+   },
+   {
+    "nom": "Belleville – Val Joly",
+    "alt": "Fond de vallée",
+    "texte": "Un vaste hameau au pied du col du Joly, d'où l'on accède au domaine des Contamines.",
+    "pour": "Skier côté Contamines"
+   },
+   {
+    "nom": "Les Saisies",
+    "alt": "1 650 m",
+    "texte": "La station d'altitude de la commune, sur l'Espace Diamant.",
+    "pour": "Le ski aux pieds et le ski de fond"
+   }
+  ],
+  "balades": {
+   "resume": "Une vallée préservée, très agréable à pied ou en raquettes.",
+   "paysage": "La vue sur le Mont-Blanc, les alpages et les chalets anciens.",
+   "liste": [
+    {
+     "nom": "Le village",
+     "texte": "Église Saint-Jacques, ruelles, mazots et écomusée."
+    },
+    {
+     "nom": "Hameau de Belleville",
+     "texte": "La chapelle Sainte-Agathe et les greniers traditionnels."
+    },
+    {
+     "nom": "Sentiers de la vallée",
+     "texte": "Des parcours balisés en forêt ou en alpage, à pied ou en raquettes."
+    }
+   ]
+  }
+ },
+ "Saint-Jean-d'Aulps": {
+  "titre": "Le village ou La Grande Terche ?",
+  "intro": "Le village est en vallée ; la station est à quelques minutes en voiture.",
+  "villages": [
+   {
+    "nom": "Saint-Jean-d'Aulps village",
+    "alt": "Vallée",
+    "texte": "Le village au cœur de la vallée d'Aulps, près de l'ancienne abbaye.",
+    "pour": "La vie de village"
+   },
+   {
+    "nom": "La Grande Terche",
+    "alt": "Station",
+    "texte": "Le départ de la télécabine, avec l'espace débutants à son arrivée et l'accès au Roc d'Enfer.",
+    "pour": "Les familles qui veulent skier sur place"
+   }
+  ],
+  "balades": {
+   "resume": "La télécabine ouverte aux piétons et une abbaye à visiter.",
+   "paysage": "Forêts d'épicéas, alpages et vues sur le Mont-Blanc et les Dents du Midi.",
+   "liste": [
+    {
+     "nom": "Montée piétonne",
+     "texte": "La télécabine de la Grande Terche emmène les piétons vers 1 500 m (forfait piéton)."
+    },
+    {
+     "nom": "Abbaye d'Aulps",
+     "texte": "Une visite culturelle dans la vallée."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des sorties au Roc d'Enfer, de préférence avec un accompagnateur."
+    }
+   ]
+  }
+ },
+ "La Norma": {
+  "titre": "La station ou les villages ?",
+  "intro": "Une station piétonne au-dessus des villages de Haute-Maurienne.",
+  "villages": [
+   {
+    "nom": "La Norma station",
+    "alt": "1 350 – 1 450 m",
+    "texte": "Centre entièrement piéton au pied des pistes, entouré de forêt.",
+    "pour": "Les familles avec jeunes enfants"
+   },
+   {
+    "nom": "Villarodin-Bourget et Avrieux",
+    "alt": "Vallée",
+    "texte": "Les villages de la commune et voisins, avec leur patrimoine, reliés par navette.",
+    "pour": "Le calme et un budget village"
+   }
+  ],
+  "balades": {
+   "resume": "La forêt entoure la station : on y marche dès la sortie du logement.",
+   "paysage": "Mélèzes, épicéas et haute montagne de Maurienne.",
+   "liste": [
+    {
+     "nom": "Raquettes en forêt",
+     "texte": "Plusieurs parcours balisés au départ de la station."
+    },
+    {
+     "nom": "Le Beisseil",
+     "texte": "Une boucle piétons et raquettes facile d'environ 6,6 km (2 h 45)."
+    }
+   ]
+  }
+ },
+ "La Joue du Loup": {
+  "balades": {
+   "resume": "Environ 20 km d'itinéraires gratuits (piétons, raquettes) dans le Dévoluy.",
+   "paysage": "Un massif calcaire sauvage et de grands espaces ouverts.",
+   "liste": [
+    {
+     "nom": "Traversée vers Superdévoluy",
+     "texte": "Environ 5,9 km, avec une vue d'ensemble sur le massif au Collet du Tât."
+    },
+    {
+     "nom": "Raquettes au clair de lune",
+     "texte": "Des sorties sont possibles depuis La Joue du Loup."
+    },
+    {
+     "nom": "Autour de la station",
+     "texte": "Des sentiers piétons et raquettes accessibles en famille."
+    }
+   ]
+  }
+ },
+ "Notre-Dame-de-Bellecombe": {
+  "titre": "Village, Mont Rond ou La Boulangère ?",
+  "intro": "Trois niveaux reliés par une navette gratuite.",
+  "villages": [
+   {
+    "nom": "Le village",
+    "alt": "1 150 m",
+    "texte": "Le chef-lieu à l'architecture savoyarde, avec église et commerces.",
+    "pour": "La vie de village"
+   },
+   {
+    "nom": "Le Mont Rond",
+    "alt": "1 350 m",
+    "texte": "Départ du télésiège du Mont Rond et boucle de ski de fond gratuite.",
+    "pour": "Skiers et fondeurs"
+   },
+   {
+    "nom": "La Boulangère",
+    "alt": "1 450 m",
+    "texte": "Le niveau le plus haut, côté domaine.",
+    "pour": "Skier dès le matin"
+   }
+  ],
+  "balades": {
+   "resume": "Piétons gâtés : sentier damé en forêt et télésiège accessible à pied.",
+   "paysage": "Panorama sur le Mont-Blanc, le Beaufortain et les Aravis.",
+   "liste": [
+    {
+     "nom": "Mont Rond",
+     "texte": "Montée en télésiège puis itinéraire panoramique d'environ 4 km (1 h 30), à pied ou en raquettes selon la neige."
+    },
+    {
+     "nom": "Au fil du temps",
+     "texte": "Un itinéraire piéton sur neige damée en forêt, accessible en navette."
+    },
+    {
+     "nom": "Forêt du Faÿ",
+     "texte": "Une petite sortie raquettes familiale d'environ 1 h."
+    }
+   ]
+  }
+ },
+ "Ax-3-Domaines": {
+  "titre": "Bonascre ou Ax-les-Thermes ?",
+  "intro": "Dormir au pied des pistes ou dans la ville thermale, reliées par télécabine.",
+  "villages": [
+   {
+    "nom": "Bonascre",
+    "alt": "1 400 m",
+    "texte": "Le plateau au pied des pistes, avec résidences et départ des sentiers raquettes.",
+    "pour": "Le ski aux pieds"
+   },
+   {
+    "nom": "Ax-les-Thermes",
+    "alt": "Vallée",
+    "texte": "Ville thermale animée, avec la gare de la télécabine en centre-ville.",
+    "pour": "Les non-skieurs et les soirées"
+   }
+  ],
+  "balades": {
+   "resume": "Des raquettes entre 1 400 et 2 400 m et des remontées ouvertes aux piétons.",
+   "paysage": "Les Pyrénées ariégeoises.",
+   "liste": [
+    {
+     "nom": "Panoramique du Saquet",
+     "texte": "Montée au plateau du Saquet, à plus de 2 000 m (forfait piéton pour les télécabines)."
+    },
+    {
+     "nom": "Sentiers de Bonascre",
+     "texte": "Des itinéraires raquettes balisés au départ du plateau."
+    },
+    {
+     "nom": "Ax-les-Thermes",
+     "texte": "Balade en ville et détente dans la cité thermale."
+    }
+   ]
+  }
  }
 }
