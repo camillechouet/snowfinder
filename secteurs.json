@@ -2138,6 +2138,29 @@
   }
  },
  "Combloux": {
+  "titre": "Le village ou La Cry ?",
+  "intro": "Un village face au Mont-Blanc et son pied des pistes à La Cry, reliés par une navette gratuite.",
+  "villages": [
+   {
+    "nom": "Centre-village",
+    "alt": "environ 1 000 m",
+    "texte": "Le cœur de Combloux : église, commerces, marché et restaurants, dans une architecture de bois et de pierre.",
+    "pour": "La vie de village et les non-skieurs",
+    "pistes": "La navette gratuite, au départ de l'office de tourisme, mène au pied des pistes en une dizaine de minutes.",
+    "cadre": "Village savoyard préservé, avec vue sur le Mont-Blanc.",
+    "services": "Commerces, restaurants, location de skis."
+   },
+   {
+    "nom": "La Cry (pied des pistes)",
+    "alt": "au-dessus du village",
+    "texte": "Le front de neige de la station, avec la télécabine, plusieurs départs de pistes et des chalets échelonnés le long de la route.",
+    "pour": "Familles qui skient et veulent être près des pistes",
+    "pistes": "Des résidences sont au pied des pistes, près du jardin des neiges ; à vérifier selon l'adresse.",
+    "cadre": "Sur les hauteurs, au calme.",
+    "services": "École de ski, garderie.",
+    "acces": "Centre-village à environ 3 km, en navette gratuite."
+   }
+  ],
   "balades": {
    "resume": "Un village calme face au Mont-Blanc.",
    "paysage": "Mont-Blanc, chaîne des Aravis et des Fiz.",
@@ -5086,6 +5109,28 @@
   }
  },
  "La Joue du Loup": {
+  "titre": "Centre-station ou quartiers de chalets ?",
+  "intro": "Un centre piéton et des hameaux de chalets dans les mélèzes, reliés par des sentiers.",
+  "villages": [
+   {
+    "nom": "Centre-station et front de neige",
+    "alt": "environ 1 400 m",
+    "texte": "La place centrale animée, les commerces et les premiers télésièges.",
+    "pour": "Tout faire à pied",
+    "pistes": "Plusieurs résidences sont skis aux pieds, tout près du centre.",
+    "cadre": "Centre piétonnier et convivial.",
+    "services": "Boulangerie, bar, restaurants, pharmacie, ESF, location de skis, centre aquatique et bien-être O'dycéa."
+   },
+   {
+    "nom": "Les quartiers de chalets",
+    "alt": "autour de la station",
+    "texte": "Des chalets insérés dans la forêt, dans une ambiance cosy et tranquille.",
+    "pour": "Familles et groupes qui aiment le calme",
+    "pistes": "Certains chalets sont skis aux pieds ou très proches des pistes, d'autres à environ 500 m : à vérifier selon l'adresse.",
+    "cadre": "Forêt de mélèzes et vues sur les crêtes du Dévoluy.",
+    "acces": "Des sentiers boisés mènent à pied au centre."
+   }
+  ],
   "balades": {
    "resume": "Environ 20 km d'itinéraires gratuits (piétons, raquettes) dans le Dévoluy.",
    "paysage": "Un massif calcaire sauvage et de grands espaces ouverts.",
@@ -5208,6 +5253,28 @@
   }
  },
  "Aussois": {
+  "titre": "Cœur de village ou haut du village ?",
+  "intro": "Un village-station : les remontées partent du haut du village.",
+  "villages": [
+   {
+    "nom": "Cœur de village",
+    "alt": "environ 1 500 m",
+    "texte": "Le village savoyard et ses commerces, à deux pas des départs de randonnée.",
+    "pour": "Le charme du village et les non-skieurs",
+    "pistes": "Les pistes se rejoignent à pied pour les adresses les plus proches, ou avec la navette gratuite d'hiver.",
+    "cadre": "Village authentique, face aux montagnes de la Vanoise.",
+    "services": "Commerces et restaurants."
+   },
+   {
+    "nom": "Haut du village (front de neige)",
+    "alt": "autour de 1 500 m",
+    "texte": "Le long de la route des Barrages, les résidences-chalets au contact des remontées.",
+    "pour": "Chausser les skis dès la porte",
+    "pistes": "Plusieurs résidences sont au pied des pistes, à quelques dizaines de mètres des remontées.",
+    "cadre": "Vue sur les pistes, les montagnes ou le vieux village selon l'exposition.",
+    "acces": "Le centre du village reste à quelques centaines de mètres."
+   }
+  ],
   "balades": {
    "resume": "Forts, forêts de pins et grands panoramas : des balades d'hiver au départ du village.",
    "paysage": "La Dent Parrachée, les sommets de la Vanoise, la vallée de la Maurienne et les forts de l'Esseillon.",
@@ -5316,6 +5383,29 @@
   }
  },
  "Les Karellis": {
+  "titre": "La station ou Albanne ?",
+  "intro": "Une station piétonne au pied des pistes et un vieux village voisin.",
+  "villages": [
+   {
+    "nom": "La station",
+    "alt": "1 600 m",
+    "texte": "Une station sans voiture, dans la forêt de mélèzes, où villages-clubs et résidences sont au pied des pistes.",
+    "pour": "Familles qui veulent tout faire à pied ou à ski",
+    "pistes": "Skis aux pieds depuis les hébergements.",
+    "cadre": "Entièrement piétonne, ambiance conviviale.",
+    "services": "Commerces, services, clubs enfants dans plusieurs villages-clubs, formules tout compris."
+   },
+   {
+    "nom": "Albanne",
+    "alt": "environ 1 600 m",
+    "texte": "Un petit village savoyard avec son église baroque, son four à pain et ses ruelles, relié au domaine par téléski.",
+    "pour": "Le calme et le charme d'un vieux village",
+    "pistes": "Accès au domaine des Karellis par le téléski d'Albanne.",
+    "cadre": "Village traditionnel, vue sur les montagnes.",
+    "services": "Auberges au village ; les commerces sont à la station.",
+    "acces": "La station est à quelques kilomètres : une voiture est pratique, la navette routière n'étant pas régulière."
+   }
+  ],
   "balades": {
    "resume": "24 km d'itinéraires balisés à pied ou en raquettes.",
    "paysage": "Forêts, points de vue et panorama sur la vallée de la Maurienne.",
