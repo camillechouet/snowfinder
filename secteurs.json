@@ -23198,5 +23198,281 @@
     }
    ]
   }
+ },
+ "Weinebene": {
+  "balades": {
+   "resume": "On peut dormir directement au col, en appartements ou au village de chalets, à environ 150 m des pistes pour ce dernier. Depuis la gare de Wolfsberg, des navettes ou le service Lavmobil permettent de monter.",
+   "paysage": "Un col d'altitude du massif de la Koralpe, entre Carinthie et Styrie.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Plusieurs itinéraires partent du parking de l'auberge Weinofenblick."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une piste de luge sur le site."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Une boucle nordique complète l'offre."
+    },
+    {
+     "nom": "Halte gourmande",
+     "texte": "La Göslerhütte accueille promeneurs et skieurs au col."
+    }
+   ]
+  }
+ },
+ "Schatzalp (Davos)": {
+  "titre": "Schatzalp ou Davos Platz : où loger",
+  "intro": "La Schatzalp est une terrasse sans voitures, environ 300 m au-dessus de Davos Platz, reliée en quelques minutes par funiculaire.",
+  "villages": [
+   {
+    "nom": "Schatzalp",
+    "alt": "vers 1 861 m",
+    "texte": "Un hôtel historique Art nouveau, ancien sanatorium, avec sauna.",
+    "pour": "Les couples et les amateurs de calme et de charme rétro.",
+    "pistes": "Domaine tranquille autour de l'hôtel.",
+    "soleil": "Terrasse ensoleillée.",
+    "cadre": "Sans voitures, au-dessus de la ville.",
+    "acces": "Funiculaire depuis Davos Platz, annoncé jusqu'à minuit."
+   },
+   {
+    "nom": "Davos Platz",
+    "alt": "",
+    "texte": "La ville au pied du funiculaire, avec son grand choix d'hébergements.",
+    "pour": "Ceux qui veulent commerces et animation.",
+    "services": "Location de luges à la station basse du funiculaire.",
+    "acces": "Gare ferroviaire."
+   }
+  ],
+  "balades": {
+   "resume": "Pour le calme, dormez à la Schatzalp ; pour l'animation, à Davos Platz près du funiculaire.",
+   "paysage": "Le côté ensoleillé de Davos, entre forêt et panorama alpin.",
+   "liste": [
+    {
+     "nom": "Chemin Thomas-Mann",
+     "texte": "Une randonnée d'hiver de Davos vers la Schatzalp, puis la Strela Alp."
+    },
+    {
+     "nom": "Luge",
+     "texte": "2,8 km et 18 virages à travers la forêt jusqu'à Davos Platz, accessibles aux débutants."
+    },
+    {
+     "nom": "Funiculaire",
+     "texte": "Une montée en quelques minutes, sans effort."
+    },
+    {
+     "nom": "Terrasse et restaurant",
+     "texte": "Une pause au soleil face aux montagnes."
+    }
+   ]
+  }
+ },
+ "Steibis (Oberstaufen)": {
+  "titre": "Steibis ou Oberstaufen : où loger",
+  "intro": "Le village de montagne de Steibis donne accès à l'Imberg par télécabine ; Oberstaufen, en contrebas, offre plus de services.",
+  "villages": [
+   {
+    "nom": "Steibis",
+    "alt": "vers 860 m",
+    "texte": "Un village avec appartements, pensions et auberges.",
+    "pour": "Les familles qui veulent être près de la télécabine.",
+    "pistes": "Télécabine 8 places Imbergbahn au village.",
+    "services": "Location de matériel et de luges au départ.",
+    "cadre": "Parc naturel Nagelfluhkette."
+   },
+   {
+    "nom": "Oberstaufen",
+    "alt": "",
+    "texte": "La commune principale, avec hôtels et établissements de séjour.",
+    "pour": "Ceux qui veulent bien-être, commerces et animation.",
+    "acces": "Bus des hôtes vers Steibis et l'Imbergbahn."
+   }
+  ],
+  "balades": {
+   "resume": "Demandez si le logement est partenaire de la carte Oberstaufen PLUS : elle comprend notamment le bus et des remontées.",
+   "paysage": "Les collines et crêtes de l'Allgäu, dans le parc naturel Nagelfluhkette.",
+   "liste": [
+    {
+     "nom": "Sentiers d'hiver de l'Imberg",
+     "texte": "Des chemins préparés au départ de la station haute, avec de larges vues."
+    },
+    {
+     "nom": "Vers Hörmoos et Hochwies",
+     "texte": "Une promenade entre neige et auberges d'alpage."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Environ 2 km de descente à l'Imberg."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des sorties dans un décor de forêts et de prairies."
+    }
+   ]
+  }
+ },
+ "Gallio – Le Melette": {
+  "balades": {
+   "resume": "On loge à Gallio, village aux maisons de montagne et boutiques ; le domaine des Melette est à une dizaine de minutes.",
+   "paysage": "Le nord du plateau d'Asiago : pâturages enneigés, sapins et mélèzes.",
+   "liste": [
+    {
+     "nom": "Raquettes aux Melette",
+     "texte": "Des sorties guidées partent notamment du parking nord."
+    },
+    {
+     "nom": "Val di Campomulo",
+     "texte": "Un secteur adapté aux familles, entre clairières et forêt."
+    },
+    {
+     "nom": "Ski de fond à Campomulo",
+     "texte": "Un grand centre nordique du plateau."
+    },
+    {
+     "nom": "Glace et neige",
+     "texte": "Anneau de patinage de Busafonda et Snow Fun Park pour la luge et le tubing."
+    }
+   ]
+  }
+ },
+ "Amden": {
+  "titre": "Amden village ou Arvenbüel : où loger",
+  "intro": "Une terrasse ensoleillée haut au-dessus du lac de Walenstadt, avec le village et, plus haut, le quartier d'Arvenbüel.",
+  "villages": [
+   {
+    "nom": "Amden",
+    "alt": "vers 935 m",
+    "texte": "Le village, avec appartements et chambres d'hôtes.",
+    "pour": "Les familles.",
+    "soleil": "Terrasse ensoleillée.",
+    "cadre": "Vue sur le Walensee et les montagnes."
+   },
+   {
+    "nom": "Arvenbüel",
+    "alt": "vers 1 270 m",
+    "texte": "Un hameau calme avec hôtel familial et appartements.",
+    "pour": "Ceux qui veulent skier et marcher depuis la porte.",
+    "pistes": "Certains logements sont à quelques mètres de la piste.",
+    "cadre": "Vue sur le lac et les Alpes glaronaises.",
+    "acces": "Terminus du bus depuis Ziegelbrücke."
+   }
+  ],
+  "balades": {
+   "resume": "Pour sortir directement sur la neige, choisissez Arvenbüel ; pour la vie de village, Amden.",
+   "paysage": "Un balcon au-dessus du lac de Walenstadt, souvent au-dessus du brouillard.",
+   "liste": [
+    {
+     "nom": "Arvenbüel – Vorder Höhi",
+     "texte": "Une randonnée d'hiver facile d'environ 2 h 30, avec une portion un peu plus raide en forêt."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Un parcours balisé vers Vorder Höhi."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Des pistes familiales."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Des pistes nordiques à Amden."
+    }
+   ]
+  }
+ },
+ "Sampeyre": {
+  "balades": {
+   "resume": "On loge au bourg, bien pourvu en services, ou dans les hameaux et chalets alentour ; plus on s'éloigne, plus la voiture est utile.",
+   "paysage": "Le Val Varaita, vallée de tradition occitane aux hameaux d'architecture ancienne.",
+   "liste": [
+    {
+     "nom": "Montée à Sant'Anna",
+     "texte": "À raquettes par l'ancien chemin muletier, ou en télésiège, jusqu'à la baita."
+    },
+    {
+     "nom": "Rifugio Meira Garneri",
+     "texte": "Une table d'altitude accessible en télésiège les jours d'ouverture."
+    },
+    {
+     "nom": "Bob et luge",
+     "texte": "Des espaces dédiés pour les enfants."
+    },
+    {
+     "nom": "Flânerie au village",
+     "texte": "Le bourg et ses hameaux pour découvrir l'architecture locale."
+    }
+   ]
+  }
+ },
+ "Passo Brocon": {
+  "titre": "Au col ou à Castello Tesino : où loger",
+  "intro": "On dort près des pistes, au col, ou plus bas dans le Tesino où l'offre est plus large.",
+  "villages": [
+   {
+    "nom": "Passo Brocon",
+    "alt": "vers 1 616 m",
+    "texte": "Quelques auberges familiales avec cuisine du Trentin.",
+    "pour": "Les skieurs qui veulent le calme près du domaine.",
+    "pistes": "Hébergements à proximité du domaine des Marande, à environ 2 km pour certains.",
+    "services": "Restaurant, sauna dans une adresse.",
+    "cadre": "Nature du Lagorai."
+   },
+   {
+    "nom": "Castello Tesino",
+    "alt": "",
+    "texte": "Le village de la vallée, avec auberges, chambres d'hôtes et camping.",
+    "pour": "Les familles et les séjours à petit budget.",
+    "services": "Camping avec piscine et bien-être.",
+    "acces": "Environ 13 km des pistes."
+   }
+  ],
+  "balades": {
+   "resume": "Pour limiter les trajets, logez au col ; pour les services de village, à Castello Tesino.",
+   "paysage": "Les prés enneigés et les forêts du Lagorai, au-dessus du Tesino.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "À travers prés et bois, avec location sur place."
+    },
+    {
+     "nom": "Bob et luge",
+     "texte": "Un loisir simple pour les familles."
+    },
+    {
+     "nom": "Ski nocturne",
+     "texte": "Des soirées sur les pistes selon le calendrier de la station."
+    },
+    {
+     "nom": "Table trentine",
+     "texte": "Les restaurants du col pour une pause au chaud."
+    }
+   ]
+  }
+ },
+ "Falkert – Heidialm": {
+  "balades": {
+   "resume": "Ici on peut vraiment loger skis aux pieds : hôtel familial au bord de la piste, chalets avec accès direct. Vérifiez la distance exacte pour les appartements.",
+   "paysage": "Les Nockberge et leurs forêts d'arolles, autour du lac Falkert gelé.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Des sentiers dégagés au départ de certains chalets."
+    },
+    {
+     "nom": "Patinage sur le Falkertsee",
+     "texte": "Sur le lac gelé, quand la glace le permet."
+    },
+    {
+     "nom": "Ski de fond d'altitude",
+     "texte": "Une piste autour du lac."
+    },
+    {
+     "nom": "Luge et piscine",
+     "texte": "Descentes en famille et, au Heidi Hotel, piscine panoramique pour ses clients."
+    }
+   ]
+  }
  }
 }
