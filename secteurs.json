@@ -10900,5 +10900,311 @@
     }
    ]
   }
+ },
+ "Hochkrimml": {
+  "titre": "Duxeralm ou Filzstein : où loger à Hochkrimml ?",
+  "intro": "Sur le plateau de la Gerlosplatte, Hochkrimml est un hameau d'altitude où l'on chausse souvent à quelques pas de chez soi.",
+  "villages": [
+   {
+    "nom": "Duxeralm",
+    "alt": "Env. 1 600-1 650 m",
+    "texte": "Quartier résidentiel de chalets et d'appartements, au calme, à courte distance à pied du lift Duxeralm ; certains logements sont skis aux pieds.",
+    "pour": "Familles, chalets, calme",
+    "pistes": "Lift Duxeralm et télésiège ; retour à ski jusqu'à certains logements.",
+    "services": "Magasin de sport, restaurant."
+   },
+   {
+    "nom": "Filzstein",
+    "alt": "1 640 m",
+    "texte": "Secteur au col de Gerlos, avec des hébergements directement au bord des pistes.",
+    "pour": "Skis aux pieds",
+    "pistes": "Départ direct dans la Zillertal Arena depuis certains hébergements.",
+    "services": "Magasin de sport, école de ski.",
+    "cadre": "Panorama sur les Hohe Tauern."
+   }
+  ],
+  "balades": {
+   "resume": "Chemins d'hiver et pistes de fond au départ du plateau.",
+   "paysage": "Haut plateau au-dessus des chutes de Krimml, aux portes du parc national des Hohe Tauern.",
+   "liste": [
+    {
+     "nom": "Filzstein – Königsleiten",
+     "texte": "Environ 5,2 km, 1 h 30, par la Duxeralm, avec de belles vues."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes d'altitude proches de la Duxeralm."
+    },
+    {
+     "nom": "Nothdorf – Falkenstein (Krimml)",
+     "texte": "Environ 2,7 km, 1 h, depuis le village de Krimml."
+    }
+   ]
+  }
+ },
+ "Kitzbühel": {
+  "titre": "Vieille ville, Hahnenkamm ou Schwarzsee : où loger à Kitzbühel ?",
+  "intro": "Une ville médiévale où les remontées démarrent en bordure du centre.",
+  "villages": [
+   {
+    "nom": "Vieille ville",
+    "alt": "762 m",
+    "texte": "Centre piéton aux façades peintes, boutiques, cafés et restaurants. La télécabine du Hahnenkamm est à environ 5 à 15 minutes à pied : on peut se passer de voiture.",
+    "pour": "Couples, non-skieurs, sans voiture",
+    "services": "Boutiques, musée, piscine Aquarena, gare."
+   },
+   {
+    "nom": "Pied du Hahnenkamm",
+    "alt": "",
+    "texte": "Au départ de la télécabine, près de l'arrivée de la mythique Streif ; quelques hôtels sont skis aux pieds.",
+    "pour": "Skieurs",
+    "pistes": "Télécabine Hahnenkamm ; hébergements ski-in ski-out limités à certaines adresses."
+   },
+   {
+    "nom": "Schwarzsee",
+    "alt": "",
+    "texte": "Autour du lac, un cadre de nature à l'écart de l'animation commerçante.",
+    "pour": "Calme, promeneurs",
+    "cadre": "Lac et forêt."
+   }
+  ],
+  "balades": {
+   "resume": "Une excellente destination sans skis : vieille ville, lac et sentiers panoramiques damés en altitude.",
+   "paysage": "Lac, forêts, Hahnenkamm et Kitzbüheler Horn.",
+   "liste": [
+    {
+     "nom": "Tour du Schwarzsee",
+     "texte": "Chemins faciles tout autour du lac."
+    },
+    {
+     "nom": "Crête du Hahnenkamm",
+     "texte": "Sentier panoramique depuis le haut de la télécabine, près du départ de la Streif, avec des refuges."
+    },
+    {
+     "nom": "Kitzbüheler Horn",
+     "texte": "Chemins d'hiver damés et refuges."
+    },
+    {
+     "nom": "Reith, Aurach, Jochberg",
+     "texte": "Promenades tranquilles dans les villages voisins."
+    }
+   ]
+  }
+ },
+ "Pinzolo": {
+  "balades": {
+   "resume": "La télécabine Pinzolo–Prà Rodont part du bourg ; plusieurs hébergements du centre en sont proches. En haut, les piétons ont de quoi passer la journée.",
+   "paysage": "Bourg aux maisons colorées dans le parc naturel Adamello Brenta, entre Dolomites de Brenta et Adamello.",
+   "liste": [
+    {
+     "nom": "Prà Rodont",
+     "texte": "En télécabine : jeux de neige, refuge et accueil d'enfants de 3 à 7 ans."
+    },
+    {
+     "nom": "Doss : le Temple du Temps",
+     "texte": "Observatoire, salle immersive sur la naissance des Dolomites et espace de contemplation."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties dans les bois, dont des balades au coucher du soleil."
+    },
+    {
+     "nom": "Palais de glace et ski de fond",
+     "texte": "Patinoire à Pinzolo et piste de fond le long de la Sarca à Carisolo."
+    }
+   ]
+  }
+ },
+ "Folgarida": {
+  "balades": {
+   "resume": "Station de séjour avec hôtels et résidences dont certains sont directement sur les pistes ; ski-bus local gratuit.",
+   "paysage": "Forêts du Val di Sole face aux Dolomites de Brenta.",
+   "liste": [
+    {
+     "nom": "Malghet Aut",
+     "texte": "Montée en télécabine ouverte aux piétons, déjeuner en refuge et panorama."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Itinéraires battus et fléchés par les guides alpins du Val di Sole."
+    },
+    {
+     "nom": "Family Park et luge",
+     "texte": "Jeux de neige pour les enfants."
+    },
+    {
+     "nom": "Thermes de Pejo ou de Rabbi",
+     "texte": "Sortie bien-être dans la vallée."
+    }
+   ]
+  }
+ },
+ "Glacier du Pitztal": {
+  "balades": {
+   "resume": "On loge au fond de la vallée, notamment à Mandarfen : des hôtels sont à côté de la remontée du Rifflsee, certains avec retour à ski, et le ski-bus gratuit rejoint le Gletscherexpress.",
+   "paysage": "Haute vallée dominée par la Wildspitze et les glaciers.",
+   "liste": [
+    {
+     "nom": "Café 3440",
+     "texte": "Accessible aux piétons par le Gletscherexpress puis la Wildspitzbahn : le plus haut café d'Autriche."
+    },
+    {
+     "nom": "Le long de la piste de fond",
+     "texte": "Marche d'hiver dans la vallée, de Mittelberg à Wiese, avec entrées dans chaque hameau."
+    },
+    {
+     "nom": "Gorge de la Taschach",
+     "texte": "Près de Mandarfen, cascades de glace aménagées l'hiver."
+    },
+    {
+     "nom": "Luge à Mandarfen",
+     "texte": "Descente nocturne près du téléski-école, selon les soirs."
+    }
+   ]
+  }
+ },
+ "Canillo": {
+  "titre": "Centre de Canillo ou El Forn : où loger ?",
+  "intro": "Village de vallée au caractère préservé, relié à Grandvalira par télécabine.",
+  "villages": [
+   {
+    "nom": "Centre du village",
+    "alt": "1 530 m",
+    "texte": "Tout se fait à pied : la télécabine part du centre, le Palau de Gel et les restaurants sont tout près.",
+    "pour": "Familles, débutants, non-skieurs",
+    "pistes": "Télécabine du centre vers le domaine.",
+    "services": "Palau de Gel, commerces, restaurants.",
+    "cadre": "Église romane Sant Joan de Caselles en lisière."
+   },
+   {
+    "nom": "El Forn et hameaux",
+    "alt": "",
+    "texte": "Quartiers plus au calme au-dessus ou autour du village, comme El Forn ou Prats.",
+    "pour": "Calme, avec voiture",
+    "cadre": "Ambiance de village de montagne.",
+    "acces": "À quelques minutes en voiture du centre."
+   }
+  ],
+  "balades": {
+   "resume": "Beaucoup à faire sans chausser : patinoire, piscine et montée en télécabine.",
+   "paysage": "Vallée du Valira d'Orient, montagnes et patrimoine roman.",
+   "liste": [
+    {
+     "nom": "Palau de Gel",
+     "texte": "Patinoire olympique, piscine et escalade au village."
+    },
+    {
+     "nom": "El Forn en télécabine",
+     "texte": "Restaurant et plaisirs de la neige sans skier."
+    },
+    {
+     "nom": "Sant Joan de Caselles",
+     "texte": "Église romane du XIIe siècle à l'entrée du village."
+    }
+   ]
+  }
+ },
+ "Livigno": {
+  "titre": "Centre, San Rocco ou Trepalle : où loger à Livigno ?",
+  "intro": "Un long village de vallée entre deux domaines, parcouru par des navettes gratuites.",
+  "villages": [
+   {
+    "nom": "Centre piéton",
+    "alt": "1 816 m",
+    "texte": "Boutiques hors taxes, cafés, restaurants et accès facile à Aquagranda.",
+    "pour": "Shopping, non-skieurs, animation",
+    "services": "Commerces détaxés, restaurants, Aquagranda.",
+    "acces": "Vérifier le stationnement avec l'hébergement."
+   },
+   {
+    "nom": "San Rocco",
+    "alt": "1 816 m",
+    "texte": "Près de la télécabine Carosello 3000 : le choix pratique pour skier tôt, proche du centre.",
+    "pour": "Skieurs, débutants, après-ski",
+    "pistes": "Télécabine à pied ; certains logements au bord de la piste."
+   },
+   {
+    "nom": "Trepalle",
+    "alt": "",
+    "texte": "Hameau d'altitude plus au calme, côté Mottolino.",
+    "pour": "Calme, nature",
+    "pistes": "Certains logements proches des pistes du Mottolino.",
+    "acces": "À l'écart du centre."
+   }
+  ],
+  "balades": {
+   "resume": "Très bon choix pour les non-skieurs : centre aquatique, shopping détaxé et sorties sur la neige.",
+   "paysage": "Large vallée d'altitude près de la Suisse.",
+   "liste": [
+    {
+     "nom": "Centre piéton",
+     "texte": "Flânerie et boutiques hors taxes."
+    },
+    {
+     "nom": "Aquagranda",
+     "texte": "Grand centre aquatique et bien-être, avec bassins ludiques."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Balades sur la neige autour du village."
+    },
+    {
+     "nom": "Excursions",
+     "texte": "Le Bernina Express et les bains de Bormio se font à la journée."
+    }
+   ]
+  }
+ },
+ "Corvara": {
+  "titre": "Corvara centre, hauteurs ou Colfosco : où loger ?",
+  "intro": "Sur le Sellaronda, au pied du Sassongher, avec de nombreux hébergements au bord des pistes.",
+  "villages": [
+   {
+    "nom": "Corvara centre",
+    "alt": "1 568 m",
+    "texte": "La rue principale réunit commerces, hôtels et les télécabines Boè et Col Alto.",
+    "pour": "Vie de village, skieurs et non-skieurs",
+    "pistes": "Télécabines Boè et Col Alto.",
+    "services": "Boutiques, bars, restaurants, patinoire."
+   },
+   {
+    "nom": "Hauteurs de Corvara",
+    "alt": "",
+    "texte": "Au-dessus du village, côté Arlara, des hôtels skis aux pieds au calme.",
+    "pour": "Skis aux pieds",
+    "pistes": "Télésiège Arlara ; descente vers les télécabines du village.",
+    "cadre": "Vue sur le village."
+   },
+   {
+    "nom": "Colfosco",
+    "alt": "1 645 m",
+    "texte": "Petit village voisin, plus calme, avec beaucoup d'hébergements au bord des pistes.",
+    "pour": "Familles, calme, skis aux pieds",
+    "pistes": "Accès au Sellaronda et à la vallée Edelweiss ; espace débutants au village.",
+    "cadre": "Face au massif du Sella."
+   }
+  ],
+  "balades": {
+   "resume": "Chemins d'hiver faciles et raquettes au départ des villages.",
+   "paysage": "Sassongher, massif du Sella et bois enneigés de l'Alta Badia.",
+   "liste": [
+    {
+     "nom": "Corvara – Colfosco",
+     "texte": "Boucle facile d'environ 6 km par Pescosta."
+    },
+    {
+     "nom": "Corvara – La Villa",
+     "texte": "Environ 5 km faciles à travers les bois."
+    },
+    {
+     "nom": "Planac – La Marmotta",
+     "texte": "Environ 4,4 km sur le plateau panoramique au-dessus de Corvara."
+    },
+    {
+     "nom": "Col Alt en raquettes",
+     "texte": "Prairies au-dessus du village."
+    }
+   ]
+  }
  }
 }
