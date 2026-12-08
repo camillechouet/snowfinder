@@ -1587,31 +1587,51 @@
     "nom": "La Toussuire",
     "alt": "environ 1 750 à 1 800 m",
     "texte": "Plateau ensoleillé et ouvert, familial et animé.",
-    "pour": "Familles, soleil"
+    "pour": "Familles, soleil",
+    "pistes": "Beaucoup de résidences au pied des pistes ; d'autres sont à quelques centaines de mètres.",
+    "soleil": "Plateau ensoleillé.",
+    "services": "Commerces et restaurants au centre.",
+    "acces": "Navettes gratuites en hiver ; chemins piétons.",
+    "resa": "La Toussuire"
    },
    {
     "nom": "Le Corbier",
     "alt": "1 550 m",
     "texte": "Station entièrement piétonne et fonctionnelle, au centre du domaine.",
-    "pour": "Tout skis aux pieds, sans voiture"
+    "pour": "Tout skis aux pieds, sans voiture",
+    "pistes": "Station annoncée 100 % skis aux pieds, autour d'un large front de neige.",
+    "soleil": "Terrasses ensoleillées sur le front de neige.",
+    "cadre": "Station entièrement piétonne, grands immeubles.",
+    "services": "Galerie marchande couverte reliant le haut et le bas : commerces, services médicaux, garderie. Piscine extérieure chauffée.",
+    "acces": "Voitures sur les parkings ; navette gratuite dans la station et vers La Toussuire en hiver.",
+    "resa": "Le Corbier"
    },
    {
     "nom": "Saint-Sorlin-d'Arves",
     "alt": "environ 1 600 m",
     "texte": "Station-village traditionnelle face aux Aiguilles d'Arves.",
-    "pour": "Charme et bon ski"
+    "pour": "Charme et bon ski",
+    "pistes": "Très variable : des résidences sont skis aux pieds, d'autres à 600 ou 700 m des remontées. Vérifiez l'adresse.",
+    "cadre": "Village en plusieurs hameaux le long de la route, fermes anciennes et église baroque, face aux Aiguilles d'Arves.",
+    "services": "Commerces et restaurants au village.",
+    "acces": "Navette gratuite entre les hameaux, le centre et les pistes.",
+    "resa": "Saint-Sorlin-d'Arves"
    },
    {
     "nom": "Saint-Jean-d'Arves",
     "alt": "1 550 m",
     "texte": "Village plus nature et paisible, belles vues sur les Aiguilles d'Arves.",
-    "pour": "Calme"
+    "pour": "Calme",
+    "pistes": "Variable selon l'adresse : vérifiez la distance aux remontées.",
+    "resa": "Saint-Jean-d'Arves"
    },
    {
     "nom": "Les Bottières",
     "alt": "village du domaine",
     "texte": "Petit village, côté La Toussuire.",
-    "pour": "Tranquillité"
+    "pour": "Tranquillité",
+    "pistes": "Certaines résidences offrent départ et retour skis aux pieds.",
+    "resa": "Les Bottières"
    }
   ],
   "apropos": "",
@@ -1622,6 +1642,14 @@
     {
      "nom": "Sentiers La Toussuire - Le Corbier",
      "texte": "Environ 50 km d'itinéraires piétons et raquettes balisés sont annoncés entre les deux stations."
+    },
+    {
+     "nom": "Balade des Crêtes",
+     "texte": "Le télésiège piéton Sybelles Express monte de 1 550 à 2 250 m vers un itinéraire damé avec vue à 360°. Environ 4,9 km (1 h 45) jusqu'au secteur de La Toussuire, retour possible en navette. Selon la météo et la neige."
+    },
+    {
+     "nom": "Piscine extérieure chauffée",
+     "texte": "Une pause bien-être face aux sommets, même en hiver."
     }
    ]
   }
@@ -1634,34 +1662,80 @@
     "nom": "La Toussuire",
     "alt": "environ 1 750 à 1 800 m",
     "texte": "Plateau ensoleillé et ouvert, familial et animé.",
-    "pour": "Familles, soleil"
+    "pour": "Familles, soleil",
+    "pistes": "Beaucoup de résidences au pied des pistes ; d'autres sont à quelques centaines de mètres.",
+    "soleil": "Plateau ensoleillé.",
+    "services": "Commerces et restaurants au centre.",
+    "acces": "Navettes gratuites en hiver ; chemins piétons.",
+    "resa": "La Toussuire"
    },
    {
     "nom": "Le Corbier",
     "alt": "1 550 m",
     "texte": "Station entièrement piétonne et fonctionnelle, au centre du domaine.",
-    "pour": "Tout skis aux pieds, sans voiture"
+    "pour": "Tout skis aux pieds, sans voiture",
+    "pistes": "Station annoncée 100 % skis aux pieds, autour d'un large front de neige.",
+    "soleil": "Terrasses ensoleillées sur le front de neige.",
+    "cadre": "Station entièrement piétonne, grands immeubles.",
+    "services": "Galerie marchande couverte reliant le haut et le bas : commerces, services médicaux, garderie. Piscine extérieure chauffée.",
+    "acces": "Voitures sur les parkings ; navette gratuite dans la station et vers La Toussuire en hiver.",
+    "resa": "Le Corbier"
    },
    {
     "nom": "Saint-Sorlin-d'Arves",
     "alt": "environ 1 600 m",
     "texte": "Station-village traditionnelle face aux Aiguilles d'Arves.",
-    "pour": "Charme et bon ski"
+    "pour": "Charme et bon ski",
+    "pistes": "Très variable : des résidences sont skis aux pieds, d'autres à 600 ou 700 m des remontées. Vérifiez l'adresse.",
+    "cadre": "Village en plusieurs hameaux le long de la route, fermes anciennes et église baroque, face aux Aiguilles d'Arves.",
+    "services": "Commerces et restaurants au village.",
+    "acces": "Navette gratuite entre les hameaux, le centre et les pistes.",
+    "resa": "Saint-Sorlin-d'Arves"
    },
    {
     "nom": "Saint-Jean-d'Arves",
     "alt": "1 550 m",
     "texte": "Village plus nature et paisible, belles vues sur les Aiguilles d'Arves.",
-    "pour": "Calme"
+    "pour": "Calme",
+    "pistes": "Variable selon l'adresse : vérifiez la distance aux remontées.",
+    "resa": "Saint-Jean-d'Arves"
    },
    {
     "nom": "Les Bottières",
     "alt": "village du domaine",
     "texte": "Petit village, côté La Toussuire.",
-    "pour": "Tranquillité"
+    "pour": "Tranquillité",
+    "pistes": "Certaines résidences offrent départ et retour skis aux pieds.",
+    "resa": "Les Bottières"
    }
   ],
-  "apropos": ""
+  "apropos": "",
+  "balades": {
+   "resume": "Des balades à pied et en raquettes entre hameaux et alpages, sous réserve d'enneigement.",
+   "paysage": "Face aux Aiguilles d'Arves.",
+   "liste": [
+    {
+     "nom": "Flânerie dans les hameaux",
+     "texte": "Une balade patrimoine à travers les hameaux (église Saint-Saturnin, chapelles, four à pain) ; un petit document est proposé à l'office de tourisme."
+    },
+    {
+     "nom": "Les Prés Plans",
+     "texte": "Itinéraire à pied ou en raquettes, environ 4,3 km aller-retour (2 h), niveau moyen, à travers un vieux hameau."
+    },
+    {
+     "nom": "Col de la Croix de Fer",
+     "texte": "Itinéraire raquettes, environ 3 km aller-retour (1 h 30), facile."
+    },
+    {
+     "nom": "Sur les traces de Sorlinette",
+     "texte": "Un sentier ludique pour les enfants."
+    },
+    {
+     "nom": "Télésièges piétons",
+     "texte": "Certains télésièges sont ouverts aux piétons et raquettistes."
+    }
+   ]
+  }
  },
  "Saint-Jean-d'Arves": {
   "titre": "Quelle station des Sybelles choisir ?",
@@ -1800,25 +1874,42 @@
     "nom": "Saint-Gervais (le bourg)",
     "alt": "au centre",
     "texte": "La petite ville : commerces, restaurants et vie à l'année.",
-    "pour": "Ambiance de ville de montagne"
+    "pour": "Ambiance de ville de montagne",
+    "pistes": "Pas skis aux pieds : on monte aux pistes en télécabine.",
+    "services": "Commerces, restaurants et vie à l'année.",
+    "acces": "Le Valléen relie Le Fayet au centre ; télécabine vers Le Bettex.",
+    "resa": "Saint-Gervais-les-Bains"
    },
    {
     "nom": "Le Fayet",
     "alt": "environ 580 m",
     "texte": "En fond de vallée : gare SNCF, thermes, départ du Tramway du Mont-Blanc et télécabine vers le bourg.",
-    "pour": "Venir en train, bien-être"
+    "pour": "Venir en train, bien-être",
+    "pistes": "Loin des pistes, mais accès en remontées par le Valléen puis la télécabine du bourg.",
+    "cadre": "Fond de vallée.",
+    "services": "Thermes et gare SNCF.",
+    "acces": "Pratique en train ; départ du Tramway du Mont-Blanc.",
+    "resa": "Saint-Gervais Le Fayet"
    },
    {
     "nom": "Le Bettex",
     "alt": "environ 1 400 m",
     "texte": "Front de neige face au massif du Mont-Blanc.",
-    "pour": "Être près des pistes"
+    "pour": "Être près des pistes",
+    "pistes": "Accès direct au domaine ; départ ou retour skis aux pieds selon l'adresse.",
+    "cadre": "Hauteurs face au Mont-Blanc.",
+    "services": "Quelques hôtels, locations de ski et école de ski.",
+    "acces": "Télécabine depuis le bourg ; navettes en hiver.",
+    "resa": "Le Bettex"
    },
    {
     "nom": "Saint-Nicolas-de-Véroce",
     "alt": "village en hauteur",
     "texte": "Village plus à l'écart, connu pour son église baroque.",
-    "pour": "Calme et patrimoine"
+    "pour": "Calme et patrimoine",
+    "pistes": "Télésiège du Chef-Lieu au village, aussi accessible aux piétons.",
+    "cadre": "Village authentique et calme face aux Dômes de Miage, église baroque.",
+    "resa": "Saint-Nicolas-de-Véroce"
    }
   ],
   "apropos": "",
@@ -3790,13 +3881,23 @@
     "nom": "Le village, côté Crêt-Béni",
     "alt": "1 010 m",
     "texte": "Le village authentique de la vallée d'Abondance, avec le télésiège du Crêt-Béni et son restaurant d'altitude.",
-    "pour": "Les familles et les débutants"
+    "pour": "Les familles et les débutants",
+    "pistes": "Certaines adresses du centre permettent de rejoindre le télésiège du Crêt-Béni skis aux pieds ou à quelques centaines de mètres.",
+    "soleil": "Les pistes du Crêt-Béni sont orientées au nord.",
+    "cadre": "Village de vallée, pistes en partie en forêt.",
+    "services": "Commerces et restaurants au village.",
+    "acces": "Navette gratuite entre les deux secteurs de ski.",
+    "resa": "La Chapelle-d'Abondance"
    },
    {
     "nom": "La Panthiaz, côté Braitaz",
     "alt": "Vallée",
     "texte": "Le départ de la télécabine de la Panthiaz, vers le secteur de Braitaz et la Suisse (Torgon).",
-    "pour": "Ceux qui veulent skier plus loin sur l'Espace Liberté"
+    "pour": "Ceux qui veulent skier plus loin sur l'Espace Liberté",
+    "pistes": "Départ de la télécabine un peu à l'écart du village.",
+    "soleil": "Secteur de Braitaz présenté comme ensoleillé.",
+    "cadre": "Ski au milieu des sapins, face au Mont de Grange.",
+    "acces": "Navettes gratuites depuis plusieurs points de la commune."
    }
   ],
   "balades": {
@@ -3830,19 +3931,37 @@
     "nom": "Saint-François 1650",
     "alt": "1 650 m",
     "texte": "Le secteur le plus haut, avec des hébergements au pied des pistes et le télésiège de la Lune Bleue.",
-    "pour": "Partir skier dès la porte"
+    "pour": "Partir skier dès la porte",
+    "pistes": "Le secteur le plus pratique pour loger skis aux pieds.",
+    "services": "La plupart des commerces, services et animations, école de ski et centre de balnéothérapie.",
+    "acces": "Skibus gratuit.",
+    "resa": "Saint-François-Longchamp 1650"
+   },
+   {
+    "nom": "Les Longes (1550)",
+    "alt": "1 550 m",
+    "texte": "Entre 1450 et 1650, un secteur de chalets et de résidences plus au calme.",
+    "pour": "Calme",
+    "pistes": "Accès aux pistes à skis selon l'adresse.",
+    "cadre": "Environnement boisé.",
+    "resa": "Saint-François-Longchamp"
    },
    {
     "nom": "Saint-François 1450",
     "alt": "1 450 m",
     "texte": "Le secteur de départ historique, avec le télésiège des Clochettes ; une piste verte permet d'y redescendre.",
-    "pour": "Les familles"
+    "pour": "Les familles",
+    "pistes": "Départ du télésiège des Clochettes ; vérifiez la distance depuis le logement.",
+    "acces": "Skibus gratuit.",
+    "resa": "Saint-François-Longchamp 1450"
    },
    {
     "nom": "Montaimont et Montgellafrey",
     "alt": "Villages",
     "texte": "Les villages rattachés à la commune, hors de la station, d'où partent des randonnées en raquettes (côté Montaimont et Bonvillard).",
-    "pour": "Le calme, avec une voiture"
+    "pour": "Le calme, avec une voiture",
+    "pistes": "Villages hors de la station : pas de ski aux pieds.",
+    "acces": "En hiver, la route entre le village de Montgellafrey et la station est fermée : vérifiez bien l'itinéraire."
    }
   ],
   "balades": {
