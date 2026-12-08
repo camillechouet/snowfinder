@@ -1862,5 +1862,384 @@
     }
    ]
   }
+ },
+ "Les Menuires": {
+  "titre": "Croisette, Bruyères, Reberty, Preyerand ou Fontanettes ?",
+  "intro": "Les Menuires s'étirent sur cinq quartiers, reliés en hiver par des navettes gratuites.",
+  "villages": [
+   {
+    "nom": "La Croisette",
+    "alt": "environ 1 850 m",
+    "texte": "Le centre : commerces, principales remontées, cinéma et centre sportif avec piscine.",
+    "pour": "Premier séjour, tout à pied"
+   },
+   {
+    "nom": "Les Bruyères",
+    "alt": "plus haut",
+    "texte": "Un petit village à part entière avec sa place piétonne, un espace aquatique et les télécabines vers le col de la Chambre.",
+    "pour": "Familles, ambiance de village"
+   },
+   {
+    "nom": "Reberty",
+    "alt": "sur le versant de Grand Reberty",
+    "texte": "Résidences plus au calme.",
+    "pour": "Tranquillité"
+   },
+   {
+    "nom": "Preyerand",
+    "alt": "partie basse",
+    "texte": "Quartier calme à l'ouest de la station.",
+    "pour": "Séjour paisible"
+   },
+   {
+    "nom": "Les Fontanettes",
+    "alt": "près du centre",
+    "texte": "Un autre quartier relié par la navette.",
+    "pour": "Un point de chute à l'écart du centre"
+   }
+  ],
+  "apropos": "Pour un vieux village, voir <a href=\"saint-martin-de-belleville.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Saint-Martin-de-Belleville</a>.",
+  "balades": {
+   "resume": "Bien équipée pour les non-skieurs : sentiers entretenus, piscines et animations.",
+   "paysage": "Alpages enneigés de la vallée des Belleville.",
+   "liste": [
+    {
+     "nom": "Sentiers piétons et raquettes",
+     "texte": "une vingtaine d'itinéraires balisés, de 1 à 9 km."
+    },
+    {
+     "nom": "Départs faciles",
+     "texte": "depuis La Croisette, Les Bruyères ou Preyerand."
+    },
+    {
+     "nom": "Au chaud",
+     "texte": "piscine à La Croisette et espace aquatique aux Bruyères."
+    }
+   ]
+  }
+ },
+ "Vars": {
+  "titre": "Les Claux, Sainte-Marie, Sainte-Catherine ou Saint-Marcellin ?",
+  "intro": "Vars, ce sont quatre villages étagés aux ambiances différentes.",
+  "villages": [
+   {
+    "nom": "Les Claux",
+    "alt": "1 850 à 2 000 m",
+    "texte": "Le centre animé de la station : commerces, terrasses, départs des pistes.",
+    "pour": "Skier au pied et sortir"
+   },
+   {
+    "nom": "Sainte-Marie",
+    "alt": "1 650 m",
+    "texte": "Village au cœur historique, avec des remontées vers le domaine.",
+    "pour": "Charme et accès au ski"
+   },
+   {
+    "nom": "Sainte-Catherine",
+    "alt": "1 790 m",
+    "texte": "Village tranquille et ensoleillé.",
+    "pour": "Calme"
+   },
+   {
+    "nom": "Saint-Marcellin",
+    "alt": "1 630 m",
+    "texte": "Le plus ancien, autour de son église ; navette ou voiture pour les remontées.",
+    "pour": "Authenticité"
+   }
+  ],
+  "apropos": "Domaine relié avec <a href=\"risoul.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Risoul</a>.",
+  "balades": {
+   "resume": "Très riche pour un non-skieur : la station annonce plus de 50 km d'itinéraires à pied et en raquettes.",
+   "paysage": "Mélèzes, villages anciens, vue sur la vallée.",
+   "liste": [
+    {
+     "nom": "D'un village à l'autre",
+     "texte": "des itinéraires relient Saint-Marcellin, Sainte-Marie et Sainte-Catherine."
+    },
+    {
+     "nom": "Hauteurs de Sainte-Catherine",
+     "texte": "boucle damée et accessible aux familles, avec de grands paysages."
+    },
+    {
+     "nom": "Navettes",
+     "texte": "gratuites, pour revenir sans refaire le chemin."
+    }
+   ]
+  }
+ },
+ "Risoul": {
+  "balades": {
+   "resume": "Une bonne destination sans les skis : forêt de mélèzes et itinéraires à faible dénivelé.",
+   "paysage": "Grande forêt de mélèzes, sommets du Queyras et de la frontière italienne.",
+   "liste": [
+    {
+     "nom": "Itinéraires partagés",
+     "texte": "pour marcher ou faire des raquettes, avec peu de dénivelé (certaines portions sont aussi utilisées par les skieurs nordiques)."
+    },
+    {
+     "nom": "Sommets en télésiège",
+     "texte": "un forfait piéton permet de monter profiter de la vue et des restaurants d'altitude."
+    },
+    {
+     "nom": "En plus",
+     "texte": "chiens de traîneau, patinoire et sorties raquettes au crépuscule."
+    }
+   ]
+  }
+ },
+ "Pra-Loup": {
+  "titre": "Pra-Loup 1600 ou 1500 (Les Molanès) ?",
+  "intro": "Pra-Loup a deux pôles en forêt, au-dessus de la vallée de l'Ubaye.",
+  "villages": [
+   {
+    "nom": "Pra-Loup 1600",
+    "alt": "1 600 m",
+    "texte": "Le cœur de station : commerces, école de ski, départs principaux. Animé pendant les vacances.",
+    "pour": "Tout à pied, enfants à l'école de ski"
+   },
+   {
+    "nom": "Pra-Loup 1500 (Les Molanès)",
+    "alt": "1 500 m",
+    "texte": "Plus résidentiel, boisé et paisible, avec moins de services sur place. Télécabine vers le domaine.",
+    "pour": "Familles qui cherchent le calme"
+   }
+  ],
+  "apropos": ""
+ },
+ "Orcières Merlette 1850": {
+  "titre": "Merlette 1850 ou Orcières village ?",
+  "intro": "La station et le village ancien sont distants de 5 km, avec des navettes gratuites.",
+  "villages": [
+   {
+    "nom": "Orcières Merlette 1850",
+    "alt": "1 850 m",
+    "texte": "La station : pistes au pied, piscine, patinoire.",
+    "pour": "Skier au pied"
+   },
+   {
+    "nom": "Orcières village",
+    "alt": "1 400 m",
+    "texte": "Le chef-lieu, avec une vie à l'année.",
+    "pour": "Authenticité et vie locale"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Excellente pour les non-skieurs : un vrai réseau d'hiver et de quoi s'occuper au chaud.",
+   "paysage": "Vallée du Champsaur, forêts, hameaux, proximité du parc national des Écrins.",
+   "liste": [
+    {
+     "nom": "Sentiers d'hiver",
+     "texte": "36 km balisés, dont 15 km damés, au départ de la station."
+    },
+    {
+     "nom": "Chemin en balcon de Rocherousse",
+     "texte": "ouvert aux piétons, accès par le télémix."
+    },
+    {
+     "nom": "Base de loisirs",
+     "texte": "balade douce autour du lac gelé et en forêt."
+    },
+    {
+     "nom": "Au chaud",
+     "texte": "piscine et patinoire."
+    }
+   ]
+  }
+ },
+ "Les Orres": {
+  "titre": "1650, 1800 (Bois Méan) ou le chef-lieu ?",
+  "intro": "Les Orres sont réparties sur plusieurs niveaux, reliés par un chemin piéton et des navettes gratuites l'hiver.",
+  "villages": [
+   {
+    "nom": "Les Orres 1650",
+    "alt": "1 650 m",
+    "texte": "Le cœur historique : commerces, services, activités et départs de remontées. Architecture des années 1970.",
+    "pour": "Animation et services"
+   },
+   {
+    "nom": "Les Orres 1800 (Bois Méan)",
+    "alt": "1 800 m",
+    "texte": "Plus récent et plus petit, avec un accès direct aux pistes.",
+    "pour": "Skis aux pieds"
+   },
+   {
+    "nom": "Le chef-lieu",
+    "alt": "en dessous de la station",
+    "texte": "Le village ancien, ensoleillé.",
+    "pour": "Calme et vues"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Un point fort pour les non-skieurs : on peut monter en altitude sans skier.",
+   "paysage": "Lac de Serre-Ponçon, mélèzes, massif des Écrins.",
+   "liste": [
+    {
+     "nom": "Télésièges piétons",
+     "texte": "Pic Vert, Prébois, Prélongis et Pousterle emmènent les piétons vers les panoramas et restaurants d'altitude."
+    },
+    {
+     "nom": "De 1650 à 1800",
+     "texte": "chemin piéton entre les deux stations."
+    },
+    {
+     "nom": "Les Clots",
+     "texte": "raquettes depuis le chef-lieu, avec vue sur le lac ; sentier non damé."
+    }
+   ]
+  }
+ },
+ "Superdévoluy": {
+  "titre": "Superdévoluy ou La Joue du Loup ?",
+  "intro": "Les deux stations du Dévoluy sont reliées skis aux pieds mais n'ont pas le même visage.",
+  "villages": [
+   {
+    "nom": "Superdévoluy",
+    "alt": "environ 1 500 m",
+    "texte": "Station intégrée, organisée autour d'un grand ensemble pratique.",
+    "pour": "Tout sur place"
+   },
+   {
+    "nom": "La Joue du Loup",
+    "alt": "environ 1 500 m",
+    "texte": "Chalets, ambiance plus calme et intimiste ; certains logements demandent de marcher un peu.",
+    "pour": "Familles, charme"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Beaucoup d'espace pour marcher dans un massif préservé.",
+   "paysage": "Massif calcaire du Dévoluy, forêts et grands panoramas.",
+   "liste": [
+    {
+     "nom": "Traversée Superdévoluy – La Joue du Loup",
+     "texte": "environ 5,9 km avec vue d'ensemble sur le massif."
+    },
+    {
+     "nom": "Itinéraires multi-activités",
+     "texte": "piétons et raquettes ; les pistes de ski de fond sont réservées aux skieurs."
+    },
+    {
+     "nom": "Sorties thématiques",
+     "texte": "raquettes au clair de lune, faune, géologie."
+    }
+   ]
+  }
+ },
+ "Villard-de-Lans": {
+  "titre": "Villard-de-Lans ou Corrençon : où loger ?",
+  "intro": "Les deux villages partagent le même domaine alpin.",
+  "villages": [
+   {
+    "nom": "Villard-de-Lans",
+    "alt": "1 050 m au bourg",
+    "texte": "Un bourg animé : commerces, vie à l'année, piscine et patinoire. Télécabine de Côte 2000 pour le ski.",
+    "pour": "Vie de village, non-skieurs"
+   },
+   {
+    "nom": "Corrençon-en-Vercors",
+    "alt": "environ 1 100 m",
+    "texte": "Village plus tranquille, porte des grands espaces sauvages, avec l'accès au domaine par le Clos de la Balme.",
+    "pour": "Calme, nature, ski de fond"
+   }
+  ],
+  "apropos": "Voir aussi <a href=\"correncon-en-vercors.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Corrençon-en-Vercors</a>.",
+  "balades": {
+   "resume": "Une très bonne base pour un non-skieur : un vrai bourg et la nature du Vercors à côté.",
+   "paysage": "Falaises et forêts du Vercors, crêtes de Côte 2000.",
+   "liste": [
+    {
+     "nom": "Du village à Côte 2000",
+     "texte": "balade vallonnée depuis le centre, selon l'enneigement ; navettes en hiver."
+    },
+    {
+     "nom": "Colline des Bains",
+     "texte": "luge et espace de glisse ludique."
+    },
+    {
+     "nom": "Au village",
+     "texte": "piscine, patinoire et marché."
+    }
+   ]
+  }
+ },
+ "Corrençon-en-Vercors": {
+  "titre": "Corrençon ou Villard-de-Lans : où loger ?",
+  "intro": "Les deux villages partagent le même domaine alpin.",
+  "villages": [
+   {
+    "nom": "Corrençon-en-Vercors",
+    "alt": "environ 1 100 m",
+    "texte": "Village plus tranquille, porte des grands espaces sauvages, avec l'accès au domaine par le Clos de la Balme.",
+    "pour": "Calme, nature, ski de fond"
+   },
+   {
+    "nom": "Villard-de-Lans",
+    "alt": "1 050 m au bourg",
+    "texte": "Un bourg animé : commerces, vie à l'année, piscine et patinoire. Télécabine de Côte 2000 pour le ski.",
+    "pour": "Vie de village, non-skieurs"
+   }
+  ],
+  "apropos": "Voir aussi <a href=\"villard-de-lans.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Villard-de-Lans</a>.",
+  "balades": {
+   "resume": "Pour qui aime le calme et la forêt, c'est un très bel endroit sans les skis.",
+   "paysage": "Forêts du Vercors, aux portes de la réserve naturelle des Hauts-Plateaux.",
+   "liste": [
+    {
+     "nom": "Boucle de Malaterre",
+     "texte": "tout en forêt jusqu'à la cabane, en raquettes l'hiver ; on passe devant le vieux sapin Bellier."
+    },
+    {
+     "nom": "Vers Villard",
+     "texte": "des liaisons permettent de rejoindre le bourg et ses commerces."
+    }
+   ]
+  }
+ },
+ "Les 7 Laux": {
+  "titre": "Prapoutel, Pipay ou Le Pleynet ?",
+  "intro": "Les 7 Laux réunissent trois sites reliés, sur deux versants de Belledonne.",
+  "villages": [
+   {
+    "nom": "Prapoutel",
+    "alt": "1 350 m",
+    "texte": "Le pôle principal, avec résidences, commerces et écoles de ski ; soleil l'après-midi.",
+    "pour": "Familles"
+   },
+   {
+    "nom": "Pipay",
+    "alt": "environ 1 500 m",
+    "texte": "Site plus nature, en balcon sur la vallée du Grésivaudan.",
+    "pour": "Vue et ski sportif"
+   },
+   {
+    "nom": "Le Pleynet",
+    "alt": "1 450 m",
+    "texte": "Côté vallée du Haut-Bréda : plus intime et sauvage, soleil du matin.",
+    "pour": "Calme et grands espaces"
+   }
+  ],
+  "apropos": ""
+ },
+ "Chamrousse": {
+  "balades": {
+   "resume": "Très agréable sans les skis, avec des sentiers d'hiver entre les niveaux de la station.",
+   "paysage": "Massif de Belledonne, plateau de l'Arselle.",
+   "liste": [
+    {
+     "nom": "De Chamrousse 1650 à 1750",
+     "texte": "sentier facile et damé l'hiver ; retour possible en navette gratuite."
+    },
+    {
+     "nom": "Plateau de l'Arselle",
+     "texte": "promenade facile adaptée aux familles, vers le domaine nordique."
+    },
+    {
+     "nom": "Sentier du renard",
+     "texte": "parcours thématique avec jeu de piste pour les enfants."
+    }
+   ]
+  }
  }
 }
