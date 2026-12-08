@@ -21720,5 +21720,264 @@
     }
    ]
   }
+ },
+ "Spital am Pyhrn – Wurzeralm": {
+  "titre": "Au village ou sur l'alpage",
+  "intro": "Un funiculaire relie Spital am Pyhrn à la Wurzeralm : on dort au village, dans la vallée, ou directement là-haut.",
+  "villages": [
+   {
+    "nom": "Spital am Pyhrn",
+    "alt": "647 m",
+    "texte": "Village de montagne avec hôtels, auberges et maisons d'hôtes.",
+    "pour": "Non-skieurs, familles, vie de village",
+    "cadre": "Au pied des montagnes de la région Pyhrn-Priel.",
+    "acces": "Funiculaire de la Wurzeralm."
+   },
+   {
+    "nom": "Wurzeralm",
+    "alt": "environ 1450 m",
+    "texte": "Maisons d'alpage au bord de la piste, dont un hôtel de montagne à environ 150 m de l'arrivée du funiculaire.",
+    "pour": "Ski aux pieds, calme du soir",
+    "pistes": "Piste, téléski et jardin des neiges devant la porte.",
+    "cadre": "Au pied du Warscheneck.",
+    "acces": "Uniquement par le funiculaire (vérifier l'heure de la dernière montée) ; parking gratuit en bas."
+   }
+  ],
+  "balades": {
+   "resume": "Une nuit sur l'alpage offre le calme après la fermeture ; le village convient pour varier les sorties.",
+   "paysage": "Alpage en balcon sous le Warscheneck, dans la région Pyhrn-Priel.",
+   "liste": [
+    {
+     "nom": "Monter en funiculaire",
+     "texte": "La montée en quelques minutes ouvre l'accès aux promenades d'altitude."
+    },
+    {
+     "nom": "Itinéraire raquettes",
+     "texte": "Un parcours part de l'arrivée du funiculaire."
+    },
+    {
+     "nom": "Boucle du Teichlboden",
+     "texte": "Une sortie en raquettes appréciée sur l'alpage, à faire de préférence accompagnée."
+    },
+    {
+     "nom": "Auberges d'altitude",
+     "texte": "Refuges et restaurants pour la pause au chaud."
+    }
+   ]
+  }
+ },
+ "Obertraun – Krippenstein": {
+  "titre": "Au bord du lac de Hallstatt ou au sommet",
+  "intro": "Le téléphérique du Krippenstein part d'Obertraun : on dort dans la vallée ou tout en haut face au Dachstein.",
+  "villages": [
+   {
+    "nom": "Obertraun",
+    "alt": "514 m",
+    "texte": "Village au bord du lac de Hallstatt, point de départ du téléphérique.",
+    "pour": "Non-skieurs, découverte de la région",
+    "cadre": "Lac et parois du Dachstein, dans le paysage classé à l'UNESCO de Hallstatt-Dachstein.",
+    "services": "Espace enfants près de la gare de départ."
+   },
+   {
+    "nom": "Lodge du Krippenstein",
+    "alt": "environ 2060 m",
+    "texte": "Refuge confortable à deux minutes à pied de l'arrivée du téléphérique.",
+    "pour": "Freeriders, raquettes, lever de soleil",
+    "pistes": "Remontées juste à côté.",
+    "cadre": "Terrasse au soleil face au Dachstein ; plateforme des 5 Fingers à environ 20 minutes à pied.",
+    "services": "Raquettes prêtées aux hôtes.",
+    "acces": "Uniquement par le téléphérique."
+   }
+  ],
+  "balades": {
+   "resume": "Les non-skieurs montent en téléphérique pour le panorama ; sur le plateau, restez sur les itinéraires balisés et renseignez-vous sur la météo.",
+   "paysage": "Vaste plateau du Dachstein enneigé, avec vue plongeante sur le lac de Hallstatt.",
+   "liste": [
+    {
+     "nom": "5 Fingers en raquettes",
+     "texte": "Itinéraire facile d'environ 1 km, balisé, jusqu'à la célèbre plateforme panoramique."
+    },
+    {
+     "nom": "Spirale du patrimoine mondial",
+     "texte": "Autre courte promenade d'hiver sur le plateau."
+    },
+    {
+     "nom": "Dachstein Hai",
+     "texte": "Troisième petit parcours au départ du haut du téléphérique."
+    },
+    {
+     "nom": "Sorties guidées",
+     "texte": "Des randonnées en raquettes accompagnées sont proposées depuis Obertraun."
+    }
+   ]
+  }
+ },
+ "Les Bugnenets-Savagnières": {
+  "balades": {
+   "resume": "Logez à Saint-Imier (environ 6 km), au Pâquier (environ 3 km) ou en logement de vacances aux alentours, comme au Mont-Crosin. Un Snowbus dessert les pistes depuis Saint-Imier et Neuchâtel par le Val-de-Ruz.",
+   "paysage": "Versant nord du Chasseral : pistes entre les arbres et forêts du Jura.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Le secteur du Chasseral se prête aux sorties en raquettes."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Environ 30 km de pistes nordiques annoncés autour du domaine."
+    },
+    {
+     "nom": "Buvettes et restaurants",
+     "texte": "Plusieurs adresses au pied et sur les pistes pour accompagner les skieurs."
+    },
+    {
+     "nom": "Saint-Imier",
+     "texte": "Bourg tout proche avec commerces et magasins de sport."
+    }
+   ]
+  }
+ },
+ "Passo Maniva": {
+  "balades": {
+   "resume": "On peut dormir au col, au bord des pistes (chalet avec appartements et restaurant, hôtels-refuges). En hiver la route du col ne traverse pas : vérifiez si votre hébergement s'atteint côté Val Trompia (Collio) ou côté Val Sabbia (Bagolino).",
+   "paysage": "Hauteurs ensoleillées des Préalpes de Brescia, entre Val Trompia et Val Sabbia.",
+   "liste": [
+    {
+     "nom": "Route enneigée et luge",
+     "texte": "Près de l'hôtel Bonardi, une route damée pour des promenades panoramiques en raquettes et des descentes en luge, avec location sur place."
+    },
+    {
+     "nom": "Monte Dasdana et Colombine",
+     "texte": "La grande classique en raquettes, le long des pistes, avec un chalet-restaurant sur le parcours."
+    },
+    {
+     "nom": "Punta Auccia",
+     "texte": "Itinéraire panoramique sur d'anciens chemins militaires, quand l'enneigement et les conditions le permettent."
+    },
+    {
+     "nom": "Espace bob",
+     "texte": "Une piste de bobs et de luges amuse les enfants."
+    }
+   ]
+  }
+ },
+ "Lizzola": {
+  "titre": "Au village ou au refuge sur les pistes",
+  "intro": "Lizzola, hameau de Valbondione, se vit à pied : hôtel près des remontées ou nuit en refuge sur le domaine.",
+  "villages": [
+   {
+    "nom": "Lizzola village",
+    "alt": "1250 m",
+    "texte": "Village de montagne avec un hôtel familial à environ 200 m des remontées.",
+    "pour": "Familles, petit séjour à pied",
+    "pistes": "Remontées à quelques minutes à pied.",
+    "cadre": "Au cœur du parc des Alpes orobiques.",
+    "services": "Patinoire naturelle à la période de Noël.",
+    "acces": "Bus depuis Bergame vers Valbondione et Lizzola."
+   },
+   {
+    "nom": "Refuge Campel",
+    "alt": "environ 1500 m",
+    "texte": "Refuge avec chambres et restaurant, directement sur les pistes.",
+    "pour": "Skieurs, amateurs de refuge",
+    "pistes": "Sur le domaine.",
+    "cadre": "Tranquillité et large panorama.",
+    "services": "Location de raquettes.",
+    "acces": "En télésiège, ou à pied depuis Lizzola en 40 minutes à 1 heure."
+   }
+  ],
+  "balades": {
+   "resume": "Le village suffit pour tout faire à pied ; le refuge offre une soirée au calme en montagne.",
+   "paysage": "Alpes orobiques du haut Val Seriana, entre bois et sommets.",
+   "liste": [
+    {
+     "nom": "Montée au refuge Campel",
+     "texte": "Promenade facile mais en pente, environ 1,5 km et 250 m de montée ; avec de jeunes enfants, on peut monter en télésiège."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des parcours nature permettent d'admirer les sommets, selon les conditions."
+    },
+    {
+     "nom": "Refuge Mirtillo",
+     "texte": "Vers 2000 m, accessible à ski ou par les télésièges pour la pause avec vue."
+    },
+    {
+     "nom": "Patin à Noël",
+     "texte": "Patinoire en plein air pendant les fêtes."
+    }
+   ]
+  }
+ },
+ "Hochkössen": {
+  "balades": {
+   "resume": "Au pied de la télécabine : une pension, des appartements et une maison pour sportifs ; on peut aussi dormir sur le domaine à l'auberge Scheibenwald. Kössen et le Kaiserwinkl offrent un large choix d'hébergements.",
+   "paysage": "Vallée du Kaiserwinkl entourée du Kaisergebirge, avec une vue qui porte jusqu'au lac de Chiemsee.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver du Kaiserwinkl",
+     "texte": "Environ 80 km de promenades dégagées sont annoncés dans la région."
+    },
+    {
+     "nom": "Terrasse de la Bärenhütte",
+     "texte": "Près de l'arrivée de la télécabine, vue sur le Kaisergebirge, jeux pour enfants et spectacle des parapentes."
+    },
+    {
+     "nom": "Luge et snowtubing",
+     "texte": "Plusieurs possibilités dans la région, dont la Bacheralm à Gasteig/Kirchdorf."
+    },
+    {
+     "nom": "Centre de Kössen",
+     "texte": "Un village au cachet alpin pour flâner."
+    }
+   ]
+  }
+ },
+ "Filzmoos": {
+  "balades": {
+   "resume": "Au village, certains appartements donnent sur la piste et plusieurs hôtels ont des chemins d'hiver devant la porte ; un ski-bus gratuit dessert les remontées.",
+   "paysage": "Village au pied de la Bischofsmütze, forêts enneigées et alpages des Hofalmen.",
+   "liste": [
+    {
+     "nom": "Vers les Hofalmen",
+     "texte": "Chemin d'hiver surtout en forêt depuis le parking du péage : 1 à 1 h 30 pour environ 230 m de montée jusqu'aux auberges d'alpage."
+    },
+    {
+     "nom": "En traîneau à chevaux",
+     "texte": "La sortie emblématique, du village aux Hofalmen, sur réservation."
+    },
+    {
+     "nom": "Avent à la montagne",
+     "texte": "Marché de Noël au village, idylle de l'Avent au bord de l'Almsee et chemin de l'Avent à Neuberg (en saison)."
+    },
+    {
+     "nom": "Montgolfière et snowtubing",
+     "texte": "Vols en ballon, snowtubing et curling bavarois complètent le séjour."
+    }
+   ]
+  }
+ },
+ "Klippitztörl": {
+  "balades": {
+   "resume": "Beaucoup de chalets et maisons de vacances vers 1500–1600 m, certains au bord de la piste ou à quelques centaines de mètres des remontées, accessibles en voiture.",
+   "paysage": "Alpages et forêts de la Saualpe, côté ensoleillé de la Carinthie, avec vue sur le Lavanttal.",
+   "liste": [
+    {
+     "nom": "Chemin panoramique",
+     "texte": "Promenade d'hiver avec vue sur le Lavanttal."
+    },
+    {
+     "nom": "Raquettes balisées",
+     "texte": "Plusieurs circuits autour du domaine, dont un parcours découverte et le Kuhgraben."
+    },
+    {
+     "nom": "Luge de nuit",
+     "texte": "Piste naturelle éclairée d'environ 1,5 km, selon les jours d'ouverture."
+    },
+    {
+     "nom": "Sorties guidées",
+     "texte": "Des randonnées en raquettes accompagnées sont proposées."
+    }
+   ]
+  }
  }
 }
