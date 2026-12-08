@@ -24820,5 +24820,292 @@
     }
    ]
   }
+ },
+ "Borno": {
+  "titre": "Borno, la vallée de Lozio : où loger ?",
+  "intro": "Sur l'Altopiano del Sole, au-dessus du Val Camonica, Borno est le village de la station ; la vallée de Lozio, sur le même plateau, offre une adresse encore plus paisible.",
+  "villages": [
+   {
+    "nom": "Borno",
+    "alt": "912 m",
+    "texte": "Le village de montagne de la station, avec hôtels, meublés et appartements. Les remontées du Monte Altissimo se trouvent à environ 2,5 km du centre.",
+    "pour": "Ceux qui veulent un village et ses services",
+    "pistes": "Remontées à environ 2,5 km du centre ; domaine au milieu d'une forêt de sapins.",
+    "cadre": "Sur l'Altopiano del Sole, entre Monte Altissimo et Pizzo Camino."
+   },
+   {
+    "nom": "Vallée de Lozio",
+    "alt": "",
+    "texte": "Petite vallée tranquille, avec des hameaux comme Laveno, au pied du massif de la Concarena. Lozio est présenté comme le premier « village d'alpinistes » (Bergsteigerdorf) de Lombardie.",
+    "pour": "Amateurs de calme et de nature",
+    "cadre": "Hameaux face à la Concarena."
+   }
+  ],
+  "balades": {
+   "resume": "Borno convient pour loger au village et rejoindre en quelques minutes les pistes ; la vallée de Lozio est un choix plus au calme.",
+   "paysage": "Plateau ensoleillé du Val Camonica, forêts de sapins et sommets des Préalpes bergamasques.",
+   "liste": [
+    {
+     "nom": "Pratolungo à raquettes",
+     "texte": "Depuis les abords de Borno, un parcours à raquettes monte jusqu'à Pratolungo et au refuge Lorenzini."
+    },
+    {
+     "nom": "Sorties à raquettes",
+     "texte": "Plusieurs autres itinéraires sont proposés autour de la station."
+    },
+    {
+     "nom": "Patin à glace",
+     "texte": "La station dispose d'une patinoire."
+    },
+    {
+     "nom": "Ski de randonnée",
+     "texte": "Possible quand les conditions le permettent."
+    }
+   ]
+  }
+ },
+ "Ramsau am Dachstein – Rittisberg": {
+  "titre": "Près du Rittisberg ou sur le plateau : où loger ?",
+  "intro": "Ramsau s'étale sur un plateau ensoleillé face au Dachstein. On peut loger tout près du Rittisberg, la montagne des familles, ou ailleurs sur le plateau, près des pistes de fond et des chemins d'hiver.",
+  "villages": [
+   {
+    "nom": "Près du Rittisberg",
+    "alt": "",
+    "texte": "Hôtels, pensions et appartements à quelques minutes des pistes familiales, avec école de ski, remontée d'apprentissage et l'univers enfants « Kali » à proximité.",
+    "pour": "Familles et débutants",
+    "pistes": "Certaines adresses sont à environ 5 minutes à pied des remontées.",
+    "soleil": "Station réputée ensoleillée."
+   },
+   {
+    "nom": "Ailleurs sur le plateau",
+    "alt": "",
+    "texte": "Un habitat dispersé, calme, où de nombreux hébergements donnent directement sur les chemins d'hiver ou les pistes de fond ; un skibus relie les domaines.",
+    "pour": "Fondeurs, marcheurs, séjours au calme",
+    "cadre": "Vue sur le Dachstein et les Tauern de Schladming.",
+    "acces": "Skibus ; sa distance à l'hébergement est à vérifier à la réservation."
+   }
+  ],
+  "balades": {
+   "resume": "Pour des vacances avec de jeunes enfants, viser les abords du Rittisberg ; pour marcher ou faire du fond depuis la porte, un hébergement au bord des chemins du plateau.",
+   "paysage": "Large plateau ensoleillé au pied du massif du Dachstein, haut lieu du ski nordique.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Un réseau d'environ 70 km de chemins de randonnée hivernale."
+    },
+    {
+     "nom": "Sonnenloipe",
+     "texte": "La piste de fond « du soleil » passe au pied de plusieurs hébergements."
+    },
+    {
+     "nom": "Luge au Rittisberg",
+     "texte": "Des descentes en luge pour toute la famille."
+    },
+    {
+     "nom": "Glacier du Dachstein",
+     "texte": "Une excursion panoramique depuis la région."
+    }
+   ]
+  }
+ },
+ "Arnoldstein – Dreiländereck": {
+  "balades": {
+   "resume": "On loge dans la vallée, à Arnoldstein, Seltschach ou dans les environs (pensions, chambres d'hôtes, maisons et appartements de vacances), puis on monte à la montagne des trois frontières.",
+   "paysage": "Panorama à 360° sur les Alpes juliennes et le Dobratsch, au point de rencontre de l'Autriche, de l'Italie et de la Slovénie.",
+   "liste": [
+    {
+     "nom": "Depuis la gare d'arrivée",
+     "texte": "Randonnées hivernales et sorties à raquettes en altitude."
+    },
+    {
+     "nom": "Luge jusqu'en vallée",
+     "texte": "Une piste de luge naturelle d'environ 8 km redescend de la montagne."
+    },
+    {
+     "nom": "Patinoire panoramique",
+     "texte": "L'office de tourisme annonce une patinoire à côté de la gare d'arrivée."
+    },
+    {
+     "nom": "Ski de fond à Seltschach",
+     "texte": "Une piste de fond en vallée, et des soirées ski de randonnée le jeudi."
+    }
+   ]
+  }
+ },
+ "Rogla": {
+  "titre": "Sur le plateau de Rogla ou en bas à Zreče : où loger ?",
+  "intro": "Rogla permet de loger à 1500 m, au bord des pistes et des forêts du Pohorje. En contrebas, la petite ville de Zreče est une autre base possible.",
+  "villages": [
+   {
+    "nom": "Rogla",
+    "alt": "1517 m",
+    "texte": "Hôtels et appartements sur le plateau, tout près des pistes. L'hôtel Rogla propose piscine intérieure et sauna avec vue sur les forêts.",
+    "pour": "Séjours skis aux pieds, familles, non-skieurs",
+    "pistes": "Hôtels à quelques pas des pistes.",
+    "cadre": "Au cœur des forêts du Pohorje.",
+    "services": "Piscine, saunas, centre sportif d'altitude."
+   },
+   {
+    "nom": "Zreče",
+    "alt": "",
+    "texte": "La ville en contrebas, avec des hébergements tournés vers la détente comme l'hôtel Dobrava et sa piscine.",
+    "pour": "Ceux qui préfèrent séjourner en vallée"
+   }
+  ],
+  "balades": {
+   "resume": "Le plateau est idéal pour tout faire à pied depuis l'hôtel ; Zreče convient à un séjour plus détente en vallée.",
+   "paysage": "Plateau boisé du Pohorje, avec forêts d'épicéas à perte de vue.",
+   "liste": [
+    {
+     "nom": "Sentier dans les cimes",
+     "texte": "Une passerelle en bois à hauteur d'arbres mène à une tour panoramique de 37 m."
+    },
+    {
+     "nom": "Lacs de Lovrenc",
+     "texte": "Sortie à pied ou à raquettes vers les lacs, selon l'enneigement."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une piste de 1,4 km qui part du haut du domaine."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Plus de 20 km de pistes de fond aménagées."
+    }
+   ]
+  }
+ },
+ "Kranzberg (Mittenwald)": {
+  "balades": {
+   "resume": "On loge à Mittenwald, village des luthiers aux façades peintes, et l'on rejoint le télésiège du Kranzberg ; en altitude, l'auberge St. Anton offre une belle halte.",
+   "paysage": "Montagne boisée face au massif du Karwendel, avec des lacs à proximité.",
+   "liste": [
+    {
+     "nom": "Montée à St. Anton",
+     "texte": "Un chemin d'hiver part de la station aval vers l'auberge St. Anton (environ 1250 m) et sa terrasse face au Karwendel."
+    },
+    {
+     "nom": "Sommet du Hoher Kranzberg",
+     "texte": "Poursuite jusqu'au sommet (1391 m), avec descente possible par la forêt vers le Lautersee."
+    },
+    {
+     "nom": "Lautersee et Ferchensee",
+     "texte": "Des balades en pleine nature autour des deux lacs."
+    },
+    {
+     "nom": "Korbinianhütte",
+     "texte": "Un itinéraire d'hiver passe par ce refuge, vers la Wildenseehütte."
+    }
+   ]
+  }
+ },
+ "Mottarone": {
+  "titre": "Au sommet ou au bord du lac : où loger ?",
+  "intro": "Entre lac Majeur et lac d'Orta, on peut dormir au sommet du Mottarone ou en bas, par exemple à Stresa. La montée se fait en voiture ou en bus : le téléphérique de Stresa n'est pas en service.",
+  "villages": [
+   {
+    "nom": "Sommet du Mottarone",
+    "alt": "1450 m",
+    "texte": "De petits hôtels au sommet, comme l'Albergo Casa della Neve avec sa terrasse ensoleillée.",
+    "pour": "Dormir près de la neige et profiter de la vue",
+    "pistes": "À côté des remontées et de l'école de ski.",
+    "soleil": "Terrasse ensoleillée en journée."
+   },
+   {
+    "nom": "Stresa et le lac Majeur",
+    "alt": "",
+    "texte": "Station lacustre réputée, offrant un large choix d'hébergements, pour combiner neige et bord de lac.",
+    "pour": "Séjours mixtes et non-skieurs",
+    "acces": "Montée par la route (voiture ou bus) ; vérifier l'état de la route et l'équipement hiver."
+   }
+  ],
+  "balades": {
+   "resume": "Dormir au sommet pour être sur la neige tôt le matin, ou au bord du lac pour varier les plaisirs.",
+   "paysage": "Vue remarquable sur les lacs et la chaîne des Alpes.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Des sentiers à parcourir à raquettes, avec location sur place et des sorties nocturnes proposées."
+    },
+    {
+     "nom": "Madonnina du Mottarone",
+     "texte": "Un exemple de sentier balisé praticable l'hiver avec des raquettes."
+    },
+    {
+     "nom": "Bob et luge",
+     "texte": "Des activités de glisse pour ceux qui ne skient pas."
+    },
+    {
+     "nom": "Alpyland",
+     "texte": "Une luge sur rails d'environ 1,2 km, selon l'ouverture."
+    }
+   ]
+  }
+ },
+ "Spiazzi di Gromo": {
+  "titre": "Spiazzi, au pied des pistes, ou Gromo : où loger ?",
+  "intro": "La station se trouve au hameau de Boario Spiazzi, entouré de sapins. En vallée, le bourg médiéval de Gromo offre une autre ambiance.",
+  "villages": [
+   {
+    "nom": "Boario Spiazzi",
+    "alt": "1200 m",
+    "texte": "Hôtels, chalets et chambres d'hôtes près des remontées, dans le parc des Préalpes Orobie. L'hôtel Vittoria est à deux pas des pistes ; l'hôtel Spiazzi est au calme, contre la pinède.",
+    "pour": "Familles et amateurs de neige",
+    "pistes": "Certaines adresses à deux pas des remontées.",
+    "cadre": "Grande forêt de sapins."
+   },
+   {
+    "nom": "Gromo",
+    "alt": "",
+    "texte": "Bourg médiéval du Val Seriana, en contrebas de la station.",
+    "pour": "Ceux qui aiment les vieux villages"
+   }
+  ],
+  "balades": {
+   "resume": "Loger à Spiazzi pour partir à pied vers la neige ; à Gromo pour le charme du bourg.",
+   "paysage": "Forêts de sapins sous les sommets du Timogno et du Redondo.",
+   "liste": [
+    {
+     "nom": "Itinéraires à raquettes",
+     "texte": "Deux parcours dédiés, selon l'enneigement."
+    },
+    {
+     "nom": "Rifugio Vodala",
+     "texte": "Refuge à 1750 m à l'arrivée du télésiège, avec une vue dégagée et un banc géant."
+    },
+    {
+     "nom": "Soirées au refuge",
+     "texte": "Des ouvertures en soirée certains jours de semaine ; se renseigner."
+    },
+    {
+     "nom": "Monte Timogno",
+     "texte": "Montée prisée des randonneurs à skis ; la fin est raide et demande une neige sûre."
+    }
+   ]
+  }
+ },
+ "Hirschegg – Salzstiegl": {
+  "balades": {
+   "resume": "Le gîte-auberge Moasterhaus (38 chambres) est juste à côté des pistes : sauna, bain de vapeur, quilles, fléchettes et ping-pong, avec école de ski et location sur place.",
+   "paysage": "Montagnes de Styrie occidentale, au calme, avec de beaux panoramas.",
+   "liste": [
+    {
+     "nom": "Piste de luge éclairée",
+     "texte": "Environ 2 km, avec un taxi-luge ou la montée à pied."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des paysages d'hiver paisibles à découvrir autour du domaine."
+    },
+    {
+     "nom": "Ski de randonnée",
+     "texte": "Une autre façon d'explorer les environs."
+    },
+    {
+     "nom": "Terrasse et auberge",
+     "texte": "Une halte avec cuisine régionale au bord des pistes."
+    }
+   ]
+  }
  }
 }
