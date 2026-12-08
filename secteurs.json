@@ -15964,5 +15964,245 @@
     }
    ]
   }
+ },
+ "Aprica": {
+  "balades": {
+   "resume": "Station-village étirée sur un col : choisissez votre adresse selon le secteur de ski ; près des Campetti, c'est très pratique avec de jeunes débutants.",
+   "paysage": "Le parc des Orobie, entre Valteline et Val Camonica.",
+   "liste": [
+    {
+     "nom": "Contrade",
+     "texte": "Les vieux quartiers de Santa Maria, Dosso et San Pietro, avec peintures et parcours thématiques."
+    },
+    {
+     "nom": "Église San Pietro",
+     "texte": "Patrimoine ancien à découvrir."
+    },
+    {
+     "nom": "Musées",
+     "texte": "Musée du ski et de la montagne (vérifier les horaires)."
+    },
+    {
+     "nom": "Promenades",
+     "texte": "Balades panoramiques autour du village."
+    }
+   ]
+  }
+ },
+ "Carezza": {
+  "titre": "Nova Levante ou Passo Costalunga ?",
+  "intro": "Le village avec sa télécabine, ou l'altitude près du lac.",
+  "villages": [
+   {
+    "nom": "Nova Levante",
+    "alt": "1182 m",
+    "texte": "Village de la Val d'Ega avec services et télécabine vers le domaine.",
+    "pour": "Vie de village",
+    "services": "Hôtels, commerces",
+    "acces": "Télécabine, bus"
+   },
+   {
+    "nom": "Passo Costalunga et Carezza",
+    "alt": "env. 1600-1750 m",
+    "texte": "Hôtels en altitude, près des pistes et du lac de Carezza.",
+    "pour": "Neige à la porte et panorama",
+    "pistes": "Selon l'adresse",
+    "cadre": "Catinaccio et Latemar",
+    "acces": "Bus"
+   }
+  ],
+  "balades": {
+   "resume": "Des promenades d'hiver parmi les plus jolies des Dolomites.",
+   "paysage": "Le lac de Carezza devant le Latemar et le Catinaccio.",
+   "liste": [
+    {
+     "nom": "Tour du lac",
+     "texte": "Balade d'environ une heure."
+    },
+    {
+     "nom": "Passo Costalunga – lac",
+     "texte": "Environ 4,7 km à travers la forêt, surtout en descente."
+    },
+    {
+     "nom": "Malga Stadl Alm",
+     "texte": "Sentier préparé en forêt avec vue."
+    },
+    {
+     "nom": "Nova Levante – lac",
+     "texte": "Montée douce par le chemin d'hiver."
+    }
+   ]
+  }
+ },
+ "Kreischberg": {
+  "titre": "Au pied des pistes, au village ou à Murau ?",
+  "intro": "Des adresses skis aux pieds, un village calme et une ville toute proche.",
+  "villages": [
+   {
+    "nom": "Pied du Kreischberg",
+    "alt": "env. 870 m",
+    "texte": "Chalets et appartements à côté de la télécabine, dont certains avec piscine ou sauna.",
+    "pour": "Skier à la porte",
+    "pistes": "Au bord des pistes selon l'adresse"
+   },
+   {
+    "nom": "St. Georgen am Kreischberg",
+    "alt": "",
+    "texte": "Village paisible à environ 1 km, avec pensions et appartements.",
+    "pour": "Calme et convivialité",
+    "services": "Pensions, restaurants",
+    "acces": "Skibus, à pied selon l'adresse"
+   },
+   {
+    "nom": "Murau",
+    "alt": "",
+    "texte": "Ville ancienne voisine, avec commerces.",
+    "pour": "Vie en ville",
+    "services": "Commerces, restaurants, hôtels",
+    "acces": "Route, skibus"
+   }
+  ],
+  "balades": {
+   "resume": "Détente et vieille ville à deux pas.",
+   "paysage": "La vallée de la Mur, en Styrie.",
+   "liste": [
+    {
+     "nom": "Murau",
+     "texte": "Flânerie dans la vieille ville."
+    },
+    {
+     "nom": "Bien-être",
+     "texte": "Piscine et saunas dans certaines résidences."
+    },
+    {
+     "nom": "Chemins",
+     "texte": "Balades dans la vallée."
+    },
+    {
+     "nom": "Frauenalpe",
+     "texte": "Petit domaine voisin."
+    }
+   ]
+  }
+ },
+ "Sansicario": {
+  "balades": {
+   "resume": "Station compacte à 1700 m : à Sansicario Alto, commerces et départs de remontées sont réunis, avec des adresses skis aux pieds ; d'autres hôtels proposent une navette. Cesana, en bas, offre l'ambiance de village avec télécabine.",
+   "paysage": "La haute vallée de Suse au cœur de la Voie lactée.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties autour de Cesana, notamment vers le Lago Nero."
+    },
+    {
+     "nom": "Cesana",
+     "texte": "Village à découvrir."
+    },
+    {
+     "nom": "Fond",
+     "texte": "Quelques kilomètres de pistes dans le secteur."
+    },
+    {
+     "nom": "Détente",
+     "texte": "Sauna et hammam dans certains hôtels."
+    }
+   ]
+  }
+ },
+ "Klausberg": {
+  "balades": {
+   "resume": "On loge à Cadipietra (Steinhaus) : de nombreuses adresses, des fermes aux hôtels avec spa, sont à quelques minutes à pied de la télécabine.",
+   "paysage": "La vallée Aurina, au nord du Haut-Adige.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Promenades depuis le village."
+    },
+    {
+     "nom": "Centre historique",
+     "texte": "Le vieux noyau de Cadipietra."
+    },
+    {
+     "nom": "Bien-être",
+     "texte": "Grands espaces aquatiques et wellness dans plusieurs hôtels."
+    },
+    {
+     "nom": "Vallée",
+     "texte": "Excursions vers les villages voisins."
+    }
+   ]
+  }
+ },
+ "Turracher Höhe": {
+  "balades": {
+   "resume": "Un col-station autour d'un lac : de nombreux hôtels et appartements sont skis aux pieds, avec commerces et école de ski tout près.",
+   "paysage": "Le lac gelé, les forêts d'aroles et les Nockberge.",
+   "liste": [
+    {
+     "nom": "Autour du lac",
+     "texte": "Chemins d'hiver faciles."
+    },
+    {
+     "nom": "Nocky Flitzer",
+     "texte": "Luge sur rail d'environ 1,6 km à travers la forêt."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties guidées dans les aroles."
+    },
+    {
+     "nom": "Fond et patin",
+     "texte": "Pistes en altitude et patinage naturel selon les conditions."
+    }
+   ]
+  }
+ },
+ "Leysin": {
+  "balades": {
+   "resume": "Station en terrasse desservie par le train depuis Aigle : le haut (Feydey) rapproche des pistes, le village offre commerces et services.",
+   "paysage": "Un balcon ensoleillé face aux montagnes.",
+   "liste": [
+    {
+     "nom": "Tobogganing Park",
+     "texte": "Descentes en bouée, une attraction phare (saisonnière)."
+    },
+    {
+     "nom": "La Berneuse",
+     "texte": "Montée en télécabine et restaurant tournant Le Kuklos."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Pentes dédiées près de la patinoire et à Plan Praz."
+    },
+    {
+     "nom": "Patinoire",
+     "texte": "Loisir apprécié en famille."
+    }
+   ]
+  }
+ },
+ "Jakobshorn (Davos)": {
+  "balades": {
+   "resume": "Pour ce secteur, logez à Davos Platz : le téléphérique part près de la gare, avec hôtels, commerces et vie du soir à proximité.",
+   "paysage": "La vallée de Davos entourée de sommets.",
+   "liste": [
+    {
+     "nom": "Chemins du Jakobshorn",
+     "texte": "Environ 11 km de chemins, dont le tour du lac Fuxä."
+    },
+    {
+     "nom": "Hohe Promenade",
+     "texte": "Balade très appréciée au-dessus de la ville."
+    },
+    {
+     "nom": "Schatzalp",
+     "texte": "Montée en funiculaire et descente à pied d'environ une heure."
+    },
+    {
+     "nom": "Jschalp",
+     "texte": "Halte accessible sans skis à la station intermédiaire."
+    }
+   ]
+  }
  }
 }
