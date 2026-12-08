@@ -15371,5 +15371,297 @@
     }
    ]
   }
+ },
+ "Schöneben – Haideralm": {
+  "titre": "Resia ou San Valentino ?",
+  "intro": "Deux villages du col de Resia, entre lacs et pistes.",
+  "villages": [
+   {
+    "nom": "Resia (Reschen)",
+    "alt": "env. 1500 m",
+    "texte": "Village près du lac de Resia, au plus près du secteur de Schöneben.",
+    "pour": "Lac et ski",
+    "cadre": "Lac de Resia",
+    "services": "Hôtels, appartements"
+   },
+   {
+    "nom": "San Valentino alla Muta",
+    "alt": "env. 1470 m",
+    "texte": "Village au bord du lac de la Muta, d'où l'on monte directement à la Haideralm ; quelques adresses sont au bord des pistes.",
+    "pour": "Départ depuis le village",
+    "pistes": "Selon l'adresse",
+    "cadre": "Entre deux lacs",
+    "acces": "Haideralmbahn"
+   },
+   {
+    "nom": "Curon (Graun)",
+    "alt": "",
+    "texte": "Village au bord du lac, à l'entrée de la Vallelunga, avec skibus depuis certains hôtels.",
+    "pour": "Calme et vallée sauvage",
+    "cadre": "Clocher dans le lac",
+    "acces": "Skibus"
+   }
+  ],
+  "balades": {
+   "resume": "Des paysages uniques autour du clocher englouti.",
+   "paysage": "Le lac de Resia au pied des montagnes du Haut-Adige.",
+   "liste": [
+    {
+     "nom": "Clocher de Curon",
+     "texte": "Image emblématique ; l'accès sur la glace dépend strictement des conditions officielles."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Promenades autour de Resia."
+    },
+    {
+     "nom": "Fond",
+     "texte": "Pistes entre Curon et San Valentino."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties accompagnées en saison."
+    }
+   ]
+  }
+ },
+ "Plose": {
+  "titre": "Sant'Andrea ou Bressanone ?",
+  "intro": "Au pied de la télécabine, ou dans une belle ville historique.",
+  "villages": [
+   {
+    "nom": "Sant'Andrea (St. Andrä)",
+    "alt": "env. 1050 m",
+    "texte": "Village ensoleillé au départ de la télécabine, avec hôtels et fermes.",
+    "pour": "Être au pied des remontées",
+    "cadre": "Balcon au-dessus de la vallée",
+    "acces": "Télécabine de la Plose"
+   },
+   {
+    "nom": "Bressanone",
+    "alt": "",
+    "texte": "Ville historique avec boutiques, restaurants et large choix d'hébergements ; skibus vers la télécabine.",
+    "pour": "Vie en ville et culture",
+    "services": "Commerces, restaurants, hôtels",
+    "acces": "Skibus"
+   },
+   {
+    "nom": "En altitude",
+    "alt": "",
+    "texte": "Quelques adresses et refuges avec chambres au cœur du domaine.",
+    "pour": "Nuit sur la montagne",
+    "pistes": "Sur les pistes",
+    "cadre": "Vue sur les Dolomites"
+   }
+  ],
+  "balades": {
+   "resume": "Une montagne ensoleillée idéale pour marcher et luger.",
+   "paysage": "Vue sur les Dolomites, dont les Odle.",
+   "liste": [
+    {
+     "nom": "RudiRun",
+     "texte": "Très longue piste de luge depuis le haut de la télécabine."
+    },
+    {
+     "nom": "Rossalm",
+     "texte": "Balade en direction du refuge, praticable en luge."
+    },
+    {
+     "nom": "Sentiers d'hiver",
+     "texte": "Environ 12 km de chemins préparés."
+    },
+    {
+     "nom": "Bressanone",
+     "texte": "Visite de la vieille ville."
+    }
+   ]
+  }
+ },
+ "See": {
+  "balades": {
+   "resume": "Village du Paznaun à taille humaine : plusieurs hôtels du centre sont à quelques minutes à pied de la télécabine, certains avec spa et ski aux pieds.",
+   "paysage": "L'entrée de la vallée du Paznaun, au Tyrol.",
+   "liste": [
+    {
+     "nom": "Luge de nuit",
+     "texte": "Piste naturelle éclairée d'environ 6 km."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Promenades autour de See et vers Kappl."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties dans la nature."
+    },
+    {
+     "nom": "Bien-être",
+     "texte": "Espaces wellness dans plusieurs hôtels."
+    }
+   ]
+  }
+ },
+ "Dorfgastein": {
+  "balades": {
+   "resume": "Village paisible de la vallée de Gastein : fermes, pensions et appartements, certains à quelques centaines de mètres de la télécabine du Fulseck.",
+   "paysage": "La vallée de Gastein entre forêts, alpages et sommets.",
+   "liste": [
+    {
+     "nom": "Crête du Fulseck",
+     "texte": "Chemin panoramique d'hiver, accès en télécabine."
+    },
+    {
+     "nom": "Solarbad",
+     "texte": "Bassins chauffés et saunas au village (vérifier l'ouverture selon la période)."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Descentes, y compris en soirée selon l'ouverture."
+    },
+    {
+     "nom": "En vallée",
+     "texte": "Fond, raquettes et traîneaux à chevaux."
+    }
+   ]
+  }
+ },
+ "Großarl": {
+  "titre": "Großarl ou Hüttschlag ?",
+  "intro": "La vallée des alpages : le village animé, ou son voisin tout au fond.",
+  "villages": [
+   {
+    "nom": "Großarl",
+    "alt": "924 m",
+    "texte": "Village principal, avec des hôtels à quelques pas de la télécabine Panoramabahn.",
+    "pour": "Skier depuis le village",
+    "pistes": "Selon l'adresse",
+    "services": "Hôtels, commerces, restaurants",
+    "acces": "Panoramabahn"
+   },
+   {
+    "nom": "Hüttschlag",
+    "alt": "env. 1030 m",
+    "texte": "Village tranquille aux portes du parc national des Hohe Tauern, relié par skibus gratuit.",
+    "pour": "Le calme et la nature",
+    "cadre": "Fond de vallée",
+    "acces": "Skibus"
+   }
+  ],
+  "balades": {
+   "resume": "Très riche sans skis : plusieurs dizaines de kilomètres de chemins d'hiver annoncés.",
+   "paysage": "La vallée des alpages et le parc national des Hohe Tauern.",
+   "liste": [
+    {
+     "nom": "Le long de la Großarler Ache",
+     "texte": "Promenades dégagées en vallée."
+    },
+    {
+     "nom": "Traîneau à chevaux",
+     "texte": "Jusqu'au fond de vallée de Hüttschlag."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Itinéraires balisés."
+    },
+    {
+     "nom": "Fond",
+     "texte": "Environ 25 km de pistes annoncées."
+    }
+   ]
+  }
+ },
+ "Mellau": {
+  "balades": {
+   "resume": "Village du Bregenzerwald au départ de la Mellaubahn : appartements et hôtels dans le centre, certains avec piscine, et skibus.",
+   "paysage": "Le Bregenzerwald au pied de la Kanisfluh.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Parcours balisés avec haltes gourmandes."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties guidées proposées chaque semaine."
+    },
+    {
+     "nom": "Fond et luge",
+     "texte": "Plaisirs de neige en vallée."
+    },
+    {
+     "nom": "Enfants",
+     "texte": "Garderie en haut de la télécabine pour les petits qui ne skient pas."
+    }
+   ]
+  }
+ },
+ "Evolène": {
+  "titre": "Evolène, Les Haudères ou les villages en balcon ?",
+  "intro": "Des villages valaisans authentiques répartis dans le Val d'Hérens.",
+  "villages": [
+   {
+    "nom": "Evolène",
+    "alt": "1370 m",
+    "texte": "Village traditionnel aux vieux chalets, avec commerces.",
+    "pour": "Authenticité et services",
+    "cadre": "Face à la Dent Blanche",
+    "acces": "Car postal depuis Sion"
+   },
+   {
+    "nom": "Les Haudères",
+    "alt": "",
+    "texte": "Village du fond de vallée, avec hôtels, gîtes et petit téléski pour débuter.",
+    "pour": "Familles et fond",
+    "services": "Hébergements"
+   },
+   {
+    "nom": "La Sage, Villaz et La Forclaz",
+    "alt": "",
+    "texte": "Villages perchés sur Les Rocs, ensoleillés, avec une vue superbe.",
+    "pour": "Panorama et calme",
+    "cadre": "Balcon au-dessus de la vallée"
+   }
+  ],
+  "balades": {
+   "resume": "Un paradis pour les marcheurs, fondeurs et amateurs de raquettes.",
+   "paysage": "Le Val d'Hérens et ses mélèzes.",
+   "liste": [
+    {
+     "nom": "Evolène – Les Haudères",
+     "texte": "Marche ou ski de fond entre les deux villages."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Plusieurs sentiers balisés, dont les traces d'animaux."
+    },
+    {
+     "nom": "Arolla",
+     "texte": "Excursion en haute montagne."
+    },
+    {
+     "nom": "Villages",
+     "texte": "Flânerie entre les maisons anciennes."
+    }
+   ]
+  }
+ },
+ "Axamer Lizum": {
+  "balades": {
+   "resume": "Deux choix : quelques hôtels sur le plateau, au bord des pistes, pour chausser à la porte ; ou le village d'Axams, à une dizaine de minutes, avec ses commerces. Une navette relie aussi Innsbruck les jours d'exploitation.",
+   "paysage": "Un plateau de haute montagne au-dessus d'Innsbruck.",
+   "liste": [
+    {
+     "nom": "Innsbruck",
+     "texte": "Vieille ville et musées à proximité."
+    },
+    {
+     "nom": "Panorama",
+     "texte": "Les montagnes du Tyrol depuis le plateau."
+    },
+    {
+     "nom": "Histoire olympique",
+     "texte": "Site des épreuves de ski alpin de 1964 et 1976."
+    }
+   ]
+  }
  }
 }
