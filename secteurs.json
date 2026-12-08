@@ -13786,5 +13786,350 @@
     }
    ]
   }
+ },
+ "Savognin": {
+  "titre": "Savognin ou un village voisin ?",
+  "intro": "Au pied des remontées, ou dans l'un des villages tranquilles du Val Surses.",
+  "villages": [
+   {
+    "nom": "Savognin",
+    "alt": "1210 m",
+    "texte": "Le village principal, avec le départ de la télécabine, les services et le lac Barnagn.",
+    "pour": "Tout avoir à portée de main",
+    "cadre": "Dans le parc naturel Ela",
+    "services": "Commerces, restaurants, hôtels",
+    "acces": "Télécabine, car postal"
+   },
+   {
+    "nom": "Cunter et Riom",
+    "alt": "",
+    "texte": "Villages voisins au charme préservé ; à Cunter, certaines adresses sont à quelques pas des remontées.",
+    "pour": "Le calme et le caractère",
+    "cadre": "Villages des Grisons",
+    "acces": "Car postal, chemins d'hiver"
+   }
+  ],
+  "balades": {
+   "resume": "De belles marches d'hiver, avec ou sans remontée, et de la luge.",
+   "paysage": "Le Val Surses et les sommets du parc Ela.",
+   "liste": [
+    {
+     "nom": "Panoramaweg Somtgant",
+     "texte": "Montée en télécabine puis chemin en balcon vers Radons ou Tigignas."
+    },
+    {
+     "nom": "Boucle des villages",
+     "texte": "Savognin, Cunter, Salouf et Riom : environ 11 km, passages ensoleillés."
+    },
+    {
+     "nom": "Savognin – Tinizong",
+     "texte": "Marche facile d'environ 5 km le long de la rivière Julia."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Descente depuis Somtgant vers Tigignas et Savognin."
+    }
+   ]
+  }
+ },
+ "Pila": {
+  "titre": "Pila ou la ville d'Aoste ?",
+  "intro": "Dormir skis aux pieds en altitude, ou en ville avec les pistes au bout de la télécabine.",
+  "villages": [
+   {
+    "nom": "Pila",
+    "alt": "1800 m",
+    "texte": "Station entre sapins et mélèzes, où la plupart des hébergements se rejoignent à skis.",
+    "pour": "Le ski aux pieds et les familles",
+    "pistes": "Ski aux pieds fréquent",
+    "cadre": "Balcon face au Mont Blanc, au Grand Combin et au Cervin",
+    "services": "Hôtels, location, écoles de ski"
+   },
+   {
+    "nom": "Aoste",
+    "alt": "",
+    "texte": "Ville d'art et de commerces ; la télécabine, près de la gare, monte à Pila en 18 minutes.",
+    "pour": "Skier et visiter",
+    "cadre": "Centre ancien et piéton",
+    "services": "Boutiques, restaurants, patrimoine",
+    "acces": "Télécabine Aoste – Pila"
+   }
+  ],
+  "balades": {
+   "resume": "Même sans skis, on profite de la montagne et d'une vraie ville.",
+   "paysage": "Les plus hauts sommets des Alpes en toile de fond.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Itinéraires dédiés autour de la station."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Espace pour les plus jeunes."
+    },
+    {
+     "nom": "Refuges",
+     "texte": "Pauses gourmandes en altitude."
+    },
+    {
+     "nom": "Aoste",
+     "texte": "Cathédrale, vestiges romains et ruelles commerçantes, accessibles en télécabine."
+    }
+   ]
+  }
+ },
+ "Courmayeur": {
+  "titre": "Le centre, Dolonne ou Entrèves ?",
+  "intro": "L'élégance du bourg, le charme d'un hameau face aux pistes ou le pied du Skyway.",
+  "villages": [
+   {
+    "nom": "Courmayeur centre",
+    "alt": "1224 m",
+    "texte": "Rue piétonne, boutiques et tables réputées, près du téléphérique.",
+    "pour": "L'ambiance et le shopping",
+    "services": "Commerces, restaurants, vie en soirée",
+    "acces": "Téléphérique, navettes"
+   },
+   {
+    "nom": "Dolonne",
+    "alt": "",
+    "texte": "Hameau de caractère à moins d'un kilomètre du centre, avec télécabine et des adresses en bas des pistes.",
+    "pour": "Familles et accès aux pistes",
+    "pistes": "Certaines adresses au pied des pistes",
+    "cadre": "Calme",
+    "acces": "Télécabine de Dolonne"
+   },
+   {
+    "nom": "Entrèves",
+    "alt": "env. 1300 m",
+    "texte": "Village au pied du Mont Blanc, d'où part le Skyway, à l'entrée du Val Ferret.",
+    "pour": "La montagne et le panorama",
+    "cadre": "Tranquille, face aux glaciers",
+    "acces": "Navettes, voiture"
+   }
+  ],
+  "balades": {
+   "resume": "L'une des destinations les plus agréables pour ceux qui ne skient pas.",
+   "paysage": "Le massif du Mont Blanc vu au plus près.",
+   "liste": [
+    {
+     "nom": "Skyway Monte Bianco",
+     "texte": "Téléphérique aux cabines tournantes jusqu'à la pointe Helbronner, 3466 m ; prévoir des vêtements chauds."
+    },
+    {
+     "nom": "Val Ferret",
+     "texte": "Vallée douce, appréciée pour la marche et le ski de fond."
+    },
+    {
+     "nom": "Thermes de Pré-Saint-Didier",
+     "texte": "À environ 5 km, bassins chauds avec vue sur le Mont Blanc."
+    },
+    {
+     "nom": "Flânerie",
+     "texte": "Boutiques et cafés du centre."
+    }
+   ]
+  }
+ },
+ "Prato Nevoso": {
+  "balades": {
+   "resume": "La station est regroupée dans une conque ensoleillée : plusieurs hôtels, chalets et résidences donnent directement sur les pistes, certains avec spa et piscine.",
+   "paysage": "Les Alpes ligures face au Mondolè.",
+   "liste": [
+    {
+     "nom": "La Rossa Panoramica",
+     "texte": "Télécabine ouverte aussi aux piétons, avec chalet et terrasse au sommet."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Balades en forêt autour de la station."
+    },
+    {
+     "nom": "Village dans la neige",
+     "texte": "Snowtubing et jeux gonflables pour les enfants."
+    },
+    {
+     "nom": "Grottes de Bossea",
+     "texte": "Visite souterraine dans les environs."
+    }
+   ]
+  }
+ },
+ "Alpe di Siusi": {
+  "titre": "Sur le plateau ou dans la vallée ?",
+  "intro": "Dormir au milieu des alpages à Compaccio ou Saltria, ou dans un village relié ou desservi.",
+  "villages": [
+   {
+    "nom": "Compaccio",
+    "alt": "1850 m",
+    "texte": "Point d'arrivée de la télécabine, avec hôtels, école de ski et plusieurs remontées.",
+    "pour": "Skier dès le réveil",
+    "pistes": "Hôtels skis aux pieds",
+    "cadre": "Face au Sciliar",
+    "services": "Hôtels, location, école de ski",
+    "acces": "Télécabine depuis Siusi"
+   },
+   {
+    "nom": "Saltria",
+    "alt": "env. 1700 m",
+    "texte": "Au fond du plateau, quelques hôtels très au calme, certains avec spa et piscine.",
+    "pour": "La nature et le bien-être",
+    "pistes": "Accès direct selon l'hôtel",
+    "cadre": "Isolé, face au Sassolungo",
+    "acces": "Navette"
+   },
+   {
+    "nom": "Siusi et Castelrotto",
+    "alt": "env. 1000-1060 m",
+    "texte": "Villages du Tyrol du Sud au pied du plateau, plus vivants le soir.",
+    "pour": "Tradition et commerces",
+    "services": "Commerces, restaurants",
+    "acces": "Télécabine à Siusi, bus depuis Castelrotto"
+   }
+  ],
+  "balades": {
+   "resume": "Un paradis pour marcher dans la neige.",
+   "paysage": "Le plus grand alpage d'altitude d'Europe, entouré des Dolomites classées à l'Unesco.",
+   "liste": [
+    {
+     "nom": "Chemin Hans et Paula Steger",
+     "texte": "Marche facile et panoramique de Compaccio à Saltria."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes sur tout le plateau."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties dans les alpages enneigés."
+    },
+    {
+     "nom": "Refuges",
+     "texte": "Terrasses face au Sassolungo."
+    }
+   ]
+  }
+ },
+ "Sauze d'Oulx": {
+  "titre": "Le village, Jouvenceaux ou Sportinia ?",
+  "intro": "Animation au centre, calme au hameau ou ski aux pieds en altitude.",
+  "villages": [
+   {
+    "nom": "Sauze d'Oulx centre",
+    "alt": "1509 m",
+    "texte": "Village italien animé, avec des remontées proches et une navette qui les dessert.",
+    "pour": "L'ambiance et l'après-ski",
+    "services": "Commerces, restaurants, bars, spa",
+    "acces": "Navette, télésièges"
+   },
+   {
+    "nom": "Jouvenceaux",
+    "alt": "",
+    "texte": "Hameau paisible à environ 1 km, avec son propre télésiège vers Sportinia.",
+    "pour": "Le calme sans s'éloigner",
+    "cadre": "Village ancien",
+    "acces": "Télésiège, navette"
+   },
+   {
+    "nom": "Sportinia",
+    "alt": "env. 2050 m",
+    "texte": "Plateau au cœur du domaine, avec quelques hôtels sur les pistes et l'école de ski.",
+    "pour": "Skier dès la porte",
+    "pistes": "Ski aux pieds",
+    "cadre": "En pleine montagne, soirées calmes"
+   }
+  ],
+  "balades": {
+   "resume": "Balades en forêt, spas et escapades en ville.",
+   "paysage": "Les mélèzes et le parc naturel du Gran Bosco.",
+   "liste": [
+    {
+     "nom": "Raquettes et marche",
+     "texte": "Itinéraires de plusieurs niveaux autour de Sauze et Jouvenceaux."
+    },
+    {
+     "nom": "Vers Monfol",
+     "texte": "Parcours dans le Gran Bosco, pour marcheurs entraînés."
+    },
+    {
+     "nom": "Spa",
+     "texte": "Centres de bien-être au village et à Jouvenceaux."
+    },
+    {
+     "nom": "Escapades",
+     "texte": "Journée possible à Turin ou Briançon."
+    }
+   ]
+  }
+ },
+ "Belalp": {
+  "titre": "Sur la Belalp ou à Blatten ?",
+  "intro": "Un alpage sans voitures au-dessus de 2000 m, ou le village au départ de la télécabine.",
+  "villages": [
+   {
+    "nom": "Belalp",
+    "alt": "env. 2000-2100 m",
+    "texte": "Chalets, appartements et hôtels sans voitures, avec un bon choix au bord des pistes entre Chiematte et Bruchegg.",
+    "pour": "Ski aux pieds et familles",
+    "pistes": "Nombreuses adresses près des pistes",
+    "cadre": "Sans voitures, très ensoleillé",
+    "services": "Restaurants, jardin d'enfants Hexenland",
+    "acces": "Téléphérique depuis Blatten"
+   },
+   {
+    "nom": "Blatten",
+    "alt": "1322 m",
+    "texte": "Village à environ 8 km de Brigue, au départ de la télécabine et du téléphérique.",
+    "pour": "Un accès facile en voiture",
+    "services": "Hébergements, services",
+    "acces": "Route depuis Naters et Brigue"
+   }
+  ],
+  "balades": {
+   "resume": "De superbes chemins d'hiver préparés et une longue piste de luge.",
+   "paysage": "Le grand glacier d'Aletsch et les 4000 du Valais.",
+   "liste": [
+    {
+     "nom": "Aletschbord",
+     "texte": "Environ 1 h de marche vers le point de vue sur le glacier."
+    },
+    {
+     "nom": "Weisse Meile",
+     "texte": "Chemin entre Chiematte et Schönbiel."
+    },
+    {
+     "nom": "Chiematte",
+     "texte": "Marche facile d'environ 2 km vers le téléphérique."
+    },
+    {
+     "nom": "Luge Belalp – Blatten",
+     "texte": "Longue descente jusqu'au village."
+    }
+   ]
+  }
+ },
+ "Lenk": {
+  "balades": {
+   "resume": "Le village, au fond du haut Simmental, permet de rejoindre le Metsch et le Betelberg ; vers Rothenbach, certaines adresses au calme sont proches de la remontée du Metsch et des pistes de fond.",
+   "paysage": "Le massif du Wildstrubel au fond de la vallée.",
+   "liste": [
+    {
+     "nom": "Betelberg",
+     "texte": "Cinq chemins d'hiver balisés, environ 16 km, accessibles en télécabine."
+    },
+    {
+     "nom": "Leiterli – Stoss",
+     "texte": "Marche facile d'environ 3 km."
+    },
+    {
+     "nom": "Chutes de la Simme",
+     "texte": "Promenade d'hiver depuis le village."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Parcours balisé au Metsch."
+    }
+   ]
+  }
  }
 }
