@@ -8111,5 +8111,296 @@
     }
    ]
   }
+ },
+ "Le Bleymard-Mont Lozère": {
+  "titre": "La station, le col de Finiels ou le village : où poser ses valises",
+  "intro": "La station se trouve à 7 km du village du Bleymard, sous le pic de Finiels, et le domaine nordique démarre un peu plus loin, au col de Finiels.",
+  "villages": [
+   {
+    "nom": "La station du Mont Lozère",
+    "alt": "1400 m",
+    "texte": "Le cœur de la glisse : le ski alpin et la piste de luge sont accessibles directement depuis la station, avec location de matériel sur place.",
+    "pour": "Skieurs, familles avec enfants",
+    "pistes": "Au départ de la station",
+    "cadre": "Forêts, pâturages et grands espaces du Parc national des Cévennes",
+    "services": "Location de skis, raquettes et luges, salle hors-sac"
+   },
+   {
+    "nom": "Le col de Finiels",
+    "alt": "1541 m",
+    "texte": "La porte d'entrée du ski nordique et des raquettes, à 4 km de la station.",
+    "pour": "Fondeurs, amoureux de grands espaces",
+    "pistes": "Départ des pistes nordiques",
+    "cadre": "Paysages ouverts du mont Lozère",
+    "services": "Location de matériel nordique et de raquettes"
+   },
+   {
+    "nom": "Le village du Bleymard",
+    "alt": "",
+    "texte": "Le village en contrebas, une base au calme à 7 km des pistes.",
+    "pour": "Séjour nature et tranquille",
+    "acces": "Route D20 vers la station"
+   }
+  ],
+  "balades": {
+   "resume": "Forêts, clairières et panoramas du mont Lozère",
+   "paysage": "Le massif offre une ambiance paisible, entre forêts enneigées, clairières et grands espaces ouverts sur les sommets environnants.",
+   "liste": [
+    {
+     "nom": "Les Grandes Nasses",
+     "texte": "Circuit raquettes balisé d'environ 3,1 km."
+    },
+    {
+     "nom": "La Croix de Fer",
+     "texte": "Circuit raquettes balisé d'environ 4,3 km."
+    },
+    {
+     "nom": "La Voie romaine",
+     "texte": "Circuit raquettes balisé d'environ 6,3 km."
+    }
+   ]
+  }
+ },
+ "Camurac": {
+  "titre": "Le village ou le col du Teil : deux ambiances",
+  "intro": "Camurac réunit un village de montagne, une partie basse (Coumelongue) et le cœur de la station au col du Teil, à 5 km du village.",
+  "villages": [
+   {
+    "nom": "Col du Teil",
+    "alt": "",
+    "texte": "Le cœur de la station : remontées, restaurant, location, salle hors-sac et piste de luge gratuite au même endroit.",
+    "pour": "Familles, débutants",
+    "pistes": "Au départ du col",
+    "cadre": "Forêts de hêtres et de sapins, vue sur les Pyrénées",
+    "services": "Restaurant, billetterie, location, poste de secours"
+   },
+   {
+    "nom": "Village de Camurac et Coumelongue",
+    "alt": "",
+    "texte": "Le charme d'un village de moyenne montagne sur le plateau de Sault ; Coumelongue est à environ 1 km du village.",
+    "pour": "Ceux qui veulent l'authenticité et le calme",
+    "cadre": "Haut plateau de Sault",
+    "acces": "5 km du village au col du Teil"
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes entre forêts et plateau de Sault",
+   "paysage": "Les itinéraires traversent forêts et vallées enneigées, avec la chaîne des Pyrénées en toile de fond.",
+   "liste": [
+    {
+     "nom": "Itinéraires raquettes",
+     "texte": "Des parcours balisés au départ de la station."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "La station programme des balades en raquettes accompagnées, dont des sorties nocturnes : dates à vérifier auprès d'elle."
+    },
+    {
+     "nom": "La Camuraquette",
+     "texte": "Un rendez-vous de randonnées en raquettes de plusieurs niveaux, proposé en février."
+    }
+   ]
+  }
+ },
+ "Laguiole": {
+  "titre": "La Source ou Le Bouyssou : les deux versants",
+  "intro": "La station s'organise sur deux versants, au cœur du plateau de l'Aubrac, à quelques kilomètres du village.",
+  "villages": [
+   {
+    "nom": "La Source",
+    "alt": "",
+    "texte": "L'un des deux versants de la station, le plus proche du village.",
+    "pour": "Skieurs logeant à Laguiole",
+    "acces": "À 7 km de Laguiole"
+   },
+   {
+    "nom": "Le Bouyssou",
+    "alt": "jusqu'à 1407 m",
+    "texte": "L'autre versant, qui monte jusqu'au point haut de la station.",
+    "pour": "Skieurs et amateurs de raquettes",
+    "acces": "À 10 km de Laguiole",
+    "cadre": "Grands espaces de l'Aubrac"
+   }
+  ],
+  "balades": {
+   "resume": "Les grands espaces de l'Aubrac",
+   "paysage": "Sous la neige, les pâturages du plateau forment de vastes étendues dégagées.",
+   "liste": [
+    {
+     "nom": "Parcours raquettes",
+     "texte": "8 parcours balisés, soit environ 30 km."
+    },
+    {
+     "nom": "Puech du Roussillon",
+     "texte": "Un des tracés mène au point culminant du Bouyssou (1407 m)."
+    },
+    {
+     "nom": "Chiens de traîneau",
+     "texte": "Une autre façon de découvrir le plateau. Les pistes de ski de fond sont interdites aux piétons et aux raquettes."
+    }
+   ]
+  }
+ },
+ "Ventron": {
+  "titre": "Le village ou l'Ermitage Frère Joseph",
+  "intro": "Le centre de Ventron est à 640 m ; les pistes de l'Ermitage Frère Joseph sont à 4 km, plus haut.",
+  "villages": [
+   {
+    "nom": "L'Ermitage Frère Joseph",
+    "alt": "900 m",
+    "texte": "Le site de ski, avec espace luge et circuit raquettes pour les tout-petits.",
+    "pour": "Familles qui veulent être près des pistes",
+    "pistes": "Au pied du domaine",
+    "cadre": "Forêt vosgienne",
+    "services": "Location de matériel, école de ski"
+   },
+   {
+    "nom": "Le village de Ventron",
+    "alt": "640 m",
+    "texte": "Un village vosgien authentique, avec son musée du textile et de nombreux sentiers autour.",
+    "pour": "Séjour calme, non-skieurs",
+    "acces": "4 km des pistes",
+    "cadre": "Montagne vosgienne verdoyante"
+   }
+  ],
+  "balades": {
+   "resume": "Forêts vosgiennes et chapelle de l'Ermitage",
+   "paysage": "Le village est entouré de forêts, à deux pas de l'Alsace.",
+   "liste": [
+    {
+     "nom": "Baby raquettes",
+     "texte": "Circuit de 800 m à la station, idéal pour les premiers pas."
+    },
+    {
+     "nom": "Chalet des Places",
+     "texte": "Deux circuits raquettes de 2,3 et 4,2 km."
+    },
+    {
+     "nom": "Chapelle de l'Ermitage",
+     "texte": "Classée monument historique, à proximité de la station."
+    }
+   ]
+  }
+ },
+ "Le Schnepfenried": {
+  "balades": {
+   "resume": "Raquettes avec vue sur la vallée de Munster",
+   "paysage": "Entre forêts et hautes chaumes, le site offre de beaux panoramas ; un espace luge est en accès libre.",
+   "liste": [
+    {
+     "nom": "Tour des Auberges",
+     "texte": "Circuit raquettes d'environ 3,5 km au départ de la station."
+    },
+    {
+     "nom": "À travers les Hautes-Chaumes",
+     "texte": "Environ 5,1 km et 1 h 45, pour marcheurs entraînés, départ au col du Platzerwasel."
+    },
+    {
+     "nom": "Boucle du Widenbach",
+     "texte": "Un autre circuit raquettes balisé du Schnepfenried."
+    }
+   ]
+  }
+ },
+ "Alti Aigoual": {
+  "titre": "Prat-Peyrot ou L'Espérou : où loger",
+  "intro": "La station est au col de Prat-Peyrot ; le village de L'Espérou, juste avant, complète les services.",
+  "villages": [
+   {
+    "nom": "Prat-Peyrot",
+    "alt": "",
+    "texte": "Le site de ski, avec luge sécurisée et départ des boucles raquettes.",
+    "pour": "Skieurs, familles à la journée ou en gîte",
+    "pistes": "Sur place",
+    "cadre": "Massif de l'Aigoual, Parc national des Cévennes",
+    "services": "Restaurant, billetterie"
+   },
+   {
+    "nom": "L'Espérou",
+    "alt": "",
+    "texte": "Le village juste avant la station, où louer skis, snowboards, raquettes et luges.",
+    "pour": "Ceux qui veulent un village à côté des pistes",
+    "services": "Location de matériel",
+    "acces": "Juste avant la station"
+   }
+  ],
+  "balades": {
+   "resume": "Nature cévenole sous la neige",
+   "paysage": "Forêts omniprésentes et paysages sauvages du massif de l'Aigoual.",
+   "liste": [
+    {
+     "nom": "Boucles raquettes",
+     "texte": "3 boucles balisées, au départ en face de la billetterie."
+    },
+    {
+     "nom": "Chemins piétons",
+     "texte": "La station annonce plus de 30 km de chemins balisés à pied ou en raquettes."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une piste sécurisée à la station."
+    }
+   ]
+  }
+ },
+ "Bessans": {
+  "balades": {
+   "resume": "15 km de sentiers damés entre mélèzes et hameaux",
+   "paysage": "Un vaste plateau ensoleillé en bordure du Parc national de la Vanoise, avec le glacier du Charbonnel en décor.",
+   "liste": [
+    {
+     "nom": "Sentiers Découverte",
+     "texte": "15 km balisés et damés, en accès libre, praticables avec luge et poussette."
+    },
+    {
+     "nom": "Hameaux et lacs",
+     "texte": "De nombreuses balades en raquettes sur le plateau, à l'architecture typique."
+    },
+    {
+     "nom": "Patrimoine du village",
+     "texte": "La chapelle Saint-Antoine et ses fresques, et les fameux diables sculptés de Bessans."
+    }
+   ]
+  }
+ },
+ "Lus-la-Jarjatte": {
+  "titre": "Le vallon de la Jarjatte ou le village de Lus",
+  "intro": "Les pistes sont dans le vallon classé de la Jarjatte, à quelques kilomètres du village de Lus-la-Croix-Haute.",
+  "villages": [
+   {
+    "nom": "Le vallon de la Jarjatte",
+    "alt": "",
+    "texte": "Au pied des pistes, dans un site classé dominé par les Aiguilles de Lus.",
+    "pour": "Amoureux de nature, familles",
+    "pistes": "Au plus près du domaine",
+    "cadre": "Vallon sauvage aux airs de Dolomites",
+    "services": "Location de matériel, gîte"
+   },
+   {
+    "nom": "Lus-la-Croix-Haute",
+    "alt": "",
+    "texte": "Le village, base pratique entre Vercors, Dévoluy et Buëch.",
+    "pour": "Ceux qui veulent les services d'un village",
+    "acces": "Environ 6 km des pistes alpines"
+   }
+  ],
+  "balades": {
+   "resume": "Un vallon classé au pied des Aiguilles de Lus",
+   "paysage": "Cimes aériennes et vallons enneigés composent un décor très préservé.",
+   "liste": [
+    {
+     "nom": "Itinéraires raquettes",
+     "texte": "Des parcours balisés au départ de la station."
+    },
+    {
+     "nom": "Pré de la Lèbre",
+     "texte": "Itinéraire raquettes d'environ 4 km, de niveau moyen."
+    },
+    {
+     "nom": "Piétons et luge",
+     "texte": "Des pistes piétonnes et une piste de luge complètent l'offre."
+    }
+   ]
+  }
  }
 }
