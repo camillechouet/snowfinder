@@ -1153,6 +1153,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/hebergement.html"/>
   </url>
   <url>
+    <loc>https://snowfinder.fr/toutes-les-stations.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://snowfinder.fr/en/stations/abetone.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
