@@ -23987,5 +23987,313 @@
     }
    ]
   }
+ },
+ "Spitzingsee": {
+  "balades": {
+   "resume": "La station borde le lac de Spitzing et dépend de Schliersee : on y trouve de grands hôtels au bord de l'eau, des hôtels-chalets, des appartements et des refuges. Le télésiège du Stümpfling est à une dizaine de minutes à pied de certaines adresses, et un hôtel 4 étoiles supérieur avec spa est installé directement au bord du lac.",
+   "paysage": "Un lac de montagne à environ 1 100 m, entouré des sommets des Préalpes bavaroises, à environ une heure de Munich.",
+   "liste": [
+    {
+     "nom": "Montée au Rotwandhaus",
+     "texte": "Depuis le village, un chemin forestier en pente douce mène au refuge du Rotwandhaus (1 737 m), avec de belles vues ; on peut redescendre en luge."
+    },
+    {
+     "nom": "Randonnées d'hiver",
+     "texte": "Le calme des chemins enneigés autour du lac, pour marcher sans chausser les skis."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des sorties en raquettes sont possibles quasiment depuis les hôtels du bord du lac."
+    },
+    {
+     "nom": "Ski nocturne au Stümpfling",
+     "texte": "Certains soirs de semaine, selon la météo, la piste est éclairée et la cabane du haut accueille les visiteurs."
+    }
+   ]
+  }
+ },
+ "Forstau – Fageralm": {
+  "titre": "Le village ou l'alpage",
+  "intro": "On peut dormir au village de Forstau, entre Schladming et Radstadt, ou là-haut sur l'alpage de la Fageralm, au bord des pistes.",
+  "villages": [
+   {
+    "nom": "Forstau village",
+    "alt": "930 m",
+    "texte": "Petit village paisible où certains hôtels sont à quelques centaines de mètres des pistes, avec retour à skis jusqu'à la porte.",
+    "pour": "Familles et amateurs de calme",
+    "services": "Hôtels et chambres, auberges",
+    "acces": "Entre Schladming et Radstadt"
+   },
+   {
+    "nom": "Fageralm",
+    "alt": "environ 1 800 m",
+    "texte": "Un hameau d'alpage et des chalets directement au bord des pistes, avec auberge et chalets en gestion libre.",
+    "pour": "Skis aux pieds et ambiance chalet",
+    "pistes": "Directement sur les pistes pour de nombreux chalets",
+    "soleil": "Plateau ensoleillé",
+    "cadre": "Alpage avec vue sur le Dachstein et la vallée de l'Enns",
+    "acces": "En hiver par la télécabine de la Fageralm pour certains hébergements"
+   }
+  ],
+  "balades": {
+   "resume": "Au village ou sur l'alpage : le village mise sur le calme, l'alpage sur les chalets au pied des skis.",
+   "paysage": "Forêts enneigées, vallon de Forstau et plateau d'alpage face au Dachstein.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver damés",
+     "texte": "Plus de 20 km de chemins de randonnée hivernale dégagés, à travers les forêts."
+    },
+    {
+     "nom": "Forstau-Winkl",
+     "texte": "Une balade vers le fond du vallon, avec pause gourmande à la Winklhütte."
+    },
+    {
+     "nom": "Cabanes et terrasses",
+     "texte": "Les chemins d'hiver mènent aux cabanes de ski et à leurs terrasses ensoleillées."
+    },
+    {
+     "nom": "Luge et traîneau",
+     "texte": "Parties de luge et promenades en traîneau à cheval complètent le séjour."
+    }
+   ]
+  }
+ },
+ "St. Lambrecht – Grebenzen": {
+  "balades": {
+   "resume": "On loge dans le bourg de St. Lambrecht (pensions, locations), à quelques minutes de la télécabine panoramique, ou dans des chalets avec sauna installés au bord des pistes, ski aux pieds, à 500 m de la station de départ.",
+   "paysage": "Un bourg connu pour son abbaye bénédictine, au cœur du parc naturel Zirbitzkogel-Grebenzen.",
+   "liste": [
+    {
+     "nom": "Raquettes dans le parc naturel",
+     "texte": "Une belle façon de découvrir la nature d'hiver autour de St. Lambrecht."
+    },
+    {
+     "nom": "Télécabine panoramique",
+     "texte": "En environ 8 minutes, la télécabine rejoint le secteur du Grebenzenhaus."
+    },
+    {
+     "nom": "Grebenzenhaus",
+     "texte": "Une halte à 1 660 m, près de la gare d'arrivée."
+    },
+    {
+     "nom": "Terrasses au pied de la télécabine",
+     "texte": "Au départ, auberges et grande terrasse au soleil accueillent aussi les non-skieurs."
+    }
+   ]
+  }
+ },
+ "Lackenhof – Ötscher": {
+  "balades": {
+   "resume": "Lackenhof est un village de montagne au pied de l'Ötscher : on loge au cœur du bourg, à proximité des remontées, dans une station tournée vers les familles et les amoureux de nature.",
+   "paysage": "L'Ötscher, sommet emblématique, domine le village dans les Alpes de l'Ybbstal, en Basse-Autriche.",
+   "liste": [
+    {
+     "nom": "Panorama du Mostviertel",
+     "texte": "Des moments tranquilles avec vue sur les montagnes de la région."
+    },
+    {
+     "nom": "Espace enfants",
+     "texte": "Le Sunny Kids Park et ses tapis roulants pour les premiers pas des plus petits."
+    },
+    {
+     "nom": "Bar de plein air",
+     "texte": "L'Ötscher Schirmbar pour une pause au pied des pistes."
+    }
+   ]
+  }
+ },
+ "Mörlialp": {
+  "titre": "Sur la Mörlialp ou à Giswil",
+  "intro": "La station est perchée au-dessus de Giswil : on dort sur place, près des remontées, ou en bas dans la commune, à environ 8 km.",
+  "villages": [
+   {
+    "nom": "Mörlialp",
+    "alt": "1 350 m",
+    "texte": "Appartements de vacances, auberge et hébergements de groupe en pleine nature, certains à quelques dizaines de mètres des remontées.",
+    "pour": "Familles et groupes, skis tout près",
+    "pistes": "Certains hébergements à 20 à 70 m d'un téléski",
+    "services": "Restaurants, bar, école de ski, location de matériel",
+    "cadre": "Haut au-dessus du lac de Sarnen",
+    "acces": "En voiture ou en transports publics"
+   },
+   {
+    "nom": "Giswil",
+    "alt": "",
+    "texte": "La commune dans la vallée, avec des appartements de vacances, près du lac de Sarnen.",
+    "pour": "Combiner montagne, village et excursions",
+    "cadre": "Vallée du lac de Sarnen",
+    "acces": "Environ 20 km de Sarnen et 40 km de Lucerne"
+   }
+  ],
+  "balades": {
+   "resume": "Sur place pour profiter des soirées de glisse, ou à Giswil en bas de la route pour rayonner en Suisse centrale.",
+   "paysage": "Un domaine familial en Obwald, avec vue sur le lac de Sarnen et les montagnes.",
+   "liste": [
+    {
+     "nom": "Sentiers d'hiver balisés",
+     "texte": "Des chemins de randonnée hivernale signalés pour les non-skieurs."
+    },
+    {
+     "nom": "Parcours raquettes",
+     "texte": "Plusieurs itinéraires balisés à travers le paysage enneigé."
+    },
+    {
+     "nom": "Piste de luge",
+     "texte": "Un chemin de luge d'environ 2 km, également éclairé certains soirs (vendredi et samedi)."
+    },
+    {
+     "nom": "Vue depuis la Bullybar",
+     "texte": "Un point de pause avec un beau panorama sur la région de Sarnen."
+    }
+   ]
+  }
+ },
+ "Wendelstein": {
+  "titre": "Bayrischzell, Brannenburg ou la Mitteralm",
+  "intro": "La montagne s'atteint par deux vallées : téléphérique depuis Bayrischzell-Osterhofen, train à crémaillère depuis Brannenburg. Le choix du logement dépend surtout du côté par lequel on veut monter.",
+  "villages": [
+   {
+    "nom": "Bayrischzell – Osterhofen",
+    "alt": "environ 800 m",
+    "texte": "Côté vallée de la Leitzach, au départ du téléphérique qui monte en quelques minutes. Les pistes redescendent vers cette gare.",
+    "pour": "Skieurs confirmés",
+    "pistes": "Au départ du téléphérique",
+    "services": "Parking à la gare de départ",
+    "acces": "Gare d'Osterhofen (train)"
+   },
+   {
+    "nom": "Brannenburg",
+    "alt": "",
+    "texte": "Côté vallée de l'Inn, au départ de la plus ancienne crémaillère de haute montagne d'Allemagne, en service depuis 1912.",
+    "pour": "Amateurs de train de montagne et non-skieurs",
+    "acces": "Accessible en train, puis crémaillère"
+   },
+   {
+    "nom": "Mitteralm",
+    "alt": "1 200 m",
+    "texte": "Le refuge sur le trajet de la crémaillère, avec son arrêt à la demande : le seul refuge du Wendelstein où l'on peut dormir.",
+    "pour": "Une nuit en montagne",
+    "cadre": "À mi-pente, au bord de la voie",
+    "acces": "Arrêt de la crémaillère"
+   }
+  ],
+  "balades": {
+   "resume": "Bayrischzell et Brannenburg pour le choix en vallée ; la Mitteralm pour dormir en montagne. Le Wendelsteinhaus, au sommet, n'héberge pas pour la nuit.",
+   "paysage": "Un sommet-belvédère de Haute-Bavière, avec chapelle et observatoire.",
+   "liste": [
+    {
+     "nom": "Montée en crémaillère",
+     "texte": "Une excursion qui vaut la peine même sans skier."
+    },
+    {
+     "nom": "Téléphérique d'Osterhofen",
+     "texte": "La montée rapide vers le panorama."
+    },
+    {
+     "nom": "Wendelsteinhaus",
+     "texte": "Restaurant panoramique et terrasse à plus de 1 700 m."
+    },
+    {
+     "nom": "Mitteralm en hiver",
+     "texte": "Un chemin de randonnée hivernale y mène ; à tenter selon l'enneigement. En hiver, le sentier circulaire du sommet, la grotte et la petite église sont fermés."
+    }
+   ]
+  }
+ },
+ "Doganaccia": {
+  "titre": "La station ou le bourg de Cutigliano",
+  "intro": "Deux façons de séjourner : en altitude à la Doganaccia, près des pistes, ou dans le vieux bourg de Cutigliano, relié par téléphérique.",
+  "villages": [
+   {
+    "nom": "Doganaccia",
+    "alt": "environ 1 500 m",
+    "texte": "Un petit ensemble au pied des pistes, avec un hôtel à l'arrivée du téléphérique, des appartements, des refuges et des restaurants.",
+    "pour": "Familles et débutants, skis tout près",
+    "pistes": "Pistes accessibles depuis l'hôtel de l'arrivée",
+    "soleil": "Grande terrasse solarium face aux pistes",
+    "services": "École de ski, location, petit point de vente de produits locaux",
+    "acces": "Par la route (parking près des pistes) ou par le téléphérique"
+   },
+   {
+    "nom": "Cutigliano",
+    "alt": "",
+    "texte": "Un joli bourg historique de la montagne de Pistoia, d'où part le téléphérique.",
+    "pour": "Vie de village et séjour entre ski et patrimoine",
+    "acces": "Téléphérique Cutigliano – Doganaccia"
+   }
+  ],
+  "balades": {
+   "resume": "En haut pour chausser tout de suite, à Cutigliano pour l'ambiance du bourg.",
+   "paysage": "Hêtraies et grands espaces au pied de la Croce Arcana, sur la crête entre Toscane et Émilie-Romagne.",
+   "liste": [
+    {
+     "nom": "Raquettes dans les hêtraies",
+     "texte": "De nombreux itinéraires entre bois de hêtres et espaces ouverts, avec sorties guidées."
+    },
+    {
+     "nom": "Vers le Passo della Croce Arcana",
+     "texte": "Des randonnées en raquettes sur les anciennes voies entre Toscane et Émilie-Romagne."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Un espace dédié à la luge."
+    },
+    {
+     "nom": "Téléphérique de Cutigliano",
+     "texte": "La montée depuis le bourg, une jolie façon d'accéder à la neige."
+    }
+   ]
+  }
+ },
+ "Mitterbach – Gemeindealpe": {
+  "titre": "Village, lac ou sommet",
+  "intro": "Trois ambiances autour de la Gemeindealpe : le village de Mitterbach, les rives du lac d'Erlauf et, tout en haut, une maison sous le sommet.",
+  "villages": [
+   {
+    "nom": "Mitterbach",
+    "alt": "800 m",
+    "texte": "Le village au pied de la montagne, avec auberges et appartements ; certains sont à deux minutes à pied du télésiège.",
+    "pour": "Skier sans reprendre la voiture",
+    "pistes": "Télésiège accessible à pied depuis certaines adresses",
+    "acces": "Desservi par le train de Mariazell (Mariazellerbahn)"
+   },
+   {
+    "nom": "Lac d'Erlauf",
+    "alt": "",
+    "texte": "Appartements au bord de l'eau et hôtel familial à quelques pas du lac, côté Mariazell.",
+    "pour": "Familles et amateurs de paysages",
+    "cadre": "Vue sur le lac et la Gemeindealpe enneigée",
+    "acces": "À quelques minutes en voiture de la station"
+   },
+   {
+    "nom": "Terzerhaus",
+    "alt": "juste sous le sommet",
+    "texte": "Une maison où dormir sous le sommet de la Gemeindealpe, avec terrasse panoramique.",
+    "pour": "Une nuit avec grand panorama",
+    "cadre": "Vue sur le lac d'Erlauf, le Schneeberg et Mariazell"
+   }
+  ],
+  "balades": {
+   "resume": "Au village pour le ski, au lac pour le décor, près de Mariazell pour les sorties.",
+   "paysage": "Le lac d'Erlauf, la Gemeindealpe et la ville de pèlerinage de Mariazell toute proche.",
+   "liste": [
+    {
+     "nom": "Autour du lac d'Erlauf",
+     "texte": "Balades d'hiver et raquettes au bord du lac."
+    },
+    {
+     "nom": "Mariazell",
+     "texte": "Le célèbre lieu de pèlerinage, à quelques kilomètres."
+    },
+    {
+     "nom": "Bürgeralpe",
+     "texte": "L'autre montagne de loisirs, à Mariazell."
+    },
+    {
+     "nom": "Traîneau et loisirs de neige",
+     "texte": "Promenades en traîneau à cheval, luge et curling sur glace dans les environs."
+    }
+   ]
+  }
  }
 }
