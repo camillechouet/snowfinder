@@ -8,35 +8,50 @@
     "alt": "1 600 m",
     "texte": "Le premier village, né en 1968 : petit, calme, avec l'architecture d'origine classée « Patrimoine du XXe siècle ». C'est ici qu'arrive le funiculaire (environ 7 minutes depuis Bourg-Saint-Maurice) et le parking extérieur est gratuit.",
     "pour": "Familles qui veulent du calme, séjour en train",
-    "resa": "Arc 1600"
+    "resa": "Arc 1600",
+    "cadre": "Au milieu des arbres, calme.",
+    "services": "Moins de bars et de restaurants qu'à Arc 1800.",
+    "acces": "Funiculaire depuis la gare de Bourg-Saint-Maurice et navettes gratuites."
    },
    {
     "nom": "Arc 1800",
     "alt": "1 800 m",
     "texte": "Le plus grand et le plus animé, en quatre quartiers piétons : les Villards (le cœur commerçant), le Charvet (juste à côté, très vivant), Charmettoger (plus calme, au milieu des arbres) et le Chantel (le plus en hauteur, avec la vue).",
     "pour": "Qui veut des commerces, des activités et de l'ambiance",
-    "resa": "Arc 1800"
+    "resa": "Arc 1800",
+    "cadre": "Quatre quartiers piétons ; Charmettoger est le plus arboré.",
+    "services": "Le plus grand choix de commerces, restaurants et activités de la station.",
+    "acces": "Navettes gratuites vers les autres Arcs."
    },
    {
     "nom": "Arc 1950",
     "alt": "1 950 m",
     "texte": "Le plus récent (années 2000) : un village piéton au style montagnard, très différent du reste de la station, avec des résidences haut de gamme et le départ skis aux pieds.",
     "pour": "Familles et couples qui veulent du confort et flâner",
-    "resa": "Arc 1950"
+    "resa": "Arc 1950",
+    "pistes": "Beaucoup de logements skis aux pieds.",
+    "cadre": "Village entièrement piéton.",
+    "services": "Restaurants et animations dans les rues du village."
    },
    {
     "nom": "Arc 2000",
     "alt": "2 000 m",
     "texte": "Le plus haut, au pied du massif de l'Aiguille Rouge, skis aux pieds. L'esprit y est plus sportif que village.",
     "pour": "Bons skieurs, priorité à la neige et à la haute altitude",
-    "resa": "Arc 2000"
+    "resa": "Arc 2000",
+    "pistes": "Skis aux pieds.",
+    "cadre": "Haute montagne, sous l'Aiguille Rouge.",
+    "services": "Peu d'animation le soir ; Arc 1950, voisin, en offre davantage."
    },
    {
     "nom": "Bourg-Saint-Maurice",
     "alt": "850 m",
     "texte": "La ville en vallée, vivante toute l'année, avec la gare TGV et le funiculaire vers Arc 1600.",
     "pour": "Dormir en vallée et monter skier",
-    "resa": "Bourg-Saint-Maurice"
+    "resa": "Bourg-Saint-Maurice",
+    "pistes": "Pas de ski aux pieds : montée par le funiculaire.",
+    "services": "Une vraie ville, ouverte toute l'année.",
+    "acces": "Gare TGV et funiculaire vers Arc 1600 en environ 7 minutes."
    }
   ],
   "apropos": "Des navettes gratuites relient Arc 1600, 1800, 1950 et 2000 (environ toutes les 20 à 30 minutes, de 7 h à 23 h en hiver). À Arc 1800, 1950 et 2000, le stationnement se réserve. Le domaine comprend aussi <a href=\"peisey-vallandry.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Peisey-Vallandry</a>, côté forêt, d'où part le Vanoise Express vers <a href=\"la-plagne.html\" style=\"color:var(--blue-mid);text-decoration:underline\">La Plagne</a>.",
@@ -55,6 +70,10 @@
     {
      "nom": "Panoramas sans skier",
      "texte": "Avec un pass piéton : funiculaire, télécabines et jusqu'au téléphérique de l'Aiguille Rouge."
+    },
+    {
+     "nom": "20 km de sentiers piétons",
+     "texte": "La station annonce des itinéraires balisés au départ de chaque site, ainsi que de Bourg-Saint-Maurice."
     }
    ]
   }
@@ -246,60 +265,88 @@
     "alt": "environ 1 970 m",
     "texte": "Le village d'origine (1961), avec commerces, services et animation.",
     "pour": "Tout avoir sous la main",
-    "resa": "Plagne Centre"
+    "resa": "Plagne Centre",
+    "pistes": "Front de neige, logements skis aux pieds.",
+    "services": "Commerces, animations, patinoire.",
+    "acces": "Télémétro vers Aime 2000."
    },
    {
     "nom": "Plagne Aime 2000",
     "alt": "2 100 m",
     "texte": "Le plus haut, reconnaissable à son grand immeuble surnommé le « Paquebot des neiges », avec vue panoramique.",
     "pour": "Skieurs, amateurs de vue",
-    "resa": "Aime 2000 La Plagne"
+    "resa": "Aime 2000 La Plagne",
+    "pistes": "Certains logements sont à quelques mètres des pistes.",
+    "cadre": "Haute altitude, vue sur le Mont-Blanc.",
+    "services": "Logements, restaurants et services réunis dans le même ensemble.",
+    "acces": "Télémétro vers Plagne Centre."
    },
    {
     "nom": "Belle Plagne",
     "alt": "2 050 m",
     "texte": "Entièrement piétonne, en deux quartiers (haut et bas), avec une ambiance de village.",
     "pour": "Familles",
-    "resa": "Belle Plagne"
+    "resa": "Belle Plagne",
+    "pistes": "Une grande partie des logements sont skis aux pieds.",
+    "cadre": "Village piéton, architecture bois d'inspiration savoyarde.",
+    "acces": "Télécabine vers Plagne Bellecôte."
    },
    {
     "nom": "Plagne Bellecôte",
     "alt": "1 930 m",
     "texte": "Un carrefour du domaine, reliée à Belle Plagne par télécabine et point de départ vers le secteur des glaciers.",
     "pour": "Skier beaucoup et partir vite",
-    "resa": "Plagne Bellecôte"
+    "resa": "Plagne Bellecôte",
+    "pistes": "Grandes résidences skis aux pieds.",
+    "cadre": "Haute altitude : froid et vent possibles en plein hiver.",
+    "acces": "Télécabine vers Belle Plagne."
    },
    {
     "nom": "Plagne Villages et Plagne Soleil",
     "alt": "2 050 m",
     "texte": "Deux petits villages voisins, calmes, skis aux pieds.",
-    "pour": "Tranquillité en altitude"
+    "pour": "Tranquillité en altitude",
+    "pistes": "La plupart des résidences sont skis aux pieds.",
+    "soleil": "Plagne Soleil est réputée la mieux ensoleillée.",
+    "cadre": "Petites résidences de style chalet, au-dessus de Plagne Centre.",
+    "services": "Peu de commerces sur place.",
+    "resa": "Plagne Soleil"
    },
    {
     "nom": "Plagne 1800",
     "alt": "1 800 m",
     "texte": "Ancien village de mineurs, calme, avec chalets et résidences au style montagnard.",
     "pour": "Cocooning",
-    "resa": "Plagne 1800"
+    "resa": "Plagne 1800",
+    "pistes": "Certains chalets sont skis aux pieds.",
+    "cadre": "Chalets en bois parmi les arbres.",
+    "services": "Espace débutant au pied du village.",
+    "acces": "Télésièges vers le haut du domaine, navettes."
    },
    {
     "nom": "Montalbert",
     "alt": "1 350 m",
     "texte": "Village familial plus bas, avec des pistes en forêt.",
     "pour": "Familles, jours de mauvaise visibilité",
-    "resa": "Montalbert"
+    "resa": "Montalbert",
+    "cadre": "Village en pleine forêt.",
+    "acces": "Télécabine vers le sommet du Fornelet, à environ 2 000 m."
    },
    {
     "nom": "<a href=\"montchavin-les-coches.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Montchavin-Les Coches</a>",
     "alt": "1 250 et 1 450 m",
     "texte": "Côté forêt, face au Mont-Blanc, près du Vanoise Express.",
-    "pour": "Charme et accès aux Arcs"
+    "pour": "Charme et accès aux Arcs",
+    "cadre": "En lisière de forêt, pistes boisées.",
+    "resa": "Montchavin Les Coches"
    },
    {
     "nom": "<a href=\"champagny-en-vanoise.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Champagny-en-Vanoise</a>",
     "alt": "1 250 m",
     "texte": "Village sur le versant sud du domaine, aux portes de la Vanoise.",
-    "pour": "Vrai village et soleil"
+    "pour": "Vrai village et soleil",
+    "soleil": "Versant sud.",
+    "resa": "Champagny-en-Vanoise"
    }
   ],
   "apropos": "Le Vanoise Express, au départ du secteur Montchavin-Les Coches, rejoint <a href=\"les-arcs.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Les Arcs</a> avec un forfait Paradiski.",
@@ -318,6 +365,22 @@
     {
      "nom": "Côté Montchavin-Les Coches",
      "texte": "<a href=\"montchavin-les-coches.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Voir les balades de ce secteur</a>."
+    },
+    {
+     "nom": "Chemin de Pravendu (Montalbert)",
+     "texte": "Boucle facile en forêt : environ 3 km, 1 h 30. Au retour, une portion est partagée avec une piste de ski."
+    },
+    {
+     "nom": "Bois des Fornettes (Montalbert)",
+     "texte": "Itinéraire raquettes en forêt, tout en descente, adapté aux familles."
+    },
+    {
+     "nom": "Monter sans skis",
+     "texte": "Avec un forfait piéton : notamment Funiplagne, Roche de Mio et la télécabine des Glaciers jusqu'au Live 3000."
+    },
+    {
+     "nom": "Champagny-le-Haut",
+     "texte": "Balades en traîneau à chiens dans une vallée paisible."
     }
    ]
   }
@@ -533,28 +596,40 @@
     "alt": "environ 1 450 m",
     "texte": "Le cœur animé : commerces, bars, parc olympique et front de neige de la Chaudanne.",
     "pour": "Premier séjour, groupes, non-skieurs",
-    "resa": "Méribel Centre"
+    "resa": "Méribel Centre",
+    "pistes": "Variable selon le quartier : beaucoup de logements skis aux pieds au Rond-Point, au Belvédère et à l'Altiport, au-dessus du centre.",
+    "cadre": "Au Belvédère et à l'Altiport : chalets au calme, en forêt.",
+    "services": "Commerces et restaurants au centre ; plus éloignés depuis les hauteurs.",
+    "acces": "Navettes entre les quartiers."
    },
    {
     "nom": "Méribel-Mottaret",
     "alt": "environ 1 750 m",
     "texte": "Le plus haut, presque entièrement skis aux pieds, au pied du Mont Vallon. Soirées plus tranquilles.",
     "pour": "Qui vient d'abord pour skier",
-    "resa": "Méribel Mottaret"
+    "resa": "Méribel Mottaret",
+    "pistes": "Le secteur le plus skis aux pieds : résidences en bord de piste.",
+    "cadre": "Station piétonne près de la réserve naturelle de Tuéda.",
+    "services": "Cours de ski, commerces et animation sur place, soirées plus calmes qu'au centre."
    },
    {
     "nom": "Méribel Village",
     "alt": "environ 1 400 m",
     "texte": "Petit hameau de chalets en bois et pierre, relié au domaine par le télésiège du Golf.",
     "pour": "Calme et charme",
-    "resa": "Méribel Village"
+    "resa": "Méribel Village",
+    "pistes": "Retour skis aux pieds possible par le secteur du télésiège du Golf.",
+    "cadre": "Hameau calme, au pied de la forêt de l'Altiport."
    },
    {
     "nom": "Les Allues",
     "alt": "environ 1 100 m",
     "texte": "Le village historique, relié au domaine par la télécabine de l'Olympe.",
     "pour": "Budget plus doux, vie de village",
-    "resa": "Les Allues"
+    "resa": "Les Allues",
+    "pistes": "Pas de ski aux pieds.",
+    "cadre": "Vrai village savoyard, habité à l'année.",
+    "acces": "Télécabine de l'Olympe ou navette."
    }
   ],
   "apropos": "Des navettes gratuites (Méribus) relient les villages.",
@@ -577,6 +652,14 @@
     {
      "nom": "En famille",
      "texte": "Parc olympique à Méribel Centre : piscine, patinoire, espace bien-être."
+    },
+    {
+     "nom": "De la Chaudanne à Mottaret",
+     "texte": "Sentier piéton d'hiver : environ 1 h 15 à la montée et 50 minutes à la descente."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Luge du Doron à Mottaret, en pente douce et à l'écart des skieurs ; descente Mission Black Forest, 3,4 km en forêt."
     }
    ]
   }
@@ -590,35 +673,50 @@
     "alt": "environ 2 100 m",
     "texte": "Le plus haut et le plus animé, au pied du glacier de la Grande Motte.",
     "pour": "Skieurs passionnés, soirées",
-    "resa": "Tignes Val Claret"
+    "resa": "Tignes Val Claret",
+    "pistes": "Pour l'essentiel skis aux pieds.",
+    "acces": "Navettes gratuites vers Le Lac et Le Lavachet."
    },
    {
     "nom": "Tignes le Lac",
     "alt": "2 100 m",
     "texte": "Le centre de la station, autour du lac, avec le plus de commerces.",
     "pour": "Qui veut tout sous la main",
-    "resa": "Tignes le Lac"
+    "resa": "Tignes le Lac",
+    "pistes": "Pour l'essentiel skis aux pieds.",
+    "services": "Nombreux commerces et restaurants, piscine et bien-être au Lagon, bowling.",
+    "cadre": "Au bord du lac, gelé en hiver.",
+    "acces": "Navettes gratuites."
    },
    {
     "nom": "Le Lavachet",
     "alt": "environ 2 050 m",
     "texte": "Petit quartier voisin du Lac, plus calme.",
     "pour": "Calme sans s'éloigner",
-    "resa": "Tignes Lavachet"
+    "resa": "Tignes Lavachet",
+    "pistes": "Pour l'essentiel skis aux pieds.",
+    "services": "Forfaits, location de ski, alimentation, boulangerie, restaurants.",
+    "acces": "À quelques minutes du Lac en navette gratuite ou à pied."
    },
    {
     "nom": "Tignes 1800 (Les Boisses)",
     "alt": "1 800 m",
     "texte": "Village de chalets plus récent, familial, avec vue sur le lac du Chevril.",
     "pour": "Familles",
-    "resa": "Tignes 1800"
+    "resa": "Tignes 1800",
+    "pistes": "Relié au domaine par les remontées ; on peut skier depuis près de chez soi selon l'adresse.",
+    "cadre": "Village calme, vue sur le lac du Chevril.",
+    "acces": "Navette gratuite ; télécabine gratuite pour les piétons vers Les Brévières."
    },
    {
     "nom": "Les Brévières",
     "alt": "1 550 m",
     "texte": "Le village traditionnel sous le barrage, plus petit et peu animé, relié par télécabine.",
     "pour": "Authenticité et calme",
-    "resa": "Tignes Les Brévières"
+    "resa": "Tignes Les Brévières",
+    "pistes": "Accès direct au domaine par la télécabine.",
+    "cadre": "Le seul reste du village d'origine, à l'ambiance traditionnelle ; vallée de la Sache et forêt à proximité.",
+    "acces": "Navette gratuite et télécabine vers Tignes 1800."
    }
   ],
   "apropos": "Des navettes gratuites desservent les villages ; la télécabine des Brévières relie ce village à Tignes 1800.",
@@ -641,6 +739,18 @@
     {
      "nom": "Sur le glacier",
      "texte": "Neuf remontées sont accessibles aux piétons (forfait nécessaire pour la plupart), jusqu'à la Grande Motte à plus de 3 400 m."
+    },
+    {
+     "nom": "Vallée de la Sache (Les Brévières)",
+     "texte": "Secteur sauvage et boisé pour la raquette ; renseignez-vous sur les conditions avant de partir."
+    },
+    {
+     "nom": "Sans les skis au Lac",
+     "texte": "Piscine Le Lagon, patinoire sur le lac gelé, chiens de traîneau."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Espaces luge au Lac, au Lavachet, à Tignes 1800 et aux Brévières."
     }
    ]
   }
@@ -1483,31 +1593,52 @@
     "nom": "Centre du village",
     "alt": "environ 1 100 m",
     "texte": "Rues piétonnes, église, commerces et restaurants, avec des remontées accessibles à pied depuis beaucoup d'adresses.",
-    "pour": "Tout faire sans voiture"
+    "pour": "Tout faire sans voiture",
+    "pistes": "Départ vers Rochebrune par la télécabine du Chamois ; le ski aux pieds n'est pas la règle.",
+    "cadre": "Village savoyard, rues piétonnes.",
+    "services": "Commerces, restaurants, patinoires.",
+    "acces": "Navette gratuite vers le Mont d'Arbois.",
+    "resa": "Megève centre"
    },
    {
     "nom": "Rochebrune",
     "alt": "près du centre",
     "texte": "Plus calme et résidentiel, au pied du téléphérique de Rochebrune.",
-    "pour": "Skier en restant près du village"
+    "pour": "Skier en restant près du village",
+    "pistes": "Certains chalets et résidences sont skis aux pieds : à vérifier annonce par annonce.",
+    "cadre": "Résidentiel ; sur ce versant, de longues pistes en sous-bois.",
+    "acces": "Proche du centre ; à pied ou en navette selon l'adresse.",
+    "resa": "Megève Rochebrune"
    },
    {
     "nom": "Mont d'Arbois",
     "alt": "sur les hauteurs",
     "texte": "Le quartier le plus huppé, face au Mont-Blanc, avec la liaison vers Saint-Gervais. Plus loin des commerces.",
-    "pour": "Panorama, calme, budget élevé"
+    "pour": "Panorama, calme, budget élevé",
+    "pistes": "Skis aux pieds pour certains chalets, à vérifier avant de réserver.",
+    "soleil": "Réputé bien ensoleillé.",
+    "cadre": "Chalets au calme, vue sur les Aravis et Rochebrune.",
+    "acces": "Navette gratuite ou voiture pour rejoindre le centre.",
+    "resa": "Megève Mont d'Arbois"
    },
    {
     "nom": "Le Jaillet",
     "alt": "versant opposé",
     "texte": "Versant tranquille vers Combloux, aux pentes douces. Il n'est pas relié skis aux pieds à Rochebrune ni au Mont d'Arbois.",
-    "pour": "Familles, débutants, vue Mont-Blanc"
+    "pour": "Familles, débutants, vue Mont-Blanc",
+    "soleil": "Versant réputé très ensoleillé.",
+    "acces": "La télécabine du Jaillet est à environ 5 à 10 minutes à pied du centre.",
+    "resa": "Megève Jaillet"
    },
    {
     "nom": "Côte 2000",
     "alt": "à l'écart, en altitude",
     "texte": "Secteur de ski excentré.",
-    "pour": "Skieurs plus que promeneurs"
+    "pour": "Skieurs plus que promeneurs",
+    "pistes": "Quelques hébergements skis aux pieds.",
+    "cadre": "Le secteur le plus à l'écart et au calme.",
+    "acces": "Navette gratuite Meg-Bus ou téléphérique de Rochebrune ; on ne rejoint pas le centre à pied.",
+    "resa": "Megève Côte 2000"
    }
   ],
   "apropos": "",
@@ -1534,6 +1665,14 @@
     {
      "nom": "Au village",
      "texte": "patinoires et rues piétonnes."
+    },
+    {
+     "nom": "Remontées pour les piétons",
+     "texte": "Avec un forfait piéton : Rochebrune, Chamois, Mont d'Arbois, Jaillet, entre autres, pour monter sans skis."
+    },
+    {
+     "nom": "Calèches",
+     "texte": "Promenades en calèche au départ de la place de l'Église."
     }
    ]
   }
