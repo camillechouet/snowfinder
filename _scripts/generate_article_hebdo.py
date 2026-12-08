@@ -270,7 +270,7 @@ def link_station(name: str) -> str:
 def detail_html(e: dict) -> str:
     """Description détaillée de la station (texte SnowFinder) ; pour un domaine, présentée comme un zoom sur sa station la plus haute."""
     s = e["s"]
-    d = (s.get("desc_long") or s.get("desc") or "").strip()
+    d = re.sub(r"<[^>]+>", "", s.get("desc_long") or s.get("desc") or "").strip()
     if not d:
         return ""
     lead = f"<strong>Zoom sur {escape(s['name'])} :</strong> " if e.get("group") else ""
@@ -612,7 +612,7 @@ def specs_text(s: dict) -> str:
 def station_card(s: dict, title: str = "") -> str:
     """Bloc station : nom + ☆/⚖️, chiffres clés, pistes colorées, description, fiche + Booking + Expedia."""
     sl = gc.slugify(s["name"])
-    d = (s.get("desc_long") or s.get("desc") or "").strip()
+    d = re.sub(r"<[^>]+>", "", s.get("desc_long") or s.get("desc") or "").strip()
     sp = specs_text(s)
     return (f'    <details class="card">\n'
             f'    <summary><span class="sm-name">{escape(title or s["name"])}</span>{actions_html(s, in_summary=True)}<span class="chev" aria-hidden="true">▾</span></summary>\n'
