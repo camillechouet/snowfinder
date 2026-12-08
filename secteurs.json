@@ -2444,20 +2444,20 @@
   ],
   "apropos": "",
   "balades": {
-   "resume": "Des balades sont possibles depuis Les Collons, dans la forêt et face aux sommets valaisans.",
-   "paysage": "Vue sur la Dent Blanche et le Val d'Hérémence.",
+   "resume": "Des sentiers balisés à pied ou en raquettes, depuis Les Collons et Thyon 2000.",
+   "paysage": "Forêts et vue sur les grands sommets valaisans, dont la Dent Blanche et le Cervin.",
    "liste": [
     {
-     "nom": "Autour des Collons",
-     "texte": "La forêt offre un point de départ pour marcher."
+     "nom": "Sentier didactique de la forêt de l'Ours",
+     "texte": "Une boucle familiale d'environ 1 h 20 entre 1 800 et 1 900 m, avec des panneaux ludiques sur la faune."
     },
     {
-     "nom": "Thyon – Veysonnaz en raquettes",
-     "texte": "Des itinéraires raquettes relient les deux stations."
+     "nom": "Balade des Chottes",
+     "texte": "Environ 1 h jusqu'au restaurant des Chottes, au cœur du domaine skiable."
     },
     {
      "nom": "Ancien bisse de Chervé",
-     "texte": "Un parcours à vérifier selon l'enneigement."
+     "texte": "Un parcours panoramique au départ de Thyon 2000, selon l'enneigement."
     }
    ]
   }
@@ -2578,10 +2578,6 @@
     {
      "nom": "Anneau près du ski de fond",
      "texte": "Une boucle gratuite pour marcher ou chausser les raquettes le long de la piste de fond."
-    },
-    {
-     "nom": "Remontées panoramiques",
-     "texte": "Montées possibles pour les piétons : vérifiez lesquelles sont ouvertes."
     }
    ]
   }
@@ -2784,20 +2780,24 @@
   ],
   "apropos": "",
   "balades": {
-   "resume": "Plus de 70 km de sentiers d'hiver préparés : un très bon choix sans skis.",
+   "resume": "Environ 80 km de sentiers d'hiver balisés : un très bon choix sans skis.",
    "paysage": "La vallée du Verwall et la Stanzertal.",
    "liste": [
     {
      "nom": "Vallée du Verwall",
-     "texte": "La balade favorite : environ 10 km par l'ancienne route de l'Arlberg jusqu'au lac du Verwall, près de la Wagner Hütte."
+     "texte": "La grande classique, calme, jusqu'au lac du Verwall et la Wagner Hütte."
     },
     {
-     "nom": "Autour de St. Jakob",
-     "texte": "Des chemins faciles le long de la vallée."
+     "nom": "Panorama du Galzig",
+     "texte": "Un sentier d'altitude accessible par la télécabine du Galzig."
+    },
+    {
+     "nom": "St. Jakob",
+     "texte": "Des chemins le long de la vallée vers St. Jakob."
     },
     {
      "nom": "Raquettes",
-     "texte": "Des itinéraires balisés autour de la station."
+     "texte": "Des sorties guidées sont proposées."
     }
    ]
   }
@@ -2837,20 +2837,20 @@
    "paysage": "La rivière Lech, des forêts et les sommets de l'Arlberg.",
    "liste": [
     {
-     "nom": "Lech – Zug",
-     "texte": "Un sentier balisé par la forêt ou le long de la rivière."
-    },
-    {
-     "nom": "Skyspace",
-     "texte": "De Lech ou Oberlech jusqu'à l'installation artistique de James Turrell."
-    },
-    {
-     "nom": "Rüfikopf",
-     "texte": "Un sentier panoramique facile au sommet du téléphérique."
+     "nom": "Boucle de la forêt de Zug",
+     "texte": "Le premier sentier d'hiver certifié de Lech Zürs : environ 2 h, facile à moyen."
     },
     {
      "nom": "Zug – Älpele",
-     "texte": "Une balade romantique jusqu'à l'auberge."
+     "texte": "Environ 3,5 km, facile, jusqu'à l'auberge Älpele."
+    },
+    {
+     "nom": "Rud-Alpe",
+     "texte": "Depuis le centre de Lech, un sentier d'hiver vers la Rud-Alpe, avec vue sur le village, puis Oberlech."
+    },
+    {
+     "nom": "Skyspace",
+     "texte": "Jusqu'à l'installation artistique de James Turrell, au-dessus d'Oberlech."
     }
    ]
   }
@@ -2890,16 +2890,12 @@
    "paysage": "Un paysage d'altitude très ouvert.",
    "liste": [
     {
-     "nom": "Boucle de Zürs",
-     "texte": "Une courte promenade facile (environ 1 km)."
-    },
-    {
      "nom": "Col du Flexen",
-     "texte": "Une boucle en terrain ouvert depuis Zürs."
+     "texte": "Depuis la Trittkopfbahn : environ 2,5 km (40 min), facile, plein sud, avec des bancs."
     },
     {
      "nom": "Zürs – Lech",
-     "texte": "Un sentier d'hiver relie les deux villages, avec retour possible en bus."
+     "texte": "Un sentier d'hiver relie les deux villages, selon son ouverture."
     }
    ]
   }
@@ -2928,11 +2924,15 @@
    "liste": [
     {
      "nom": "Ischgl – Mathon",
-     "texte": "Environ 1 h 30, presque plat, le long de la rivière Trisanna."
+     "texte": "Environ 1 h 30, facile et presque plat, depuis le parking de la Silvretta jusqu'au parc animalier de Mathon."
+    },
+    {
+     "nom": "Le long de la Trisanna",
+     "texte": "Le sentier « Ebene » vers Kappl : environ 3,7 km, tranquille."
     },
     {
      "nom": "Mutta",
-     "texte": "Une boucle en forêt depuis la Silvretta Therme, avec vue sur Ischgl."
+     "texte": "Un autre sentier d'hiver facile d'environ 6 km."
     }
    ]
   }
@@ -2969,15 +2969,19 @@
   "apropos": "",
   "balades": {
    "resume": "Des dizaines de kilomètres de sentiers d'hiver : une belle destination aussi sans skis.",
-   "paysage": "Forêts, lacs de Cauma et de Cresta, gorges du Rhin à proximité.",
+   "paysage": "La forêt de Flims, les lacs de Cauma et de Cresta et les gorges du Rhin.",
    "liste": [
     {
-     "nom": "Lac de Cauma",
-     "texte": "Une balade d'hiver classique depuis Flims Waldhaus, par la forêt."
+     "nom": "Cauma, Conn et Il Spir",
+     "texte": "Par la forêt de Flims et le lac de Cauma jusqu'à la plateforme Il Spir, au-dessus des gorges du Rhin."
     },
     {
      "nom": "Lac de Cresta",
-     "texte": "Un autre petit lac à rejoindre à pied quand le sentier est ouvert."
+     "texte": "Une boucle d'environ 4,8 km (1 h 30), quand le sentier est ouvert."
+    },
+    {
+     "nom": "Chemin des lanternes",
+     "texte": "De Falera à Laax village : environ 3,6 km (1 h), éclairé le soir, préparé du jeudi au dimanche."
     }
    ]
   }
@@ -3014,15 +3018,15 @@
   "apropos": "",
   "balades": {
    "resume": "Des dizaines de kilomètres de sentiers d'hiver : une belle destination aussi sans skis.",
-   "paysage": "Forêts, lacs de Cauma et de Cresta, gorges du Rhin à proximité.",
+   "paysage": "La forêt de Flims, les lacs de Cauma et de Cresta et les gorges du Rhin.",
    "liste": [
     {
-     "nom": "Lac de Cauma",
-     "texte": "La balade d'hiver la plus connue, depuis Flims Waldhaus."
+     "nom": "Cauma, Conn et Il Spir",
+     "texte": "Par la forêt de Flims et le lac de Cauma jusqu'à la plateforme Il Spir, au-dessus des gorges du Rhin."
     },
     {
      "nom": "Lac de Cresta",
-     "texte": "Un autre petit lac à rejoindre à pied quand le sentier est ouvert."
+     "texte": "Une boucle d'environ 4,8 km (1 h 30), quand le sentier est ouvert."
     }
    ]
   }
@@ -3056,7 +3060,21 @@
     "pour": "Familles, promeneurs"
    }
   ],
-  "apropos": ""
+  "apropos": "",
+  "balades": {
+   "resume": "Un village bien placé pour marcher en hiver.",
+   "paysage": "Un balcon ensoleillé au-dessus de la vallée du Rhin.",
+   "liste": [
+    {
+     "nom": "Chemin des lanternes",
+     "texte": "De Falera à Laax village : environ 3,6 km (1 h), éclairé le soir, préparé du jeudi au dimanche."
+    },
+    {
+     "nom": "Vers Ladir",
+     "texte": "Une boucle d'hiver Falera – Ladir – Falera, selon l'ouverture."
+    }
+   ]
+  }
  },
  "Baqueira Beret": {
   "titre": "Baqueira 1500, 1700 ou villages du Val d'Aran : que choisir ?",
@@ -3125,12 +3143,416 @@
      "texte": "Côté ensoleillé vers 2 350 m, pour marcher, avec une longue descente en luge (environ 6 km) vers le village."
     },
     {
+     "nom": "Sentier Carl Zuckmayer",
+     "texte": "Un sentier d'hiver d'environ 5,4 km."
+    },
+    {
      "nom": "Pavillon de glace",
      "texte": "Au Mittelallalin, une grotte de glace à visiter sans skier."
     },
     {
      "nom": "Forfait piétons",
      "texte": "La vallée propose un forfait d'hiver pour monter aux départs des sentiers."
+    }
+   ]
+  }
+ },
+ "Montgenèvre": {
+  "titre": "Village, Obélisque ou Les Alberts ?",
+  "intro": "La station est au col, à la frontière italienne ; un hameau de la commune se trouve plus bas dans la vallée.",
+  "villages": [
+   {
+    "nom": "Montgenèvre village",
+    "alt": "1 860 m",
+    "texte": "Le cœur de la station, au col historique, avec patinoire et centre balnéo Durancia.",
+    "pour": "Ceux qui veulent tout sur place"
+   },
+   {
+    "nom": "L'Obélisque",
+    "alt": "Station",
+    "texte": "Un quartier qui regroupe plusieurs résidences de tourisme et de nombreux appartements.",
+    "pour": "Les familles en appartement"
+   },
+   {
+    "nom": "Les Alberts",
+    "alt": "1 400 m environ",
+    "texte": "Un hameau en vallée, au bord de la rivière, avec forêt, chemins plats balisés et domaine nordique. À environ 7 km des pistes de Montgenèvre.",
+    "pour": "Le calme, le ski de fond et les raquettes"
+   }
+  ],
+  "balades": {
+   "resume": "Une vraie offre sans les skis : itinéraires damés à pied, cinq parcours raquettes et des remontées ouvertes aux piétons.",
+   "paysage": "Le col de Montgenèvre, ses forêts et les montagnes de la frontière franco-italienne.",
+   "liste": [
+    {
+     "nom": "La Transfrontalière",
+     "texte": "Un itinéraire piéton damé qui rejoint Clavière, en Italie."
+    },
+    {
+     "nom": "Cinq parcours raquettes",
+     "texte": "Balcon de Montgenèvre, Transfrontalière, Vallon de l'Alpet, Lac des Anges et Bois de Sestrières."
+    },
+    {
+     "nom": "Monter sans skis",
+     "texte": "Accès piéton par la télécabine du Chalvet ou le télémix des Chalmettes."
+    },
+    {
+     "nom": "Les Alberts",
+     "texte": "Des chemins plats et balisés en forêt, le long de la rivière."
+    }
+   ]
+  }
+ },
+ "La Chapelle d'Abondance": {
+  "titre": "Côté Crêt-Béni ou côté Panthiaz ?",
+  "intro": "Un village de vallée avec deux secteurs de ski qui ne sont pas reliés skis aux pieds.",
+  "villages": [
+   {
+    "nom": "Le village, côté Crêt-Béni",
+    "alt": "1 010 m",
+    "texte": "Le village authentique de la vallée d'Abondance, avec le télésiège du Crêt-Béni et son restaurant d'altitude.",
+    "pour": "Les familles et les débutants"
+   },
+   {
+    "nom": "La Panthiaz, côté Braitaz",
+    "alt": "Vallée",
+    "texte": "Le départ de la télécabine de la Panthiaz, vers le secteur de Braitaz et la Suisse (Torgon).",
+    "pour": "Ceux qui veulent skier plus loin sur l'Espace Liberté"
+   }
+  ],
+  "balades": {
+   "resume": "Un bon village pour marcher : parcours piétons et raquettes en vallée et en altitude.",
+   "paysage": "La vallée d'Abondance au pied des Cornettes de Bise.",
+   "liste": [
+    {
+     "nom": "Le balcon de La Chapelle",
+     "texte": "Raquettes, environ 5 km aller-retour (2 h), facile, jusqu'à une cascade souvent gelée. Fermé en cas de fort risque d'avalanche."
+    },
+    {
+     "nom": "Cascade de Sur Bayard",
+     "texte": "Un itinéraire raquettes jusqu'à la cascade."
+    },
+    {
+     "nom": "Vallon de Chevenne",
+     "texte": "Une randonnée raquettes facile au pied des Cornettes de Bise, aussi proposée avec un accompagnateur."
+    },
+    {
+     "nom": "Crêt-Béni sans skis",
+     "texte": "Montée en télésiège (tarif piéton) puis sentier jusqu'au restaurant d'altitude."
+    }
+   ]
+  }
+ },
+ "Saint-François-Longchamp": {
+  "titre": "1650, 1450 ou les villages ?",
+  "intro": "Deux niveaux de station reliés par les pistes, et des villages rattachés à la commune.",
+  "villages": [
+   {
+    "nom": "Saint-François 1650",
+    "alt": "1 650 m",
+    "texte": "Le secteur le plus haut, avec des hébergements au pied des pistes et le télésiège de la Lune Bleue.",
+    "pour": "Partir skier dès la porte"
+   },
+   {
+    "nom": "Saint-François 1450",
+    "alt": "1 450 m",
+    "texte": "Le secteur de départ historique, avec le télésiège des Clochettes ; une piste verte permet d'y redescendre.",
+    "pour": "Les familles"
+   },
+   {
+    "nom": "Montaimont et Montgellafrey",
+    "alt": "Villages",
+    "texte": "Les villages rattachés à la commune, hors de la station, d'où partent des randonnées en raquettes (côté Montaimont et Bonvillard).",
+    "pour": "Le calme, avec une voiture"
+   }
+  ],
+  "balades": {
+   "resume": "De nombreux parcours piétons et raquettes, dont certains au cœur du domaine grâce au forfait piéton.",
+   "paysage": "Versant ensoleillé face au massif de la Lauzière, avec vue sur les Aiguilles d'Arves selon les parcours.",
+   "liste": [
+    {
+     "nom": "Itinéraires piétons du domaine",
+     "texte": "Montée en télésiège (Lune Bleue, Marquis ou Clochettes) puis balade ensoleillée : « Les Gens Heureux » ou « Les Tamalous »."
+    },
+    {
+     "nom": "Chemin de 1450",
+     "texte": "Une promenade raquettes familiale (label Famille Plus) face à la Lauzière."
+    },
+    {
+     "nom": "Sentier des Paquiers",
+     "texte": "Une balade en sous-bois le long du torrent du Bugeon."
+    },
+    {
+     "nom": "Sentier du Bugeon et Chemin des Hameaux",
+     "texte": "Deux balades familiales avec de beaux points de vue."
+    },
+    {
+     "nom": "Col de la Madeleine",
+     "texte": "Un itinéraire balisé pour les piétons et l'initiation au ski de randonnée."
+    }
+   ]
+  }
+ },
+ "Auris-en-Oisans": {
+  "titre": "La station ou les hameaux ?",
+  "intro": "Un cœur de station des années 1970 entouré de hameaux traditionnels, en balcon plein sud.",
+  "villages": [
+   {
+    "nom": "La station (Les Orgières)",
+    "alt": "1 600 m",
+    "texte": "Compacte et ensoleillée : commerces, cinéma, centre aquatique et pistes accessibles à pied.",
+    "pour": "Les familles qui veulent tout à pied"
+   },
+   {
+    "nom": "Les hameaux",
+    "alt": "Autour de la station",
+    "texte": "Des hameaux de caractère, dont Les Cours et son musée rural. Les sentiers qui les relient ne sont pas entretenus en hiver.",
+    "pour": "Le charme et le calme, avec une voiture"
+   }
+  ],
+  "balades": {
+   "resume": "Des itinéraires balisés à pied ou en raquettes, dans un cadre très calme.",
+   "paysage": "Un balcon ensoleillé face au massif des Écrins et à la Meije.",
+   "liste": [
+    {
+     "nom": "Col de Maronne",
+     "texte": "Une des balades d'hiver proposées par la station."
+    },
+    {
+     "nom": "Piégut",
+     "texte": "Une autre balade d'hiver, à pied ou en raquettes."
+    },
+    {
+     "nom": "Plateau de la Rochette",
+     "texte": "Au-dessus de la station, face à l'Alpe d'Huez : l'espace nordique est aussi accessible aux piétons et raquettes."
+    }
+   ]
+  }
+ },
+ "Isola 2000": {
+  "titre": "Front de neige, Hameau ou village d'Isola ?",
+  "intro": "La station est en altitude ; le village d'Isola, lui, est dans la vallée.",
+  "villages": [
+   {
+    "nom": "Front de neige et centre",
+    "alt": "2 000 m",
+    "texte": "Le cœur de la station, au départ des pistes, avec la télécabine de Pélevos et les commerces.",
+    "pour": "Le ski aux pieds"
+   },
+   {
+    "nom": "Le Hameau",
+    "alt": "2 000 m environ",
+    "texte": "Le quartier côté route du col de la Lombarde, d'où part l'itinéraire à pied vers le col.",
+    "pour": "Un peu plus à l'écart"
+   },
+   {
+    "nom": "Isola village",
+    "alt": "Vallée",
+    "texte": "Le village de la commune, plus bas : une ambiance différente de la station d'altitude.",
+    "pour": "Un séjour village, avec une voiture"
+   }
+  ],
+  "balades": {
+   "resume": "Quelques beaux parcours balisés, à pied ou en raquettes.",
+   "paysage": "Un cirque d'altitude, très ensoleillé, aux portes de l'Italie.",
+   "liste": [
+    {
+     "nom": "Vers le col de la Lombarde",
+     "texte": "Itinéraire damé en aller-retour depuis le Hameau : environ 2 h 30, 250 m de montée, faisable avec de bonnes chaussures."
+    },
+    {
+     "nom": "Pélevos",
+     "texte": "Montée en télécabine avec un forfait piéton, puis environ 2 h de descente en raquettes par la forêt et la rivière."
+    },
+    {
+     "nom": "Boucle Grizzly",
+     "texte": "Environ 1 h 30 en raquettes, facile, au départ de la chapelle du front de neige."
+    }
+   ]
+  }
+ },
+ "Montriond": {
+  "titre": "Le village ou Ardent ?",
+  "intro": "Un village de la vallée d'Aulps, avec un accès au domaine d'Avoriaz depuis Ardent.",
+  "villages": [
+   {
+    "nom": "Montriond village",
+    "alt": "Vallée",
+    "texte": "Un village calme et familial de la vallée d'Aulps, près de Morzine.",
+    "pour": "La tranquillité à prix village"
+   },
+   {
+    "nom": "Ardent",
+    "alt": "Au-dessus du lac",
+    "texte": "Le hameau d'où part la télécabine vers Les Lindarets et le domaine d'Avoriaz.",
+    "pour": "Les skieurs qui veulent monter vite"
+   }
+  ],
+  "balades": {
+   "resume": "L'un des plus beaux atouts du village : le lac et sa vallée, accessibles en hiver.",
+   "paysage": "Un lac souvent gelé entre falaises et forêts, et la cascade d'Ardent.",
+   "liste": [
+    {
+     "nom": "Au bord du lac",
+     "texte": "Le chemin damé côté non boisé convient bien à la marche."
+    },
+    {
+     "nom": "Du lac à Ardent",
+     "texte": "Vers le hameau des Albertans et la cascade d'Ardent : un sentier damé pour les piétons, un autre en sous-bois pour les raquettes."
+    },
+    {
+     "nom": "Réserve des Parchets",
+     "texte": "Au-delà d'Ardent, un secteur où l'on peut apercevoir des chamois."
+    }
+   ]
+  }
+ },
+ "Orelle": {
+  "titre": "Francoz ou les hameaux ?",
+  "intro": "Orelle est un village de vallée aux nombreux hameaux ; le ski se fait en altitude, par télécabine.",
+  "villages": [
+   {
+    "nom": "Francoz",
+    "alt": "890 m",
+    "texte": "Le hameau du départ de la télécabine vers Plan Bouchet, avec l'office de tourisme et des commerces.",
+    "pour": "Aller skier à pied"
+   },
+   {
+    "nom": "Hameau des Eaux d'Orelle",
+    "alt": "Vallée",
+    "texte": "Des résidences à environ 5 minutes de la télécabine.",
+    "pour": "Les familles en résidence"
+   },
+   {
+    "nom": "Les hameaux d'altitude",
+    "alt": "Jusqu'à 1 200 m environ",
+    "texte": "Orelette, Bonvillard et les autres hameaux traditionnels, avec leurs ruelles et fours à pain.",
+    "pour": "Le calme, avec une voiture"
+   }
+  ],
+  "balades": {
+   "resume": "Même sans skier, la haute montagne est accessible par les télécabines.",
+   "paysage": "La Maurienne en bas, les glaciers et sommets des 3 Vallées en haut.",
+   "liste": [
+    {
+     "nom": "Plan Bouchet",
+     "texte": "La télécabine monte les piétons de Francoz à 2 350 m."
+    },
+    {
+     "nom": "Cime Caron",
+     "texte": "Une seconde télécabine mène vers 3 200 m et son panorama (billet piéton à prévoir)."
+    },
+    {
+     "nom": "Les hameaux",
+     "texte": "Une découverte à pied du patrimoine : églises, fours banaux, vieilles ruelles."
+    }
+   ]
+  }
+ },
+ "La Giettaz": {
+  "titre": "Le village ou Le Plan ?",
+  "intro": "Un village-station des Aravis, avec un départ des pistes séparé.",
+  "villages": [
+   {
+    "nom": "Le village",
+    "alt": "1 100 m environ",
+    "texte": "Chalets en bois et ruelles : un village authentique entre Megève et La Clusaz.",
+    "pour": "L'ambiance village"
+   },
+   {
+    "nom": "Le Plan",
+    "alt": "1 200 m environ",
+    "texte": "Le hameau d'où partent les pistes.",
+    "pour": "Skier au plus près"
+   }
+  ],
+  "balades": {
+   "resume": "Un village calme, très apprécié en raquettes.",
+   "paysage": "La chaîne des Aravis, avec le Mont-Blanc depuis les hauteurs.",
+   "liste": [
+    {
+     "nom": "Balade vers la Granze",
+     "texte": "Un petit parcours raquettes facile, d'environ 3 km."
+    },
+    {
+     "nom": "Col des Aravis",
+     "texte": "Des itinéraires raquettes, dont un sentier en balcon vers le chalet du Curé (selon la neige et l'accès routier)."
+    },
+    {
+     "nom": "Tête du Torraz",
+     "texte": "Depuis Le Plan, une longue randonnée raquettes réservée aux marcheurs entraînés."
+    }
+   ]
+  }
+ },
+ "La Mongie": {
+  "titre": "La Mongie ou Barèges ?",
+  "intro": "Les deux versants partagent le même domaine, mais pas la même ambiance. La route du col du Tourmalet est fermée en hiver entre les deux.",
+  "villages": [
+   {
+    "nom": "La Mongie",
+    "alt": "1 800 m",
+    "texte": "Station d'altitude au pied du Pic du Midi, avec de larges pistes ensoleillées et des logements près des pistes.",
+    "pour": "Le ski aux pieds"
+   },
+   {
+    "nom": "Barèges",
+    "alt": "1 250 m",
+    "texte": "Vieux village thermal, plus intimiste, avec le ski en forêt et l'accès par le Tournaboup (navette ou voiture).",
+    "pour": "L'ambiance village et la forêt"
+   }
+  ],
+  "balades": {
+   "resume": "De quoi s'occuper sans skier, avec en vedette le Pic du Midi.",
+   "paysage": "Un paysage de haute montagne, dominé par le Pic du Midi.",
+   "liste": [
+    {
+     "nom": "Pic du Midi",
+     "texte": "Montée en téléphérique jusqu'à 2 877 m et son observatoire (billet de visite)."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des sorties vers la vallée de Campan, face au Pic du Midi, de préférence accompagnées."
+    },
+    {
+     "nom": "Autres activités",
+     "texte": "Chiens de traîneau, balade en dameuse et tyrolienne."
+    }
+   ]
+  }
+ },
+ "Barèges": {
+  "titre": "Barèges ou La Mongie ?",
+  "intro": "Les deux versants partagent le même domaine, mais pas la même ambiance. La route du col du Tourmalet est fermée en hiver entre les deux.",
+  "villages": [
+   {
+    "nom": "Barèges",
+    "alt": "1 250 m",
+    "texte": "Vieux village thermal, plus intimiste, avec le ski en forêt et l'accès par le Tournaboup (navette ou voiture).",
+    "pour": "L'ambiance village et la forêt"
+   },
+   {
+    "nom": "La Mongie",
+    "alt": "1 800 m",
+    "texte": "Station d'altitude au pied du Pic du Midi, avec de larges pistes ensoleillées et des logements près des pistes.",
+    "pour": "Le ski aux pieds"
+   }
+  ],
+  "balades": {
+   "resume": "Un très bon choix pour marcher : forêts et nombreux parcours raquettes.",
+   "paysage": "Forêts de sapins, cabanes de berger et vue vers le Pic du Midi.",
+   "liste": [
+    {
+     "nom": "Plateau du Lienz",
+     "texte": "À quelques minutes du village : raquettes et activités nordiques."
+    },
+    {
+     "nom": "Forêt de l'Ayré",
+     "texte": "Une balade en raquettes en forêt."
+    },
+    {
+     "nom": "La Laquette",
+     "texte": "La télécabine du Tournaboup est accessible aux piétons jusqu'à ce site d'altitude, à l'orée de la forêt."
     }
    ]
   }
