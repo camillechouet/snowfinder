@@ -751,7 +751,7 @@ function acceptSfNotif(){
 </div>
 <!-- NAVIGATION ONGLETS — coulissante horizontalement, avec indice de scroll visible -->
 <div class="tab-nav-wrap" id="tabNavWrap">
-<div class="tab-nav" id="tabNav"><button class="tab-btn active" onclick="switchTab('infos',this)">📖 The resort</button> <button class="tab-btn" onclick="switchTab('pourqui',this)">👥 Who is it for?</button> <button class="tab-btn" onclick="switchTab('meteo',this)">🌤 Weather &amp; snow reliability</button></div>
+<div class="tab-nav" id="tabNav"><button class="tab-btn active" onclick="switchTab('infos',this)">📖 The resort</button> <button class="tab-btn" id="btnSecteurs" onclick="switchTab('secteurs',this)">🏘️ The sectors</button> <button class="tab-btn" onclick="switchTab('pourqui',this)">👥 Who's it for?</button> <button class="tab-btn" onclick="switchTab('meteo',this)">🌤 Weather &amp; snow</button></div>
 <div class="tab-scroll-hint" id="tabScrollHint"><span>▶</span></div>
 </div>
 <script>
@@ -1123,6 +1123,7 @@ function closeStation(){
 </div>
 </div>
 <!-- SECTEURS / VILLAGES -->
+<div class="section"><div class="section-title">Where to stay? The resort's sectors</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">Atmosphere, access to the runs and walks without skis: compare the sectors before you book.</p><button onclick="switchTab('secteurs',document.getElementById('btnSecteurs'));window.scrollTo({top:document.getElementById('tabNavWrap').getBoundingClientRect().top+window.pageYOffset-80,behavior:'smooth'})" style="font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;background:#12365a;color:#fff;border:0;border-radius:8px;padding:10px 16px" type="button">Compare the sectors →</button></div>
 <!-- INFOS PRATIQUES -->
 <div class="section">
 <div class="section-title">Practical information</div>
@@ -1283,6 +1284,33 @@ function closeStation(){
 <a href="/en/recherche.html" style="display:block;text-align:center;margin-top:12px;padding:9px;background:#f7efe2;border-radius:8px;font-size:.82rem;font-weight:600;color:#3a7db8;border:1.5px solid #eddcbf">See all resorts →</a>
 </div>
 </div>
+<div class="tab-content" id="tab-secteurs"><style>
+.sfs-intro{font-size:.84rem;line-height:1.6;color:#5c4a35;margin-bottom:12px}
+.sfs-grille{display:grid;gap:12px}
+.sfs-carte{background:#fff;border:1px solid #eddcbf;border-left:5px solid #1a5a8a;border-radius:14px;padding:13px 14px;box-shadow:0 3px 12px rgba(90,60,30,.07)}
+.sfs-tete{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;justify-content:space-between}
+.sfs-nom{font-family:"DM Serif Display",serif;font-size:1.08rem;line-height:1.25;color:#2a1f14}
+.sfs-alt{font-size:.68rem;font-weight:700;color:#1a5a8a;background:#e8f3fb;border-radius:20px;padding:3px 9px}
+.sfs-pour{margin-top:8px;font-size:.76rem;line-height:1.45;color:#6b4a24;background:#f7efe2;border-radius:9px;padding:6px 10px}
+.sfs-texte{font-size:.81rem;line-height:1.6;color:#5c4a35;margin-top:8px}
+.sfs-plus{margin-top:10px;border-top:1px solid #f1e6d3}
+.sfs-plus summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:10px 0 1px;font-size:.78rem;font-weight:700;color:#1a5a8a}
+.sfs-plus summary::-webkit-details-marker{display:none}
+.sfs-plus summary::after{content:"+";font-size:1.15rem;line-height:1}
+.sfs-plus[open] summary::after{content:"−"}
+.sfs-plus ul{list-style:none;padding:0;margin:8px 0 0}
+.sfs-plus li{display:flex;gap:10px;margin-top:9px;font-size:.78rem;line-height:1.5;color:#5c4a35}
+.sfs-ico{flex:0 0 30px;height:30px;border-radius:9px;background:#e8f3fb;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.sfs-lib{display:block;font-size:.64rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8a7060}
+.sfs-paysage{background:linear-gradient(135deg,#e8f3fb,#f4f9fd);border-radius:12px;padding:11px 13px;font-size:.8rem;line-height:1.55;color:#33506a}
+.sfs-balades{list-style:none;padding:0;margin:6px 0 0}
+.sfs-balades li{position:relative;padding:11px 0 11px 18px;border-bottom:1px solid #f1e6d3;font-size:.79rem;line-height:1.55;color:#5c4a35}
+.sfs-balades li:last-child{border-bottom:0}
+.sfs-balades li::before{content:"";position:absolute;left:1px;top:17px;width:8px;height:8px;border-radius:50%;background:#c49a6c}
+.sfs-balades strong{display:block;color:#2a1f14;font-size:.83rem}
+.sfs-balades span{display:block}
+.sfs-note{font-size:.72rem;line-height:1.5;color:#8a7060;margin-top:10px}
+</style><div class="section" data-secteurs=""><div class="section-title">Höfen, Reutte or Wängle: where to drop your bags</div><p class="sfs-intro">The gondola departs from Höfen; Reutte, the neighbouring town, brings city life, and Wängle the calm of a village.</p><div class="sfs-grille"><div class="sfs-carte" style="border-left-color:#1a5a8a"><div class="sfs-tete"><div class="sfs-nom">Höfen</div><span class="sfs-alt"></span></div><div class="sfs-pour"><strong>Best for:</strong> Skiers who want to be close to the start.</div><p class="sfs-texte">The village at the Hahnenkamm gondola.</p><details class="sfs-plus"><summary>Practical information</summary><ul><li><span class="sfs-ico">⛷️</span><div><span class="sfs-lib">Access to the runs</span><span>At the foot of the gondola: children's area with a magic carpet and beginner drag lift.</span></div></li><li><span class="sfs-ico">🛍️</span><div><span class="sfs-lib">On site</span><span>Ski school and equipment hire at the lower resort.</span></div></li></ul></details></div><div class="sfs-carte" style="border-left-color:#c49a6c"><div class="sfs-tete"><div class="sfs-nom">Reutte</div><span class="sfs-alt"></span></div><div class="sfs-pour"><strong>Best for:</strong> Those who want shops and nightlife.</div><p class="sfs-texte">The region's main town, linked by train.</p><details class="sfs-plus"><summary>Practical information</summary><ul><li><span class="sfs-ico">🚌</span><div><span class="sfs-lib">Getting around</span><span>Bus between Reutte station and Höfen.</span></div></li></ul></details></div><div class="sfs-carte" style="border-left-color:#2f7d6d"><div class="sfs-tete"><div class="sfs-nom">Wängle</div><span class="sfs-alt"></span></div><div class="sfs-pour"><strong>Best for:</strong> Lovers of calm and gentle walks.</div><p class="sfs-texte">A neighbouring village with its church, on the scenic upland path.</p><details class="sfs-plus"><summary>Practical information</summary><ul><li><span class="sfs-ico">🌲</span><div><span class="sfs-lib">Setting</span><span>Starting point for walks and a sledging run.</span></div></li></ul></details></div></div></div><div class="section"><div class="section-title">Without skis: landscapes and walks</div><p class="sfs-intro">To ski without a car, aim for Höfen; the Aktiv-Card guest card, depending on your accommodation, gives benefits to non-skiers (spa, winter hikes).</p><div class="sfs-paysage"><span class="sfs-lib">🏔️ Scenery</span>The Reutte valley, with views as far as the Zugspitze from the Hahnenkamm.</div><ul class="sfs-balades"><li><strong>Hirschbach Alm loop</strong><span>About 4.2 km and 1 h 10, a family-friendly route largely on cleared paths.</span></li><li><strong>Panoramic gondola</strong><span>To ride up and admire the Reutte basin and enjoy the terraces.</span></li><li><strong>Sledging</strong><span>Sledging runs on the Hahnenkamm and at Wängle.</span></li><li><strong>Winter walks and skating</strong><span>A large network of winter paths around Reutte, plus skating and snowshoeing.</span></li></ul><p class="sfs-note">Winter routes depend on snow and weather conditions: check whether they are open with the tourist office.</p></div></div>
 <!-- ONGLET EXPOSITION : ORIENTATION DU VILLAGE ET DU DOMAINE (omis si aucune donnée vérifiée) -->
 <!-- ONGLET MÉTÉO & ENNEIGEMENT (fusionnés) -->
 <div class="tab-content" id="tab-meteo">
