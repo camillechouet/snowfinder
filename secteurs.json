@@ -1522,31 +1522,45 @@
     "nom": "La Toussuire",
     "alt": "environ 1 750 à 1 800 m",
     "texte": "Plateau ensoleillé et ouvert, familial et animé.",
-    "pour": "Familles, soleil"
+    "pour": "Familles, soleil",
+    "pistes": "Beaucoup de résidences au pied des pistes ; d'autres sont à quelques centaines de mètres.",
+    "soleil": "Plateau ensoleillé.",
+    "services": "Commerces et restaurants au centre.",
+    "acces": "Navettes gratuites en hiver ; chemins piétons.",
+    "resa": "La Toussuire"
    },
    {
     "nom": "Le Corbier",
     "alt": "1 550 m",
     "texte": "Station entièrement piétonne et fonctionnelle, au centre du domaine.",
-    "pour": "Tout skis aux pieds, sans voiture"
+    "pour": "Tout skis aux pieds, sans voiture",
+    "pistes": "Station pensée pour le ski aux pieds.",
+    "cadre": "Piétonne, grands immeubles.",
+    "resa": "Le Corbier"
    },
    {
     "nom": "Saint-Sorlin-d'Arves",
     "alt": "environ 1 600 m",
     "texte": "Station-village traditionnelle face aux Aiguilles d'Arves.",
-    "pour": "Charme et bon ski"
+    "pour": "Charme et bon ski",
+    "pistes": "Variable selon l'adresse : vérifiez la distance aux remontées.",
+    "resa": "Saint-Sorlin-d'Arves"
    },
    {
     "nom": "Saint-Jean-d'Arves",
     "alt": "1 550 m",
     "texte": "Village plus nature et paisible, belles vues sur les Aiguilles d'Arves.",
-    "pour": "Calme"
+    "pour": "Calme",
+    "pistes": "Variable selon l'adresse : vérifiez la distance aux remontées.",
+    "resa": "Saint-Jean-d'Arves"
    },
    {
     "nom": "Les Bottières",
     "alt": "village du domaine",
     "texte": "Petit village, côté La Toussuire.",
-    "pour": "Tranquillité"
+    "pour": "Tranquillité",
+    "pistes": "Certaines résidences offrent départ et retour skis aux pieds.",
+    "resa": "Les Bottières"
    }
   ],
   "apropos": "",
@@ -2031,25 +2045,41 @@
     "nom": "Le centre",
     "alt": "environ 1 200 m",
     "texte": "Commerces, restaurants, télécabine de Super-Châtel vers la Suisse.",
-    "pour": "Animation et tout à pied"
+    "pour": "Animation et tout à pied",
+    "pistes": "Pas toujours au pied des pistes : visez la proximité de la télécabine de Super-Châtel ou d'un arrêt de navette.",
+    "services": "Commerces, restaurants, patinoire, centre aquatique Forme d'O.",
+    "acces": "Navettes gratuites en hiver vers les secteurs de ski.",
+    "resa": "Châtel centre"
    },
    {
     "nom": "Petit-Châtel et Vonnes",
     "alt": "sur les hauteurs et près du lac",
     "texte": "Plus calmes, avec de belles vues ; routes en pente pour Petit-Châtel.",
-    "pour": "Tranquillité"
+    "pour": "Tranquillité",
+    "pistes": "La distance aux remontées varie beaucoup, parfois plus de 2 km : vérifiez avant de réserver.",
+    "cadre": "Au calme.",
+    "acces": "Navettes gratuites vers le centre et Le Linga.",
+    "resa": "Petit-Châtel"
    },
    {
     "nom": "Le Linga",
     "alt": "en amont du village",
     "texte": "Près des remontées, secteur plus sportif, à l'écart des commerces.",
-    "pour": "Bons skieurs qui partent tôt"
+    "pour": "Bons skieurs qui partent tôt",
+    "pistes": "Quelques adresses skis aux pieds au pied du télésiège.",
+    "cadre": "À environ 2 à 2,5 km du centre selon l'adresse.",
+    "acces": "Navette gratuite ; liaison à ski avec Super-Châtel.",
+    "resa": "Châtel Linga"
    },
    {
     "nom": "Pré-la-Joux",
     "alt": "environ 6 km du village",
     "texte": "Au départ de la liaison vers Avoriaz ; voiture ou navette utile.",
-    "pour": "Skieurs qui visent tout le domaine"
+    "pour": "Skieurs qui visent tout le domaine",
+    "pistes": "Départ de remontées sur place.",
+    "cadre": "Plus calme, à l'écart du village.",
+    "acces": "Navette gratuite vers le centre.",
+    "resa": "Châtel Pré-la-Joux"
    }
   ],
   "apropos": "",
@@ -2076,6 +2106,14 @@
     {
      "nom": "À savoir",
      "texte": "ces sentiers ferment en cas de risque d'avalanche élevé."
+    },
+    {
+     "nom": "Boucle du Petit-Châtel",
+     "texte": "Sentier facile à travers forêts et alpages."
+    },
+    {
+     "nom": "Patinoire et centre aquatique",
+     "texte": "Pour une journée sans ski, au centre du village."
     }
    ]
   }
@@ -2236,19 +2274,32 @@
     "nom": "Forum",
     "alt": "environ 1 600 m",
     "texte": "Le cœur de la station, au départ du téléphérique des Grandes Platières.",
-    "pour": "Tout près des pistes"
+    "pour": "Tout près des pistes",
+    "pistes": "Départs skis aux pieds et accès rapide aux services.",
+    "cadre": "Cœur piéton et animé.",
+    "services": "Office de tourisme, commerces, restaurants, activités.",
+    "acces": "Ascenseurs publics et navettes gratuites entre les niveaux.",
+    "resa": "Flaine Forum"
    },
    {
     "nom": "Forêt et Front de Neige",
     "alt": "au-dessus et autour du Forum",
     "texte": "Les autres quartiers historiques, reliés à pied ou par ascenseurs.",
-    "pour": "Séjour sans voiture"
+    "pour": "Séjour sans voiture",
+    "pistes": "Le Front de Neige est le plus direct vers les pistes ; à Forêt, plusieurs résidences sont tout près des départs.",
+    "cadre": "Forêt est plus calme, en hauteur.",
+    "acces": "Ascenseurs publics vers le Forum, jour et nuit pour Flaine Forêt.",
+    "resa": "Flaine Forêt"
    },
    {
     "nom": "Le Hameau",
     "alt": "à l'écart",
     "texte": "Plus calme et résidentiel, en chalets.",
-    "pour": "Calme, avec plus de navettes"
+    "pour": "Calme, avec plus de navettes",
+    "pistes": "Départ à ski possible depuis certains chalets.",
+    "cadre": "Calme et vue.",
+    "acces": "Navette gratuite pour rejoindre le Forum.",
+    "resa": "Flaine Hameau"
    }
   ],
   "apropos": "",
@@ -2267,6 +2318,18 @@
     {
      "nom": "Art en station",
      "texte": "sculptures monumentales, dont des œuvres d'après Picasso et Dubuffet."
+    },
+    {
+     "nom": "Espace nordique",
+     "texte": "Balades piétonnes accessibles sans raquettes, avec vue sur les Aravis."
+    },
+    {
+     "nom": "Grandes Platières",
+     "texte": "Montée au sommet possible aux piétons par le téléphérique."
+    },
+    {
+     "nom": "Au chaud ou sur la glace",
+     "texte": "Cinéma, bowling, patinoire, espace aquatique."
     }
    ]
   }
@@ -2403,25 +2466,42 @@
     "nom": "Les Claux",
     "alt": "1 850 à 2 000 m",
     "texte": "Le centre animé de la station : commerces, terrasses, départs des pistes.",
-    "pour": "Skier au pied et sortir"
+    "pour": "Skier au pied et sortir",
+    "pistes": "De nombreux hébergements sont skis aux pieds.",
+    "cadre": "Au milieu d'une forêt de mélèzes, traversé par la route du col.",
+    "services": "Galeries commerçantes, animations, luge sur rail.",
+    "acces": "Navettes gratuites entre les villages.",
+    "resa": "Vars Les Claux"
    },
    {
     "nom": "Sainte-Marie",
     "alt": "1 650 m",
     "texte": "Village au cœur historique, avec des remontées vers le domaine.",
-    "pour": "Charme et accès au ski"
+    "pour": "Charme et accès au ski",
+    "pistes": "Résidences skis aux pieds face à la piste Olympique et au télésiège.",
+    "services": "Commerces de proximité.",
+    "acces": "Navettes gratuites entre les villages. Les Claux sont à environ 6 km.",
+    "resa": "Vars Sainte-Marie"
    },
    {
     "nom": "Sainte-Catherine",
     "alt": "1 790 m",
     "texte": "Village tranquille et ensoleillé.",
-    "pour": "Calme"
+    "pour": "Calme",
+    "pistes": "Ski aux pieds selon les secteurs : à vérifier.",
+    "cadre": "Hameau authentique à flanc de montagne, au calme.",
+    "acces": "Navettes gratuites entre les villages.",
+    "resa": "Vars Sainte-Catherine"
    },
    {
     "nom": "Saint-Marcellin",
     "alt": "1 630 m",
     "texte": "Le plus ancien, autour de son église ; navette ou voiture pour les remontées.",
-    "pour": "Authenticité"
+    "pour": "Authenticité",
+    "pistes": "Pas de ski aux pieds : navette ou voiture.",
+    "cadre": "Village ancien : fermes, cadrans solaires, ruelles étroites.",
+    "acces": "Navettes gratuites entre les villages.",
+    "resa": "Vars Saint-Marcellin"
    }
   ],
   "apropos": "Domaine relié avec <a href=\"risoul.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Risoul</a>.",
@@ -3652,19 +3732,31 @@
     "nom": "Montgenèvre village",
     "alt": "1 860 m",
     "texte": "Le cœur de la station, au col historique, avec patinoire et centre balnéo Durancia.",
-    "pour": "Ceux qui veulent tout sur place"
+    "pour": "Ceux qui veulent tout sur place",
+    "pistes": "Pistes faciles au niveau du village ; plusieurs résidences des Chalmettes sont sur les pistes.",
+    "soleil": "Station des Alpes du Sud, réputée ensoleillée.",
+    "services": "Commerces, patinoire, Durancia.",
+    "acces": "Navette gratuite en saison.",
+    "resa": "Montgenèvre village"
    },
    {
     "nom": "L'Obélisque",
     "alt": "Station",
     "texte": "Un quartier qui regroupe plusieurs résidences de tourisme et de nombreux appartements.",
-    "pour": "Les familles en appartement"
+    "pour": "Les familles en appartement",
+    "pistes": "Certaines résidences sont skis aux pieds, d'autres à plusieurs centaines de mètres.",
+    "cadre": "À moins d'1 km du centre.",
+    "acces": "Navette gratuite.",
+    "resa": "Montgenèvre Obélisque"
    },
    {
     "nom": "Les Alberts",
     "alt": "1 400 m environ",
     "texte": "Un hameau en vallée, au bord de la rivière, avec forêt, chemins plats balisés et domaine nordique. À environ 7 km des pistes de Montgenèvre.",
-    "pour": "Le calme, le ski de fond et les raquettes"
+    "pour": "Le calme, le ski de fond et les raquettes",
+    "pistes": "Pas de ski aux pieds pour le domaine alpin : voiture ou navette.",
+    "cadre": "Hameau calme en vallée, forêt et rivière.",
+    "resa": "Les Alberts Montgenèvre"
    }
   ],
   "balades": {
