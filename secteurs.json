@@ -19117,5 +19117,248 @@
     }
    ]
   }
+ },
+ "Mallnitz – Ankogel": {
+  "balades": {
+   "resume": "On loge à Mallnitz, village avec gare et ski-bus gratuit vers l'Ankogelbahn ; une navette de gare dessert aussi des hébergements. Certaines adresses offrent l'accès au Tauernbad (piscine et sauna) à leurs hôtes.",
+   "paysage": "Sommets de plus de 3000 m aux portes du parc national des Hohe Tauern.",
+   "liste": [
+    {
+     "nom": "Seebachtal",
+     "texte": "Chemin d'hiver presque plat au départ du centre, vers le lac de Stappitz."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Boucle du Seebachtal d'environ 5,3 km."
+    },
+    {
+     "nom": "Tauernbad",
+     "texte": "Piscine et sauna au village."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "Balades guidées et raquettes proposées en saison."
+    }
+   ]
+  }
+ },
+ "Engstligenalp": {
+  "balades": {
+   "resume": "Haut plateau accessible par téléphérique depuis Adelboden : on peut dormir sur place au Berghotel, au calme et au pied des activités, ou loger à Adelboden.",
+   "paysage": "Grand cirque d'altitude au-dessus des chutes de l'Engstligen.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Rondes sur le plateau, dont un grand tour d'environ 5,5 km, selon l'état."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Loipes classique et skating sur l'alpe."
+    },
+    {
+     "nom": "Igloo fondue et cabane à raclette",
+     "texte": "Pauses gourmandes très appréciées."
+    },
+    {
+     "nom": "Raquettes et snowtubing",
+     "texte": "Autres plaisirs de neige."
+    }
+   ]
+  }
+ },
+ "Wildhaus": {
+  "balades": {
+   "resume": "On loge au village de Wildhaus : hôtels et locations, certains à quelques minutes à pied des remontées vers Oberdorf et la Gamsalp, ou skis aux pieds. Bus et ski-bus facilitent les déplacements.",
+   "paysage": "Face au Säntis et aux Churfirsten, versant ensoleillé du Toggenburg.",
+   "liste": [
+    {
+     "nom": "Schwendiseen",
+     "texte": "Balade facile vers les petits lacs gelés depuis Oberdorf."
+    },
+    {
+     "nom": "Gamplüt",
+     "texte": "Itinéraire d'hiver ou raquettes vers un plateau panoramique."
+    },
+    {
+     "nom": "Luge Oberdorf – Wildhaus",
+     "texte": "Descente d'environ 1,2 km, plutôt sportive."
+    },
+    {
+     "nom": "Curling et patin",
+     "texte": "De quoi s'occuper aussi par mauvais temps."
+    }
+   ]
+  }
+ },
+ "Oberstdorf – Nebelhorn": {
+  "balades": {
+   "resume": "On loge à Oberstdorf : de nombreuses adresses sont à quelques minutes à pied de la Nebelhornbahn et du centre.",
+   "paysage": "Panorama annoncé de 400 sommets sur les Alpes de l'Allgäu.",
+   "liste": [
+    {
+     "nom": "Höfatsblick – Zeigersattel",
+     "texte": "Marche d'hiver préparée d'environ 2,5 km aller, vers 2000 m, selon les conditions."
+    },
+    {
+     "nom": "Luge de la Seealpe",
+     "texte": "Environ 2,5 km jusqu'au village, assez sportive."
+    },
+    {
+     "nom": "Terrasses d'altitude",
+     "texte": "Restaurants à la Seealpe, au Höfatsblick et au sommet."
+    },
+    {
+     "nom": "Chemins d'Oberstdorf",
+     "texte": "Large réseau de sentiers déneigés dans les vallées."
+    }
+   ]
+  }
+ },
+ "Piani di Bobbio": {
+  "titre": "En refuge ou à Barzio",
+  "intro": "La cabine de Barzio monte en quelques minutes au domaine.",
+  "villages": [
+   {
+    "nom": "Piani di Bobbio (en altitude)",
+    "alt": "env. 1650-1780 m",
+    "texte": "Refuges avec hébergement et restaurant au milieu des pistes.",
+    "pour": "Soirée au calme et skis aux pieds",
+    "pistes": "Refuges sur le domaine",
+    "cadre": "Au pied du groupe des Campelli",
+    "acces": "Cabine depuis Barzio, penser à ses horaires"
+   },
+   {
+    "nom": "Barzio (Valsassina)",
+    "alt": "",
+    "texte": "Village de départ, avec les services de la vallée.",
+    "pour": "Budget et accès en voiture",
+    "pistes": "Départ de la cabine",
+    "services": "Location de ski et raquettes au départ",
+    "acces": "Près de Lecco, à environ une heure de Milan"
+   }
+  ],
+  "balades": {
+   "resume": "Une montagne facile d'accès, même sans skier.",
+   "paysage": "Préalpes lombardes au-dessus du lac de Côme.",
+   "liste": [
+    {
+     "nom": "Parcours Pequeno",
+     "texte": "Boucle raquettes dédiée près de l'arrivée de la cabine."
+    },
+    {
+     "nom": "Vers les refuges",
+     "texte": "Itinéraires raquettes en bord de pistes avec pause à table."
+    },
+    {
+     "nom": "Sorties guidées",
+     "texte": "Randonnées raquettes accompagnées."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Espace de glisse en altitude."
+    }
+   ]
+  }
+ },
+ "Vallter 2000": {
+  "titre": "Setcases, Camprodon ou Molló",
+  "intro": "Pas d'hôtel au pied des pistes : on dort dans la vallée de Camprodon.",
+  "villages": [
+   {
+    "nom": "Setcases",
+    "alt": "env. 1230 m",
+    "texte": "Charmant village de montagne, le plus proche de la station.",
+    "pour": "Proximité et authenticité",
+    "pistes": "Station à une vingtaine de minutes en voiture",
+    "cadre": "Fond de vallée près du parc naturel",
+    "services": "Hôtels ruraux, restaurants"
+   },
+   {
+    "nom": "Camprodon",
+    "alt": "",
+    "texte": "Petite ville avec son pont médiéval, référence de la vallée pour les services.",
+    "pour": "Animation et choix",
+    "cadre": "Ville ancienne",
+    "services": "Hôtels, commerces, restaurants",
+    "acces": "Voiture jusqu'aux pistes"
+   },
+   {
+    "nom": "Molló",
+    "alt": "",
+    "texte": "Village paisible plus à l'écart.",
+    "pour": "Séjour tranquille",
+    "acces": "Environ 40 minutes des pistes"
+   }
+  ],
+  "balades": {
+   "resume": "La vallée de Camprodon se prête bien à un séjour au-delà du ski.",
+   "paysage": "Cirque d'Ulldeter et villages pyrénéens.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Itinéraires depuis la station, par exemple vers le refuge d'Ulldeter selon les conditions."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Espace dédié à la station."
+    },
+    {
+     "nom": "Camprodon",
+     "texte": "Balade en ville et pont médiéval."
+    },
+    {
+     "nom": "Setcases",
+     "texte": "Flânerie dans le village."
+    }
+   ]
+  }
+ },
+ "Nara": {
+  "balades": {
+   "resume": "On loge à Leontica ou ailleurs dans le Val Blenio ; le télésiège monte depuis Leontica. En altitude, quelques hébergements simples offrent une nuit au calme.",
+   "paysage": "Versant ensoleillé face à l'Adula et au Gothard.",
+   "liste": [
+    {
+     "nom": "Luge Pian Nara – Cancorì",
+     "texte": "Environ 5 km en forêt, présentée comme la plus longue du Tessin."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Réseau annoncé d'environ 18 km avec vue sur le Val Blenio."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Location à Cancorì."
+    },
+    {
+     "nom": "Campra",
+     "texte": "Centre nordique voisin dans la vallée."
+    }
+   ]
+  }
+ },
+ "Bosco Gurin": {
+  "balades": {
+   "resume": "Village walser préservé au bout de la vallée : on loge sur place (hôtel à l'entrée du village, locations), à deux pas des remontées.",
+   "paysage": "Maisons de pierre et de bois, forêts enneigées.",
+   "liste": [
+    {
+     "nom": "Boucle raquettes",
+     "texte": "Petit circuit entre bois et constructions walser."
+    },
+    {
+     "nom": "Walserhaus",
+     "texte": "Le plus ancien musée ethnographique du Tessin."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Pistes pour toute la famille."
+    },
+    {
+     "nom": "Sorties avec guide",
+     "texte": "Découverte à raquettes accompagnée."
+    }
+   ]
+  }
  }
 }
