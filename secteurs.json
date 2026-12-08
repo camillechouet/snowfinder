@@ -13481,5 +13481,310 @@
     }
    ]
   }
+ },
+ "Boí Taüll": {
+  "titre": "Pla de l'Ermita ou Barruera ?",
+  "intro": "Dormir sur les hauteurs vers la station, ou dans un village de la vallée romane.",
+  "villages": [
+   {
+    "nom": "Pla de l'Ermita",
+    "alt": "",
+    "texte": "Ensemble d'hôtels et d'appartements au calme, à quelques kilomètres des pistes ; plusieurs proposent un spa.",
+    "pour": "Se rapprocher des pistes",
+    "cadre": "Tranquille, en pleine montagne",
+    "services": "Hôtels, appartements, spa",
+    "acces": "Route vers la station"
+   },
+   {
+    "nom": "Barruera",
+    "alt": "",
+    "texte": "Village de la Vall de Boí, avec des appartements et des hébergements à taille humaine.",
+    "pour": "L'ambiance d'un village pyrénéen",
+    "cadre": "Au fond de la vallée",
+    "acces": "Voiture conseillée"
+   }
+  ],
+  "balades": {
+   "resume": "La vallée est l'une des plus riches des Pyrénées pour ceux qui ne skient pas.",
+   "paysage": "Montagnes du parc national d'Aigüestortes et églises romanes.",
+   "liste": [
+    {
+     "nom": "Églises romanes",
+     "texte": "Ensemble de la Vall de Boí classé au patrimoine mondial de l'Unesco."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties dans la neige autour de la station et de la vallée."
+    },
+    {
+     "nom": "Villages",
+     "texte": "Flânerie à Taüll et Barruera."
+    },
+    {
+     "nom": "Détente",
+     "texte": "Spa dans plusieurs hébergements."
+    }
+   ]
+  }
+ },
+ "Sedrun": {
+  "titre": "Sedrun, Rueras ou Dieni ?",
+  "intro": "Trois adresses proches en haute Surselva, selon que l'on préfère les services, le calme ou le pied des pistes.",
+  "villages": [
+   {
+    "nom": "Sedrun",
+    "alt": "1450 m",
+    "texte": "Le village principal, avec les commerces et les services.",
+    "pour": "Avoir tout sur place",
+    "services": "Commerces, restaurants, gare",
+    "acces": "Train Matterhorn Gotthard"
+   },
+   {
+    "nom": "Rueras",
+    "alt": "",
+    "texte": "Petit village paisible à environ 1 km de Sedrun, avec restaurants et hôtels.",
+    "pour": "Le calme et la vue",
+    "cadre": "Coteaux ensoleillés selon l'adresse",
+    "acces": "Train vers Dieni"
+   },
+   {
+    "nom": "Dieni",
+    "alt": "",
+    "texte": "Au pied du télésiège Dieni–Milez ; certaines adresses se rejoignent à skis.",
+    "pour": "Chausser devant la porte",
+    "pistes": "Ski aux pieds possible",
+    "services": "Location de luges",
+    "acces": "Télésiège Dieni–Milez"
+   }
+  ],
+  "balades": {
+   "resume": "Plus de 100 km de chemins d'hiver sont annoncés entre Realp et Disentis.",
+   "paysage": "La vallée du Tujetsch, au pied du col de l'Oberalp.",
+   "liste": [
+    {
+     "nom": "Tschamut – Milez – Dieni",
+     "texte": "Marche facile et ensoleillée d'environ 6,4 km."
+    },
+    {
+     "nom": "Rueras – Sedrun",
+     "texte": "Chemins préparés et balisés, environ 40 minutes."
+    },
+    {
+     "nom": "Luge Milez – Dieni",
+     "texte": "Descente d'environ 4 km, montée en télésiège."
+    },
+    {
+     "nom": "Restaurant de Milez",
+     "texte": "Point de rendez-vous des skieurs et des piétons."
+    }
+   ]
+  }
+ },
+ "Roccaraso": {
+  "titre": "Le centre ou le plateau de l'Aremogna ?",
+  "intro": "La petite ville animée, ou les hôtels posés au pied des remontées à quelques kilomètres.",
+  "villages": [
+   {
+    "nom": "Roccaraso centre",
+    "alt": "1236 m",
+    "texte": "Commerces, restaurants et vie de station, sur la route des pistes.",
+    "pour": "Profiter de l'animation",
+    "services": "Commerces, restaurants, hôtels avec spa",
+    "acces": "Route vers l'Aremogna et Pizzalto"
+   },
+   {
+    "nom": "Aremogna",
+    "alt": "",
+    "texte": "Haut plateau où plusieurs hôtels et résidences sont directement au bord des pistes ou à quelques pas, certains avec piscine et espace bien-être.",
+    "pour": "Le ski aux pieds et les familles",
+    "pistes": "Ski aux pieds possible",
+    "cadre": "En altitude, au milieu des pistes",
+    "services": "Location, écoles de ski, spa selon l'hôtel"
+   }
+  ]
+ },
+ "Alpbach": {
+  "titre": "Alpbach ou Inneralpbach ?",
+  "intro": "Le village aux chalets fleuris, ou le fond de vallée au pied des remontées.",
+  "villages": [
+   {
+    "nom": "Alpbach village",
+    "alt": "975 m",
+    "texte": "Le charme d'un village souvent cité parmi les plus beaux d'Autriche.",
+    "pour": "L'authenticité et la promenade",
+    "cadre": "Chalets traditionnels",
+    "services": "Commerces, restaurants, piscine couverte",
+    "acces": "Skibus"
+   },
+   {
+    "nom": "Inneralpbach",
+    "alt": "env. 1000 m",
+    "texte": "Hameau au pied des pistes, avec des appartements et des fermes directement au bord des pentes et un espace pour les enfants.",
+    "pour": "Familles et ski aux pieds",
+    "pistes": "Ski aux pieds possible",
+    "services": "Petits commerces, restaurants",
+    "acces": "Remontées et skibus"
+   }
+  ],
+  "balades": {
+   "resume": "De très jolies marches d'hiver, entre chapelles et fermes anciennes.",
+   "paysage": "Vue sur le Galtenberg et les coteaux de l'Alpbachtal.",
+   "liste": [
+    {
+     "nom": "Höhenweg",
+     "texte": "Chemin ensoleillé au-dessus du village, face au Galtenberg."
+    },
+    {
+     "nom": "Boucle Alpbach – Inneralpbach",
+     "texte": "Retour par Neader, d'un versant à l'autre."
+    },
+    {
+     "nom": "Raquettes au Thierberg",
+     "texte": "Entre prés et forêts."
+    },
+    {
+     "nom": "Luge à Inneralpbach",
+     "texte": "Piste naturelle d'environ 3,6 km avec halte à l'alpage."
+    }
+   ]
+  }
+ },
+ "Hochzeiger": {
+  "titre": "Jerzens village ou Liss ?",
+  "intro": "Le village en terrasse, ou le quartier au départ de la télécabine.",
+  "villages": [
+   {
+    "nom": "Jerzens village",
+    "alt": "1100 m",
+    "texte": "Village sur une terrasse ensoleillée du Pitztal.",
+    "pour": "Le calme et la vie de village",
+    "cadre": "Terrasse ensoleillée",
+    "services": "Hôtels, restaurants",
+    "acces": "Skibus gratuit"
+   },
+   {
+    "nom": "Liss",
+    "alt": "",
+    "texte": "Au départ de la télécabine du Hochzeiger, avec des adresses où l'on revient à skis jusqu'à la maison.",
+    "pour": "Skier sans voiture",
+    "pistes": "Ski aux pieds possible",
+    "services": "Dépôt à skis, après-ski",
+    "acces": "Télécabine du Hochzeiger"
+   }
+  ],
+  "balades": {
+   "resume": "La luge est la grande star, avec de belles promenades dans la neige.",
+   "paysage": "Le Pitztal vu depuis son balcon ensoleillé.",
+   "liste": [
+    {
+     "nom": "Luge du Hochzeiger",
+     "texte": "Piste naturelle de 6 km, éclairée certains soirs."
+    },
+    {
+     "nom": "Promenades",
+     "texte": "Dans et autour de Jerzens."
+    },
+    {
+     "nom": "Glace",
+     "texte": "Patinage et pétanque sur glace."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes dans la vallée."
+    }
+   ]
+  }
+ },
+ "Mölltaler Gletscher": {
+  "balades": {
+   "resume": "On loge dans la vallée, à Flattach ou à Innerfragant ; ce dernier hameau est à environ 1 à 2 km du funiculaire, avec auberges, chalets et appartements au calme.",
+   "paysage": "Les montagnes des Hohe Tauern et les forêts du Mölltal.",
+   "liste": [
+    {
+     "nom": "Marche d'hiver",
+     "texte": "Dans les forêts autour d'Innerfragant."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties en pleine nature."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Descentes dans la vallée."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Possible dans les environs."
+    }
+   ]
+  }
+ },
+ "Pal": {
+  "titre": "Le village de Pal ou La Massana ?",
+  "intro": "Un village de pierre préservé, ou la petite ville au départ de la télécabine.",
+  "villages": [
+   {
+    "nom": "Pal village",
+    "alt": "",
+    "texte": "L'un des plus jolis villages d'Andorre, à l'architecture pyrénéenne, avec l'église Sant Climent.",
+    "pour": "Le charme et le calme",
+    "cadre": "Village de pierre accroché à la montagne",
+    "acces": "Route vers la station"
+   },
+   {
+    "nom": "La Massana",
+    "alt": "",
+    "texte": "Ville animée d'où part la télécabine vers le secteur de Pal, tout près d'Andorre-la-Vieille.",
+    "pour": "Vie en ville et accès sans voiture aux pistes",
+    "services": "Commerces, restaurants, hôtels",
+    "acces": "Télécabine de La Massana"
+   }
+  ],
+  "balades": {
+   "resume": "Beaucoup d'activités sans skis dans un domaine entouré de forêts.",
+   "paysage": "Montagne douce et boisée, très ensoleillée.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Itinéraires balisés, notamment vers le Coll de la Botella."
+    },
+    {
+     "nom": "Activités",
+     "texte": "Chiens de traîneau, poneys et jardin de neige pour les enfants."
+    },
+    {
+     "nom": "Visite",
+     "texte": "Village de Pal et son église romane."
+    },
+    {
+     "nom": "Caldea",
+     "texte": "Centre thermal à Escaldes, près d'Andorre-la-Vieille."
+    }
+   ]
+  }
+ },
+ "Glacier 3000": {
+  "balades": {
+   "resume": "On dort aux Diablerets, village à une quinzaine de minutes, avec commerces et hébergements à taille humaine ; bus puis téléphérique depuis le col du Pillon. Prévoir des vêtements très chauds.",
+   "paysage": "Panorama à 3000 m, jusqu'au Cervin par temps clair.",
+   "liste": [
+    {
+     "nom": "Peak Walk",
+     "texte": "Pont suspendu de 107 m reliant deux sommets, accessible aux piétons."
+    },
+    {
+     "nom": "Glacier Walk",
+     "texte": "Marche sur le glacier, selon les conditions."
+    },
+    {
+     "nom": "Sur la neige",
+     "texte": "Chiens de traîneau et engin à chenilles Snow Bus."
+    },
+    {
+     "nom": "Panorama",
+     "texte": "Point de vue et restaurant au sommet."
+    }
+   ]
+  }
  }
 }
