@@ -15663,5 +15663,306 @@
     }
    ]
   }
+ },
+ "Gryon": {
+  "balades": {
+   "resume": "Village de chalets très familial : appartements et chalets répartis entre le village et La Barboleuse, certains au bord des pistes, avec télécabine vers Les Chaux et skibus.",
+   "paysage": "Les Alpes vaudoises, avec forêts et pâturages.",
+   "liste": [
+    {
+     "nom": "Taveyanne",
+     "texte": "Hameau classé, à pied ou à raquettes depuis Les Chaux, environ 30 minutes."
+    },
+    {
+     "nom": "Les Renards",
+     "texte": "Petite boucle d'initiation aux raquettes près de La Barboleuse."
+    },
+    {
+     "nom": "Frience",
+     "texte": "Luge et espace de neige pour les familles."
+    },
+    {
+     "nom": "Patinoire",
+     "texte": "En plein air à La Barboleuse en saison."
+    }
+   ]
+  }
+ },
+ "Grindelwald First": {
+  "balades": {
+   "resume": "Pour ce secteur, logez au centre de Grindelwald, près de la gare : la télécabine du First est à quelques minutes à pied, avec commerces et bus.",
+   "paysage": "Une terrasse ensoleillée face à la face nord de l'Eiger.",
+   "liste": [
+    {
+     "nom": "First Cliff Walk",
+     "texte": "Passerelle panoramique accessible sans skis."
+    },
+    {
+     "nom": "Bussalp",
+     "texte": "Luge et chemins d'hiver, accès par le bus du village."
+    },
+    {
+     "nom": "Chemins du First",
+     "texte": "Promenades d'hiver préparées, selon les conditions."
+    },
+    {
+     "nom": "Village",
+     "texte": "Patinoire et piscine au centre sportif."
+    }
+   ]
+  }
+ },
+ "Garmisch-Partenkirchen": {
+  "titre": "Garmisch, Partenkirchen ou Grainau ?",
+  "intro": "Une ville de montagne animée et son village voisin au pied de la Zugspitze.",
+  "villages": [
+   {
+    "nom": "Garmisch",
+    "alt": "env. 700 m",
+    "texte": "Le côté commerçant et animé, avec un large choix d'hôtels.",
+    "pour": "Ville et services",
+    "services": "Commerces, restaurants, hôtels",
+    "acces": "Train, bus"
+   },
+   {
+    "nom": "Partenkirchen",
+    "alt": "env. 700 m",
+    "texte": "Le quartier au charme historique, proche du stade olympique et de la gorge de la Partnach.",
+    "pour": "Cachet bavarois",
+    "cadre": "Façades peintes",
+    "acces": "Bus"
+   },
+   {
+    "nom": "Grainau",
+    "alt": "",
+    "texte": "Village plus paisible au pied de la Zugspitze, près de l'Eibsee.",
+    "pour": "Nature et calme",
+    "cadre": "Face au massif",
+    "acces": "Train de la Zugspitze, bus"
+   }
+  ],
+  "balades": {
+   "resume": "Une destination superbe sans skis.",
+   "paysage": "La Zugspitze, plus haut sommet d'Allemagne, et ses vallées.",
+   "liste": [
+    {
+     "nom": "Gorge de la Partnach",
+     "texte": "Parcours spectaculaire parmi les glaces (vérifier l'ouverture)."
+    },
+    {
+     "nom": "Tour de l'Eibsee",
+     "texte": "Environ 7 km, chemin d'hiver."
+    },
+    {
+     "nom": "Kramerplateauweg et Philosophenweg",
+     "texte": "Promenades faciles avec vue."
+    },
+    {
+     "nom": "Riessersee",
+     "texte": "Boucle paisible près de la ville."
+    }
+   ]
+  }
+ },
+ "Pozza di Fassa": {
+  "balades": {
+   "resume": "Village du Val di Fassa : hébergements près de la télécabine du Buffaure (quartier Meida) ou à Pera, avec skibus ; le centre est tout proche.",
+   "paysage": "Les Dolomites, à l'entrée de la Val San Nicolò.",
+   "liste": [
+    {
+     "nom": "Val San Nicolò",
+     "texte": "Balade facile à pied ou à raquettes vers la Malga Crocifisso."
+    },
+    {
+     "nom": "QC Terme Dolomiti",
+     "texte": "Thermes très appréciés au village."
+    },
+    {
+     "nom": "Family Park",
+     "texte": "Espace de jeux de neige sur le domaine."
+    },
+    {
+     "nom": "Ski en soirée",
+     "texte": "Piste éclairée à voir, certains soirs."
+    }
+   ]
+  }
+ },
+ "Obereggen": {
+  "titre": "Obereggen ou Nova Ponente ?",
+  "intro": "La station au pied des pistes, ou le village sur son plateau ensoleillé.",
+  "villages": [
+   {
+    "nom": "Obereggen",
+    "alt": "1550 m",
+    "texte": "Hôtels au pied du Latemar, dont plusieurs directement sur les pistes, souvent avec spa.",
+    "pour": "Skier à la porte",
+    "pistes": "Ski aux pieds selon l'adresse",
+    "cadre": "Au pied du Latemar"
+   },
+   {
+    "nom": "Nova Ponente",
+    "alt": "",
+    "texte": "Village voisin plus vivant au quotidien, avec skibus ou navettes et loisirs au centre sportif.",
+    "pour": "Calme et vie locale",
+    "services": "Hôtels, patinoire, fond",
+    "acces": "Skibus, navettes d'hôtels"
+   }
+  ],
+  "balades": {
+   "resume": "Luge, balades et vue sur les Dolomites.",
+   "paysage": "Le Latemar et le Catinaccio.",
+   "liste": [
+    {
+     "nom": "Luge",
+     "texte": "Pistes à Obereggen, certaines éclairées certains soirs."
+    },
+    {
+     "nom": "Promenades d'hiver",
+     "texte": "Sentiers pour tous les niveaux."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties dans la neige des Dolomites."
+    },
+    {
+     "nom": "Passo Lavazè",
+     "texte": "Ski de fond à proximité."
+    }
+   ]
+  }
+ },
+ "Galtür": {
+  "titre": "Le village ou Wirl ?",
+  "intro": "Le cœur du village, ou le pied des pistes à environ 2 km.",
+  "villages": [
+   {
+    "nom": "Galtür village",
+    "alt": "1584 m",
+    "texte": "Village de montagne avec hôtels, relié au domaine par skibus.",
+    "pour": "L'ambiance de village",
+    "services": "Hôtels, restaurants, Alpinarium",
+    "acces": "Skibus"
+   },
+   {
+    "nom": "Wirl",
+    "alt": "",
+    "texte": "Hameau au cœur du domaine Silvapark, avec plusieurs hôtels au bord des pistes.",
+    "pour": "Skis aux pieds, familles",
+    "pistes": "Ski aux pieds selon l'adresse",
+    "acces": "Skibus"
+   }
+  ],
+  "balades": {
+   "resume": "Un des beaux endroits du Paznaun pour marcher et faire du fond.",
+   "paysage": "La haute vallée du Paznaun, au pied de la Silvretta.",
+   "liste": [
+    {
+     "nom": "Galtür – Wirl",
+     "texte": "Chemin facile d'environ 4 km le long du ruisseau."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Réseau très réputé."
+    },
+    {
+     "nom": "Alpinarium",
+     "texte": "Musée et escalade, idéal par mauvais temps."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Parcours dans la nature, avec auberges."
+    }
+   ]
+  }
+ },
+ "Kals-Matrei": {
+  "titre": "Kals ou Matrei ?",
+  "intro": "Deux villages du Tyrol oriental reliés par le domaine skiable.",
+  "villages": [
+   {
+    "nom": "Kals am Großglockner",
+    "alt": "env. 1320 m",
+    "texte": "Village de montagne paisible ; à Großdorf, certaines adresses sont près de la télécabine.",
+    "pour": "Nature et face au Großglockner",
+    "pistes": "Selon l'adresse",
+    "cadre": "Parc national des Hohe Tauern",
+    "acces": "Télécabine"
+   },
+   {
+    "nom": "Matrei in Osttirol",
+    "alt": "975 m",
+    "texte": "Bourg avec commerces et télécabine vers le domaine.",
+    "pour": "Services au quotidien",
+    "services": "Commerces, restaurants, hébergements",
+    "acces": "Télécabine"
+   }
+  ],
+  "balades": {
+   "resume": "Un grand terrain pour marcher dans la neige.",
+   "paysage": "Le Großglockner, plus haut sommet d'Autriche.",
+   "liste": [
+    {
+     "nom": "Lucknerhaus",
+     "texte": "Belle vue sur le Großglockner au bout de la vallée, selon l'état de la route."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Plusieurs itinéraires autour de Kals et Matrei."
+    },
+    {
+     "nom": "Traîneau à chevaux",
+     "texte": "Dans la vallée de Kals."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties dans le parc national."
+    }
+   ]
+  }
+ },
+ "Zauchensee": {
+  "titre": "Zauchensee ou Altenmarkt ?",
+  "intro": "La station skis aux pieds, ou le bourg et ses thermes quelques minutes plus bas.",
+  "villages": [
+   {
+    "nom": "Zauchensee",
+    "alt": "1350 m",
+    "texte": "Hameau-station avec hôtels directement au bord des pistes.",
+    "pour": "Skier à la porte",
+    "pistes": "Ski aux pieds selon l'adresse",
+    "services": "Hôtels, école de ski, location"
+   },
+   {
+    "nom": "Altenmarkt",
+    "alt": "",
+    "texte": "Bourg animé avec boutiques, cafés et l'espace thermal Therme Amadé.",
+    "pour": "Vie locale et bien-être",
+    "services": "Commerces, thermes, hébergements, fermes",
+    "acces": "Route, bus"
+   }
+  ],
+  "balades": {
+   "resume": "Neige en altitude et détente en bas.",
+   "paysage": "Les montagnes du Pongau, en Salzbourg.",
+   "liste": [
+    {
+     "nom": "Therme Amadé",
+     "texte": "Bassins, saunas et toboggans à Altenmarkt."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Promenades en altitude et en vallée."
+    },
+    {
+     "nom": "Traîneau à chevaux",
+     "texte": "Balades dans la neige."
+    },
+    {
+     "nom": "Altenmarkt",
+     "texte": "Boutiques, cafés et musées."
+    }
+   ]
+  }
  }
 }
