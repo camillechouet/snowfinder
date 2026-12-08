@@ -20637,5 +20637,290 @@
     }
    ]
   }
+ },
+ "Foppolo": {
+  "balades": {
+   "resume": "Les pistes descendent presque jusqu'aux maisons : hôtels et appartements proches des remontées, dont certains permettent de rentrer skis aux pieds.",
+   "paysage": "Cuvette ensoleillée au cœur des Alpes Orobie.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Parcours vers refuges et alpages ; en altitude, partir avec un guide et consulter le bulletin d'avalanche."
+    },
+    {
+     "nom": "Anneau de fond",
+     "texte": "Environ 3 km près des remontées."
+    },
+    {
+     "nom": "Refuge en télésiège",
+     "texte": "Montée possible pour profiter de la vue."
+    },
+    {
+     "nom": "Luge et patin",
+     "texte": "Jeux de neige à l'écart des pistes et patinoire, selon l'ouverture."
+    }
+   ]
+  }
+ },
+ "Vigo di Fassa": {
+  "titre": "Vigo ou Pera",
+  "intro": "Deux accès au plateau du Ciampedie, face au Catinaccio.",
+  "villages": [
+   {
+    "nom": "Vigo di Fassa",
+    "alt": "env. 1380 m",
+    "texte": "Le téléphérique part du village et monte en quelques minutes vers 2000 m ; certains hôtels sont tout à côté.",
+    "pour": "Village et accès direct",
+    "services": "Hôtels, commerces",
+    "acces": "Skibus"
+   },
+   {
+    "nom": "Pera di Fassa",
+    "alt": "",
+    "texte": "Accès au Ciampedie par les télésièges.",
+    "pour": "Alternative au calme",
+    "pistes": "Départ de télésièges"
+   }
+  ],
+  "balades": {
+   "resume": "Le Ciampedie se savoure aussi à pied.",
+   "paysage": "Cirque du Catinaccio (Rosengarten), au cœur des Dolomites.",
+   "liste": [
+    {
+     "nom": "Cuvette du Ciampedie",
+     "texte": "Promenade facile, avec un parcours à thème pour les familles."
+    },
+    {
+     "nom": "Ciampedie – Gardeccia",
+     "texte": "Chemin damé au cœur du Catinaccio, selon les conditions."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties accompagnées."
+    },
+    {
+     "nom": "Dans la vallée",
+     "texte": "Calèches, patin, musées et églises."
+    }
+   ]
+  }
+ },
+ "Panarotta": {
+  "balades": {
+   "resume": "On loge en vallée, par exemple à Levico Terme ou vers Vetriolo, et l'on monte en voiture ou skibus ; au pied des pistes, restauration au Chalet Panarotta.",
+   "paysage": "Massif du Lagorai, avec vue sur les Dolomites de Brenta et la Valsugana.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Avec guide ou en autonomie, parfois en soirée avec repas en refuge."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste de luge près du parking."
+    },
+    {
+     "nom": "Thermes de Levico",
+     "texte": "Détente après la neige."
+    },
+    {
+     "nom": "Lacs de la Valsugana",
+     "texte": "Levico et Caldonazzo à découvrir."
+    }
+   ]
+  }
+ },
+ "Rosskopf": {
+  "balades": {
+   "resume": "On loge à Vipiteno (Sterzing) : la télécabine part de la ville, à quelques minutes du centre historique.",
+   "paysage": "Terrasse ensoleillée avec vue jusqu'aux Dolomites.",
+   "liste": [
+    {
+     "nom": "Luge",
+     "texte": "Environ 10 km, éclairée certains soirs ; location au départ."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Randonnées depuis l'arrivée de la télécabine."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties dans la neige."
+    },
+    {
+     "nom": "Vieille ville",
+     "texte": "Le centre historique de Vipiteno."
+    }
+   ]
+  }
+ },
+ "Tarvisio": {
+  "titre": "Centre, Camporosso ou Fusine",
+  "intro": "Le choix du quartier change le séjour.",
+  "villages": [
+   {
+    "nom": "Tarvisio centre",
+    "alt": "env. 750 m",
+    "texte": "Base polyvalente avec commerces et un télésiège en ville.",
+    "pour": "Un peu de tout",
+    "services": "Commerces et restaurants"
+   },
+   {
+    "nom": "Camporosso",
+    "alt": "",
+    "texte": "Au pied de la télécabine du Monte Lussari.",
+    "pour": "Skieurs",
+    "pistes": "Près de la télécabine",
+    "acces": "Quelques minutes du centre"
+   },
+   {
+    "nom": "Fusine et Coccau",
+    "alt": "",
+    "texte": "Au calme, près des lacs de Fusine et des frontières.",
+    "pour": "Nature",
+    "cadre": "Lacs et forêt",
+    "acces": "Voiture conseillée"
+   }
+  ],
+  "balades": {
+   "resume": "Un des plus beaux terrains pour les non-skieurs.",
+   "paysage": "Alpes Juliennes, forêts d'épicéas et lacs glaciaires.",
+   "liste": [
+    {
+     "nom": "Monte Lussari",
+     "texte": "Village-sanctuaire accessible en télécabine, avec auberges et vue."
+    },
+    {
+     "nom": "Lacs de Fusine",
+     "texte": "Paysage féerique ; prudence sur les rives gelées."
+    },
+    {
+     "nom": "Refuge Zacchi",
+     "texte": "Montée depuis les lacs, raquettes ou crampons selon la neige."
+    },
+    {
+     "nom": "Ski de fond et attelages",
+     "texte": "Pistes en vallée, chiens et traîneaux."
+    }
+   ]
+  }
+ },
+ "Seefeld – Rosshütte": {
+  "balades": {
+   "resume": "On loge à Seefeld ; le funiculaire part de la lisière du village.",
+   "paysage": "Karwendel enneigé, avec vue vers la Zugspitze.",
+   "liste": [
+    {
+     "nom": "Rosshütte en funiculaire",
+     "texte": "Grande terrasse ensoleillée accessible sans skier."
+    },
+    {
+     "nom": "Seefelder Joch",
+     "texte": "La télécabine monte à environ 2060 m, avec café panoramique."
+    },
+    {
+     "nom": "Hochegg Alm",
+     "texte": "Promenade d'hiver depuis la station de départ."
+    },
+    {
+     "nom": "Panorama",
+     "texte": "Härmelekopf accessible par les remontées."
+    }
+   ]
+  }
+ },
+ "Grüsch Danusa": {
+  "titre": "Au sommet ou en vallée",
+  "intro": "On peut dormir au milieu du domaine.",
+  "villages": [
+   {
+    "nom": "Berghaus Schwänzelegg",
+    "alt": "env. 1800 m",
+    "texte": "Hôtel-restaurant au cœur du domaine, avec grande terrasse.",
+    "pour": "Familles, nuit en altitude",
+    "pistes": "Sur le domaine",
+    "soleil": "Terrasse ensoleillée",
+    "services": "École de ski, location",
+    "acces": "Par la télécabine"
+   },
+   {
+    "nom": "Grüsch et le Prättigau",
+    "alt": "env. 630 m",
+    "texte": "Hébergements en vallée, facile d'accès depuis la vallée du Rhin.",
+    "pour": "Séjour itinérant et accès simple",
+    "acces": "Télécabine depuis la vallée"
+   }
+  ],
+  "balades": {
+   "resume": "Très agréable sans skis.",
+   "paysage": "Haut plateau avec vue à 360° sur le Prättigau et la vallée du Rhin.",
+   "liste": [
+    {
+     "nom": "Chemin panoramique",
+     "texte": "Boucles d'environ 2 ou 4,6 km."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Parcours depuis la Schwänzelegg."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Environ 1 km, desservie par télésiège."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Boucle d'environ 6 km."
+    }
+   ]
+  }
+ },
+ "Tschappina Heinzenberg": {
+  "titre": "Les hameaux du Heinzenberg",
+  "intro": "Des adresses au calme, certaines au milieu des pistes.",
+  "villages": [
+   {
+    "nom": "Obergmeind",
+    "alt": "env. 1810 m",
+    "texte": "Maison de montagne walser en bois au cœur du domaine, avec chambres.",
+    "pour": "Ski au pied de la porte",
+    "pistes": "Au milieu du domaine"
+   },
+   {
+    "nom": "Oberurmein",
+    "alt": "",
+    "texte": "Resort de chalets près du téléski, avec vue sur le Domleschg.",
+    "pour": "Familles",
+    "pistes": "Près du téléski",
+    "services": "Espace enfants"
+   },
+   {
+    "nom": "Tschappina",
+    "alt": "env. 1580 m",
+    "texte": "Village avec auberge face au Piz Beverin ; espace enfants à Obertschappina.",
+    "pour": "Séjour au village",
+    "acces": "Bus depuis Thusis"
+   }
+  ],
+  "balades": {
+   "resume": "Parc naturel Beverin : un vrai balcon pour marcher.",
+   "paysage": "Pentes ensoleillées face au Piz Beverin.",
+   "liste": [
+    {
+     "nom": "Tour de Tschappina",
+     "texte": "Boucle d'hiver entre Obertschappina, Oberurmein et Obergmeind."
+    },
+    {
+     "nom": "Obergmeind – Glaspass",
+     "texte": "Balade d'environ deux heures avec large vue."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Chemin de luge sur le domaine."
+    },
+    {
+     "nom": "Patin naturel",
+     "texte": "Sur le petit lac d'Oberurmein quand la glace le permet."
+    }
+   ]
+  }
  }
 }
