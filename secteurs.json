@@ -2304,5 +2304,835 @@
     }
    ]
   }
+ },
+ "Verbier": {
+  "titre": "Médran, centre, Les Esserts, Savoleyres ou Le Châble : que choisir ?",
+  "intro": "Verbier est étendue : l'emplacement du logement change le quotidien. Des navettes gratuites relient les quartiers en hiver.",
+  "villages": [
+   {
+    "nom": "Médran",
+    "alt": "environ 1 500 m",
+    "texte": "Au départ de la télécabine principale vers Les Ruinettes et Les Attelas, à environ 8 minutes à pied de la Place Centrale.",
+    "pour": "Skier sans voiture, accès rapide au grand domaine"
+   },
+   {
+    "nom": "Centre · Place Centrale",
+    "alt": "environ 1 500 m",
+    "texte": "Commerces, restaurants et après-ski à pied.",
+    "pour": "L'animation"
+   },
+   {
+    "nom": "Les Esserts",
+    "alt": "un peu au-dessus du centre",
+    "texte": "Quartier résidentiel plus calme, avec des pistes pour débuter à proximité.",
+    "pour": "Familles, débutants, tranquillité"
+   },
+   {
+    "nom": "Savoleyres",
+    "alt": "à l'opposé de Médran",
+    "texte": "Côté plus calme et ensoleillé, avec sa télécabine ; environ 25 minutes à pied depuis Médran.",
+    "pour": "Skieurs tranquilles, vue"
+   },
+   {
+    "nom": "Le Châble",
+    "alt": "environ 820 m",
+    "texte": "Dans la vallée, avec la gare et la télécabine qui monte à Verbier du matin au soir.",
+    "pour": "Budget plus doux, venir en train"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Pas besoin de skier pour prendre de l'altitude : remontées ouvertes aux piétons, sentiers d'hiver damés et itinéraires raquettes.",
+   "paysage": "Le Val de Bagnes et le massif du Grand Combin.",
+   "liste": [
+    {
+     "nom": "Télécabines piétons",
+     "texte": "La liaison Le Châble – Verbier et d'autres remontées sont accessibles sans skis."
+    },
+    {
+     "nom": "Sentiers d'hiver et raquettes",
+     "texte": "Des sentiers damés et des itinéraires raquettes balisés."
+    },
+    {
+     "nom": "Savoleyres – La Tzoumaz",
+     "texte": "Les deux télécabines permettent aux piétons de basculer jusqu'à La Tzoumaz (en journée)."
+    },
+    {
+     "nom": "Luge",
+     "texte": "À La Tzoumaz, une longue piste de luge depuis Savoleyres."
+    }
+   ]
+  }
+ },
+ "Nendaz": {
+  "titre": "Haute-Nendaz ou Siviez : que choisir ?",
+  "intro": "Deux ambiances très différentes dans la même destination.",
+  "villages": [
+   {
+    "nom": "Haute-Nendaz",
+    "alt": "environ 1 400 m",
+    "texte": "La station principale, en balcon au-dessus de Sion, avec une vue ouverte sur la vallée du Rhône. Départ vers Tracouet et les balades des bisses.",
+    "pour": "La vie de station, la vue, les non-skieurs"
+   },
+   {
+    "nom": "Siviez",
+    "alt": "plus haut dans la vallée",
+    "texte": "Un petit carrefour des 4 Vallées, avec école de ski, restaurants et zone pour les plus petits, d'où l'on rejoint le Mont-Fort. Le soir est très tranquille.",
+    "pour": "Skier beaucoup, calme"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Un excellent choix sans skis : onze sentiers piétons, sept sentiers raquettes et les célèbres chemins des bisses.",
+   "paysage": "Forêts, alpages, mayens et vue sur la vallée du Rhône.",
+   "liste": [
+    {
+     "nom": "Bisse du Milieu",
+     "texte": "Une balade accessible à tous le long de cet ancien canal d'irrigation, depuis Haute-Nendaz (selon l'enneigement)."
+    },
+    {
+     "nom": "Mayens des Fontanettes",
+     "texte": "Une belle boucle au départ de Haute-Nendaz."
+    },
+    {
+     "nom": "Siviez – Tortin",
+     "texte": "Balade et parcours raquettes dans le haut de la vallée."
+    },
+    {
+     "nom": "Vers le barrage de Cleuson",
+     "texte": "Une randonnée en boucle au départ de Siviez, à faire quand les conditions le permettent."
+    }
+   ]
+  }
+ },
+ "Veysonnaz": {
+  "balades": {
+   "resume": "Très bien pour qui ne skie pas : des sentiers d'hiver à pied et en raquettes, en forêt et en balcon.",
+   "paysage": "Forêts, mayens et vue sur les Alpes bernoises.",
+   "liste": [
+    {
+     "nom": "Bisse de Vex",
+     "texte": "De Veysonnaz aux Mayens-de-Sion : environ 3,6 km presque à plat dans la forêt, avec de bonnes chaussures."
+    },
+    {
+     "nom": "Mayens de Veysonnaz",
+     "texte": "Balade ensoleillée d'environ 4,5 km jusqu'au restaurant La Remointze (360 m de dénivelé), sans raquettes."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Plusieurs parcours balisés, dont certains en forêt de l'Ours et vers Thyon."
+    }
+   ]
+  }
+ },
+ "Thyon": {
+  "titre": "Thyon 2000 ou Les Collons : que choisir ?",
+  "intro": "Deux bases à des altitudes différentes.",
+  "villages": [
+   {
+    "nom": "Thyon 2000",
+    "alt": "environ 2 100 m",
+    "texte": "La station d'altitude, compacte, avec des logements au bord des pistes.",
+    "pour": "Skis aux pieds, skier beaucoup"
+   },
+   {
+    "nom": "Les Collons",
+    "alt": "environ 1 800 à 1 950 m",
+    "texte": "Ambiance plus village, avec des chalets étagés dans la forêt et une patinoire. Des navettes gratuites montent vers les pistes.",
+    "pour": "Familles, calme, plus d'espace"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Des balades sont possibles depuis Les Collons, dans la forêt et face aux sommets valaisans.",
+   "paysage": "Vue sur la Dent Blanche et le Val d'Hérémence.",
+   "liste": [
+    {
+     "nom": "Autour des Collons",
+     "texte": "La forêt offre un point de départ pour marcher."
+    },
+    {
+     "nom": "Thyon – Veysonnaz en raquettes",
+     "texte": "Des itinéraires raquettes relient les deux stations."
+    },
+    {
+     "nom": "Ancien bisse de Chervé",
+     "texte": "Un parcours à vérifier selon l'enneigement."
+    }
+   ]
+  }
+ },
+ "La Tzoumaz": {
+  "balades": {
+   "resume": "Une station calme où l'on peut marcher : sentier d'hiver balisé, raquettes et grande piste de luge.",
+   "paysage": "Un vallon ensoleillé au-dessus de la plaine du Rhône, forêts et vue depuis Savoleyres.",
+   "liste": [
+    {
+     "nom": "Sentier hivernal",
+     "texte": "Balisé et sécurisé, dans la forêt, au départ de la Maison de la forêt."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des itinéraires balisés de plusieurs niveaux."
+    },
+    {
+     "nom": "Savoleyres – Tête de Savoleyres",
+     "texte": "Une balade raquettes facile en altitude, avec un beau point de vue (environ 1 h)."
+    },
+    {
+     "nom": "Piste de luge",
+     "texte": "L'une des plus longues de Suisse romande, depuis Savoleyres."
+    },
+    {
+     "nom": "Aller à Verbier",
+     "texte": "Deux télécabines accessibles aux piétons, aux heures d'ouverture."
+    }
+   ]
+  }
+ },
+ "Zermatt": {
+  "titre": "Centre, Hinterdorf, Winkelmatten ou côté Sunnegga : que choisir ?",
+  "intro": "Zermatt est sans voitures : choisissez surtout selon la distance au départ des remontées.",
+  "villages": [
+   {
+    "nom": "Centre · Bahnhofstrasse",
+    "alt": "environ 1 600 m",
+    "texte": "La rue principale, ses commerces et restaurants, proche de la gare, du train du Gornergrat et du funiculaire de Sunnegga.",
+    "pour": "Premier séjour, tout à pied"
+   },
+   {
+    "nom": "Hinterdorf",
+    "alt": "vieux village",
+    "texte": "Le quartier traditionnel avec ses anciens greniers en bois.",
+    "pour": "Le charme et le calme"
+   },
+   {
+    "nom": "Winkelmatten",
+    "alt": "au sud du centre",
+    "texte": "Quartier résidentiel tranquille en léger surplomb, avec de belles vues sur le Cervin.",
+    "pour": "Familles, couples, calme"
+   },
+   {
+    "nom": "Côté Sunnegga",
+    "alt": "près du funiculaire",
+    "texte": "Accès direct au secteur Sunnegga-Rothorn, apprécié des familles.",
+    "pour": "Enfants, débutants"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "L'une des grandes destinations d'hiver à pied : sentiers balisés et trains de montagne qui montent sans les skis.",
+   "paysage": "Le Cervin, des forêts de mélèzes et de grands glaciers.",
+   "liste": [
+    {
+     "nom": "Zermatt – Sunnegga",
+     "texte": "Montée à pied par la forêt (environ 7 km), pour marcheurs en forme."
+    },
+    {
+     "nom": "Riffelalp – Winkelmatten",
+     "texte": "Descente en forêt d'environ 4 km, aussi appréciée des familles."
+    },
+    {
+     "nom": "Rotenboden – Riffelberg",
+     "texte": "Balade facile d'environ 2,5 km face au Cervin, accessible par le train du Gornergrat."
+    },
+    {
+     "nom": "Train du Gornergrat",
+     "texte": "Panorama à 3 100 m, sans skis."
+    }
+   ]
+  }
+ },
+ "Breuil-Cervinia": {
+  "titre": "Breuil-Cervinia, Cielo Alto ou Valtournenche : que choisir ?",
+  "intro": "Altitude et vue d'un côté, village de vallée de l'autre.",
+  "villages": [
+   {
+    "nom": "Breuil-Cervinia",
+    "alt": "environ 2 050 m",
+    "texte": "La station d'altitude au pied du Cervin, au plus près des pistes et de la liaison vers Zermatt.",
+    "pour": "Skier haut, enneigement"
+   },
+   {
+    "nom": "Cielo Alto",
+    "alt": "sur les hauteurs de Breuil-Cervinia",
+    "texte": "Quartier excentré avec une belle vue sur le Cervin, plus loin du départ des remontées.",
+    "pour": "La vue et le calme"
+   },
+   {
+    "nom": "Valtournenche",
+    "alt": "environ 1 500 m",
+    "texte": "Le village dans la vallée, avec sa télécabine vers Salette et le domaine.",
+    "pour": "Ambiance de village, prix plus doux"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Quelques balades agréables au pied du Cervin, à pied ou en raquettes.",
+   "paysage": "Le Cervin et la haute vallée.",
+   "liste": [
+    {
+     "nom": "Autour du Lago Blu",
+     "texte": "Un petit lac sous la station, apprécié en promenade ou en raquettes (il est gelé et enneigé l'hiver)."
+    },
+    {
+     "nom": "Anneau près du ski de fond",
+     "texte": "Une boucle gratuite pour marcher ou chausser les raquettes le long de la piste de fond."
+    },
+    {
+     "nom": "Remontées panoramiques",
+     "texte": "Montées possibles pour les piétons : vérifiez lesquelles sont ouvertes."
+    }
+   ]
+  }
+ },
+ "Valtournenche": {
+  "titre": "Valtournenche ou Breuil-Cervinia : que choisir ?",
+  "intro": "Même domaine, deux ambiances.",
+  "villages": [
+   {
+    "nom": "Breuil-Cervinia",
+    "alt": "environ 2 050 m",
+    "texte": "La station d'altitude au pied du Cervin, au plus près des pistes et de la liaison vers Zermatt.",
+    "pour": "Skier haut, enneigement"
+   },
+   {
+    "nom": "Cielo Alto",
+    "alt": "sur les hauteurs de Breuil-Cervinia",
+    "texte": "Quartier excentré avec une belle vue sur le Cervin, plus loin du départ des remontées.",
+    "pour": "La vue et le calme"
+   },
+   {
+    "nom": "Valtournenche",
+    "alt": "environ 1 500 m",
+    "texte": "Le village dans la vallée, avec sa télécabine vers Salette et le domaine.",
+    "pour": "Ambiance de village, prix plus doux"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Un bon point de départ pour des balades au calme, en raquettes ou à pied.",
+   "paysage": "Le Cervin, des hameaux et le lac de Maën.",
+   "liste": [
+    {
+     "nom": "Lac de Maën",
+     "texte": "À environ 3 km du village : un secteur plat autour du lac, avec un parcours raquettes."
+    },
+    {
+     "nom": "Cheneil",
+     "texte": "Un hameau entièrement piéton vers 2 100 m, accessible depuis le parking (un ascenseur gratuit existe depuis La Barma) ; raquettes en hiver."
+    },
+    {
+     "nom": "Tour de Mande",
+     "texte": "Un itinéraire hors pistes au départ de l'arrivée de la télécabine Valtournenche – Salette."
+    }
+   ]
+  }
+ },
+ "La Tania": {
+  "balades": {
+   "resume": "Un village piéton dans la forêt d'épicéas : idéal pour marcher au calme pendant que les autres skient.",
+   "paysage": "Forêts d'épicéas aux portes de la Vanoise.",
+   "liste": [
+    {
+     "nom": "Sentiers piétons et raquettes",
+     "texte": "Des itinéraires balisés en forêt et en altitude (raquettes sur les parcours non damés)."
+    },
+    {
+     "nom": "Bouc Blanc",
+     "texte": "Un itinéraire nordique en forêt qui relie La Tania vers Courchevel et Méribel."
+    },
+    {
+     "nom": "Chiens de traîneau et luge",
+     "texte": "Une zone de luge près du front de neige et des sorties en traîneau."
+    }
+   ]
+  }
+ },
+ "Champagny-en-Vanoise": {
+  "titre": "Champagny village ou Champagny-le-Haut : que choisir ?",
+  "intro": "Deux sites à deux altitudes, aux ambiances très différentes, reliés par une navette gratuite en hiver.",
+  "villages": [
+   {
+    "nom": "Champagny village",
+    "alt": "environ 1 250 m",
+    "texte": "Les hameaux avec commerces et services, et la télécabine qui rejoint le domaine de La Plagne.",
+    "pour": "Skieurs, familles, vie de village"
+   },
+   {
+    "nom": "Champagny-le-Haut",
+    "alt": "à environ 5 km",
+    "texte": "Un vallon glaciaire préservé aux portes du parc de la Vanoise, avec le domaine nordique et quelques hameaux.",
+    "pour": "Nature, calme, ski de fond"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Un des beaux choix pour qui ne skie pas, surtout à Champagny-le-Haut.",
+   "paysage": "Vallon glaciaire, cascades de glace, hameaux et Grande Casse.",
+   "liste": [
+    {
+     "nom": "Champagny-le-Haut",
+     "texte": "Sentiers à pied et en raquettes dans un site classé ; bouquetins et gypaètes peuvent s'observer."
+    },
+    {
+     "nom": "Depuis le village",
+     "texte": "Des itinéraires piétons ou raquettes selon l'enneigement."
+    },
+    {
+     "nom": "Autres activités",
+     "texte": "Chiens de traîneau, luge et initiation à l'escalade sur glace."
+    }
+   ]
+  }
+ },
+ "Sölden": {
+  "balades": {
+   "resume": "Un très grand réseau pour marcher : environ 50 km de sentiers d'hiver dégagés et balisés.",
+   "paysage": "Forêts, prairies enneigées et l'Ötztaler Ache.",
+   "liste": [
+    {
+     "nom": "Le long de l'Ötztaler Ache",
+     "texte": "Une promenade facile dans la vallée."
+    },
+    {
+     "nom": "Sentier panoramique",
+     "texte": "Une boucle d'environ 6 km par Innerwald."
+    },
+    {
+     "nom": "Passerelle suspendue",
+     "texte": "Une boucle depuis la Freizeit Arena."
+    },
+    {
+     "nom": "Zwieselstein – Bodenegg",
+     "texte": "Une courte sortie au calme (environ 40 minutes)."
+    }
+   ]
+  }
+ },
+ "St. Moritz": {
+  "titre": "St. Moritz Dorf, Bad, Suvretta ou Champfèr : que choisir ?",
+  "intro": "Le village du haut et le quartier du bas, autour du lac, n'ont pas la même ambiance.",
+  "villages": [
+   {
+    "nom": "St. Moritz Dorf",
+    "alt": "au-dessus du lac",
+    "texte": "Grands hôtels, boutiques et funiculaire vers Corviglia.",
+    "pour": "Premier séjour, prestige, animation"
+   },
+   {
+    "nom": "St. Moritz Bad",
+    "alt": "environ 1 770 m",
+    "texte": "Quartier plus plat et pratique près du lac, avec la télécabine Signal ; souvent moins cher.",
+    "pour": "Balades, ski de fond, budget"
+   },
+   {
+    "nom": "Suvretta",
+    "alt": "à l'écart",
+    "texte": "Un secteur calme avec de belles vues.",
+    "pour": "La tranquillité"
+   },
+   {
+    "nom": "Champfèr",
+    "alt": "vers Silvaplana",
+    "texte": "Village paisible au bord de son lac.",
+    "pour": "Calme, nature"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Remarquable sans skis : des lacs gelés et des promenades plates au pied des montagnes.",
+   "paysage": "Les lacs de Haute-Engadine.",
+   "liste": [
+    {
+     "nom": "Tour du lac de St. Moritz",
+     "texte": "Une boucle facile d'environ une heure."
+    },
+    {
+     "nom": "Vers le lac de Staz",
+     "texte": "L'une des balades d'hiver les plus faciles, depuis la gare."
+    },
+    {
+     "nom": "Champfèr",
+     "texte": "Des promenades le long du lac enneigé."
+    }
+   ]
+  }
+ },
+ "St. Anton am Arlberg": {
+  "titre": "Centre, Nasserein ou St. Jakob : que choisir ?",
+  "intro": "St. Anton s'étire dans la vallée, reliée par un ski-bus gratuit.",
+  "villages": [
+   {
+    "nom": "Centre de St. Anton",
+    "alt": "environ 1 300 m",
+    "texte": "Rue piétonne, gare, Galzigbahn et après-ski très animé.",
+    "pour": "L'ambiance et l'accès direct"
+   },
+   {
+    "nom": "Nasserein",
+    "alt": "à l'est du centre",
+    "texte": "Quartier avec sa télécabine, plus calme et souvent plus abordable.",
+    "pour": "Familles, débutants"
+   },
+   {
+    "nom": "St. Jakob",
+    "alt": "plus bas dans la vallée",
+    "texte": "Village étalé et tranquille, avec accès aux sentiers d'hiver et au ski de fond.",
+    "pour": "Calme, marcheurs, budget"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Plus de 70 km de sentiers d'hiver préparés : un très bon choix sans skis.",
+   "paysage": "La vallée du Verwall et la Stanzertal.",
+   "liste": [
+    {
+     "nom": "Vallée du Verwall",
+     "texte": "La balade favorite : environ 10 km par l'ancienne route de l'Arlberg jusqu'au lac du Verwall, près de la Wagner Hütte."
+    },
+    {
+     "nom": "Autour de St. Jakob",
+     "texte": "Des chemins faciles le long de la vallée."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des itinéraires balisés autour de la station."
+    }
+   ]
+  }
+ },
+ "Lech": {
+  "titre": "Lech, Oberlech, Zug ou Zürs : que choisir ?",
+  "intro": "Quatre ambiances autour du même domaine de l'Arlberg.",
+  "villages": [
+   {
+    "nom": "Lech",
+    "alt": "environ 1 450 m",
+    "texte": "Le village principal, avec commerces, restaurants et départs de remontées.",
+    "pour": "Vie de village"
+   },
+   {
+    "nom": "Oberlech",
+    "alt": "au-dessus de Lech",
+    "texte": "Sur un versant ensoleillé, avec de nombreux logements au bord des pistes.",
+    "pour": "Skis aux pieds, soleil"
+   },
+   {
+    "nom": "Zug",
+    "alt": "hameau près de Lech",
+    "texte": "Très paisible, relié à Lech par bus, sentier d'hiver et piste de fond.",
+    "pour": "Calme et nature"
+   },
+   {
+    "nom": "Zürs",
+    "alt": "environ 1 700 m",
+    "texte": "Station plus haute et compacte, sur la route du col du Flexen.",
+    "pour": "Ski, enneigement"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Environ 40 km de sentiers d'hiver : très agréable pour les non-skieurs.",
+   "paysage": "La rivière Lech, des forêts et les sommets de l'Arlberg.",
+   "liste": [
+    {
+     "nom": "Lech – Zug",
+     "texte": "Un sentier balisé par la forêt ou le long de la rivière."
+    },
+    {
+     "nom": "Skyspace",
+     "texte": "De Lech ou Oberlech jusqu'à l'installation artistique de James Turrell."
+    },
+    {
+     "nom": "Rüfikopf",
+     "texte": "Un sentier panoramique facile au sommet du téléphérique."
+    },
+    {
+     "nom": "Zug – Älpele",
+     "texte": "Une balade romantique jusqu'à l'auberge."
+    }
+   ]
+  }
+ },
+ "Zürs": {
+  "titre": "Zürs, Lech, Oberlech ou Zug : que choisir ?",
+  "intro": "Quatre ambiances autour du même domaine de l'Arlberg.",
+  "villages": [
+   {
+    "nom": "Zürs",
+    "alt": "environ 1 700 m",
+    "texte": "Station plus haute et compacte, sur la route du col du Flexen.",
+    "pour": "Ski, enneigement"
+   },
+   {
+    "nom": "Lech",
+    "alt": "environ 1 450 m",
+    "texte": "Le village principal, avec commerces, restaurants et départs de remontées.",
+    "pour": "Vie de village"
+   },
+   {
+    "nom": "Oberlech",
+    "alt": "au-dessus de Lech",
+    "texte": "Sur un versant ensoleillé, avec de nombreux logements au bord des pistes.",
+    "pour": "Skis aux pieds, soleil"
+   },
+   {
+    "nom": "Zug",
+    "alt": "hameau près de Lech",
+    "texte": "Très paisible, relié à Lech par bus, sentier d'hiver et piste de fond.",
+    "pour": "Calme et nature"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Des sentiers d'hiver autour de Zürs et jusqu'à Lech.",
+   "paysage": "Un paysage d'altitude très ouvert.",
+   "liste": [
+    {
+     "nom": "Boucle de Zürs",
+     "texte": "Une courte promenade facile (environ 1 km)."
+    },
+    {
+     "nom": "Col du Flexen",
+     "texte": "Une boucle en terrain ouvert depuis Zürs."
+    },
+    {
+     "nom": "Zürs – Lech",
+     "texte": "Un sentier d'hiver relie les deux villages, avec retour possible en bus."
+    }
+   ]
+  }
+ },
+ "Ischgl": {
+  "titre": "Ischgl centre ou Mathon : que choisir ?",
+  "intro": "L'animation d'un côté, le calme de l'autre.",
+  "villages": [
+   {
+    "nom": "Ischgl centre",
+    "alt": "environ 1 380 m",
+    "texte": "Village compact et animé, d'où partent les télécabines. Beaucoup d'hôtels haut de gamme et un après-ski réputé.",
+    "pour": "Ski et soirées à pied"
+   },
+   {
+    "nom": "Mathon",
+    "alt": "à environ 4 km, vers 1 400 m",
+    "texte": "Village satellite tranquille, souvent plus abordable, relié par ski-bus.",
+    "pour": "Familles, budget, nuits calmes"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "De quoi marcher loin des pistes, en vallée ou en forêt.",
+   "paysage": "La vallée du Paznaun et la Silvretta.",
+   "liste": [
+    {
+     "nom": "Ischgl – Mathon",
+     "texte": "Environ 1 h 30, presque plat, le long de la rivière Trisanna."
+    },
+    {
+     "nom": "Mutta",
+     "texte": "Une boucle en forêt depuis la Silvretta Therme, avec vue sur Ischgl."
+    }
+   ]
+  }
+ },
+ "Laax": {
+  "titre": "Laax, Flims ou Falera : que choisir ?",
+  "intro": "Un même domaine, des ambiances bien différentes.",
+  "villages": [
+   {
+    "nom": "Laax Murschetg",
+    "alt": "au pied des remontées",
+    "texte": "La base la plus animée, avec des logements près des télécabines.",
+    "pour": "Ski, snowpark, ambiance"
+   },
+   {
+    "nom": "Laax village",
+    "alt": "à l'écart des remontées",
+    "texte": "Le village avec commerces et restaurants, relié par navette.",
+    "pour": "Vie de village"
+   },
+   {
+    "nom": "Flims",
+    "alt": "Dorf et Waldhaus",
+    "texte": "Village étendu avec Flims Dorf, au départ des remontées, et Waldhaus, près des forêts et du lac de Cauma.",
+    "pour": "Familles, promeneurs"
+   },
+   {
+    "nom": "Falera",
+    "alt": "sur les hauteurs",
+    "texte": "Petit village paisible avec de belles vues et son propre accès au domaine.",
+    "pour": "Calme et panorama"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Des dizaines de kilomètres de sentiers d'hiver : une belle destination aussi sans skis.",
+   "paysage": "Forêts, lacs de Cauma et de Cresta, gorges du Rhin à proximité.",
+   "liste": [
+    {
+     "nom": "Lac de Cauma",
+     "texte": "Une balade d'hiver classique depuis Flims Waldhaus, par la forêt."
+    },
+    {
+     "nom": "Lac de Cresta",
+     "texte": "Un autre petit lac à rejoindre à pied quand le sentier est ouvert."
+    }
+   ]
+  }
+ },
+ "Flims": {
+  "titre": "Flims, Laax ou Falera : que choisir ?",
+  "intro": "Un même domaine, des ambiances bien différentes.",
+  "villages": [
+   {
+    "nom": "Flims",
+    "alt": "Dorf et Waldhaus",
+    "texte": "Village étendu avec Flims Dorf, au départ des remontées, et Waldhaus, près des forêts et du lac de Cauma.",
+    "pour": "Familles, promeneurs"
+   },
+   {
+    "nom": "Laax Murschetg",
+    "alt": "au pied des remontées",
+    "texte": "La base la plus animée, avec des logements près des télécabines.",
+    "pour": "Ski, snowpark, ambiance"
+   },
+   {
+    "nom": "Laax village",
+    "alt": "à l'écart des remontées",
+    "texte": "Le village avec commerces et restaurants, relié par navette.",
+    "pour": "Vie de village"
+   },
+   {
+    "nom": "Falera",
+    "alt": "sur les hauteurs",
+    "texte": "Petit village paisible avec de belles vues et son propre accès au domaine.",
+    "pour": "Calme et panorama"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Des dizaines de kilomètres de sentiers d'hiver : une belle destination aussi sans skis.",
+   "paysage": "Forêts, lacs de Cauma et de Cresta, gorges du Rhin à proximité.",
+   "liste": [
+    {
+     "nom": "Lac de Cauma",
+     "texte": "La balade d'hiver la plus connue, depuis Flims Waldhaus."
+    },
+    {
+     "nom": "Lac de Cresta",
+     "texte": "Un autre petit lac à rejoindre à pied quand le sentier est ouvert."
+    }
+   ]
+  }
+ },
+ "Falera": {
+  "titre": "Falera, Laax ou Flims : que choisir ?",
+  "intro": "Un même domaine, des ambiances bien différentes.",
+  "villages": [
+   {
+    "nom": "Falera",
+    "alt": "sur les hauteurs",
+    "texte": "Petit village paisible avec de belles vues et son propre accès au domaine.",
+    "pour": "Calme et panorama"
+   },
+   {
+    "nom": "Laax village",
+    "alt": "à l'écart des remontées",
+    "texte": "Le village avec commerces et restaurants, relié par navette.",
+    "pour": "Vie de village"
+   },
+   {
+    "nom": "Laax Murschetg",
+    "alt": "au pied des remontées",
+    "texte": "La base la plus animée, avec des logements près des télécabines.",
+    "pour": "Ski, snowpark, ambiance"
+   },
+   {
+    "nom": "Flims",
+    "alt": "Dorf et Waldhaus",
+    "texte": "Village étendu avec Flims Dorf, au départ des remontées, et Waldhaus, près des forêts et du lac de Cauma.",
+    "pour": "Familles, promeneurs"
+   }
+  ],
+  "apropos": ""
+ },
+ "Baqueira Beret": {
+  "titre": "Baqueira 1500, 1700 ou villages du Val d'Aran : que choisir ?",
+  "intro": "Dormir au pied des pistes ou dans un village de pierre de la vallée.",
+  "villages": [
+   {
+    "nom": "Baqueira 1500 et Val de Ruda",
+    "alt": "environ 1 500 m",
+    "texte": "Au plus près de la télécabine et des services de la station.",
+    "pour": "Skis et services à pied"
+   },
+   {
+    "nom": "Baqueira 1700 · Tanau",
+    "alt": "environ 1 700 m",
+    "texte": "Résidences plus hautes, près des télésièges.",
+    "pour": "Skis aux pieds, calme relatif"
+   },
+   {
+    "nom": "Salardú, Tredòs, Arties",
+    "alt": "à 3 à 7 km",
+    "texte": "Villages aranais de caractère, souvent plus économiques.",
+    "pour": "Charme, gastronomie, budget"
+   },
+   {
+    "nom": "Vielha",
+    "alt": "à environ 15 km",
+    "texte": "La ville principale, la plus animée de la vallée.",
+    "pour": "Commerces et vie le soir"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "De quoi occuper les non-skieurs : sorties sur le Pla de Beret et villages à visiter.",
+   "paysage": "Le Val d'Aran, ses villages de pierre et ses forêts.",
+   "liste": [
+    {
+     "nom": "Pla de Beret",
+     "texte": "Point de départ de sorties en chiens de traîneau et d'activités neige."
+    },
+    {
+     "nom": "Raquettes en forêt",
+     "texte": "À faire de préférence avec un guide."
+    },
+    {
+     "nom": "Montgarri",
+     "texte": "Un ancien sanctuaire devenu refuge, à environ 7 km de Beret, accessible sans skis selon les conditions."
+    },
+    {
+     "nom": "Villages",
+     "texte": "Bagergue, Unha, Salardú, Tredòs et Arties se visitent facilement."
+    }
+   ]
+  }
+ },
+ "Saas-Fee": {
+  "balades": {
+   "resume": "L'un des meilleurs choix sans skis : village sans voitures et plus de 60 km de sentiers d'hiver préparés dans la vallée de Saas.",
+   "paysage": "Un village au pied des glaciers et des sommets de plus de 4 000 m.",
+   "liste": [
+    {
+     "nom": "Village sans voitures",
+     "texte": "On s'y promène tranquillement, entre chalets anciens."
+    },
+    {
+     "nom": "Hannig",
+     "texte": "Côté ensoleillé vers 2 350 m, pour marcher, avec une longue descente en luge (environ 6 km) vers le village."
+    },
+    {
+     "nom": "Pavillon de glace",
+     "texte": "Au Mittelallalin, une grotte de glace à visiter sans skier."
+    },
+    {
+     "nom": "Forfait piétons",
+     "texte": "La vallée propose un forfait d'hiver pour monter aux départs des sentiers."
+    }
+   ]
+  }
  }
 }
