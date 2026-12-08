@@ -6570,5 +6570,165 @@
     }
    ]
   }
+ },
+ "Saint-Colomban-des-Villards": {
+  "balades": {
+   "resume": "Un village de hameaux dans une vallée authentique de Maurienne, à découvrir à pied ou en raquettes.",
+   "paysage": "Hameaux serrés, versants boisés et vallée du Glandon.",
+   "liste": [
+    {
+     "nom": "De hameau en hameau",
+     "texte": "Petites balades faciles entre le chef-lieu et les hameaux voisins."
+    },
+    {
+     "nom": "Raquettes de La Perrière à Nanchenu",
+     "texte": "Un court itinéraire facile, d'environ 1 km."
+    },
+    {
+     "nom": "Sorties raquettes encadrées",
+     "texte": "Des sorties proposées certaines semaines : se renseigner sur place."
+    }
+   ]
+  }
+ },
+ "Alpe du Grand Serre": {
+  "balades": {
+   "resume": "Forêts, panoramas et raquettes au pied du massif du Taillefer.",
+   "paysage": "Taillefer, avec des vues vers le Vercors, la Chartreuse et Belledonne.",
+   "liste": [
+    {
+     "nom": "Boucle des Souillets",
+     "texte": "Raquettes, environ 5,5 km, facile : sous-bois, belvédères et petit hameau."
+    },
+    {
+     "nom": "Circuit de la faune",
+     "texte": "Environ 2 km en forêt depuis le col de la Morte, idéal en famille."
+    },
+    {
+     "nom": "Circuit du bois Faudent",
+     "texte": "Balade facile en forêt avec de belles perspectives."
+    }
+   ]
+  }
+ },
+ "Chabanon": {
+  "titre": "La station ou le village de Selonnet ?",
+  "intro": "Une station-village qui domine le village de Selonnet, en Haute-Provence.",
+  "villages": [
+   {
+    "nom": "La station de Chabanon",
+    "alt": "environ 1 600 m",
+    "texte": "La station-village au bord des pistes, dans son écrin de forêt.",
+    "pour": "Skier en famille",
+    "pistes": "Proche du domaine ; certaines locations sont à quelques pas des pistes, à vérifier selon l'adresse.",
+    "cadre": "Grande forêt de sapins."
+   },
+   {
+    "nom": "Le village de Selonnet",
+    "alt": "en contrebas de la station",
+    "texte": "Un village de vallée au charme tranquille.",
+    "pour": "Le calme et l'authenticité",
+    "cadre": "Paysages pastoraux.",
+    "acces": "Voiture pratique pour monter à la station."
+   }
+  ],
+  "balades": {
+   "resume": "Un terrain réputé pour la raquette, au cœur de la forêt.",
+   "paysage": "Forêt de sapins et vallée de la Blanche.",
+   "liste": [
+    {
+     "nom": "Itinéraires raquettes",
+     "texte": "De nombreux kilomètres balisés au départ de la station, jusqu'au domaine nordique du Fanget."
+    },
+    {
+     "nom": "Pistes éclairées",
+     "texte": "Du ski en nocturne, selon le calendrier de la station."
+    },
+    {
+     "nom": "Lac de Serre-Ponçon",
+     "texte": "Une idée d'excursion les jours sans ski."
+    }
+   ]
+  }
+ },
+ "Montclar-les-2-Vallées": {
+  "balades": {
+   "resume": "La montagne se découvre aussi sans skis.",
+   "paysage": "En balcon entre la vallée de la Blanche et celle de l'Ubaye, près du lac de Serre-Ponçon.",
+   "liste": [
+    {
+     "nom": "Itinéraires raquettes",
+     "texte": "Six parcours balisés, en autonomie ou accompagné."
+    },
+    {
+     "nom": "Télésièges piétons",
+     "texte": "Pour prendre de la hauteur sans skier ; vérifier les remontées ouvertes aux piétons."
+    },
+    {
+     "nom": "Luge et patinoire",
+     "texte": "Des loisirs en station."
+    }
+   ]
+  }
+ },
+ "Thollon-les-Mémises": {
+  "balades": {
+   "resume": "Un balcon sur le Léman, accessible aussi aux piétons par la télécabine.",
+   "paysage": "Lac Léman, Alpes suisses et Jura.",
+   "liste": [
+    {
+     "nom": "Les Mémises par la télécabine",
+     "texte": "En une dizaine de minutes, un belvédère réputé sur le lac."
+    },
+    {
+     "nom": "Raquettes et sentiers d'hiver",
+     "texte": "Des itinéraires balisés, sur les hauteurs et autour du village."
+    },
+    {
+     "nom": "Les hameaux",
+     "texte": "Une promenade dans un village composé de plusieurs hameaux savoyards."
+    }
+   ]
+  }
+ },
+ "Albiez-Montrond": {
+  "titre": "Le chef-lieu ou le col du Mollard ?",
+  "intro": "Une station-village en balcon face aux Aiguilles d'Arves, avec deux secteurs principaux.",
+  "villages": [
+   {
+    "nom": "Le chef-lieu",
+    "alt": "environ 1 500 m",
+    "texte": "Le cœur du village, avec l'office de tourisme et l'esprit savoyard.",
+    "pour": "La vie de village",
+    "pistes": "Des pistes autour du hameau ; distance à vérifier selon l'adresse.",
+    "cadre": "Chalets traditionnels et paysages ouverts."
+   },
+   {
+    "nom": "Le Mollard",
+    "alt": "secteur du col",
+    "texte": "Le secteur des résidences et du front de neige.",
+    "pour": "Familles skieuses",
+    "pistes": "Proche du front de neige, avec des espaces pour débuter.",
+    "cadre": "Vue sur les Aiguilles d'Arves."
+   }
+  ],
+  "balades": {
+   "resume": "Des balades au relief doux avec un panorama remarquable.",
+   "paysage": "Aiguilles d'Arves, glacier de l'Étendard et vallée de l'Arvan.",
+   "liste": [
+    {
+     "nom": "Tour du plan d'eau du Mollard",
+     "texte": "Petite boucle en raquettes très facile, idéale pour une première fois."
+    },
+    {
+     "nom": "Itinéraires raquettes",
+     "texte": "Plusieurs parcours depuis le village et le col, seul ou accompagné."
+    },
+    {
+     "nom": "Accès piéton",
+     "texte": "Certains télésièges peuvent accueillir les piétons : se renseigner aux caisses."
+    }
+   ]
+  }
  }
 }
