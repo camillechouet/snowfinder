@@ -19600,5 +19600,227 @@
     }
    ]
   }
+ },
+ "Vent": {
+  "balades": {
+   "resume": "On loge au village (hôtels, pensions, auberges de montagne) : les distances sont courtes et la descente à skis ramène au village.",
+   "paysage": "Village d'alpinistes officiel de l'Alpenverein, au fond de l'Ötztal, entouré de très hauts sommets.",
+   "liste": [
+    {
+     "nom": "Rofenhöfe",
+     "texte": "Marche d'hiver facile d'environ 2 km (45 min), avec passerelle suspendue et auberge à l'arrivée."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste annoncée d'environ 5 km."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Petite boucle d'environ 3,5 km."
+    },
+    {
+     "nom": "Calme",
+     "texte": "Ambiance paisible de haute montagne."
+    }
+   ]
+  }
+ },
+ "Rothwald": {
+  "balades": {
+   "resume": "Sur la route du Simplon : on peut dormir à l'hôtel-auberge de la Wasenalp, près du petit téléski, ou loger à Brig, d'où le car postal monte.",
+   "paysage": "Forêts de mélèzes et large panorama alpin.",
+   "liste": [
+    {
+     "nom": "Sentier raquettes du Ganterwald",
+     "texte": "Environ 5,25 km balisés, difficulté moyenne."
+    },
+    {
+     "nom": "Raquettes de la Wasenalp",
+     "texte": "Parcours plus long et sportif pour bons marcheurs."
+    },
+    {
+     "nom": "Col du Simplon",
+     "texte": "Itinéraires d'hiver et restaurants un peu plus haut sur la route."
+    },
+    {
+     "nom": "Pause à la Wasenalp",
+     "texte": "Cuisine et terrasse au coucher du soleil."
+    }
+   ]
+  }
+ },
+ "Valmalenco": {
+  "titre": "Chiesa, Caspoggio ou Lanzada",
+  "intro": "La vallée s'ouvre derrière Sondrio ; le domaine de l'Alpe Palù domine Chiesa.",
+  "villages": [
+   {
+    "nom": "Chiesa in Valmalenco",
+    "alt": "env. 960 m",
+    "texte": "Village principal, relié à l'Alpe Palù par le grand téléphérique Snow Eagle.",
+    "pour": "Accès direct au ski",
+    "pistes": "Téléphérique en quelques minutes",
+    "services": "Hébergements et commerces",
+    "acces": "Depuis Sondrio"
+   },
+   {
+    "nom": "Caspoggio",
+    "alt": "",
+    "texte": "Village voisin apprécié des familles, avec centre polyvalent et espace neige.",
+    "pour": "Familles",
+    "cadre": "Village de vallée",
+    "services": "Snow park, luge",
+    "acces": "Voiture ou navette selon la saison, à vérifier"
+   },
+   {
+    "nom": "Lanzada",
+    "alt": "",
+    "texte": "Village de fond de vallée, bon point de départ pour les raquettes.",
+    "pour": "Nature et calme",
+    "cadre": "Vallée alpine",
+    "services": "Piste de fond éclairée, espace luge au centre sportif"
+   }
+  ],
+  "balades": {
+   "resume": "Beaucoup à faire sans skis alpins.",
+   "paysage": "Bois enneigés, alpages et glaciers face au massif du Bernina.",
+   "liste": [
+    {
+     "nom": "Lago Palù",
+     "texte": "Balade à pied ou à raquettes autour du lac gelé, parmi sapins et pins."
+    },
+    {
+     "nom": "Sorties guidées",
+     "texte": "Raquettes de jour ou en soirée."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Tracés au lac Palù, à San Giuseppe et à Lanzada."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Petits parcours à Lanzada et Caspoggio."
+    }
+   ]
+  }
+ },
+ "Campo Felice": {
+  "balades": {
+   "resume": "Le domaine est sur un haut plateau : on dort à Rocca di Cambio, Rocca di Mezzo ou Lucoli, ou à L'Aquila.",
+   "paysage": "Plateau karstique des Apennins, dans le secteur du Sirente-Velino.",
+   "liste": [
+    {
+     "nom": "Raquettes sur le plateau",
+     "texte": "Balades accompagnées entre bois enneigés et grands espaces."
+    },
+    {
+     "nom": "Sorties au crépuscule",
+     "texte": "Raquettes en soirée proposées par des guides, selon la neige."
+    },
+    {
+     "nom": "Pauses gourmandes",
+     "texte": "Plusieurs restaurants et chalets sur la station."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Aussi pratiqué sur le plateau."
+    }
+   ]
+  }
+ },
+ "Ovindoli": {
+  "balades": {
+   "resume": "On loge au village ou près des remontées du Monte Magnola ; un refuge-chalet en haut de la télécabine permet de dormir skis aux pieds.",
+   "paysage": "Village de pierre perché, dans le parc régional Sirente-Velino.",
+   "liste": [
+    {
+     "nom": "Vieux village",
+     "texte": "Ruelles étroites et vue sur la plaine du Fucino."
+    },
+    {
+     "nom": "Raquettes en forêt",
+     "texte": "Chemins enneigés et hêtraies depuis les abords des remontées."
+    },
+    {
+     "nom": "Piani di Pezza",
+     "texte": "Vallée préservée et pistes de ski de fond à proximité."
+    },
+    {
+     "nom": "Détente",
+     "texte": "Certaines sorties associent refuge et spa."
+    }
+   ]
+  }
+ },
+ "Bergün": {
+  "balades": {
+   "resume": "On loge au village de Bergün, desservi par le train des Chemins de fer rhétiques, au pied du Darlux et des pistes de luge.",
+   "paysage": "Ligne de l'Albula inscrite à l'UNESCO, viaducs et montagnes grisonnes.",
+   "liste": [
+    {
+     "nom": "Luge Preda – Bergün",
+     "texte": "Environ 6 km sur la route du col fermée, après la montée en train ; soirées éclairées certains jours."
+    },
+    {
+     "nom": "Luge du Darlux",
+     "texte": "Plus sportive, environ 4 km."
+    },
+    {
+     "nom": "Musée du chemin de fer Albula",
+     "texte": "Belle visite avec simulateur."
+    },
+    {
+     "nom": "Marche et raquettes",
+     "texte": "Itinéraires d'hiver, selon les conditions."
+    }
+   ]
+  }
+ },
+ "Carì": {
+  "balades": {
+   "resume": "Petit village-station ensoleillé au-dessus de Faido : on loge sur place ou dans la vallée de la Léventine.",
+   "paysage": "Balcon lumineux avec vue sur les Alpes tessinoises.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Réseau annoncé d'environ 20 km."
+    },
+    {
+     "nom": "Sentiero del Montanaro",
+     "texte": "Parcours découverte."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Environ 3 km jusqu'au village, location à l'école de ski."
+    },
+    {
+     "nom": "Tables d'altitude",
+     "texte": "Restaurants avec vue sur la vallée."
+    }
+   ]
+  }
+ },
+ "Malbun": {
+  "balades": {
+   "resume": "Petit village de montagne à 1600 m, avec quelques hôtels (dont des hôtels pour familles) et chalets : mieux vaut réserver tôt.",
+   "paysage": "Vallée en amphithéâtre au-dessus de Vaduz.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Balades préparées au calme autour du village."
+    },
+    {
+     "nom": "Sassweg",
+     "texte": "Sortie familiale d'environ 2 heures vers le petit lac de Sass."
+    },
+    {
+     "nom": "Steg",
+     "texte": "Environ 12 km de ski de fond, dont une piste de nuit, et marche vers l'auberge de Sücka."
+    },
+    {
+     "nom": "Pour les familles",
+     "texte": "Luge, patin et promenades avec des lamas."
+    }
+   ]
+  }
  }
 }
