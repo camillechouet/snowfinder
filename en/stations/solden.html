@@ -1122,7 +1122,33 @@ function closeStation(){
 </div>
 </div>
 <!-- SECTEURS / VILLAGES -->
-<div class="section"><div class="section-title">Without skis: landscapes and walks</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid)">A very large walking network: around 50 km of cleared and marked winter trails.</p><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin:8px 0"><strong>Landscapes:</strong> Forests, snowy meadows and the Ötztaler Ache.</p><ul style="padding-left:18px;margin:0"><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Along the Ötztaler Ache</strong>: An easy stroll through the valley.</li><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Panoramic trail</strong>: A loop of about 6 km via Innerwald.</li><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Suspension bridge</strong>: A loop starting from the Freizeit Arena.</li><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Zwieselstein – Bodenegg</strong>: A short, peaceful outing (about 40 minutes).</li></ul><p style="font-size:.72rem;line-height:1.5;color:var(--text-soft)">Winter routes depend on snow and weather conditions: check whether they are open with the tourist office.</p></div>
+<style>
+.sfs-intro{font-size:.84rem;line-height:1.6;color:#5c4a35;margin-bottom:12px}
+.sfs-grille{display:grid;gap:12px}
+.sfs-carte{background:#fff;border:1px solid #eddcbf;border-left:5px solid #1a5a8a;border-radius:14px;padding:13px 14px;box-shadow:0 3px 12px rgba(90,60,30,.07)}
+.sfs-tete{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;justify-content:space-between}
+.sfs-nom{font-family:"DM Serif Display",serif;font-size:1.08rem;line-height:1.25;color:#2a1f14}
+.sfs-alt{font-size:.68rem;font-weight:700;color:#1a5a8a;background:#e8f3fb;border-radius:20px;padding:3px 9px}
+.sfs-pour{margin-top:8px;font-size:.76rem;line-height:1.45;color:#6b4a24;background:#f7efe2;border-radius:9px;padding:6px 10px}
+.sfs-texte{font-size:.81rem;line-height:1.6;color:#5c4a35;margin-top:8px}
+.sfs-plus{margin-top:10px;border-top:1px solid #f1e6d3}
+.sfs-plus summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:10px 0 1px;font-size:.78rem;font-weight:700;color:#1a5a8a}
+.sfs-plus summary::-webkit-details-marker{display:none}
+.sfs-plus summary::after{content:"+";font-size:1.15rem;line-height:1}
+.sfs-plus[open] summary::after{content:"−"}
+.sfs-plus ul{list-style:none;padding:0;margin:8px 0 0}
+.sfs-plus li{display:flex;gap:10px;margin-top:9px;font-size:.78rem;line-height:1.5;color:#5c4a35}
+.sfs-ico{flex:0 0 30px;height:30px;border-radius:9px;background:#e8f3fb;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.sfs-lib{display:block;font-size:.64rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8a7060}
+.sfs-paysage{background:linear-gradient(135deg,#e8f3fb,#f4f9fd);border-radius:12px;padding:11px 13px;font-size:.8rem;line-height:1.55;color:#33506a}
+.sfs-balades{list-style:none;padding:0;margin:6px 0 0}
+.sfs-balades li{position:relative;padding:11px 0 11px 18px;border-bottom:1px solid #f1e6d3;font-size:.79rem;line-height:1.55;color:#5c4a35}
+.sfs-balades li:last-child{border-bottom:0}
+.sfs-balades li::before{content:"";position:absolute;left:1px;top:17px;width:8px;height:8px;border-radius:50%;background:#c49a6c}
+.sfs-balades strong{display:block;color:#2a1f14;font-size:.83rem}
+.sfs-balades span{display:block}
+.sfs-note{font-size:.72rem;line-height:1.5;color:#8a7060;margin-top:10px}
+</style><div class="section"><div class="section-title">Without skis: landscapes and walks</div><p class="sfs-intro">A very large walking network: around 50 km of cleared and marked winter trails.</p><div class="sfs-paysage"><span class="sfs-lib">🏔️ Scenery</span>Forests, snowy meadows and the Ötztaler Ache.</div><ul class="sfs-balades"><li><strong>Along the Ötztaler Ache</strong><span>An easy walk through the valley.</span></li><li><strong>Panoramic trail</strong><span>A loop of about 6 km via Innerwald.</span></li><li><strong>Suspension bridge</strong><span>A loop from the Freizeit Arena.</span></li><li><strong>Zwieselstein – Bodenegg</strong><span>A short, quiet outing (about 40 minutes).</span></li></ul><p class="sfs-note">Winter routes depend on snow and weather conditions: check whether they are open with the tourist office.</p></div>
 <!-- INFOS PRATIQUES -->
 <div class="section">
 <div class="section-title">Practical information</div>
