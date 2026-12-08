@@ -18841,5 +18841,281 @@
     }
    ]
   }
+ },
+ "Mittelberg – Walmendingerhorn": {
+  "titre": "Mittelberg ou Hirschegg",
+  "intro": "Deux villages du Kleinwalsertal au pied du Walmendingerhorn et du Heuberg.",
+  "villages": [
+   {
+    "nom": "Mittelberg",
+    "alt": "1215 m",
+    "texte": "Village du fond de vallée au départ de la Walmendingerhornbahn.",
+    "pour": "Tout près des remontées",
+    "pistes": "Plusieurs appartements à quelques pas de la remontée ; certaines pensions avec accès direct aux pistes",
+    "services": "Hôtels, appartements, commerces",
+    "acces": "Walserbus gratuit"
+   },
+   {
+    "nom": "Hirschegg",
+    "alt": "",
+    "texte": "Village voisin aux maisons walser, avec appartements et pensions.",
+    "pour": "Calme, balades et ski de fond",
+    "pistes": "Certaines adresses avec accès aux pistes",
+    "cadre": "Vallée entourée de sommets",
+    "acces": "Walserbus"
+   }
+  ],
+  "balades": {
+   "resume": "Une vallée très agréable sans les skis.",
+   "paysage": "Panorama à 360° depuis le Walmendingerhorn.",
+   "liste": [
+    {
+     "nom": "Montée au Walmendingerhorn",
+     "texte": "La grande cabine mène au sommet sans effort."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Sentiers accessibles depuis les villages."
+    },
+    {
+     "nom": "Ski de fond et raquettes",
+     "texte": "Au départ de Mittelberg et Hirschegg."
+    },
+    {
+     "nom": "Luge",
+     "texte": "À pratiquer dans la vallée."
+    }
+   ]
+  }
+ },
+ "Mythenregion": {
+  "titre": "Brunni, la Holzegg ou Rotenflue / Ibergeregg",
+  "intro": "Plusieurs portes d'entrée au pied des Mythen.",
+  "villages": [
+   {
+    "nom": "Brunni (Alpthal)",
+    "alt": "",
+    "texte": "Hameau de vallée au pied des Mythen, près d'Einsiedeln.",
+    "pour": "Familles",
+    "pistes": "Départ des remontées côté Brunni",
+    "cadre": "Vue sur les deux Mythen",
+    "services": "Restaurant familial avec aire de jeux intérieure, luge de nuit",
+    "acces": "Car postal depuis Einsiedeln"
+   },
+   {
+    "nom": "Holzegg",
+    "alt": "",
+    "texte": "Auberge de montagne au pied de la paroi du Grand Mythen.",
+    "pour": "Nuit en altitude",
+    "pistes": "Au milieu du domaine",
+    "cadre": "Grande terrasse panoramique",
+    "acces": "Téléphérique depuis Brunni en quelques minutes"
+   },
+   {
+    "nom": "Rotenflue et Ibergeregg",
+    "alt": "",
+    "texte": "Côté Schwytz, avec auberge au sommet et hôtel au col.",
+    "pour": "Panorama et promeneurs",
+    "pistes": "Remontées sur place",
+    "cadre": "Vue sur les lacs",
+    "acces": "Télécabine Rotenfluebahn ou route de l'Ibergeregg"
+   }
+  ],
+  "balades": {
+   "resume": "Une belle montagne à découvrir à pied ou en luge.",
+   "paysage": "Les Mythen, les lacs et souvent la mer de nuages.",
+   "liste": [
+    {
+     "nom": "Boucle de la Rotenflue",
+     "texte": "Petite marche d'hiver d'environ 1,6 km."
+    },
+    {
+     "nom": "Rotenflue – Holzegg",
+     "texte": "Randonnée d'hiver facile face au Grand Mythen."
+    },
+    {
+     "nom": "Luge Rotenflue – Rätigs",
+     "texte": "Environ 4,5 km, remontée en télécabine."
+    },
+    {
+     "nom": "Terrasses",
+     "texte": "Auberges ensoleillées à la Holzegg et à la Rotenflue."
+    }
+   ]
+  }
+ },
+ "Stoos": {
+  "balades": {
+   "resume": "Village sans voitures, atteint par le funiculaire le plus raide du monde ou par téléphérique depuis Morschach. Hôtels et locations sur le plateau, certains directement au bord des pistes ; un hôtel se trouve aussi au sommet du Fronalpstock.",
+   "paysage": "Plateau ensoleillé au-dessus du lac des Quatre-Cantons.",
+   "liste": [
+    {
+     "nom": "Fronalpstock",
+     "texte": "Montée en télésiège et chemin d'hiver panoramique au sommet, avec vue sur les lacs."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Balades balisées au départ du village."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Pistes de luge sur place."
+    },
+    {
+     "nom": "Raquettes et ski de fond",
+     "texte": "Autres façons de profiter du plateau."
+    }
+   ]
+  }
+ },
+ "Racines-Giovo": {
+  "balades": {
+   "resume": "On loge à Racines, certains hôtels à quelques minutes à pied de la télécabine, ou dans la Val Giovo, vallée tranquille propice à la nature. Vipiteno est toute proche.",
+   "paysage": "Prés enneigés et forêts silencieuses au-dessus de Vipiteno.",
+   "liste": [
+    {
+     "nom": "Luge de Racines",
+     "texte": "Environ 5 km depuis le haut de la télécabine (1850 m)."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Vers la Malga Calice, près de l'arrivée de la télécabine."
+    },
+    {
+     "nom": "Balades",
+     "texte": "Sentiers dans la Val Giovo et autour des villages."
+    },
+    {
+     "nom": "Vipiteno",
+     "texte": "Jolie ville pour une après-midi."
+    }
+   ]
+  }
+ },
+ "Fanningberg": {
+  "titre": "Sur le Fanningberg, à Weißpriach ou à Mariapfarr",
+  "intro": "On peut dormir sur les pistes ou dans les villages du Lungau.",
+  "villages": [
+   {
+    "nom": "Fanningberg",
+    "alt": "env. 1500-1800 m",
+    "texte": "Chalets et appartements au milieu du domaine.",
+    "pour": "Skis aux pieds",
+    "pistes": "Nombreux hébergements directement au bord des pistes",
+    "cadre": "Réserve de biosphère du Lungau",
+    "services": "Chalets-restaurants, certains appartements avec sauna"
+   },
+   {
+    "nom": "Weißpriach",
+    "alt": "",
+    "texte": "Commune rurale au pied de la montagne : fermes, petites pensions et maisons.",
+    "pour": "Calme et authenticité",
+    "pistes": "Rejoindre le domaine depuis la vallée",
+    "cadre": "Vue sur le Fanningberg"
+   },
+   {
+    "nom": "Mariapfarr",
+    "alt": "",
+    "texte": "Village réputé très ensoleillé, avec un large choix d'hébergements.",
+    "pour": "Services et choix",
+    "pistes": "Ski-bus gratuit vers la Samsonbahn",
+    "soleil": "Très ensoleillé",
+    "services": "Hôtels, auberges, appartements, fermes"
+   }
+  ],
+  "balades": {
+   "resume": "Ambiance nature, idéale pour souffler.",
+   "paysage": "Paysages ensoleillés du Lungau.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Départs depuis les chalets du Fanningberg."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Plusieurs possibilités sur place."
+    },
+    {
+     "nom": "Promenades",
+     "texte": "Chemins autour de la montagne et des villages."
+    },
+    {
+     "nom": "Chalets d'alpage",
+     "texte": "Pauses gourmandes en terrasse."
+    }
+   ]
+  }
+ },
+ "Minschuns": {
+  "balades": {
+   "resume": "Pas d'hébergement à chercher en station : on loge dans les villages du Val Müstair (Tschierv au plus près). Un ski-bus dessert la remontée et des descentes ramènent vers Tschierv et Lü.",
+   "paysage": "Réserve de biosphère, forêts et villages préservés.",
+   "liste": [
+    {
+     "nom": "Schlittelweg Lü – Tschierv",
+     "texte": "Piste de luge d'environ 3 km à travers la forêt."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Dont l'itinéraire Tschierv – Fuldera d'environ 4,4 km."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Environ 28 km de pistes dans la vallée."
+    },
+    {
+     "nom": "Couvent de Müstair",
+     "texte": "Le monastère Saint-Jean, inscrit à l'UNESCO."
+    }
+   ]
+  }
+ },
+ "Lachtal": {
+  "balades": {
+   "resume": "Station d'altitude où beaucoup de chalets, appartements et pensions sont directement au bord des pistes : un point fort pour le ski aux pieds.",
+   "paysage": "Vues sur les Tauern depuis les Wölzer Tauern.",
+   "liste": [
+    {
+     "nom": "Promenades d'hiver",
+     "texte": "Marches au départ des hébergements."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Itinéraires devant la porte."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes dans la station."
+    },
+    {
+     "nom": "Terrasses",
+     "texte": "Pauses au soleil dans les chalets."
+    }
+   ]
+  }
+ },
+ "Spittal – Goldeck": {
+  "balades": {
+   "resume": "On loge à Spittal (ville, commerces, gare) ou dans les villages autour du lac de Millstatt ; un ski-bus relie la gare et les villages au Goldeck.",
+   "paysage": "Montagne ensoleillée dominant le lac de Millstatt, face aux Nockberge.",
+   "liste": [
+    {
+     "nom": "Loipe panoramique",
+     "texte": "Boucle d'environ 4 km vers 1800 m, praticable aussi en raquettes, annoncée nouvelle pour 2026/27."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Activité appréciée sur la montagne."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste près de l'arrivée de la télécabine."
+    },
+    {
+     "nom": "Vieille ville de Spittal",
+     "texte": "Balade et visite au pied de la montagne."
+    }
+   ]
+  }
  }
 }
