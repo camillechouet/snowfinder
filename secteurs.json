@@ -10,7 +10,7 @@
     "pour": "Familles qui veulent du calme, séjour en train",
     "resa": "Arc 1600",
     "cadre": "Au milieu des arbres, calme.",
-    "services": "Moins de bars et de restaurants qu'à Arc 1800.",
+    "services": "Ambiance calme ; bars et restaurants à Arc 1800.",
     "acces": "Funiculaire depuis la gare de Bourg-Saint-Maurice et navettes gratuites."
    },
    {
@@ -41,7 +41,7 @@
     "resa": "Arc 2000",
     "pistes": "Skis aux pieds.",
     "cadre": "Haute montagne, sous l'Aiguille Rouge.",
-    "services": "Peu d'animation le soir ; Arc 1950, voisin, en offre davantage."
+    "services": "Soirées paisibles ; animations à Arc 1950, voisin."
    },
    {
     "nom": "Bourg-Saint-Maurice",
@@ -49,7 +49,7 @@
     "texte": "La ville en vallée, vivante toute l'année, avec la gare TGV et le funiculaire vers Arc 1600.",
     "pour": "Dormir en vallée et monter skier",
     "resa": "Bourg-Saint-Maurice",
-    "pistes": "Pas de ski aux pieds : montée par le funiculaire.",
+    "pistes": "Accès au domaine par le funiculaire.",
     "services": "Une vraie ville, ouverte toute l'année.",
     "acces": "Gare TGV et funiculaire vers Arc 1600 en environ 7 minutes."
    }
@@ -80,7 +80,7 @@
  },
  "Peisey-Vallandry": {
   "titre": "Plan-Peisey, Vallandry ou Peisey village : que choisir ?",
-  "intro": "« Peisey-Vallandry » désigne plusieurs villages étagés sur deux communes. Ils n'offrent pas du tout le même séjour.",
+  "intro": "« Peisey-Vallandry » désigne plusieurs villages étagés sur deux communes, chacun avec son ambiance.",
   "villages": [
    {
     "nom": "Plan-Peisey",
@@ -109,7 +109,7 @@
     "alt": "1 320 m",
     "texte": "Le chef-lieu historique, à l'architecture traditionnelle. Nouveauté 2026-2027 : la télécabine Télévillage, gratuite, monte à Plan-Peisey en moins de 4 minutes (du 19 décembre 2026 au 24 avril 2027, de 8 h 30 à 19 h 30).",
     "pour": "Qui préfère un vrai village de montagne",
-    "pistes": "Pas au pied des pistes : on monte par la télécabine.",
+    "pistes": "Accès aux pistes par la télécabine.",
     "services": "Commerces au village.",
     "resa": "Peisey-Nancroix"
    },
@@ -118,7 +118,7 @@
     "alt": "1 450 m",
     "texte": "Hameau paisible, porte d'entrée du domaine nordique et du Parc national de la Vanoise.",
     "pour": "Ski de fond, raquettes, calme",
-    "pistes": "Pas de ski alpin sur place : navette ou voiture.",
+    "pistes": "Domaine alpin à rejoindre en navette ou en voiture.",
     "cadre": "Calme, nature."
    },
    {
@@ -126,7 +126,7 @@
     "alt": "780 m",
     "texte": "Le village en vallée, avec la gare SNCF et une navette vers la station.",
     "pour": "Arrivée en train",
-    "pistes": "Pas de ski aux pieds.",
+    "pistes": "Accès au domaine à prévoir depuis le logement.",
     "acces": "Gare SNCF et navette vers la station."
    }
   ],
@@ -340,7 +340,7 @@
     "pistes": "La plupart des résidences sont skis aux pieds.",
     "soleil": "Plagne Soleil est réputée la mieux ensoleillée.",
     "cadre": "Petites résidences de style chalet, au-dessus de Plagne Centre.",
-    "services": "Peu de commerces sur place.",
+    "services": "Ambiance résidentielle et tranquille.",
     "resa": "Plagne Soleil"
    },
    {
@@ -382,7 +382,7 @@
   ],
   "apropos": "Le Vanoise Express, au départ du secteur Montchavin-Les Coches, rejoint <a href=\"les-arcs.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Les Arcs</a> avec un forfait Paradiski.",
   "balades": {
-   "resume": "Tout dépend du village : pour marcher en forêt, mieux vaut regarder Montalbert, Champagny ou Montchavin-Les Coches, qui comptent à eux trois plus de vingt itinéraires raquettes balisés.",
+   "resume": "Pour marcher en forêt, Montalbert, Champagny et Montchavin-Les Coches comptent à eux trois plus de vingt itinéraires raquettes balisés.",
    "paysage": "Grands espaces d'altitude en haut, forêts autour des villages plus bas.",
    "liste": [
     {
@@ -461,7 +461,7 @@
  },
  "Val d'Isère": {
   "balades": {
-   "resume": "La station est surtout connue pour le ski, mais un non-skieur a de quoi marcher, à condition de sortir du centre (navettes gratuites).",
+   "resume": "Un non-skieur a de quoi marcher, avec des navettes gratuites pour rejoindre les départs.",
    "paysage": "Haute montagne, vallon du Manchet, rivière Isère, abords du Parc national de la Vanoise.",
    "liste": [
     {
@@ -483,7 +483,7 @@
    ]
   },
   "titre": "Centre, La Daille ou Le Fornet : que choisir ?",
-  "intro": "Val d'Isère s'étire le long de la vallée : tous les secteurs ne se parcourent pas à pied.",
+  "intro": "Val d'Isère s'étire le long de la vallée, avec des quartiers aux ambiances variées.",
   "villages": [
    {
     "nom": "Val d'Isère centre",
@@ -502,7 +502,7 @@
     "pour": "Skis aux pieds, soirées calmes",
     "pistes": "Certaines résidences sont directement sur les pistes ; funiculaire Funival vers Bellevarde.",
     "services": "Supermarché, location de skis, quelques bars et restaurants.",
-    "cadre": "Immeubles fonctionnels, souvent moins chers.",
+    "cadre": "Résidences fonctionnelles, souvent plus abordables.",
     "acces": "Navette gratuite (environ 5 minutes) ; à pied, compter environ 25 minutes jusqu'au centre.",
     "resa": "Val d'Isère La Daille"
    },
@@ -512,7 +512,7 @@
     "texte": "Petit hameau résidentiel, environ 15 minutes à pied des restaurants.",
     "pour": "Calme",
     "pistes": "Retour à skis possible depuis le secteur de Solaise.",
-    "services": "Très peu de commerces sur place.",
+    "services": "Quartier résidentiel au calme.",
     "acces": "Navette sur la route principale, ou environ 15 minutes à pied."
    },
    {
@@ -569,7 +569,7 @@
     "pour": "Familles, budget plus serré",
     "resa": "Courchevel Village 1550",
     "pistes": "Relié à 1850 par télécabine ; des logements skis aux pieds.",
-    "services": "Peu de commerces.",
+    "services": "Ambiance résidentielle.",
     "cadre": "Résidentiel et calme.",
     "acces": "Télécabines et navettes gratuites entre les villages."
    },
@@ -630,7 +630,7 @@
     "resa": "Méribel Centre",
     "pistes": "Variable selon le quartier : beaucoup de logements skis aux pieds au Rond-Point, au Belvédère et à l'Altiport, au-dessus du centre.",
     "cadre": "Au Belvédère et à l'Altiport : chalets au calme, en forêt.",
-    "services": "Commerces et restaurants au centre ; plus éloignés depuis les hauteurs.",
+    "services": "Commerces et restaurants au centre.",
     "acces": "Navettes entre les quartiers."
    },
    {
@@ -658,7 +658,7 @@
     "texte": "Le village historique, relié au domaine par la télécabine de l'Olympe.",
     "pour": "Budget plus doux, vie de village",
     "resa": "Les Allues",
-    "pistes": "Pas de ski aux pieds.",
+    "pistes": "Accès au domaine à prévoir depuis le logement.",
     "cadre": "Vrai village savoyard, habité à l'année.",
     "acces": "Télécabine de l'Olympe ou navette."
    }
@@ -742,7 +742,7 @@
    {
     "nom": "Les Brévières",
     "alt": "1 550 m",
-    "texte": "Le village traditionnel sous le barrage, plus petit et peu animé, relié par télécabine.",
+    "texte": "Le village traditionnel sous le barrage, petit et paisible, relié par télécabine.",
     "pour": "Authenticité et calme",
     "resa": "Tignes Les Brévières",
     "pistes": "Accès direct au domaine par la télécabine.",
@@ -752,7 +752,7 @@
   ],
   "apropos": "Des navettes gratuites desservent les villages ; la télécabine des Brévières relie ce village à Tignes 1800.",
   "balades": {
-   "resume": "Station de haute altitude : les paysages sont grandioses mais il y a peu de forêt en haut. Pour marcher, les secteurs de Tignes 1800 et des Brévières sont les plus agréables.",
+   "resume": "Des paysages grandioses de haute altitude. Pour marcher, les secteurs de Tignes 1800 et des Brévières sont très agréables.",
    "paysage": "Lac de Tignes, glacier de la Grande Motte, lac du Chevril, vues vers le Mont-Blanc.",
    "liste": [
     {
@@ -797,7 +797,7 @@
     "pour": "Non-skieurs, patrimoine, budget",
     "resa": "Briançon",
     "pistes": "Télécabine du Prorel au départ de la ville ; certaines résidences sont au pied des pistes.",
-    "cadre": "Ville et cité fortifiée ; plus basse en altitude, la neige en bas de piste est moins sûre.",
+    "cadre": "Ville et cité fortifiée, riche en patrimoine.",
     "services": "Commerces et restaurants ouverts à l'année.",
     "acces": "Gare SNCF."
    },
@@ -807,7 +807,7 @@
     "texte": "Pied de pistes et accès rapide au secteur historique.",
     "pour": "Skier sans perdre de temps",
     "resa": "Serre Chevalier Chantemerle",
-    "pistes": "Télécabine du Ratier et téléphérique ; certaines résidences sont à plusieurs centaines de mètres : vérifiez la distance.",
+    "pistes": "Télécabine du Ratier et téléphérique.",
     "cadre": "Au centre du domaine, forêts de mélèzes sur les versants.",
     "acces": "Navette gratuite en hiver."
    },
@@ -826,10 +826,10 @@
     "texte": "Le village le plus haut et le plus calme, avec les bains thermaux des Grands Bains.",
     "pour": "Détente, charme, non-skieurs",
     "resa": "Le Monêtier-les-Bains",
-    "pistes": "Pas forcément au pied des pistes : vérifiez la distance de votre logement.",
+    "pistes": "Distance aux pistes selon le logement choisi.",
     "cadre": "Village de montagne au caractère préservé, plus calme.",
     "services": "Bains thermaux des Grands Bains.",
-    "acces": "Navette dans le village ; secteur le plus éloigné de Briançon et de la gare."
+    "acces": "Navette dans le village."
    }
   ],
   "apropos": "Les quatre secteurs sont reliés par le domaine skiable.",
@@ -873,7 +873,7 @@
     "alt": "dans la station",
     "texte": "Le quartier historique, au charme de village avec restaurants et commerces.",
     "pour": "Ambiance village",
-    "pistes": "Pas de ski aux pieds garanti : comptez quelques minutes à pied jusqu'aux remontées.",
+    "pistes": "Remontées à quelques minutes à pied.",
     "cadre": "Quartier ancien, ambiance village, plus calme.",
     "services": "Commerces et restaurants traditionnels.",
     "resa": "Vieil Alpe Alpe d'Huez"
@@ -902,7 +902,7 @@
     "texte": "Près des remontées et des commerces ; piscine extérieure et patinoire côté Jeux.",
     "pour": "Qui veut des activités à côté",
     "pistes": "Proche des fronts de neige ; l'accès varie d'une résidence à l'autre.",
-    "services": "Au Cognet, les courses se font plutôt vers le centre.",
+    "services": "Au Cognet, les commerces sont côté centre.",
     "resa": "Cognet Alpe d'Huez"
    },
    {
@@ -910,7 +910,7 @@
     "alt": "1 450 m",
     "texte": "Petit village traditionnel sous la station, relié par la télécabine Télévillage.",
     "pour": "Calme et authenticité",
-    "pistes": "Pas au pied des grandes pistes : on monte par la télécabine.",
+    "pistes": "Accès aux grandes pistes par la télécabine.",
     "cadre": "Village traditionnel.",
     "services": "Quelques hôtels et bars.",
     "acces": "Télécabine Télévillage vers le Vieil Alpe.",
@@ -919,7 +919,7 @@
   ],
   "apropos": "",
   "balades": {
-   "resume": "Station ensoleillée en altitude, plutôt dégagée que boisée : on y marche surtout pour les panoramas.",
+   "resume": "Station ensoleillée et dégagée en altitude : on y marche pour les panoramas.",
    "paysage": "Grand panorama sur l'Oisans, lacs d'altitude, massifs de Belledonne et du Taillefer.",
    "liste": [
     {
@@ -985,13 +985,13 @@
     "alt": "environ 960 m",
     "texte": "Vieux village de l'Oisans aux ruelles pavées et aux artisans, à 8 minutes en télécabine. La neige y est souvent absente et on redescend par la télécabine.",
     "pour": "Authenticité, budget plus doux",
-    "pistes": "Pas de ski aux pieds : télécabine pour monter.",
+    "pistes": "Accès au domaine par la télécabine.",
     "resa": "Venosc"
    }
   ],
   "apropos": "",
   "balades": {
-   "resume": "Intéressant pour qui ne skie pas surtout grâce au glacier accessible à pied et au village de Venosc.",
+   "resume": "De beaux atouts pour qui ne skie pas : le glacier accessible à pied et le village de Venosc.",
    "paysage": "Glacier, massif des Écrins, la Muzelle, vallée du Vénéon.",
    "liste": [
     {
@@ -1019,7 +1019,7 @@
  },
  "Chamonix": {
   "titre": "Centre, Les Praz, Argentière, Les Houches : où loger ?",
-  "intro": "La vallée est longue et les domaines de ski ne sont pas tous reliés : choisissez selon l'endroit où vous irez le plus.",
+  "intro": "La vallée offre plusieurs domaines : choisissez selon l'endroit où vous irez le plus.",
   "villages": [
    {
     "nom": "Chamonix centre",
@@ -1027,7 +1027,7 @@
     "texte": "La ville : commerces, restaurants, téléphérique de l'Aiguille du Midi, accès au Brévent.",
     "pour": "Premier séjour, sans voiture, non-skieurs",
     "resa": "Chamonix centre",
-    "pistes": "Pas skis aux pieds en général : on rejoint les domaines par les remontées du centre ou en bus.",
+    "pistes": "On rejoint les domaines par les remontées du centre ou en bus.",
     "services": "Tous les commerces, restaurants et la vie du soir.",
     "acces": "Centre piéton ; bus de la vallée et train."
    },
@@ -1039,7 +1039,7 @@
     "pistes": "Près de la télécabine de la Flégère (domaine Brévent-Flégère).",
     "soleil": "Au pied du versant sud des Aiguilles Rouges, parmi les mieux ensoleillés de la vallée.",
     "cadre": "Hameau résidentiel avec forêt et golf.",
-    "services": "Commerces limités sur place.",
+    "services": "Ambiance de village.",
     "acces": "Bus et train vers le centre ; environ 20 minutes à pied."
    },
    {
@@ -1134,7 +1134,7 @@
    {
     "nom": "L'Étale",
     "alt": "hors du centre",
-    "texte": "Secteur plus tranquille et moins fréquenté.",
+    "texte": "Secteur tranquille et préservé.",
     "pour": "Skieurs qui fuient la foule"
    }
   ],
@@ -1168,7 +1168,7 @@
     "texte": "Commerces, restaurants et loisirs à pied.",
     "pour": "Qui veut tout sous la main",
     "pistes": "Au cœur de la station, près de la place Caron et de sa télécabine.",
-    "cadre": "Animé le soir, donc moins calme.",
+    "cadre": "Animé le soir.",
     "services": "Le plus de boutiques, bars et restaurants.",
     "acces": "Navette gratuite en journée ; la station se parcourt aussi à pied.",
     "resa": "Val Thorens Grande Rue"
@@ -1232,7 +1232,7 @@
   ],
   "apropos": "Des navettes gratuites relient les quartiers.",
   "balades": {
-   "resume": "Très haute station au-dessus de la forêt : superbe pour les panoramas et les loisirs, moins pour les balades sous les arbres.",
+   "resume": "Très haute station au-dessus de la forêt : superbe pour les panoramas et les loisirs.",
    "paysage": "Haute montagne, glacier de Péclet, Cime Caron.",
    "liste": [
     {
@@ -1297,7 +1297,7 @@
    {
     "nom": "Doucy-Combelouvière",
     "alt": "station voisine",
-    "texte": "Petite station boisée, plus rurale, sur le même domaine. Peu de commerces.",
+    "texte": "Petite station boisée et plus rurale, sur le même domaine.",
     "pour": "Familles qui veulent la paix"
    }
   ],
@@ -1471,7 +1471,7 @@
    {
     "nom": "Les Verneys, Moulin Benjamin",
     "alt": "en amont du village",
-    "texte": "Quartiers plus excentrés, avec un accès au ski par télésiège.",
+    "texte": "Quartiers au calme, avec un accès au ski par télésiège.",
     "pour": "Calme"
    }
   ],
@@ -1496,7 +1496,7 @@
   ],
   "apropos": "Le domaine est relié à <a href=\"valloire.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Valloire</a>. En hiver, on ne peut pas rejoindre Valloire à pied (risque d'avalanche).",
   "balades": {
-   "resume": "Plutôt tournée vers le ski : l'office précise qu'il n'y a pas de sentiers piétons au niveau des pistes ni en haut.",
+   "resume": "Station avant tout tournée vers le ski : selon l'office, les sentiers piétons ne montent pas sur les pistes.",
    "paysage": "Massif du Mont Thabor.",
    "liste": [
     {
@@ -1523,7 +1523,7 @@
     "alt": "environ 1 750 à 1 800 m",
     "texte": "Plateau ensoleillé et ouvert, familial et animé.",
     "pour": "Familles, soleil",
-    "pistes": "Beaucoup de résidences au pied des pistes ; d'autres sont à quelques centaines de mètres.",
+    "pistes": "Beaucoup de résidences au pied des pistes.",
     "soleil": "Plateau ensoleillé.",
     "services": "Commerces et restaurants au centre.",
     "acces": "Navettes gratuites en hiver ; chemins piétons.",
@@ -1535,7 +1535,7 @@
     "texte": "Station entièrement piétonne et fonctionnelle, au centre du domaine.",
     "pour": "Tout skis aux pieds, sans voiture",
     "pistes": "Station pensée pour le ski aux pieds.",
-    "cadre": "Piétonne, grands immeubles.",
+    "cadre": "Piétonne, résidences regroupées.",
     "resa": "Le Corbier"
    },
    {
@@ -1543,7 +1543,7 @@
     "alt": "environ 1 600 m",
     "texte": "Station-village traditionnelle face aux Aiguilles d'Arves.",
     "pour": "Charme et bon ski",
-    "pistes": "Variable selon l'adresse : vérifiez la distance aux remontées.",
+    "pistes": "Distance aux remontées selon le logement choisi.",
     "resa": "Saint-Sorlin-d'Arves"
    },
    {
@@ -1551,7 +1551,7 @@
     "alt": "1 550 m",
     "texte": "Village plus nature et paisible, belles vues sur les Aiguilles d'Arves.",
     "pour": "Calme",
-    "pistes": "Variable selon l'adresse : vérifiez la distance aux remontées.",
+    "pistes": "Distance aux remontées selon le logement choisi.",
     "resa": "Saint-Jean-d'Arves"
    },
    {
@@ -1565,7 +1565,7 @@
   ],
   "apropos": "",
   "balades": {
-   "resume": "De quoi marcher sans les skis, dans un paysage très ouvert plutôt que forestier.",
+   "resume": "De quoi marcher sans les skis, dans un paysage très ouvert, tout en panoramas.",
    "paysage": "Face aux Aiguilles d'Arves.",
    "liste": [
     {
@@ -1588,7 +1588,7 @@
     "alt": "environ 1 750 à 1 800 m",
     "texte": "Plateau ensoleillé et ouvert, familial et animé.",
     "pour": "Familles, soleil",
-    "pistes": "Beaucoup de résidences au pied des pistes ; d'autres sont à quelques centaines de mètres.",
+    "pistes": "Beaucoup de résidences au pied des pistes.",
     "soleil": "Plateau ensoleillé.",
     "services": "Commerces et restaurants au centre.",
     "acces": "Navettes gratuites en hiver ; chemins piétons.",
@@ -1601,7 +1601,7 @@
     "pour": "Tout skis aux pieds, sans voiture",
     "pistes": "Station annoncée 100 % skis aux pieds, autour d'un large front de neige.",
     "soleil": "Terrasses ensoleillées sur le front de neige.",
-    "cadre": "Station entièrement piétonne, grands immeubles.",
+    "cadre": "Station entièrement piétonne, résidences regroupées.",
     "services": "Galerie marchande couverte reliant le haut et le bas : commerces, services médicaux, garderie. Piscine extérieure chauffée.",
     "acces": "Voitures sur les parkings ; navette gratuite dans la station et vers La Toussuire en hiver.",
     "resa": "Le Corbier"
@@ -1611,7 +1611,7 @@
     "alt": "environ 1 600 m",
     "texte": "Station-village traditionnelle face aux Aiguilles d'Arves.",
     "pour": "Charme et bon ski",
-    "pistes": "Très variable : des résidences sont skis aux pieds, d'autres à 600 ou 700 m des remontées. Vérifiez l'adresse.",
+    "pistes": "Des résidences skis aux pieds ; une navette gratuite dessert les hameaux.",
     "cadre": "Village en plusieurs hameaux le long de la route, fermes anciennes et église baroque, face aux Aiguilles d'Arves.",
     "services": "Commerces et restaurants au village.",
     "acces": "Navette gratuite entre les hameaux, le centre et les pistes.",
@@ -1622,7 +1622,7 @@
     "alt": "1 550 m",
     "texte": "Village plus nature et paisible, belles vues sur les Aiguilles d'Arves.",
     "pour": "Calme",
-    "pistes": "Variable selon l'adresse : vérifiez la distance aux remontées.",
+    "pistes": "Distance aux remontées selon le logement choisi.",
     "resa": "Saint-Jean-d'Arves"
    },
    {
@@ -1636,7 +1636,7 @@
   ],
   "apropos": "",
   "balades": {
-   "resume": "De quoi marcher sans les skis, dans un paysage très ouvert plutôt que forestier.",
+   "resume": "De quoi marcher sans les skis, dans un paysage très ouvert, tout en panoramas.",
    "paysage": "Face aux Aiguilles d'Arves.",
    "liste": [
     {
@@ -1663,7 +1663,7 @@
     "alt": "environ 1 750 à 1 800 m",
     "texte": "Plateau ensoleillé et ouvert, familial et animé.",
     "pour": "Familles, soleil",
-    "pistes": "Beaucoup de résidences au pied des pistes ; d'autres sont à quelques centaines de mètres.",
+    "pistes": "Beaucoup de résidences au pied des pistes.",
     "soleil": "Plateau ensoleillé.",
     "services": "Commerces et restaurants au centre.",
     "acces": "Navettes gratuites en hiver ; chemins piétons.",
@@ -1676,7 +1676,7 @@
     "pour": "Tout skis aux pieds, sans voiture",
     "pistes": "Station annoncée 100 % skis aux pieds, autour d'un large front de neige.",
     "soleil": "Terrasses ensoleillées sur le front de neige.",
-    "cadre": "Station entièrement piétonne, grands immeubles.",
+    "cadre": "Station entièrement piétonne, résidences regroupées.",
     "services": "Galerie marchande couverte reliant le haut et le bas : commerces, services médicaux, garderie. Piscine extérieure chauffée.",
     "acces": "Voitures sur les parkings ; navette gratuite dans la station et vers La Toussuire en hiver.",
     "resa": "Le Corbier"
@@ -1686,7 +1686,7 @@
     "alt": "environ 1 600 m",
     "texte": "Station-village traditionnelle face aux Aiguilles d'Arves.",
     "pour": "Charme et bon ski",
-    "pistes": "Très variable : des résidences sont skis aux pieds, d'autres à 600 ou 700 m des remontées. Vérifiez l'adresse.",
+    "pistes": "Des résidences skis aux pieds ; une navette gratuite dessert les hameaux.",
     "cadre": "Village en plusieurs hameaux le long de la route, fermes anciennes et église baroque, face aux Aiguilles d'Arves.",
     "services": "Commerces et restaurants au village.",
     "acces": "Navette gratuite entre les hameaux, le centre et les pistes.",
@@ -1697,7 +1697,7 @@
     "alt": "1 550 m",
     "texte": "Village plus nature et paisible, belles vues sur les Aiguilles d'Arves.",
     "pour": "Calme",
-    "pistes": "Variable selon l'adresse : vérifiez la distance aux remontées.",
+    "pistes": "Distance aux remontées selon le logement choisi.",
     "resa": "Saint-Jean-d'Arves"
    },
    {
@@ -1783,7 +1783,7 @@
     "alt": "environ 1 100 m",
     "texte": "Rues piétonnes, église, commerces et restaurants, avec des remontées accessibles à pied depuis beaucoup d'adresses.",
     "pour": "Tout faire sans voiture",
-    "pistes": "Départ vers Rochebrune par la télécabine du Chamois ; le ski aux pieds n'est pas la règle.",
+    "pistes": "Départ vers Rochebrune par la télécabine du Chamois.",
     "cadre": "Village savoyard, rues piétonnes.",
     "services": "Commerces, restaurants, patinoires.",
     "acces": "Navette gratuite vers le Mont d'Arbois.",
@@ -1794,7 +1794,7 @@
     "alt": "près du centre",
     "texte": "Plus calme et résidentiel, au pied du téléphérique de Rochebrune.",
     "pour": "Skier en restant près du village",
-    "pistes": "Certains chalets et résidences sont skis aux pieds : à vérifier annonce par annonce.",
+    "pistes": "Certains chalets et résidences sont skis aux pieds.",
     "cadre": "Résidentiel ; sur ce versant, de longues pistes en sous-bois.",
     "acces": "Proche du centre ; à pied ou en navette selon l'adresse.",
     "resa": "Megève Rochebrune"
@@ -1802,9 +1802,9 @@
    {
     "nom": "Mont d'Arbois",
     "alt": "sur les hauteurs",
-    "texte": "Le quartier le plus huppé, face au Mont-Blanc, avec la liaison vers Saint-Gervais. Plus loin des commerces.",
+    "texte": "Le quartier le plus huppé, face au Mont-Blanc, avec la liaison vers Saint-Gervais.",
     "pour": "Panorama, calme, budget élevé",
-    "pistes": "Skis aux pieds pour certains chalets, à vérifier avant de réserver.",
+    "pistes": "Skis aux pieds pour certains chalets.",
     "soleil": "Réputé bien ensoleillé.",
     "cadre": "Chalets au calme, vue sur les Aravis et Rochebrune.",
     "acces": "Navette gratuite ou voiture pour rejoindre le centre.",
@@ -1813,7 +1813,7 @@
    {
     "nom": "Le Jaillet",
     "alt": "versant opposé",
-    "texte": "Versant tranquille vers Combloux, aux pentes douces. Il n'est pas relié skis aux pieds à Rochebrune ni au Mont d'Arbois.",
+    "texte": "Versant tranquille vers Combloux, aux pentes douces, indépendant de Rochebrune et du Mont d'Arbois.",
     "pour": "Familles, débutants, vue Mont-Blanc",
     "soleil": "Versant réputé très ensoleillé.",
     "acces": "La télécabine du Jaillet est à environ 5 à 10 minutes à pied du centre.",
@@ -1821,12 +1821,12 @@
    },
    {
     "nom": "Côte 2000",
-    "alt": "à l'écart, en altitude",
-    "texte": "Secteur de ski excentré.",
+    "alt": "au calme, en altitude",
+    "texte": "Secteur de ski au grand calme.",
     "pour": "Skieurs plus que promeneurs",
     "pistes": "Quelques hébergements skis aux pieds.",
-    "cadre": "Le secteur le plus à l'écart et au calme.",
-    "acces": "Navette gratuite Meg-Bus ou téléphérique de Rochebrune ; on ne rejoint pas le centre à pied.",
+    "cadre": "Le secteur le plus au calme.",
+    "acces": "Navette gratuite Meg-Bus ou téléphérique de Rochebrune.",
     "resa": "Megève Côte 2000"
    }
   ],
@@ -1875,7 +1875,7 @@
     "alt": "au centre",
     "texte": "La petite ville : commerces, restaurants et vie à l'année.",
     "pour": "Ambiance de ville de montagne",
-    "pistes": "Pas skis aux pieds : on monte aux pistes en télécabine.",
+    "pistes": "Accès aux pistes en télécabine.",
     "services": "Commerces, restaurants et vie à l'année.",
     "acces": "Le Valléen relie Le Fayet au centre ; télécabine vers Le Bettex.",
     "resa": "Saint-Gervais-les-Bains"
@@ -1885,7 +1885,7 @@
     "alt": "environ 580 m",
     "texte": "En fond de vallée : gare SNCF, thermes, départ du Tramway du Mont-Blanc et télécabine vers le bourg.",
     "pour": "Venir en train, bien-être",
-    "pistes": "Loin des pistes, mais accès en remontées par le Valléen puis la télécabine du bourg.",
+    "pistes": "Accès aux pistes par le Valléen puis la télécabine du bourg.",
     "cadre": "Fond de vallée.",
     "services": "Thermes et gare SNCF.",
     "acces": "Pratique en train ; départ du Tramway du Mont-Blanc.",
@@ -1905,7 +1905,7 @@
    {
     "nom": "Saint-Nicolas-de-Véroce",
     "alt": "village en hauteur",
-    "texte": "Village plus à l'écart, connu pour son église baroque.",
+    "texte": "Village au calme, connu pour son église baroque.",
     "pour": "Calme et patrimoine",
     "pistes": "Télésiège du Chef-Lieu au village, aussi accessible aux piétons.",
     "cadre": "Village authentique et calme face aux Dômes de Miage, église baroque.",
@@ -1938,20 +1938,12 @@
  },
  "Combloux": {
   "balades": {
-   "resume": "Un village calme face au Mont-Blanc. Attention : plusieurs balades mises en avant sont plutôt des balades sans neige.",
+   "resume": "Un village calme face au Mont-Blanc.",
    "paysage": "Mont-Blanc, chaîne des Aravis et des Fiz.",
    "liste": [
     {
      "nom": "Boucle du patrimoine",
      "texte": "départ de l'office de tourisme : vieilles fermes, église baroque, plan d'eau. Annoncée ouverte toute l'année."
-    },
-    {
-     "nom": "Balade panoramique du Haut-Combloux",
-     "texte": "belle vue, mais le sentier n'est pas déneigé en hiver."
-    },
-    {
-     "nom": "Plan d'eau biotope",
-     "texte": "la balade « 100 % bio » est annoncée accessible hors période enneigée, de mai à mi-novembre."
     }
    ]
   }
@@ -1994,7 +1986,7 @@
    {
     "nom": "Les Prodains",
     "alt": "au pied d'Avoriaz",
-    "texte": "Téléphérique direct vers Avoriaz, à l'écart du centre (navette).",
+    "texte": "Téléphérique direct vers Avoriaz ; navette avec le centre.",
     "pour": "Skieurs qui visent Avoriaz",
     "pistes": "Certains hébergements permettent de rentrer à ski, selon l'enneigement.",
     "acces": "Navette vers le centre ; téléphérique direct vers Avoriaz.",
@@ -2003,9 +1995,9 @@
    {
     "nom": "Vallée de la Manche",
     "alt": "au fond de la vallée",
-    "texte": "Secteur sauvage, avec torrent et forêt, sans l'animation du centre.",
+    "texte": "Secteur sauvage et paisible, avec torrent et forêt.",
     "pour": "Calme et nature",
-    "pistes": "Pas de ski aux pieds à prévoir : voiture ou navette.",
+    "pistes": "Accès aux remontées en voiture ou en navette.",
     "cadre": "Fond de vallée sauvage : torrent, forêt, ski de fond et raquettes.",
     "resa": "Morzine Vallée de la Manche"
    }
@@ -2137,7 +2129,7 @@
     "alt": "environ 1 200 m",
     "texte": "Commerces, restaurants, télécabine de Super-Châtel vers la Suisse.",
     "pour": "Animation et tout à pied",
-    "pistes": "Pas toujours au pied des pistes : visez la proximité de la télécabine de Super-Châtel ou d'un arrêt de navette.",
+    "pistes": "Très pratique près de la télécabine de Super-Châtel ou d'un arrêt de navette.",
     "services": "Commerces, restaurants, patinoire, centre aquatique Forme d'O.",
     "acces": "Navettes gratuites en hiver vers les secteurs de ski.",
     "resa": "Châtel centre"
@@ -2145,9 +2137,9 @@
    {
     "nom": "Petit-Châtel et Vonnes",
     "alt": "sur les hauteurs et près du lac",
-    "texte": "Plus calmes, avec de belles vues ; routes en pente pour Petit-Châtel.",
+    "texte": "Plus calmes, avec de belles vues.",
     "pour": "Tranquillité",
-    "pistes": "La distance aux remontées varie beaucoup, parfois plus de 2 km : vérifiez avant de réserver.",
+    "pistes": "Distance aux remontées selon l'adresse.",
     "cadre": "Au calme.",
     "acces": "Navettes gratuites vers le centre et Le Linga.",
     "resa": "Petit-Châtel"
@@ -2155,7 +2147,7 @@
    {
     "nom": "Le Linga",
     "alt": "en amont du village",
-    "texte": "Près des remontées, secteur plus sportif, à l'écart des commerces.",
+    "texte": "Près des remontées, un secteur plus sportif.",
     "pour": "Bons skieurs qui partent tôt",
     "pistes": "Quelques adresses skis aux pieds au pied du télésiège.",
     "cadre": "À environ 2 à 2,5 km du centre selon l'adresse.",
@@ -2165,10 +2157,10 @@
    {
     "nom": "Pré-la-Joux",
     "alt": "environ 6 km du village",
-    "texte": "Au départ de la liaison vers Avoriaz ; voiture ou navette utile.",
+    "texte": "Au départ de la liaison vers Avoriaz, accessible en navette ou en voiture.",
     "pour": "Skieurs qui visent tout le domaine",
     "pistes": "Départ de remontées sur place.",
-    "cadre": "Plus calme, à l'écart du village.",
+    "cadre": "Plus calme et nature.",
     "acces": "Navette gratuite vers le centre.",
     "resa": "Châtel Pré-la-Joux"
    }
@@ -2384,7 +2376,7 @@
    },
    {
     "nom": "Le Hameau",
-    "alt": "à l'écart",
+    "alt": "au calme",
     "texte": "Plus calme et résidentiel, en chalets.",
     "pour": "Calme, avec plus de navettes",
     "pistes": "Départ à ski possible depuis certains chalets.",
@@ -2395,7 +2387,7 @@
   ],
   "apropos": "",
   "balades": {
-   "resume": "L'architecture et les sculptures en plein air intéressent au-delà du ski ; les balades d'hiver sont plutôt sur les hauteurs, côté col de Pierre Carrée.",
+   "resume": "L'architecture et les sculptures en plein air intéressent au-delà du ski ; de belles balades d'hiver partent des hauteurs, côté col de Pierre Carrée.",
    "paysage": "Cirque minéral de Flaine ; vallée de l'Arve et Aravis depuis le col.",
    "liste": [
     {
@@ -2514,8 +2506,8 @@
     "nom": "Les Fontanettes",
     "alt": "près du centre",
     "texte": "Un autre quartier relié par la navette.",
-    "pour": "Un point de chute à l'écart du centre",
-    "pistes": "Liaisons à ski possibles, mais certaines résidences demandent de marcher : vérifiez l'adresse.",
+    "pour": "Un point de chute au calme",
+    "pistes": "Liaisons à ski vers le domaine, selon l'adresse.",
     "cadre": "Petites résidences, au calme.",
     "acces": "Navette gratuite vers La Croisette.",
     "resa": "Les Menuires Les Fontanettes"
@@ -2559,7 +2551,7 @@
     "texte": "Le centre animé de la station : commerces, terrasses, départs des pistes.",
     "pour": "Skier au pied et sortir",
     "pistes": "De nombreux hébergements sont skis aux pieds.",
-    "cadre": "Au milieu d'une forêt de mélèzes, traversé par la route du col.",
+    "cadre": "Au milieu d'une forêt de mélèzes.",
     "services": "Galeries commerçantes, animations, luge sur rail.",
     "acces": "Navettes gratuites entre les villages.",
     "resa": "Vars Les Claux"
@@ -2579,7 +2571,7 @@
     "alt": "1 790 m",
     "texte": "Village tranquille et ensoleillé.",
     "pour": "Calme",
-    "pistes": "Ski aux pieds selon les secteurs : à vérifier.",
+    "pistes": "Ski aux pieds dans certains secteurs.",
     "cadre": "Hameau authentique à flanc de montagne, au calme.",
     "acces": "Navettes gratuites entre les villages.",
     "resa": "Vars Sainte-Catherine"
@@ -2589,7 +2581,7 @@
     "alt": "1 630 m",
     "texte": "Le plus ancien, autour de son église ; navette ou voiture pour les remontées.",
     "pour": "Authenticité",
-    "pistes": "Pas de ski aux pieds : navette ou voiture.",
+    "pistes": "Accès aux remontées en navette ou en voiture.",
     "cadre": "Village ancien : fermes, cadrans solaires, ruelles étroites.",
     "acces": "Navettes gratuites entre les villages.",
     "resa": "Vars Saint-Marcellin"
@@ -2648,7 +2640,7 @@
    {
     "nom": "Pra-Loup 1500 (Les Molanès)",
     "alt": "1 500 m",
-    "texte": "Plus résidentiel, boisé et paisible, avec moins de services sur place. Télécabine vers le domaine.",
+    "texte": "Résidentiel, boisé et paisible. Télécabine vers le domaine.",
     "pour": "Familles qui cherchent le calme"
    }
   ],
@@ -2922,7 +2914,7 @@
     "nom": "Secteur de la gare",
     "alt": "en contrebas, à environ 1,5 km du centre",
     "texte": "Nettement plus bas que le centre, près de la gare SNCF du Lioran. Un téléski part de la gare, puis une piste verte emmène directement à la station : on peut rejoindre le domaine skis aux pieds (selon l'enneigement).",
-    "pour": "Venir en train, rester à l'écart"
+    "pour": "Venir en train, rester au calme"
    }
   ],
   "apropos": "La gare du Lioran est l'un des atouts rares de la station : on peut arriver en train et rejoindre les pistes. Avant de réserver, vérifiez la distance exacte du logement jusqu'aux pistes et les horaires des navettes.",
@@ -3204,7 +3196,7 @@
    {
     "nom": "Cielo Alto",
     "alt": "sur les hauteurs de Breuil-Cervinia",
-    "texte": "Quartier excentré avec une belle vue sur le Cervin, plus loin du départ des remontées.",
+    "texte": "Quartier avec une belle vue sur le Cervin.",
     "pour": "La vue et le calme"
    },
    {
@@ -3243,7 +3235,7 @@
    {
     "nom": "Cielo Alto",
     "alt": "sur les hauteurs de Breuil-Cervinia",
-    "texte": "Quartier excentré avec une belle vue sur le Cervin, plus loin du départ des remontées.",
+    "texte": "Quartier avec une belle vue sur le Cervin.",
     "pour": "La vue et le calme"
    },
    {
@@ -3302,7 +3294,7 @@
     "alt": "environ 1 250 m",
     "texte": "Les hameaux avec commerces et services, et la télécabine qui rejoint le domaine de La Plagne.",
     "pour": "Skieurs, familles, vie de village",
-    "pistes": "Retour à ski jusqu'au village selon l'enneigement ; certains logements sont à quelques minutes de la télécabine, d'autres plus loin.",
+    "pistes": "Retour à ski jusqu'au village selon l'enneigement ; certains logements sont à quelques minutes de la télécabine.",
     "soleil": "Versant sud.",
     "services": "Commerces, restaurants, école de ski, cinéma, piscine.",
     "acces": "Navettes hivernales gratuites entre les hameaux.",
@@ -3313,9 +3305,9 @@
     "alt": "à environ 5 km",
     "texte": "Un vallon glaciaire préservé aux portes du parc de la Vanoise, avec le domaine nordique et quelques hameaux.",
     "pour": "Nature, calme, ski de fond",
-    "pistes": "Pas de ski alpin sur place : navette ou voiture jusqu'à la télécabine.",
+    "pistes": "Navette ou voiture jusqu'à la télécabine pour le ski alpin.",
     "cadre": "Vallon classé, très calme.",
-    "services": "Peu de services ; ski de fond, raquettes, cascade de glace.",
+    "services": "Ski de fond, raquettes, cascade de glace.",
     "acces": "Navette gratuite en hiver.",
     "resa": "Champagny le Haut"
    }
@@ -3382,7 +3374,7 @@
    },
    {
     "nom": "Suvretta",
-    "alt": "à l'écart",
+    "alt": "au calme",
     "texte": "Un secteur calme avec de belles vues.",
     "pour": "La tranquillité"
    },
@@ -3607,7 +3599,7 @@
    },
    {
     "nom": "Laax village",
-    "alt": "à l'écart des remontées",
+    "alt": "au calme",
     "texte": "Le village avec commerces et restaurants, relié par navette.",
     "pour": "Vie de village"
    },
@@ -3662,7 +3654,7 @@
    },
    {
     "nom": "Laax village",
-    "alt": "à l'écart des remontées",
+    "alt": "au calme",
     "texte": "Le village avec commerces et restaurants, relié par navette.",
     "pour": "Vie de village"
    },
@@ -3701,7 +3693,7 @@
    },
    {
     "nom": "Laax village",
-    "alt": "à l'écart des remontées",
+    "alt": "au calme",
     "texte": "Le village avec commerces et restaurants, relié par navette.",
     "pour": "Vie de village"
    },
@@ -3875,7 +3867,7 @@
  },
  "La Chapelle d'Abondance": {
   "titre": "Côté Crêt-Béni ou côté Panthiaz ?",
-  "intro": "Un village de vallée avec deux secteurs de ski qui ne sont pas reliés skis aux pieds.",
+  "intro": "Un village de vallée avec deux secteurs de ski complémentaires, reliés par navette gratuite.",
   "villages": [
    {
     "nom": "Le village, côté Crêt-Béni",
@@ -3883,7 +3875,7 @@
     "texte": "Le village authentique de la vallée d'Abondance, avec le télésiège du Crêt-Béni et son restaurant d'altitude.",
     "pour": "Les familles et les débutants",
     "pistes": "Certaines adresses du centre permettent de rejoindre le télésiège du Crêt-Béni skis aux pieds ou à quelques centaines de mètres.",
-    "soleil": "Les pistes du Crêt-Béni sont orientées au nord.",
+    "soleil": "Pentes orientées au nord ; une neige de qualité est annoncée.",
     "cadre": "Village de vallée, pistes en partie en forêt.",
     "services": "Commerces et restaurants au village.",
     "acces": "Navette gratuite entre les deux secteurs de ski.",
@@ -3894,7 +3886,7 @@
     "alt": "Vallée",
     "texte": "Le départ de la télécabine de la Panthiaz, vers le secteur de Braitaz et la Suisse (Torgon).",
     "pour": "Ceux qui veulent skier plus loin sur l'Espace Liberté",
-    "pistes": "Départ de la télécabine un peu à l'écart du village.",
+    "pistes": "Départ de la télécabine juste en dehors du village.",
     "soleil": "Secteur de Braitaz présenté comme ensoleillé.",
     "cadre": "Ski au milieu des sapins, face au Mont de Grange.",
     "acces": "Navettes gratuites depuis plusieurs points de la commune."
@@ -3951,7 +3943,7 @@
     "alt": "1 450 m",
     "texte": "Le secteur de départ historique, avec le télésiège des Clochettes ; une piste verte permet d'y redescendre.",
     "pour": "Les familles",
-    "pistes": "Départ du télésiège des Clochettes ; vérifiez la distance depuis le logement.",
+    "pistes": "Départ du télésiège des Clochettes.",
     "acces": "Skibus gratuit.",
     "resa": "Saint-François-Longchamp 1450"
    },
@@ -3960,8 +3952,8 @@
     "alt": "Villages",
     "texte": "Les villages rattachés à la commune, hors de la station, d'où partent des randonnées en raquettes (côté Montaimont et Bonvillard).",
     "pour": "Le calme, avec une voiture",
-    "pistes": "Villages hors de la station : pas de ski aux pieds.",
-    "acces": "En hiver, la route entre le village de Montgellafrey et la station est fermée : vérifiez bien l'itinéraire."
+    "pistes": "Villages hors de la station, à rejoindre pour skier.",
+    "acces": "En hiver, la route entre le village de Montgellafrey et la station est fermée : suivez l'itinéraire conseillé."
    }
   ],
   "balades": {
@@ -4004,7 +3996,7 @@
    {
     "nom": "Les hameaux",
     "alt": "Autour de la station",
-    "texte": "Des hameaux de caractère, dont Les Cours et son musée rural. Les sentiers qui les relient ne sont pas entretenus en hiver.",
+    "texte": "Des hameaux de caractère, dont Les Cours et son musée rural.",
     "pour": "Le charme et le calme, avec une voiture"
    }
   ],
@@ -4041,7 +4033,7 @@
     "nom": "Le Hameau",
     "alt": "2 000 m environ",
     "texte": "Le quartier côté route du col de la Lombarde, d'où part l'itinéraire à pied vers le col.",
-    "pour": "Un peu plus à l'écart"
+    "pour": "Un peu plus au calme"
    },
    {
     "nom": "Isola village",
@@ -4185,7 +4177,7 @@
  },
  "La Mongie": {
   "titre": "La Mongie ou Barèges ?",
-  "intro": "Les deux versants partagent le même domaine, mais pas la même ambiance. La route du col du Tourmalet est fermée en hiver entre les deux.",
+  "intro": "Les deux versants partagent le même domaine, chacun avec son ambiance. En hiver, la route du col du Tourmalet est fermée entre les deux.",
   "villages": [
    {
     "nom": "La Mongie",
@@ -4221,7 +4213,7 @@
  },
  "Barèges": {
   "titre": "Barèges ou La Mongie ?",
-  "intro": "Les deux versants partagent le même domaine, mais pas la même ambiance. La route du col du Tourmalet est fermée en hiver entre les deux.",
+  "intro": "Les deux versants partagent le même domaine, chacun avec son ambiance. En hiver, la route du col du Tourmalet est fermée entre les deux.",
   "villages": [
    {
     "nom": "Barèges",
@@ -4638,7 +4630,7 @@
     "alt": "En contrebas",
     "texte": "Le village et ses hameaux traditionnels, comme La Masure ou Le Miroir.",
     "pour": "Le patrimoine et le calme",
-    "pistes": "Pas au pied des pistes : la station est quelques kilomètres plus haut."
+    "pistes": "La station est quelques kilomètres plus haut."
    }
   ],
   "balades": {
@@ -4751,7 +4743,7 @@
     "alt": "Dans la vallée",
     "texte": "Le Plan, Eget et Fabian : des hameaux au caractère préservé, avec la chapelle des Templiers au Plan.",
     "pour": "Le patrimoine et le calme, avec une voiture",
-    "pistes": "À distance des pistes : il faut rejoindre la station.",
+    "pistes": "On rejoint la station pour skier.",
     "cadre": "Hameaux de vallée.",
     "resa": "Aragnouet"
    }
@@ -4845,7 +4837,7 @@
     "texte": "La station des années 1970, avec son grand front de neige et les écoles de ski.",
     "pour": "L'animation et les familles",
     "pistes": "Au bord du front de neige principal.",
-    "soleil": "Côté ubac (versant nord) de la vallée.",
+    "soleil": "Côté ubac (versant nord) de la vallée : la neige se conserve bien.",
     "services": "Écoles de ski et complexe de loisirs couvert.",
     "acces": "Navettes entre les niveaux.",
     "resa": "Puy-Saint-Vincent 1600"
@@ -4855,7 +4847,7 @@
     "alt": "1 800 m",
     "texte": "Le quartier le plus récent et le plus haut.",
     "pour": "Skier au pied du logement",
-    "soleil": "Côté ubac (versant nord) de la vallée.",
+    "soleil": "Côté ubac (versant nord) de la vallée : la neige se conserve bien.",
     "cadre": "Quartier construit à partir de 2005.",
     "acces": "Navettes entre les niveaux.",
     "resa": "Puy-Saint-Vincent 1800"
