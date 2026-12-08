@@ -2604,13 +2604,23 @@
     "nom": "Morillon village",
     "alt": "700 m",
     "texte": "Village traditionnel avec commerces, près du Lac Bleu et du ski de fond de la vallée.",
-    "pour": "Vie de village, non-skieurs, fondeurs"
+    "pour": "Vie de village, non-skieurs, fondeurs",
+    "pistes": "Télécabine vers Les Esserts depuis le village ; retour à ski possible par la piste bleue Doina.",
+    "cadre": "Village traditionnel au bord du Giffre, avec le Lac Bleu à environ 500 m du centre.",
+    "services": "Commerces et services sur place.",
+    "acces": "Facile d'accès ; relié aux Esserts par la route et la télécabine.",
+    "resa": "Morillon village"
    },
    {
     "nom": "Les Esserts (Morillon 1100)",
     "alt": "1 100 m",
     "texte": "Station piétonne en forêt, skis aux pieds.",
-    "pour": "Familles qui veulent partir skis aux pieds"
+    "pour": "Familles qui veulent partir skis aux pieds",
+    "pistes": "Station skis aux pieds, avec un premier espace débutant à l'arrivée de la télécabine.",
+    "cadre": "Résidences-chalets intégrées dans le plateau boisé.",
+    "services": "Commerces de proximité.",
+    "acces": "Par la route ou par la télécabine depuis le village.",
+    "resa": "Morillon Les Esserts"
    }
   ],
   "apropos": "",
@@ -2861,13 +2871,22 @@
     "nom": "Orcières Merlette 1850",
     "alt": "1 850 m",
     "texte": "La station : pistes au pied, piscine, patinoire.",
-    "pour": "Skier au pied"
+    "pour": "Skier au pied",
+    "pistes": "De nombreux logements au centre avec départ skis aux pieds ; à vérifier selon l'adresse.",
+    "soleil": "Station réputée pour son ensoleillement.",
+    "cadre": "Station piétonne familiale, face à la vallée du Champsaur.",
+    "services": "Commerces, piscine, patinoire, bowling, cinéma, espace détente.",
+    "acces": "Navette gratuite dans la station.",
+    "resa": "Orcières Merlette 1850"
    },
    {
     "nom": "Orcières village",
     "alt": "1 400 m",
     "texte": "Le chef-lieu, avec une vie à l'année.",
-    "pour": "Authenticité et vie locale"
+    "pour": "Authenticité et vie locale",
+    "cadre": "Village ancien du Champsaur.",
+    "acces": "Navettes gratuites vers la station, à 5 km.",
+    "resa": "Orcières village"
    }
   ],
   "apropos": "",
@@ -4444,13 +4463,23 @@
     "nom": "La Mongie",
     "alt": "1 800 m",
     "texte": "Station d'altitude au pied du Pic du Midi, avec de larges pistes ensoleillées et des logements près des pistes.",
-    "pour": "Le ski aux pieds"
+    "pour": "Le ski aux pieds",
+    "pistes": "Station skis aux pieds : logements et commerces au contact du front de neige.",
+    "cadre": "Grande station d'altitude sous le col du Tourmalet ; des résidences sur les hauteurs, face aux pistes.",
+    "services": "Supérettes, restaurants, boutiques, location de skis, office de tourisme.",
+    "acces": "Route depuis Bagnères-de-Bigorre ; selon la résidence, accès au centre à pied ou en navette.",
+    "resa": "La Mongie"
    },
    {
     "nom": "Barèges",
     "alt": "1 250 m",
     "texte": "Vieux village thermal, plus intimiste, avec le ski en forêt et l'accès par le Tournaboup (navette ou voiture).",
-    "pour": "L'ambiance village et la forêt"
+    "pour": "L'ambiance village et la forêt",
+    "pistes": "Départ côté Tournaboup, à rejoindre en navette ou en voiture.",
+    "cadre": "Un vrai village de montagne à l'ambiance authentique.",
+    "services": "Thermes, commerces de village.",
+    "acces": "Navette ou voiture vers les remontées.",
+    "resa": "Barèges"
    }
   ],
   "balades": {
@@ -4480,13 +4509,23 @@
     "nom": "Barèges",
     "alt": "1 250 m",
     "texte": "Vieux village thermal, plus intimiste, avec le ski en forêt et l'accès par le Tournaboup (navette ou voiture).",
-    "pour": "L'ambiance village et la forêt"
+    "pour": "L'ambiance village et la forêt",
+    "pistes": "Départ côté Tournaboup, à rejoindre en navette ou en voiture.",
+    "cadre": "Un vrai village de montagne à l'ambiance authentique.",
+    "services": "Thermes, commerces de village.",
+    "acces": "Navette ou voiture vers les remontées.",
+    "resa": "Barèges"
    },
    {
     "nom": "La Mongie",
     "alt": "1 800 m",
     "texte": "Station d'altitude au pied du Pic du Midi, avec de larges pistes ensoleillées et des logements près des pistes.",
-    "pour": "Le ski aux pieds"
+    "pour": "Le ski aux pieds",
+    "pistes": "Station skis aux pieds : logements et commerces au contact du front de neige.",
+    "cadre": "Grande station d'altitude sous le col du Tourmalet ; des résidences sur les hauteurs, face aux pistes.",
+    "services": "Supérettes, restaurants, boutiques, location de skis, office de tourisme.",
+    "acces": "Route depuis Bagnères-de-Bigorre ; selon la résidence, accès au centre à pied ou en navette.",
+    "resa": "La Mongie"
    }
   ],
   "balades": {
@@ -4536,19 +4575,33 @@
     "nom": "Allos, le village",
     "alt": "1 400 m",
     "texte": "Le village de montagne à l'habitat traditionnel.",
-    "pour": "L'ambiance village et les balades"
+    "pour": "L'ambiance village et les balades",
+    "pistes": "Remontée du village vers Le Seignus.",
+    "cadre": "Village de montagne, près du Verdon.",
+    "acces": "Navettes gratuites vers Le Seignus et La Foux.",
+    "resa": "Allos village"
    },
    {
     "nom": "Le Seignus",
     "alt": "1 500 m",
     "texte": "Une station-village familiale, reliée au village par une télécabine, avec un domaine plutôt sportif.",
-    "pour": "Les familles et les bons skieurs"
+    "pour": "Les familles et les bons skieurs",
+    "pistes": "Logements en front de neige : départ skis aux pieds possible, à vérifier selon l'annonce.",
+    "cadre": "Alpages et forêts de mélèzes, esprit familial.",
+    "services": "Jardin des neiges au centre de la station, école de ski, location de matériel.",
+    "acces": "Navettes gratuites vers le village et La Foux.",
+    "resa": "Le Seignus Allos"
    },
    {
     "nom": "La Foux d'Allos",
     "alt": "1 800 m",
     "texte": "La plus haute station, au pied du col d'Allos, reliée à Pra-Loup (Espace Lumière).",
-    "pour": "Ceux qui veulent le grand domaine"
+    "pour": "Ceux qui veulent le grand domaine",
+    "pistes": "Plusieurs résidences à une cinquantaine de mètres des pistes.",
+    "cadre": "Station d'altitude entourée de mélèzes.",
+    "services": "Commerces au centre de la station.",
+    "acces": "Navette gratuite dans la station et vers le village et Le Seignus.",
+    "resa": "La Foux d'Allos"
    }
   ],
   "balades": {
@@ -4578,19 +4631,32 @@
     "nom": "Saint-Lary village",
     "alt": "830 m",
     "texte": "Village de la vallée d'Aure en pierre et bois, avec commerces, balnéo Sensoria et télécabine vers le domaine.",
-    "pour": "Les non-skieurs et l'après-ski"
+    "pour": "Les non-skieurs et l'après-ski",
+    "pistes": "Accès aux pistes par la télécabine du village ou le téléphérique du Pic Lumière.",
+    "cadre": "Village animé, commerces et restaurants à pied.",
+    "services": "Commerces, restaurants, bars, thermes et balnéo.",
+    "acces": "Navettes gratuites ; se loger près d'un départ de remontée est un vrai plus.",
+    "resa": "Saint-Lary village"
    },
    {
     "nom": "Le Pla d'Adet (1700)",
     "alt": "1 700 m",
     "texte": "Station d'altitude au pied des pistes, orientée famille, avec garderie.",
-    "pour": "Les familles qui veulent skier dès la porte"
+    "pour": "Les familles qui veulent skier dès la porte",
+    "pistes": "Une partie des hébergements est skis aux pieds : le plus pratique pour partir le matin.",
+    "cadre": "Beau belvédère sur la vallée.",
+    "services": "Écoles de ski, tapis débutants, Kidpark, restauration.",
+    "acces": "Télécabine ou téléphérique depuis le village, environ 11 km par la route ; navette gratuite sur place.",
+    "resa": "Saint-Lary Pla d'Adet"
    },
    {
     "nom": "Espiaube (1900)",
     "alt": "1 600 m environ",
     "texte": "Le secteur apprécié des skieurs confirmés, avec un grand panorama sur les Pyrénées.",
-    "pour": "Les bons skieurs"
+    "pour": "Les bons skieurs",
+    "pistes": "Départ de la télécabine d'Espiaube vers le haut du domaine.",
+    "cadre": "Entre estives et forêt.",
+    "acces": "Navette depuis le Pla d'Adet ; environ 9 km par la route depuis le village."
    }
   ],
   "balades": {
@@ -4608,6 +4674,10 @@
     {
      "nom": "Sensoria Rio",
      "texte": "La balnéo du village, qui peut être combinée avec le forfait piétons (Pass Contemplation)."
+    },
+    {
+     "nom": "Parcours Snowalk",
+     "texte": "Un parcours piéton avec remontées jusqu'aux Merlans et au lac de l'Oule (forfait piéton dédié)."
     }
    ]
   }
