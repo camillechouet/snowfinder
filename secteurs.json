@@ -21449,5 +21449,276 @@
     }
    ]
   }
+ },
+ "Ladurns": {
+  "balades": {
+   "resume": "Logez dans le Val di Fleres, près de la télécabine (un hôtel est à environ 150 m, à côté du jardin d'enfants sur neige), ou à Colle Isarco, juste à côté.",
+   "paysage": "Vallée ensoleillée et calme de la haute Valle Isarco, entre forêts enneigées et alpages, près du Brenner.",
+   "liste": [
+    {
+     "nom": "Grande piste de luge",
+     "texte": "6,5 km à travers la forêt, du haut de la télécabine jusqu'à la gare de départ ; location de luges à la station."
+    },
+    {
+     "nom": "Malga Allriss",
+     "texte": "Chemin d'hiver au calme jusqu'à l'alpage, avec une piste de luge douce de 3,1 km, bien adaptée aux familles."
+    },
+    {
+     "nom": "Raquettes et ski de fond",
+     "texte": "Sorties en raquettes dans les bois et 14 km de ski de fond dans la vallée."
+    },
+    {
+     "nom": "Patinage et traîneau",
+     "texte": "Patinoire en plein air à Colle Isarco ou Vipiteno et promenades en traîneau à chevaux."
+    }
+   ]
+  }
+ },
+ "Sappada": {
+  "titre": "Des hameaux anciens aux pieds des pistes",
+  "intro": "Sappada (Plodn) s'étire en une quinzaine de hameaux aux maisons de bois : le choix du quartier change l'ambiance du séjour.",
+  "villages": [
+   {
+    "nom": "Sappada Vecchia et Cima Sappada",
+    "alt": "",
+    "texte": "La partie ancienne, qui monte de la borgata Mühlbach jusqu'à Cima Sappada, avec ses maisons en bois traditionnelles.",
+    "pour": "Charme, patrimoine, balades",
+    "pistes": "Petit champ de ski pour débutants à Cima Sappada.",
+    "cadre": "Vieilles maisons, fenils et balcons de bois ; crèches exposées à la période de Noël."
+   },
+   {
+    "nom": "Centre et campetti",
+    "alt": "",
+    "texte": "Au cœur du village, près des grands champs-écoles et du parc de neige Nevelandia.",
+    "pour": "Familles avec enfants",
+    "pistes": "Champs-écoles au centre du village.",
+    "services": "Nevelandia : bobs, luges et jeux sur neige."
+   },
+   {
+    "nom": "Au pied de Sappada 2000",
+    "alt": "",
+    "texte": "Zone tranquille à quelques minutes du centre, avec des hébergements proches des remontées.",
+    "pour": "Skieurs et fondeurs",
+    "pistes": "Certains logements sont à une centaine de mètres des remontées et des pistes de fond.",
+    "cadre": "Calme, face aux Dolomites."
+   }
+  ],
+  "balades": {
+   "resume": "Pour tout faire à pied, visez un logement près du centre ; pour le calme et le patrimoine, les hameaux anciens.",
+   "paysage": "Vallée du Piave au pied des Dolomites, entre forêts, hameaux de bois et culture germanophone.",
+   "liste": [
+    {
+     "nom": "Le long du Piave",
+     "texte": "Chemins piétons enneigés au bord de la rivière, accessibles notamment depuis l'église en longeant le Rio Storto."
+    },
+    {
+     "nom": "Visite des borgate",
+     "texte": "Flâner dans les vieux hameaux et leurs ruelles les plus calmes."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties dans les bois avec vue sur la vallée."
+    },
+    {
+     "nom": "Monter aux refuges",
+     "texte": "En télésiège vers les refuges de Sappada 2000 ou du Monte Siera pour déjeuner face aux Dolomites, selon les ouvertures."
+    }
+   ]
+  }
+ },
+ "Spital am Semmering – Stuhleck": {
+  "balades": {
+   "resume": "On trouve des hébergements au bord des pistes (chalets sur la piste familiale, hôtel côté Kaltenbach) et des auberges et appartements à Spital et à Steinhaus am Semmering, à environ une heure de Vienne et de Graz.",
+   "paysage": "Montagnes boisées du Semmering et vue sur la vallée de la Mürz.",
+   "liste": [
+    {
+     "nom": "Route de luge du Pfaffensattel",
+     "texte": "La route à péage fermée l'hiver et damée entre le Pfaffensattel et l'Alois-Günther-Haus : environ 3,7 km, pour la luge ou les raquettes."
+    },
+    {
+     "nom": "Friedrichhütte",
+     "texte": "Auberge de montagne à 1307 m, avec vue plongeante sur Spital."
+    },
+    {
+     "nom": "Snowtubing",
+     "texte": "Une piste de snowtubing complète la luge pour les enfants."
+    },
+    {
+     "nom": "Jours de mauvais temps",
+     "texte": "Expositions et centre Vivax à Mürzzuschlag, musée de la nature à Neuberg."
+    }
+   ]
+  }
+ },
+ "Charmey": {
+  "balades": {
+   "resume": "Logez au village de Charmey : la télécabine en part, les Bains de la Gruyère et un hôtel se trouvent sur place, avec aussi des studios et appartements.",
+   "paysage": "Préalpes fribourgeoises : alpages, sommets des Dents Vertes et village de la Gruyère à l'entrée de la vallée de la Jogne.",
+   "liste": [
+    {
+     "nom": "Raquettes depuis Vounetz",
+     "texte": "Parcours balisés de 3 à 6 km ; Vounetz – La Scie est le plus facile. Montée en télécabine et location au village."
+    },
+    {
+     "nom": "Luge et snowtubing",
+     "texte": "Piste de luge depuis le haut de la télécabine, avec une variante plus raide ; luges à louer."
+    },
+    {
+     "nom": "Panorama et table",
+     "texte": "Les piétons montent en télécabine jusqu'au restaurant Le Vounetz."
+    },
+    {
+     "nom": "Bains de la Gruyère",
+     "texte": "Bassins, dont un extérieur, et détente au cœur du village ; patinoire également."
+    }
+   ]
+  }
+ },
+ "Oberjoch": {
+  "titre": "Oberjoch, Unterjoch ou Bad Hindelang",
+  "intro": "Le domaine domine Bad Hindelang : on dort en altitude près des pistes, au calme à Unterjoch ou dans le bourg.",
+  "villages": [
+   {
+    "nom": "Oberjoch",
+    "alt": "environ 1130 m",
+    "texte": "Village d'altitude avec des hôtels, chalets et appartements, dont plusieurs directement au bord des pistes.",
+    "pour": "Ski aux pieds, familles",
+    "pistes": "Certains hébergements donnent sur la piste ; d'autres sont à quelques minutes à pied.",
+    "cadre": "Pentes douces et paysages de l'Allgäu.",
+    "services": "Location de luges et de matériel au village."
+   },
+   {
+    "nom": "Unterjoch",
+    "alt": "",
+    "texte": "Village voisin avec son propre petit domaine familial et la luge à côté de la piste.",
+    "pour": "Calme, débutants, ski de fond",
+    "pistes": "Domaine d'Unterjoch sur place.",
+    "cadre": "Loipes devant la porte."
+   },
+   {
+    "nom": "Bad Hindelang",
+    "alt": "",
+    "texte": "Le bourg en contrebas, relié par un ski-bus, avec la Hornbahn.",
+    "pour": "Non-skieurs, vie de village",
+    "acces": "Ski-bus vers les pistes.",
+    "services": "Départ des pistes de luge de la Hornbahn."
+   }
+  ],
+  "balades": {
+   "resume": "Demandez à la réservation si l'hébergement remet la carte d'hôte Bad Hindelang PLUS, qui inclut diverses prestations (par exemple des entrées en centre aquatique).",
+   "paysage": "Forêts et prairies enneigées de l'Allgäu, à la frontière autrichienne.",
+   "liste": [
+    {
+     "nom": "Marche d'hiver",
+     "texte": "Plus de 50 km de chemins dégagés et balisés à travers bois et prairies."
+    },
+    {
+     "nom": "Trois pistes de luge",
+     "texte": "Pistes naturelles au départ de la Hornbahn à Bad Hindelang, la plus longue d'environ 3,5 km."
+    },
+    {
+     "nom": "Raquettes et ski de fond",
+     "texte": "Raquettes à louer sur place chez certains hébergeurs et environ 90 km de loipes."
+    },
+    {
+     "nom": "Baignade",
+     "texte": "Centre aquatique Wonnemar à Sonthofen pour une pause au chaud."
+    }
+   ]
+  }
+ },
+ "Koralpe": {
+  "balades": {
+   "resume": "On peut loger en altitude : un hôtel familial vers 1500 m au bord des pistes (location et école de ski attenantes) ou un village de chalets au calme, à 100–300 m des pistes. Sankt Stefan est à environ 13 km.",
+   "paysage": "Crête des Alpes du Lavanttal, forêts enneigées et large panorama sur la vallée.",
+   "liste": [
+    {
+     "nom": "Luge de 3 km",
+     "texte": "Du Koralpenschutzhaus, rejoint à pied, jusqu'au parking : descente à travers la forêt ; luges à louer au refuge."
+    },
+    {
+     "nom": "Pause au soleil",
+     "texte": "Terrasse du Koralpenschutzhaus face aux sommets."
+    },
+    {
+     "nom": "Chemin panoramique",
+     "texte": "Promenade d'hiver avec vue sur toute la vallée du Lavant."
+    },
+    {
+     "nom": "Raquettes et soirées",
+     "texte": "Nombreux parcours en raquettes, sorties guidées, marche aux flambeaux et patinage."
+    }
+   ]
+  }
+ },
+ "Montecampione": {
+  "balades": {
+   "resume": "Privilégiez Montecampione 1200 (Alpiaz) : c'est le centre, avec la plupart des appartements, les commerces et des résidences au pied des remontées.",
+   "paysage": "Préalpes lombardes ensoleillées, avec vue sur le lac d'Iseo, le Val Camonica et les sommets de Bergame.",
+   "liste": [
+    {
+     "nom": "Rifugio Cimosco",
+     "texte": "Courte sortie en raquettes de 15 à 20 minutes depuis le Plan, à 1800 m."
+    },
+    {
+     "nom": "Rifugio Dosso Rotondo",
+     "texte": "Environ 1 h 30 sur une belle crête facile, avec vue sur le lac d'Iseo et le Val Trompia."
+    },
+    {
+     "nom": "Soirées raquettes",
+     "texte": "Sorties nocturnes avec guides et dîner au refuge, sur réservation selon le calendrier."
+    },
+    {
+     "nom": "Motoneige",
+     "texte": "Des excursions sont proposées pour découvrir les points de vue."
+    }
+   ]
+  }
+ },
+ "Venet": {
+  "titre": "Au sommet ou dans la vallée de Landeck",
+  "intro": "Un téléphérique relie Zams au domaine : on peut dormir tout en haut ou en bas, près des commerces.",
+  "villages": [
+   {
+    "nom": "Gipfelhütte au Krahberg",
+    "alt": "2212 m",
+    "texte": "Hôtel de montagne à l'arrivée du téléphérique, avec restaurant et grande terrasse au soleil.",
+    "pour": "Ski aux pieds, lever de soleil, calme du soir",
+    "pistes": "Accès direct à la piste.",
+    "cadre": "Panorama à 360° sur les montagnes du Tyrol.",
+    "soleil": "Terrasse avec chaises longues.",
+    "acces": "Voiture laissée au parking gratuit de la gare de départ à Zams."
+   },
+   {
+    "nom": "Zams, Landeck et Fliess",
+    "alt": "",
+    "texte": "Hébergements dans la vallée de l'Inn, au pied de la montagne.",
+    "pour": "Budget, vie locale, non-skieurs",
+    "services": "Commerces et patinoire au centre de loisirs de Zams ; location de skis et de luges à la gare de départ.",
+    "acces": "Téléphérique depuis Zams."
+   }
+  ],
+  "balades": {
+   "resume": "La vallée convient bien aux non-skieurs ; la Gipfelhütte offre une nuit en altitude dépaysante.",
+   "paysage": "Montagne-balcon au-dessus de la vallée de l'Inn, face aux sommets tyroliens.",
+   "liste": [
+    {
+     "nom": "Monter au Krahberg",
+     "texte": "En téléphérique depuis Zams pour le panorama et la terrasse."
+    },
+    {
+     "nom": "Promenades sur neige",
+     "texte": "Le massif du Venet se prête aux balades à pied et en raquettes."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Des descentes en luge sont proposées, matériel à louer à Zams."
+    },
+    {
+     "nom": "Patinage",
+     "texte": "Patinoire au centre de loisirs de Zams."
+    }
+   ]
+  }
  }
 }
