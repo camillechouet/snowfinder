@@ -7570,5 +7570,144 @@
     }
    ]
   }
+ },
+ "Semnoz - Annecy": {
+  "balades": {
+   "resume": "Un très bel endroit pour profiter de la neige sans skier, aux portes d'Annecy.",
+   "paysage": "Vue sur le lac d'Annecy et les massifs alpins.",
+   "liste": [
+    {
+     "nom": "Sentiers piétons et raquettes",
+     "texte": "Des itinéraires balisés sur le plateau."
+    },
+    {
+     "nom": "Accès en bus",
+     "texte": "En hiver, des lignes montent depuis Annecy ; horaires à vérifier."
+    },
+    {
+     "nom": "Luge et ski de fond",
+     "texte": "Deux autres façons de profiter de la neige."
+    }
+   ]
+  }
+ },
+ "Lélex-Crozet": {
+  "titre": "Lélex ou Crozet ?",
+  "intro": "Deux portes d'entrée du même domaine, sur les deux versants du Jura.",
+  "villages": [
+   {
+    "nom": "Lélex",
+    "alt": "environ 900 m",
+    "texte": "Un village de montagne dans la vallée, au pied de la télécabine de la Catheline.",
+    "pour": "L'ambiance village, skis proches",
+    "pistes": "Télécabine au départ du village ; distance à vérifier selon l'adresse.",
+    "cadre": "Forêts du Haut-Jura."
+   },
+   {
+    "nom": "Crozet",
+    "alt": "côté Pays de Gex",
+    "texte": "Un accès au domaine par la télécabine, tout près de Genève.",
+    "pour": "Venir depuis le bassin genevois",
+    "pistes": "Télécabine de Crozet vers le domaine.",
+    "cadre": "Au pied du massif du Jura."
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes et balades dans un massif très préservé.",
+   "paysage": "Crêtes du Jura, avec vues sur le Léman et le mont Blanc.",
+   "liste": [
+    {
+     "nom": "Sentiers raquettes",
+     "texte": "Des itinéraires balisés en forêt."
+    },
+    {
+     "nom": "Plateau de La Vattay",
+     "texte": "Un site nordique avec boucles de fond, piétons et raquettes."
+    },
+    {
+     "nom": "Crêt de la Neige",
+     "texte": "Le sommet du Jura, pour les marcheurs aguerris et bien équipés."
+    }
+   ]
+  }
+ },
+ "Gresse-en-Vercors": {
+  "balades": {
+   "resume": "Les raquettes sont l'un des grands atouts de cette station-village.",
+   "paysage": "Mont Aiguille et Grand Veymont.",
+   "liste": [
+    {
+     "nom": "Sentier piéton station-village",
+     "texte": "Un chemin facile et familial, accessible en hiver."
+    },
+    {
+     "nom": "Circuits raquettes balisés",
+     "texte": "De la petite boucle autour du village à la randonnée sportive vers l'alpage du Serpaton."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "Des balades avec les guides du Mont-Aiguille, sur réservation."
+    }
+   ]
+  }
+ },
+ "Beuil-les-Launes": {
+  "titre": "Beuil village ou Les Launes ?",
+  "intro": "Un village médiéval et, plus bas, le hameau des pistes relié à Valberg.",
+  "villages": [
+   {
+    "nom": "Beuil",
+    "alt": "village",
+    "texte": "Un village aux ruelles étroites et maisons de pierre, perché sur sa colline.",
+    "pour": "Le charme du patrimoine",
+    "cadre": "Aux portes du Mercantour.",
+    "services": "Commerces et restaurants de village."
+   },
+   {
+    "nom": "Les Launes",
+    "alt": "environ 1 430 m",
+    "texte": "Le secteur de la station, avec des chalets proches des pistes.",
+    "pour": "Skier au plus près",
+    "pistes": "Remontées vers le domaine relié à Valberg ; distance à vérifier selon l'adresse."
+   }
+  ],
+  "balades": {
+   "resume": "Ski de fond, raquettes et luge complètent l'alpin.",
+   "paysage": "Paysages du Mercantour.",
+   "liste": [
+    {
+     "nom": "Itinéraires raquettes",
+     "texte": "Des sentiers balisés."
+    },
+    {
+     "nom": "Domaine nordique",
+     "texte": "Des pistes de fond damées."
+    },
+    {
+     "nom": "Piste de luge de la Condamine",
+     "texte": "Un moment simple en famille."
+    }
+   ]
+  }
+ },
+ "Col de Rousset": {
+  "balades": {
+   "resume": "Beaucoup à faire sans skier à la porte sud du Vercors.",
+   "paysage": "Hauts plateaux du Vercors et panoramas sur le Diois.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Des itinéraires et des balades panoramiques."
+    },
+    {
+     "nom": "Luge sur rail",
+     "texte": "Une activité accessible à tous, selon l'ouverture."
+    },
+    {
+     "nom": "Biathlon à l'espace Raphaël Poirée",
+     "texte": "À quelques kilomètres de la station."
+    }
+   ]
+  }
  }
 }
