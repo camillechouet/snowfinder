@@ -5820,5 +5820,274 @@
     }
    ]
   }
+ },
+ "Les Angles": {
+  "titre": "Le village ou le Pla del Mir ?",
+  "intro": "Une station-village du Capcir, desservie par des navettes gratuites entre les quartiers et les pistes.",
+  "villages": [
+   {
+    "nom": "Le village",
+    "alt": "environ 1 600 m",
+    "texte": "Le centre, ses commerces, ses restaurants et le centre balnéo Angléo.",
+    "pour": "L'animation et les non-skieurs",
+    "pistes": "Les pistes se rejoignent par la navette gratuite ; certaines adresses sont à quelques minutes à pied des remontées.",
+    "cadre": "Village de montagne avec vues sur le lac et les sommets.",
+    "services": "Commerces, restaurants, Angléo Balnéo & Spa."
+   },
+   {
+    "nom": "Pla del Mir",
+    "alt": "au-dessus du village",
+    "texte": "Le secteur des résidences autour du départ des remontées, à côté du parc animalier.",
+    "pour": "Familles et débutants",
+    "pistes": "Plusieurs logements permettent de chausser les skis sans reprendre la voiture ; d'autres sont à quelques centaines de mètres.",
+    "cadre": "En hauteur, vue sur les montagnes.",
+    "acces": "Navette gratuite vers le village."
+   }
+  ],
+  "balades": {
+   "resume": "Lac, forêt de pins, espace nordique et balnéo.",
+   "paysage": "Forêts de pins et grands horizons du Capcir.",
+   "liste": [
+    {
+     "nom": "Espace nordique",
+     "texte": "Des itinéraires balisés pour les raquettes et le ski de fond."
+    },
+    {
+     "nom": "Parc animalier",
+     "texte": "À découvrir au Pla del Mir."
+    },
+    {
+     "nom": "Angléo Balnéo & Spa",
+     "texte": "Une pause détente au centre du village."
+    }
+   ]
+  }
+ },
+ "Arêches-Beaufort": {
+  "titre": "Arêches, Le Planay ou Beaufort ?",
+  "intro": "Un village-station, un second accès au domaine et un bourg dans la vallée, reliés par des navettes gratuites en hiver.",
+  "villages": [
+   {
+    "nom": "Arêches village",
+    "alt": "environ 1 080 m",
+    "texte": "Le cœur de la station : église, commerces, chalets et départ des remontées du Grand Mont.",
+    "pour": "L'ambiance de village et le ski à pied",
+    "pistes": "Selon l'adresse, les remontées sont à quelques centaines de mètres, avec un ski-bus gratuit.",
+    "cadre": "Village savoyard authentique du Beaufortain.",
+    "services": "Commerces et restaurants."
+   },
+   {
+    "nom": "Le Planay",
+    "alt": "environ 1 200 m",
+    "texte": "Le second accès au domaine, à environ 3 km d'Arêches, avec le jardin des enfants.",
+    "pour": "Familles avec de jeunes enfants, le calme",
+    "pistes": "Des résidences sont au départ des pistes.",
+    "cadre": "Hameau paisible ; soirées tranquilles.",
+    "services": "Jardin des neiges, mini-téléski, piste de luge.",
+    "acces": "Navette gratuite vers Arêches et Beaufort."
+   },
+   {
+    "nom": "Beaufort (vallée)",
+    "alt": "en contrebas d'Arêches",
+    "texte": "Un bourg typiquement savoyard, avec des commerces à l'année.",
+    "pour": "Les non-skieurs et la vie locale",
+    "cadre": "Village de vallée au charme authentique.",
+    "acces": "Navettes gratuites vers les pistes en hiver."
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes, luge et villages typiques.",
+   "paysage": "Alpages et sommets du Beaufortain.",
+   "liste": [
+    {
+     "nom": "Balades en raquettes",
+     "texte": "Dans les environs, en autonomie ou accompagnées."
+    },
+    {
+     "nom": "Luge au Planay",
+     "texte": "Une sortie facile avec les enfants."
+    },
+    {
+     "nom": "Le village de Beaufort",
+     "texte": "Une promenade dans le bourg savoyard."
+    }
+   ]
+  }
+ },
+ "Les Houches": {
+  "titre": "Centre-village ou Les Chavants ?",
+  "intro": "Un village de la vallée de Chamonix avec deux grandes portes d'entrée vers le domaine : Bellevue et le Prarion.",
+  "villages": [
+   {
+    "nom": "Centre-village",
+    "alt": "environ 1 000 m",
+    "texte": "Commerces, office de tourisme et téléphérique de Bellevue à proximité.",
+    "pour": "Tout faire à pied, voyageurs sans voiture",
+    "pistes": "Bellevue est à quelques centaines de mètres de nombreuses résidences ; pistes pour débutants au Tourchet, au centre.",
+    "cadre": "Village traditionnel au pied du Mont-Blanc.",
+    "services": "Supermarché, boulangerie, pharmacie, magasins de ski.",
+    "acces": "Gare et navette gratuite."
+   },
+   {
+    "nom": "Les Chavants (côté Prarion)",
+    "alt": "autour de 1 000 m",
+    "texte": "Un quartier calme près du lac des Chavants et de la télécabine du Prarion.",
+    "pour": "Skieurs et familles qui aiment le calme",
+    "pistes": "Plusieurs résidences à 100 à 300 m de la télécabine du Prarion.",
+    "cadre": "Vue sur la vallée, la forêt ou le lac.",
+    "services": "Jardin des neiges près du lac.",
+    "acces": "Centre-village à environ 1,5 à 2 km, avec navette."
+   }
+  ],
+  "balades": {
+   "resume": "Un village au pied du Mont-Blanc, relié à Chamonix.",
+   "paysage": "Mont-Blanc, forêts et vallée de Chamonix.",
+   "liste": [
+    {
+     "nom": "Lac des Chavants",
+     "texte": "Une promenade au calme près du lac."
+    },
+    {
+     "nom": "Chamonix",
+     "texte": "La navette ou le train permettent d'y passer une journée sans voiture."
+    }
+   ]
+  }
+ },
+ "Super Besse": {
+  "titre": "Super-Besse ou Besse ?",
+  "intro": "La station au pied des pistes et la cité de Besse, deux ambiances différentes reliées par une navette en hiver.",
+  "villages": [
+   {
+    "nom": "Super-Besse",
+    "alt": "1 350 m",
+    "texte": "La station, face au lac des Hermines, avec sa rue commerçante, l'école de ski et les remontées.",
+    "pour": "Skieurs et familles",
+    "pistes": "Des résidences du centre sont proches des pistes ; les hauteurs sont desservies par un ski-bus gratuit.",
+    "cadre": "Vue sur le lac et le massif du Sancy.",
+    "services": "Commerces, location de skis, piscine."
+   },
+   {
+    "nom": "Besse",
+    "alt": "en contrebas de la station",
+    "texte": "Une cité de caractère, au calme le soir, avec ses balades patrimoniales et ses musées.",
+    "pour": "Non-skieurs et amoureux du patrimoine",
+    "cadre": "Ambiance de village au cœur du parc des Volcans d'Auvergne.",
+    "services": "Commerces, restaurants, marchés.",
+    "acces": "Navette d'hiver vers Super-Besse."
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes, lac et patrimoine, avec des activités pour les non-skieurs.",
+   "paysage": "Volcans d'Auvergne, massif du Sancy et lac des Hermines.",
+   "liste": [
+    {
+     "nom": "Plaine des Moutons",
+     "texte": "Un espace nordique sur les hauteurs, pour les raquettes et le ski de fond."
+    },
+    {
+     "nom": "Autour du lac des Hermines",
+     "texte": "Une promenade au cœur de la station."
+    },
+    {
+     "nom": "Besse",
+     "texte": "Balade dans la cité et vers le lac Pavin, selon les conditions."
+    },
+    {
+     "nom": "Pour changer",
+     "texte": "Chiens de traîneau, tyrolienne géante ou luge sur rail."
+    }
+   ]
+  }
+ },
+ "Le Mont Dore": {
+  "titre": "En ville ou côté Sancy ?",
+  "intro": "Une ville thermale et son domaine skiable au pied du Puy de Sancy, reliés par une navette gratuite quand les pistes sont ouvertes.",
+  "villages": [
+   {
+    "nom": "Centre-ville",
+    "alt": "1 050 m",
+    "texte": "Thermes, cafés, boutiques et casino à pied, entre des façades Belle Époque.",
+    "pour": "Cure, détente et non-skieurs",
+    "pistes": "Navette gratuite vers les pistes du Sancy.",
+    "cadre": "Ville thermale de montagne.",
+    "services": "Boulangeries, épiceries, pharmacie, location de matériel.",
+    "acces": "Tout se fait à pied ; certaines rues montent."
+   },
+   {
+    "nom": "Côté Sancy (secteur du téléphérique)",
+    "alt": "environ 1 200 m et plus",
+    "texte": "Au plus près des remontées et des sentiers, à quelques kilomètres du centre.",
+    "pour": "Skieurs et randonneurs",
+    "pistes": "Proche des remontées ; le côté « pied des pistes » est à vérifier selon l'adresse.",
+    "cadre": "En pleine nature, soirées calmes.",
+    "acces": "Environ 3 à 4 km du centre."
+   }
+  ],
+  "balades": {
+   "resume": "Thermes, domaine nordique et panorama au sommet du Sancy.",
+   "paysage": "Puy de Sancy, point culminant du Massif central, et volcans d'Auvergne.",
+   "liste": [
+    {
+     "nom": "Domaine du Capucin",
+     "texte": "Raquettes et ski de fond, relié au village par navette à certaines périodes."
+    },
+    {
+     "nom": "Téléphérique du Sancy",
+     "texte": "La montée la plus rapide vers le sommet du Sancy."
+    },
+    {
+     "nom": "Les thermes et la ville",
+     "texte": "Soins, cafés et balade dans le centre."
+    },
+    {
+     "nom": "Avec les enfants",
+     "texte": "Pistes de luge et chiens de traîneau."
+    }
+   ]
+  }
+ },
+ "Font-Romeu-Pyrénées 2000": {
+  "titre": "Font-Romeu centre ou Pyrénées 2000 ?",
+  "intro": "Le village avec sa télécabine d'un côté, le front de neige de Pyrénées 2000 (Bolquère) de l'autre.",
+  "villages": [
+   {
+    "nom": "Font-Romeu centre",
+    "alt": "environ 1 800 m",
+    "texte": "Commerces, casino, cinéma et départ de la télécabine des Airelles.",
+    "pour": "Séjour sans voiture et soirées animées",
+    "pistes": "La télécabine relie le centre aux Airelles, au pied des pistes.",
+    "soleil": "Région réputée pour son ensoleillement.",
+    "cadre": "Station-village en pente.",
+    "services": "Office de tourisme, pharmacie, poste, hébergements nombreux.",
+    "acces": "Préférer un logement proche de la télécabine ; des ski-bus desservent les quartiers."
+   },
+   {
+    "nom": "Pyrénées 2000 (Bolquère)",
+    "alt": "environ 1 800 m",
+    "texte": "Côté fronts de neige, au milieu des forêts.",
+    "pour": "Skieurs et amoureux de nature",
+    "pistes": "Des hébergements sont à quelques centaines de mètres de la télécabine.",
+    "cadre": "Forêts de pins et grands espaces."
+   }
+  ],
+  "balades": {
+   "resume": "La station se découvre aussi à pied, en raquettes ou en télésiège.",
+   "paysage": "Grands panoramas du Parc naturel des Pyrénées catalanes.",
+   "liste": [
+    {
+     "nom": "Sentiers givrés",
+     "texte": "Des forfaits piétons permettent de monter en télécabine ou en télésiège."
+    },
+    {
+     "nom": "Raquettes en forêt",
+     "texte": "De nombreux itinéraires piétons et raquettes."
+    },
+    {
+     "nom": "Odeillo et Mont-Louis",
+     "texte": "Le four solaire d'Odeillo et la citadelle Vauban de Mont-Louis, à quelques minutes."
+    }
+   ]
+  }
  }
 }
