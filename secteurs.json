@@ -6089,5 +6089,229 @@
     }
    ]
   }
+ },
+ "Praz-de-Lys Sommand": {
+  "titre": "Praz de Lys ou Sommand ?",
+  "intro": "Deux plateaux à 1 500 m, reliés par les pistes mais pas par la route en hiver.",
+  "villages": [
+   {
+    "nom": "Praz de Lys",
+    "alt": "1 500 m",
+    "texte": "Le plateau côté Taninges, ouvert sur de larges panoramas, avec une vie de station plus animée.",
+    "pour": "La vue sur le Mont-Blanc et l'animation",
+    "cadre": "Chalets et grands espaces face à la chaîne du Mont-Blanc.",
+    "acces": "En voiture depuis Taninges ou Les Gets."
+   },
+   {
+    "nom": "Sommand",
+    "alt": "1 500 m",
+    "texte": "Le plateau côté Mieussy, plus forestier et paisible.",
+    "pour": "Familles et séjour nature",
+    "cadre": "Plateau protégé, entre forêts et sommets.",
+    "acces": "En voiture depuis Mieussy uniquement en hiver."
+   }
+  ],
+  "balades": {
+   "resume": "Un grand terrain pour les piétons, les raquettes et le ski de fond.",
+   "paysage": "Chaîne du Mont-Blanc, pic du Marcelly et vastes plateaux.",
+   "liste": [
+    {
+     "nom": "Boucle découverte du centre",
+     "texte": "Environ 4 km au cœur du Praz de Lys."
+    },
+    {
+     "nom": "Boucle de Gron",
+     "texte": "Environ 4,8 km."
+    },
+    {
+     "nom": "Boucle de Molly",
+     "texte": "Environ 4 km."
+    },
+    {
+     "nom": "Traversée de la Ramaz",
+     "texte": "Environ 10 km entre les deux plateaux, à pied ou en raquettes ; prévoir le retour."
+    }
+   ]
+  }
+ },
+ "Gourette": {
+  "titre": "En station ou en vallée ?",
+  "intro": "Une station-village au pied des pistes, ou un hébergement en vallée d'Ossau.",
+  "villages": [
+   {
+    "nom": "Gourette",
+    "alt": "1 350 à 1 400 m",
+    "texte": "Hébergements, commerces et services regroupés au bas du domaine.",
+    "pour": "Familles qui veulent tout faire à pied",
+    "pistes": "Nombreux logements au pied des pistes.",
+    "soleil": "Station exposée au sud.",
+    "cadre": "Site naturel classé, face au col d'Aubisque.",
+    "services": "Commerces, location de matériel."
+   },
+   {
+    "nom": "Eaux-Bonnes et Laruns",
+    "alt": "en vallée",
+    "texte": "Des villages de vallée avec une offre d'hébergement complémentaire.",
+    "pour": "Séjour au village et budget maîtrisé",
+    "cadre": "Vallée d'Ossau.",
+    "acces": "Route de montagne ; navette gratuite depuis Eaux-Bonnes."
+   }
+  ],
+  "balades": {
+   "resume": "Des itinéraires balisés à pied et en raquettes.",
+   "paysage": "Sommets pyrénéens autour du col d'Aubisque.",
+   "liste": [
+    {
+     "nom": "Itinéraires piétons et raquettes",
+     "texte": "Balisés et sécurisés, hors des pistes de ski ; vérifier l'ouverture avant de partir."
+    },
+    {
+     "nom": "Piste de luge",
+     "texte": "Au pied des pistes, à partager avec les enfants."
+    }
+   ]
+  }
+ },
+ "Molines-en-Queyras": {
+  "titre": "Le village ou les hameaux d'altitude ?",
+  "intro": "Molines est fait de plusieurs hameaux, au pied du domaine relié à Saint-Véran.",
+  "villages": [
+   {
+    "nom": "Molines village et La Rua",
+    "alt": "environ 1 750 m",
+    "texte": "Le cœur de la commune, avec des gîtes et la navette.",
+    "pour": "Un séjour pratique",
+    "pistes": "Certains hébergements sont à quelques minutes à pied des pistes ou du domaine nordique ; une navette gratuite dessert le secteur.",
+    "cadre": "Architecture traditionnelle en fustes."
+   },
+   {
+    "nom": "Pierre Grosse, Le Coin, Fontgillarde",
+    "alt": "au-dessus du village",
+    "texte": "Des hameaux habités à l'année, sur la route du col Agnel (fermé l'hiver).",
+    "pour": "Le calme et l'authenticité",
+    "cadre": "Maisons de pierre et de bois, fontaines et cadrans solaires.",
+    "acces": "Voiture ou navette selon le hameau."
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes, ski de fond et patrimoine du Queyras.",
+   "paysage": "Parc naturel régional du Queyras.",
+   "liste": [
+    {
+     "nom": "Vers Saint-Véran",
+     "texte": "Une randonnée depuis Pierre Grosse pour découvrir le village voisin, à adapter à l'enneigement."
+    },
+    {
+     "nom": "Les hameaux",
+     "texte": "Balade à la découverte des cadrans solaires et de l'architecture locale."
+    },
+    {
+     "nom": "Domaine nordique",
+     "texte": "Plus de 30 km de pistes avec Saint-Véran."
+    }
+   ]
+  }
+ },
+ "Saint-Véran": {
+  "balades": {
+   "resume": "Un des plus beaux villages de France, perché à plus de 2 000 m.",
+   "paysage": "Queyras, maisons traditionnelles, fontaines en bois et ciel étoilé.",
+   "liste": [
+    {
+     "nom": "Les ruelles et les cadrans solaires",
+     "texte": "Une trentaine de cadrans solaires à repérer sur les façades."
+    },
+    {
+     "nom": "Raquettes et neige damée",
+     "texte": "Des itinéraires partent directement du village."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Des espaces de luge au village pour les enfants."
+    }
+   ]
+  }
+ },
+ "Cauterets": {
+  "balades": {
+   "resume": "Une ville thermale à pied, la montagne en télécabine et le Pont d'Espagne.",
+   "paysage": "Parc national des Pyrénées, cascades et Cirque du Lys.",
+   "liste": [
+    {
+     "nom": "Pont d'Espagne",
+     "texte": "À environ 7 km du village : sentiers raquettes balisés (environ 6 km), ski de fond et luge ; parking payant."
+    },
+    {
+     "nom": "Télécabine du Lys",
+     "texte": "Accessible aux piétons, au départ du centre."
+    },
+    {
+     "nom": "Les Bains du Rocher",
+     "texte": "Le spa thermal au cœur du village."
+    }
+   ]
+  }
+ },
+ "Brides-les-Bains": {
+  "balades": {
+   "resume": "Station thermale au calme, avec spa et accès aux 3 Vallées par télécabine.",
+   "paysage": "Village de Tarentaise et parc thermal.",
+   "liste": [
+    {
+     "nom": "Spa thermal",
+     "texte": "Un grand espace bien-être ouvert aux non-curistes."
+    },
+    {
+     "nom": "Le village et le parc thermal",
+     "texte": "Des balades douces, commerces à pied et casino."
+    },
+    {
+     "nom": "Monter en altitude",
+     "texte": "La télécabine de l'Olympe relie le centre du village à Méribel."
+    }
+   ]
+  }
+ },
+ "Gérardmer": {
+  "titre": "Centre-ville et lac, ou côté Mauselaine ?",
+  "intro": "Une ville au bord du lac, avec son domaine alpin à quelques minutes au-dessus.",
+  "villages": [
+   {
+    "nom": "Centre-ville et lac",
+    "alt": "environ 670 m",
+    "texte": "Restaurants, marché, commerces et rives du lac.",
+    "pour": "Non-skieurs et séjour sans voiture",
+    "pistes": "La Mauselaine est à environ 2 km ; navette des neiges gratuite à certaines périodes.",
+    "cadre": "Au bord du plus grand lac naturel des Vosges.",
+    "services": "Nombreux commerces, centre aquatique, patinoire."
+   },
+   {
+    "nom": "Côté La Mauselaine",
+    "alt": "750 m et plus",
+    "texte": "Au plus près du domaine alpin, au milieu des sapins.",
+    "pour": "Skieurs qui partent tôt",
+    "pistes": "Accès rapide aux pistes ; des hébergements sont au cœur du domaine.",
+    "cadre": "Forêts de sapins au-dessus de la ville.",
+    "acces": "Voiture souvent pratique."
+   }
+  ],
+  "balades": {
+   "resume": "Lac, forêts de sapins et activités en ville.",
+   "paysage": "Lac de Gérardmer et forêts vosgiennes.",
+   "liste": [
+    {
+     "nom": "Rives du lac",
+     "texte": "Une promenade facile depuis le centre."
+    },
+    {
+     "nom": "Les Bas-Rupts",
+     "texte": "Grand domaine nordique, pour le ski de fond."
+    },
+    {
+     "nom": "En cas de météo grise",
+     "texte": "Centre aquatique et patinoire."
+    }
+   ]
+  }
  }
 }
