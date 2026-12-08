@@ -15061,5 +15061,315 @@
     }
    ]
   }
+ },
+ "Mauterndorf – Grosseck-Speiereck": {
+  "titre": "Mauterndorf ou St. Michael ?",
+  "intro": "Deux bourgs du Lungau, chacun avec sa télécabine vers le même domaine ensoleillé.",
+  "villages": [
+   {
+    "nom": "Mauterndorf",
+    "alt": "1122 m",
+    "texte": "Bourg dominé par son château, à environ 1 km des remontées, avec un skibus gratuit.",
+    "pour": "Le charme et le patrimoine",
+    "services": "Hôtels, pensions, appartements, fermes",
+    "acces": "Télécabine, skibus"
+   },
+   {
+    "nom": "St. Michael im Lungau",
+    "alt": "",
+    "texte": "Bourg avec sa propre télécabine vers le Speiereck ; certains hôtels sont à quelques minutes à pied.",
+    "pour": "Départ à pied selon l'adresse",
+    "services": "Hôtels, commerces, restaurants",
+    "acces": "Télécabine du Speiereck"
+   }
+  ],
+  "balades": {
+   "resume": "Luge, chemins d'hiver et vieilles pierres.",
+   "paysage": "Le Lungau, une région ensoleillée du pays de Salzbourg.",
+   "liste": [
+    {
+     "nom": "Château de Mauterndorf",
+     "texte": "Monument emblématique du bourg."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Parcours dégagés, en partie éclairés."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste éclairée près du château et pistes en montagne."
+    },
+    {
+     "nom": "En vallée",
+     "texte": "Ski de fond, raquettes, traîneaux à chevaux."
+    }
+   ]
+  }
+ },
+ "Katschberg": {
+  "titre": "Sur le col ou dans la vallée ?",
+  "intro": "La station du col mise sur le ski aux pieds ; les villages des deux versants offrent le calme.",
+  "villages": [
+   {
+    "nom": "Katschberghöhe",
+    "alt": "1640 m",
+    "texte": "Hôtels, chalets et appartements, dont beaucoup au bord des pistes.",
+    "pour": "Skier à la porte",
+    "pistes": "Ski aux pieds selon l'adresse",
+    "services": "Hôtels, restaurants, écoles de ski"
+   },
+   {
+    "nom": "Rennweg am Katschberg",
+    "alt": "",
+    "texte": "Village de la vallée côté Carinthie, avec pistes de fond.",
+    "pour": "Le calme",
+    "services": "Hébergements",
+    "acces": "Route"
+   },
+   {
+    "nom": "St. Michael im Lungau",
+    "alt": "",
+    "texte": "Bourg côté Salzbourg, proche du réseau de fond du Lungau.",
+    "pour": "La vie de bourg",
+    "services": "Commerces, restaurants",
+    "acces": "Route"
+   }
+  ],
+  "balades": {
+   "resume": "Un col très agréable sans skis, avec la réserve naturelle du Gontal.",
+   "paysage": "Entre Carinthie et Salzbourg, là où s'achèvent les Hohe Tauern.",
+   "liste": [
+    {
+     "nom": "Gontal",
+     "texte": "Chemin d'hiver d'environ 4 km à travers la forêt."
+    },
+    {
+     "nom": "Traîneau à chevaux",
+     "texte": "Balade dans la réserve naturelle."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Randonnées dans la neige."
+    },
+    {
+     "nom": "Luge et fond",
+     "texte": "Descentes, y compris en soirée, et pistes dans les vallées."
+    }
+   ]
+  }
+ },
+ "Leukerbad": {
+  "balades": {
+   "resume": "On loge dans le village thermal lui-même, entre bains publics, hôtels et départs des téléphériques de la Gemmi et du Torrent.",
+   "paysage": "Un cirque de parois impressionnantes en Valais.",
+   "liste": [
+    {
+     "nom": "Bains thermaux",
+     "texte": "La grande attraction après la neige."
+    },
+    {
+     "nom": "Plateau de la Gemmi",
+     "texte": "Sentiers d'hiver, raquettes et ski de fond à environ 2350 m."
+    },
+    {
+     "nom": "Rinderhütte – Torrentalp",
+     "texte": "Sentier panoramique classique."
+    },
+    {
+     "nom": "Village",
+     "texte": "Chemins d'hiver et piste de fond."
+    }
+   ]
+  }
+ },
+ "Les Diablerets": {
+  "titre": "Le village ou Vers-l'Église ?",
+  "intro": "Un village animé au pied du massif et un hameau ancien tout proche.",
+  "villages": [
+   {
+    "nom": "Les Diablerets",
+    "alt": "1150 m",
+    "texte": "Village de chalets avec hôtels, appartements et commerces, relié au Meilleret.",
+    "pour": "Tout faire à pied",
+    "services": "Commerces, hôtels, restaurants",
+    "acces": "Train, télécabine du Meilleret"
+   },
+   {
+    "nom": "Vers-l'Église",
+    "alt": "env. 1160 m",
+    "texte": "Petit village préservé au bord de la Grande Eau, très apprécié des familles et des groupes.",
+    "pour": "Le calme et l'authenticité",
+    "cadre": "Rivière et vue sur le massif",
+    "acces": "Train"
+   }
+  ],
+  "balades": {
+   "resume": "Belles promenades d'hiver faciles et grande piste de luge.",
+   "paysage": "Le massif des Diablerets dans les Alpes vaudoises.",
+   "liste": [
+    {
+     "nom": "Vers-l'Église",
+     "texte": "Boucle facile d'environ 4 km le long de la Grande Eau."
+    },
+    {
+     "nom": "Droutzay",
+     "texte": "Promenade près du village, en lisière de forêt."
+    },
+    {
+     "nom": "Luge",
+     "texte": "L'une des longues pistes de Suisse, environ 7 km."
+    },
+    {
+     "nom": "Glacier 3000",
+     "texte": "Excursion en altitude avec le Peak Walk."
+    }
+   ]
+  }
+ },
+ "Flumserberg": {
+  "titre": "Tannenbodenalp, Tannenheim ou le lac ?",
+  "intro": "Une station sur plusieurs niveaux au-dessus du lac de Walenstadt.",
+  "villages": [
+   {
+    "nom": "Tannenbodenalp",
+    "alt": "env. 1350-1400 m",
+    "texte": "Le cœur de la station, avec hébergements, restaurants et départs de remontées et de chemins d'hiver.",
+    "pour": "Être au centre",
+    "services": "Hôtels, restaurants, appartements",
+    "acces": "Télécabine depuis Unterterzen, car postal"
+   },
+   {
+    "nom": "Tannenheim",
+    "alt": "env. 1160 m",
+    "texte": "Secteur plus bas et résidentiel, relié à la Prodalp par télécabine.",
+    "pour": "La tranquillité",
+    "acces": "Télécabine, bus"
+   },
+   {
+    "nom": "Unterterzen",
+    "alt": "",
+    "texte": "Village au bord du lac de Walenstadt, d'où la télécabine monte à la station ; accessible en train.",
+    "pour": "Venir en train",
+    "cadre": "Bord du lac",
+    "acces": "Gare et télécabine"
+   }
+  ],
+  "balades": {
+   "resume": "Plusieurs chemins d'hiver préparés avec de bonnes haltes.",
+   "paysage": "Les Churfirsten au-dessus du lac de Walenstadt.",
+   "liste": [
+    {
+     "nom": "Seebenalp",
+     "texte": "Montée d'environ 1 h 30 depuis Tannenbodenalp, avec terrasse."
+    },
+    {
+     "nom": "Boucle Crappa",
+     "texte": "Balade d'environ une heure."
+    },
+    {
+     "nom": "Prodalp",
+     "texte": "Marche panoramique avec restaurant."
+    },
+    {
+     "nom": "Fromagerie d'alpage",
+     "texte": "Halte gourmande à la Sennästube."
+    }
+   ]
+  }
+ },
+ "Frabosa Soprana": {
+  "balades": {
+   "resume": "On loge dans le village, au pied du Monte Moro : plusieurs appartements sont à quelques centaines de mètres du télésiège.",
+   "paysage": "Les montagnes du Monregalese, en Piémont.",
+   "liste": [
+    {
+     "nom": "Village",
+     "texte": "Une des stations historiques de la province de Cuneo."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Parcours dans la nature."
+    },
+    {
+     "nom": "Grottes de Bossea",
+     "texte": "Visite souterraine réputée (vérifier les horaires)."
+    },
+    {
+     "nom": "Alentours",
+     "texte": "Sanctuaire de Vicoforte et ville de Mondovì."
+    }
+   ]
+  }
+ },
+ "Candanchú": {
+  "balades": {
+   "resume": "La station est un petit ensemble au pied des pistes, avec hôtels et appartements parfois à quelques mètres des remontées ; Canfranc Estación et Jaca complètent l'offre.",
+   "paysage": "Les Pyrénées aragonaises près du col du Somport.",
+   "liste": [
+    {
+     "nom": "Gare de Canfranc",
+     "texte": "Monument emblématique de la vallée."
+    },
+    {
+     "nom": "Jaca",
+     "texte": "Rues historiques et commerces."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties dans la neige."
+    }
+   ]
+  }
+ },
+ "Macugnaga": {
+  "titre": "Staffa, Pecetto ou Borca ?",
+  "intro": "Des hameaux walser alignés au pied de la face est du Mont Rose.",
+  "villages": [
+   {
+    "nom": "Staffa",
+    "alt": "env. 1300 m",
+    "texte": "Le hameau principal et le plus animé, avec hôtels, boutiques et téléphérique du Monte Moro.",
+    "pour": "Tout faire à pied",
+    "services": "Commerces, restaurants, hôtels",
+    "acces": "Téléphérique"
+   },
+   {
+    "nom": "Pecetto",
+    "alt": "",
+    "texte": "Dernier hameau, face à la paroi du Mont Rose, avec télésièges du Belvedere et espace débutants.",
+    "pour": "La vue et les familles",
+    "cadre": "Panorama exceptionnel",
+    "acces": "Télésiège"
+   },
+   {
+    "nom": "Borca",
+    "alt": "",
+    "texte": "Ancien chef-lieu au caractère walser, avec musée et mine d'or à visiter.",
+    "pour": "Le patrimoine",
+    "cadre": "Maisons anciennes"
+   }
+  ],
+  "balades": {
+   "resume": "Culture walser et haute montagne, même sans skis.",
+   "paysage": "L'immense face est du Mont Rose.",
+   "liste": [
+    {
+     "nom": "Lac des Fées",
+     "texte": "Promenade d'hiver à travers bois depuis Pecetto."
+    },
+    {
+     "nom": "Staffa – Pecetto",
+     "texte": "Liaison piétonne à travers les prés."
+    },
+    {
+     "nom": "Passo Moro",
+     "texte": "Téléphérique et itinéraires à raquettes en altitude, selon les conditions."
+    },
+    {
+     "nom": "Dorf",
+     "texte": "Vieux quartier walser et son église."
+    }
+   ]
+  }
  }
 }
