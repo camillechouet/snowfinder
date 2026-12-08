@@ -25697,5 +25697,300 @@
     }
    ]
   }
+ },
+ "Biberwier": {
+  "balades": {
+   "resume": "Biberwier est un village tyrolien d'environ 650 habitants, à près de 1 000 m, au bord du massif du Wetterstein et près de la Zugspitze. Le domaine du Marienberg, plutôt tourné vers les débutants et les familles, est au village, et un ski-bus gratuit relie le reste de la Zugspitz Arena.",
+   "paysage": "Un cadre de montagnes très net autour du village : Wetterstein, Sonnenspitze, Grubigstein et la Zugspitze.",
+   "liste": [
+    {
+     "nom": "Marche aux lamas ou aux flambeaux",
+     "texte": "Un rendez-vous d'hiver proposé à Biberwier, en alternance chaque semaine."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Le réseau de la Zugspitz Arena totalise 131 km de pistes, avec des liaisons entre Ehrwald, Lermoos et Biberwier selon la neige."
+    },
+    {
+     "nom": "Marche d'hiver",
+     "texte": "Des itinéraires à pied dans la neige depuis le secteur, au calme, loin de l'agitation des pistes."
+    }
+   ]
+  }
+ },
+ "Niederalpl": {
+  "titre": "Le col ou la vallée",
+  "intro": "Un domaine familial posé sur un col, au cœur du parc naturel du Mürzer Oberland, à environ 1 h 30 de Vienne et de Graz.",
+  "villages": [
+   {
+    "nom": "Col du Niederalpl",
+    "alt": "1 220 m",
+    "texte": "Au pied des remontées : un télésiège 4 places monte vers la Wetterin, avec école de ski, location, restaurant et jardin pour enfants. L'auberge de montagne Plodererhof, au col, propose des chambres et un dortoir pour les groupes.",
+    "pour": "Skier dès le matin sans reprendre la voiture",
+    "pistes": "Au pied des pistes",
+    "cadre": "Col de montagne en parc naturel"
+   },
+   {
+    "nom": "Mürzsteg",
+    "alt": "",
+    "texte": "Village de la vallée, en contrebas du col, avec un hôtel pour familles (Kinderhotel Appelhof) et une piste de ski de fond tracée depuis le centre du village.",
+    "pour": "Les familles et les fondeurs",
+    "cadre": "Village de vallée",
+    "services": "Hébergements"
+   }
+  ],
+  "balades": {
+   "resume": "Dormir au col pour être sur les pistes, ou à Mürzsteg pour l'ambiance de village et le ski de fond.",
+   "paysage": "Les Alpes de Mürzsteg, dans un parc naturel.",
+   "liste": [
+    {
+     "nom": "Raquettes sur le chemin de Mariazell",
+     "texte": "Depuis le Niederalpl, environ 11 km et 4 h 30, avec 570 m de dénivelé."
+    },
+    {
+     "nom": "Raquettes au Kleiner Wildkamm",
+     "texte": "Boucle d'environ 8 km et 4 h 30, avec 570 m de dénivelé, pour marcheurs entraînés."
+    },
+    {
+     "nom": "Ski de fond à Mürzsteg",
+     "texte": "Piste tracée qui part du village en direction du Niederalpl, aller-retour."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Possible au col, avec des luges disponibles à l'auberge Plodererhof."
+    }
+   ]
+  }
+ },
+ "Todtnauberg": {
+  "balades": {
+   "resume": "Todtnauberg est un village d'une haute vallée de Forêt-Noire, vers 1 000 m, sur le versant sud du Feldberg et sans trafic de transit. Certains hébergements sont directement près d'un téléski, d'une piste de fond ou de la piste de luge : à vérifier au moment de réserver.",
+   "paysage": "Les crêtes entre Todtnauberg et le Feldberg, avec des vues sur la vallée de la Wiese, le Belchen et, par temps clair, les Alpes suisses.",
+   "liste": [
+    {
+     "nom": "Panoramarunde",
+     "texte": "Boucle d'hiver facile de 6,2 km (environ 1 h 35) autour du village, au départ du parking Radschert, avec chaises géantes et points de vue."
+    },
+    {
+     "nom": "Todtnauer Hütte et Stübenwasen",
+     "texte": "Randonnée d'hiver sur les hauteurs, jusqu'au sommet du Stübenwasen et son très long banc panoramique."
+    },
+    {
+     "nom": "Luge et patinoire",
+     "texte": "Une pente de luge et une patinoire au village."
+    },
+    {
+     "nom": "Ski de nuit et ski de fond",
+     "texte": "Éclairage au Kapellenlift certains soirs selon la neige, et pistes de fond reliées au Stübenwasen, au Notschrei et au Feldberg."
+    }
+   ]
+  }
+ },
+ "Schetteregg": {
+  "titre": "Schetteregg ou Egg",
+  "intro": "Un petit domaine familial entre 1 100 et 1 400 m environ, au-dessus du bourg d'Egg dans le Bregenzerwald.",
+  "villages": [
+   {
+    "nom": "Schetteregg",
+    "alt": "environ 1 100 m",
+    "texte": "Le hameau des pistes, au pied de la Winterstaude : télésiège, école de ski et location sur place, et l'espace enfants Schettiland en accès libre. L'hôtel Schettereggerhof et des maisons de vacances sont sur le site.",
+    "pour": "Les familles qui veulent tout faire à pied",
+    "pistes": "Au pied des pistes",
+    "cadre": "Alpages et forêt",
+    "services": "École de ski, location"
+   },
+   {
+    "nom": "Egg",
+    "alt": "environ 560 m",
+    "texte": "Le bourg, à environ 7 km en contrebas, relié à Schetteregg par la ligne de bus 32, avec des correspondances vers Bregenz et Dornbirn.",
+    "pour": "Rayonner dans le Bregenzerwald",
+    "pistes": "Domaine à environ 7 km",
+    "acces": "Bus 32",
+    "cadre": "Bourg du Bregenzerwald"
+   }
+  ],
+  "balades": {
+   "resume": "Loger à Schetteregg pour le ski au pied de la porte, ou à Egg pour profiter de la vallée.",
+   "paysage": "Les alpages du Bregenzerwald et leurs hameaux de chalets d'estive, face à la Winterstaude.",
+   "liste": [
+    {
+     "nom": "Boucle d'hiver de Schetteregg",
+     "texte": "Environ 2 h 30 sur un chemin damé, du parking par les alpages d'Eggatsberg et de Hammeratsberg."
+    },
+    {
+     "nom": "Traîneau à cheval",
+     "texte": "Des promenades en traîneau sont proposées à Schetteregg."
+    },
+    {
+     "nom": "Raquettes et luge",
+     "texte": "Deux autres façons de profiter de la neige sans skier."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Une petite boucle de fond dans le secteur."
+    }
+   ]
+  }
+ },
+ "Unterberg": {
+  "balades": {
+   "resume": "Attention : le domaine skiable d'Unterberg a annoncé en septembre 2026 l'arrêt définitif de ses remontées. Il n'y a plus de ski alpin ; la montagne reste une destination de marche d'hiver, à environ une heure de Vienne. Des hébergements existent à Muggendorf et à Pernitz, cette dernière desservie par le train.",
+   "paysage": "Les Alpes de Gutenstein, avec de belles vues sur le Schneeberg et les Préalpes.",
+   "liste": [
+    {
+     "nom": "Refuge de l'Unterberg par le Miragraben",
+     "texte": "Environ 3,7 km et 1 h 30, 410 m de montée. Chemin non déneigé : bonnes chaussures indispensables, à ses propres risques."
+    },
+    {
+     "nom": "Cascades de Myra",
+     "texte": "Depuis Pernitz, balade d'hiver d'environ 3,4 km (50 minutes), presque à plat."
+    },
+    {
+     "nom": "Refuge de l'Öhler",
+     "texte": "Randonnée d'hiver d'environ 5 km dans le secteur."
+    },
+    {
+     "nom": "Pause au refuge",
+     "texte": "L'Unterberg-Schutzhaus sert d'étape ; vérifiez ses jours d'ouverture avant de monter."
+    }
+   ]
+  }
+ },
+ "Ebensee – Feuerkogel": {
+  "titre": "Sur le plateau ou à Ebensee",
+  "intro": "Un téléphérique relie Ebensee, au sud du lac Traunsee, au plateau ensoleillé du Feuerkogel, vers 1 600 m.",
+  "villages": [
+   {
+    "nom": "Plateau du Feuerkogel",
+    "alt": "environ 1 600 m",
+    "texte": "Un hameau d'altitude accessible en téléphérique, avec des auberges où manger et, pour certaines, dormir, et l'école de ski à la gare d'arrivée.",
+    "pour": "Se réveiller sur les pistes, au-dessus de la vallée",
+    "pistes": "Au pied des pistes",
+    "soleil": "Plateau réputé très ensoleillé",
+    "cadre": "Plateau d'altitude",
+    "acces": "Téléphérique"
+   },
+   {
+    "nom": "Ebensee",
+    "alt": "425 m",
+    "texte": "La ville au bord du Traunsee, au départ du téléphérique, plus pratique pour combiner montagne et visite du Salzkammergut.",
+    "pour": "Les séjours mêlant lac et neige",
+    "pistes": "Accès par le téléphérique",
+    "cadre": "Bord de lac"
+   }
+  ],
+  "balades": {
+   "resume": "Dormir sur le plateau pour la vue et le calme du soir, ou à Ebensee au bord du lac.",
+   "paysage": "Un panorama à 360° sur le Dachstein et la région des lacs.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Des itinéraires de raquettes préparés sur le plateau."
+    },
+    {
+     "nom": "Marche d'hiver",
+     "texte": "Le plateau se parcourt aussi à pied, d'auberge en auberge."
+    },
+    {
+     "nom": "Montée en téléphérique",
+     "texte": "Une belle sortie même sans ski, pour la vue sur le Traunsee."
+    },
+    {
+     "nom": "Zipfelbob",
+     "texte": "Petite luge individuelle citée parmi les activités du domaine."
+    }
+   ]
+  }
+ },
+ "Tavascan": {
+  "titre": "Au refuge ou au village",
+  "intro": "Une station de montagne dans le parc naturel de l'Alt Pirineu, surtout tournée vers le nordique. Le retour du ski alpin cet hiver n'est pas confirmé : à vérifier avant de réserver.",
+  "villages": [
+   {
+    "nom": "Pleta del Prat",
+    "alt": "environ 1 750 m",
+    "texte": "Le refuge est au pied des pistes : une cinquantaine de places, bar, repas, location de matériel et guides.",
+    "pour": "Dormir au départ des itinéraires nordiques et raquettes",
+    "pistes": "Au pied des pistes",
+    "cadre": "Haute montagne en parc naturel",
+    "services": "Bar, repas, location"
+   },
+   {
+    "nom": "Village de Tavascan",
+    "alt": "",
+    "texte": "Village du Pallars Sobirà, à une dizaine de kilomètres sous la station, avec hébergement hôtelier.",
+    "pour": "Un séjour de village, avec la montée en voiture vers la neige",
+    "pistes": "Station à environ 10 km",
+    "cadre": "Village de montagne"
+   }
+  ],
+  "balades": {
+   "resume": "Loger au refuge pour partir à pied, ou au village pour plus de confort.",
+   "paysage": "La haute montagne du parc naturel de l'Alt Pirineu.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Des itinéraires balisés au départ de la Pleta del Prat."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "L'activité phare, avec des circuits tracés."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Des zones de luge et d'initiation à la neige."
+    },
+    {
+     "nom": "Ski de montagne",
+     "texte": "Un point de départ pour les sorties, avec location de matériel de sécurité avalanche."
+    }
+   ]
+  }
+ },
+ "Wolzenalp": {
+  "titre": "Krummenau ou sur l'alpage",
+  "intro": "Un petit domaine du Toggenburg, entre Krummenau et un haut plateau ensoleillé ; le ski fonctionne quand l'enneigement le permet.",
+  "villages": [
+   {
+    "nom": "Krummenau",
+    "alt": "environ 730 m",
+    "texte": "Le village de la vallée, au départ du télésiège. Des hôtels se trouvent aussi à Nesslau, la commune voisine desservie par le train.",
+    "pour": "Combiner la Wolzenalp avec le reste du Toggenburg",
+    "cadre": "Village de vallée",
+    "acces": "Télésiège"
+   },
+   {
+    "nom": "Wolzenalp",
+    "alt": "environ 1 100 m",
+    "texte": "Le haut plateau, avec son restaurant d'altitude et des chalets, dont un chalet de groupe au bord de la piste.",
+    "pour": "Les groupes et ceux qui veulent dormir dans la neige",
+    "pistes": "Près des pistes",
+    "soleil": "Plateau ensoleillé",
+    "cadre": "Alpage et paysage de tourbières",
+    "acces": "Télésiège"
+   }
+  ],
+  "balades": {
+   "resume": "Loger en vallée pour la souplesse, ou en chalet sur l'alpage pour les groupes.",
+   "paysage": "De larges vues sur le Toggenburg, l'Alpstein et les Churfirsten.",
+   "liste": [
+    {
+     "nom": "Wolzenalp – Nesslau",
+     "texte": "Randonnée d'hiver à la descente, de l'arrivée du télésiège à la gare de Nesslau-Neu St. Johann."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Un chemin de luge fait partie des activités d'hiver."
+    },
+    {
+     "nom": "Sentiers d'hiver",
+     "texte": "Des chemins de randonnée d'hiver sur le plateau ; état d'ouverture à vérifier le jour même."
+    },
+    {
+     "nom": "Montée en télésiège",
+     "texte": "Il permet aussi aux non-skieurs de rejoindre le restaurant d'altitude, selon les jours d'exploitation."
+    }
+   ]
+  }
  }
 }
