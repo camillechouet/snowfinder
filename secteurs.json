@@ -21979,5 +21979,327 @@
     }
    ]
   }
+ },
+ "Pian Munè": {
+  "balades": {
+   "resume": "On peut dormir au refuge au départ des remontées, à environ 1 530 m, qui propose des chambres et un restaurant et que l'on rejoint en voiture depuis Paesana. Une adresse simple et familiale, pour se réveiller au pied des pistes.",
+   "paysage": "La station est surnommée une terrasse blanche sur la plaine, au-dessus de la haute vallée du Pô, avec de belles vues sur la chaîne du Mont Viso.",
+   "liste": [
+    {
+     "nom": "Itinéraires raquettes",
+     "texte": "Des parcours balisés et damés pour la raquette, avec du matériel à louer sur place."
+    },
+    {
+     "nom": "Baita Pian Croesio",
+     "texte": "Un chalet rustique à 1 870 m, accessible en télésiège ou en raquettes, avec cuisine typique, solarium et vue sur le Mont Viso."
+    },
+    {
+     "nom": "Télésiège ouvert aux piétons",
+     "texte": "De quoi profiter de la vue sans chausser les skis."
+    },
+    {
+     "nom": "Luge et détente",
+     "texte": "Une piste de luge et de bob, une aire de jeux pour les enfants et des transats au soleil."
+    }
+   ]
+  }
+ },
+ "Hochrindl": {
+  "titre": "La Hochrindl ou Sirnitz : au pied des pistes ou au village",
+  "intro": "La Hochrindl est un plateau d'alpage des Nockberge, dans une réserve de biosphère, à environ 6 km au-dessus du village de Sirnitz.",
+  "villages": [
+   {
+    "nom": "La Hochrindl",
+    "alt": "",
+    "texte": "Le plateau des pistes, avec de nombreux chalets et maisons de vacances, dont plusieurs directement au bord des pistes, parfois avec sauna.",
+    "pour": "Les familles et les amateurs de chalets skis aux pieds.",
+    "pistes": "Plusieurs chalets sont en ski-in/ski-out.",
+    "cadre": "Alpages et forêts d'arolles, une ambiance calme.",
+    "acces": "Environ 6 km depuis Sirnitz."
+   },
+   {
+    "nom": "Sirnitz",
+    "alt": "",
+    "texte": "Le village de la vallée, dans la commune d'Albeck, qui revendique sa distinction de village Slow Food.",
+    "pour": "Ceux qui préfèrent séjourner au village et monter pour la journée.",
+    "acces": "La Hochrindl est à environ 6 km."
+   }
+  ],
+  "balades": {
+   "resume": "Pour sortir skis aux pieds, il faut viser un chalet en bord de piste sur la Hochrindl ; vérifiez la position exacte au moment de réserver.",
+   "paysage": "Une douce succession d'alpages et de forêts d'arolles, au cœur des Nockberge.",
+   "liste": [
+    {
+     "nom": "Randonnées hivernales et raquettes",
+     "texte": "Des tours en raquettes à travers les arolles ; location et sorties guidées à l'école de ski."
+    },
+    {
+     "nom": "Luge éclairée",
+     "texte": "Une piste de luge illuminée avec chronométrage, jusqu'à la Hiaslalm."
+    },
+    {
+     "nom": "Traîneau à chevaux",
+     "texte": "Des balades en traîneau dans la forêt enneigée."
+    },
+    {
+     "nom": "Ski de fond et curling bavarois",
+     "texte": "Des pistes de fond sur le plateau et de l'Eisstock, le curling local."
+    }
+   ]
+  }
+ },
+ "Petzen": {
+  "balades": {
+   "resume": "La station se vit depuis la vallée : le départ de la télécabine est à St. Michael ob Bleiburg, avec parkings gratuits. On peut loger autour de Bleiburg et de Feistritz ; la gare de St. Michael ob Bleiburg est reliée à la station par navette.",
+   "paysage": "La télécabine monte à environ 1 700 m, face à un large panorama qui porte du Grossglockner à la Koralpe.",
+   "liste": [
+    {
+     "nom": "Panorama sans ski",
+     "texte": "La télécabine permet aux piétons de profiter de la vue et des chalets d'altitude."
+    },
+    {
+     "nom": "Raquettes autour du lac de montagne",
+     "texte": "Depuis la gare d'arrivée, des sorties en raquettes dans la neige, notamment autour du petit lac."
+    },
+    {
+     "nom": "Montée à la Mosthütte",
+     "texte": "Environ 30 minutes depuis le parking, en raquettes ou en chaussures de marche (petits crampons conseillés)."
+    },
+    {
+     "nom": "Chasse au trésor en raquettes",
+     "texte": "Une sortie guidée pour les familles, au départ de la station inférieure, selon les dates programmées."
+    }
+   ]
+  }
+ },
+ "Göstling – Hochkar": {
+  "titre": "Au Hochkar ou à Göstling : en altitude ou au village",
+  "intro": "Les pistes du Hochkar sont en altitude, tandis que le village de Göstling an der Ybbs, dans la vallée, apporte son bain thermal salin et ses services.",
+  "villages": [
+   {
+    "nom": "Hochkar (sur la montagne)",
+    "alt": "vers 1 500 m",
+    "texte": "Hôtel familial, auberges et refuges sont installés au cœur du domaine.",
+    "pour": "Les skieurs qui veulent être sur place dès le matin.",
+    "pistes": "Des hébergements sont directement près des pistes.",
+    "cadre": "Les Alpes de Göstling, en pleine nature.",
+    "services": "Location, école de ski et restaurants sur place en hiver."
+   },
+   {
+    "nom": "Lassing, au pied du Hochkar",
+    "alt": "",
+    "texte": "Un village de chalets de vacances au calme, avec poêles en faïence.",
+    "pour": "Les familles et ceux qui veulent un chalet indépendant.",
+    "soleil": "Situation annoncée comme ensoleillée.",
+    "acces": "Le bain salin de Göstling est à environ 7 minutes en voiture."
+   },
+   {
+    "nom": "Göstling an der Ybbs",
+    "alt": "",
+    "texte": "Le village de la vallée, où se trouve le Ybbstaler Solebad : bassins d'eau salée, bassin extérieur et saunas.",
+    "pour": "Les non-skieurs et ceux qui aiment se détendre après le ski.",
+    "cadre": "Gorges boisées, cascades et sommets alentour."
+   }
+  ],
+  "balades": {
+   "resume": "Les non-skieurs apprécieront de loger à Göstling, près du bain salin ; les skieurs matinaux, directement au Hochkar.",
+   "paysage": "Montagnes boisées des Ybbstaler Alpen et haut plateau du Hochkar.",
+   "liste": [
+    {
+     "nom": "Raquettes au Hochkar",
+     "texte": "Des sorties dans la neige à l'écart des pistes."
+    },
+    {
+     "nom": "Tourbière du Leckermoos",
+     "texte": "Randonnée hivernale ou ski de fond dans ce haut marais."
+    },
+    {
+     "nom": "Ybbstaler Solebad",
+     "texte": "Eau salée, bassin extérieur avec courant et plusieurs saunas, pour se réchauffer après la neige."
+    },
+    {
+     "nom": "Luge et Eisstock",
+     "texte": "Parmi les activités proposées sur place en dehors du ski alpin."
+    }
+   ]
+  }
+ },
+ "La Berra": {
+  "balades": {
+   "resume": "La Berra se pratique surtout à la journée, tout près de Fribourg et de Bulle ; le départ est au Brand, à La Roche. Pour prolonger, des nuits en refuge de montagne sont possibles, et la vallée offre d'autres hébergements.",
+   "paysage": "Forêts, clairières et crêtes des Préalpes fribourgeoises, avec une superbe vue sur la Gruyère, son lac et ses montagnes.",
+   "liste": [
+    {
+     "nom": "Crête du Cousimbert",
+     "texte": "Un itinéraire raquettes d'environ 4 km, compter 1 h 15."
+    },
+    {
+     "nom": "Le Brand – Cousimbert",
+     "texte": "Une sortie sportive de 6 km et 740 m de montée entre forêts et clairières, environ 3 h 45."
+    },
+    {
+     "nom": "Réseau de raquettes",
+     "texte": "Cinq itinéraires balisés autour de La Berra, environ 24 km pour différents niveaux, avec des liaisons vers Charmey et le Lac Noir."
+    },
+    {
+     "nom": "Luge et buvettes",
+     "texte": "Une piste de luge, et des haltes comme la buvette du Gros Cousimbert ou le gîte d'Allières."
+    }
+   ]
+  }
+ },
+ "Avers": {
+  "titre": "Cresta, Juppa ou Juf : quel hameau de la vallée d'Avers",
+  "intro": "La haute vallée d'Avers égrène ses hameaux aux maisons de bois brunies par le soleil ; on y trouve hôtels, pensions et appartements, loin de la foule.",
+  "villages": [
+   {
+    "nom": "Cresta",
+    "alt": "vers 1 960 m",
+    "texte": "Le chef-lieu de la commune, avec hébergements et appartements de vacances.",
+    "pour": "Ceux qui veulent le cœur de la vallée.",
+    "services": "Arrêt du car postal et possibilité de se restaurer.",
+    "cadre": "Village d'alpage au calme."
+   },
+   {
+    "nom": "Juppa",
+    "alt": "vers 2 000 m",
+    "texte": "Le hameau du petit domaine skiable, avec des hôtels de montagne.",
+    "pour": "Les familles et les skieurs.",
+    "pistes": "Les téléskis et le fil-neige des enfants sont à Juppa.",
+    "services": "Hôtels avec restaurant."
+   },
+   {
+    "nom": "Juf",
+    "alt": "vers 2 126 m",
+    "texte": "Tout au bout de la vallée, l'un des plus hauts hameaux habités à l'année en Europe, avec auberge, pension, appartements et chalets.",
+    "pour": "Les amoureux de silence et de grands espaces.",
+    "cadre": "Au-dessus de la limite des arbres, entouré de prairies.",
+    "acces": "La forêt la plus proche est à environ 5 km en aval."
+   }
+  ],
+  "balades": {
+   "resume": "Choisissez Juppa pour être près des téléskis, Juf pour le dépaysement, Cresta pour sa position centrale.",
+   "paysage": "Un haut vallon préservé, aux hameaux et fermes d'architecture walser, tourné vers la nature et la tranquillité.",
+   "liste": [
+    {
+     "nom": "Sentier d'hiver Pürt – Juf",
+     "texte": "Environ 5 km le long du Jufer Rhein, de hameau en hameau, avec retour possible en car postal."
+    },
+    {
+     "nom": "Ski de fond à Juf",
+     "texte": "Une boucle tracée d'environ 3,6 km vers la Jufer Alp."
+    },
+    {
+     "nom": "Luge et glace",
+     "texte": "Un chemin de luge à Avers-Cröt et une patinoire naturelle."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "De nombreuses sorties possibles ; renseignez-vous sur le risque d'avalanche et restez sur les secteurs sûrs."
+    }
+   ]
+  }
+ },
+ "Lavarone": {
+  "titre": "Chiesa, Bertoldi ou Gionghi : où loger à Lavarone",
+  "intro": "Lavarone est une commune de hameaux sur un haut plateau : le choix se fait entre le lac, les pistes et le calme.",
+  "villages": [
+   {
+    "nom": "Chiesa",
+    "alt": "",
+    "texte": "Le centre historique, avec des hôtels sur la place et près du lac, certains avec spa ou piscine.",
+    "pour": "Les couples et les non-skieurs.",
+    "services": "Commerces et services du centre à pied.",
+    "cadre": "À environ 500 m du lac de Lavarone.",
+    "acces": "Les remontées du Ski Center Lavarone sont proches."
+   },
+   {
+    "nom": "Bertoldi",
+    "alt": "",
+    "texte": "Le hameau du ski, au départ du télésiège Bertoldi–Tablat.",
+    "pour": "Les skieurs et les familles avec jeunes enfants.",
+    "pistes": "Au pied des pistes du Ski Center Lavarone.",
+    "services": "Neveland : baby park, pistes de bouées et tapis pour les débutants."
+   },
+   {
+    "nom": "Gionghi",
+    "alt": "",
+    "texte": "Un hameau calme où se trouve l'office de tourisme.",
+    "pour": "Ceux qui veulent un point central.",
+    "acces": "À un peu moins de 2 km des pistes de Bertoldi."
+   }
+  ],
+  "balades": {
+   "resume": "Pour skier à pied, visez Bertoldi ; pour le lac, les promenades et l'animation du village, Chiesa.",
+   "paysage": "Un plateau boisé de l'Alpe Cimbra, autour de son lac.",
+   "liste": [
+    {
+     "nom": "Chiesa – Cappella",
+     "texte": "Une promenade d'environ 2 km et 30 minutes entre hameaux, avec un passage en descente raide au départ."
+    },
+    {
+     "nom": "Raquettes dans les bois",
+     "texte": "Des parcours dans les forêts du plateau, aussi en sorties en soirée."
+    },
+    {
+     "nom": "Lac de Lavarone",
+     "texte": "Patinage sur le lac gelé lorsque les conditions le permettent."
+    },
+    {
+     "nom": "Neveland",
+     "texte": "Un espace de jeux de neige pour les enfants à Bertoldi."
+    }
+   ]
+  }
+ },
+ "Brentonico": {
+  "titre": "Polsa, San Valentino ou Brentonico : où dormir sur le Monte Baldo",
+  "intro": "Le haut plateau de Brentonico, dans le parc naturel du Monte Baldo, réunit les stations de Polsa et San Valentino et le bourg de Brentonico, plus bas.",
+  "villages": [
+   {
+    "nom": "Polsa",
+    "alt": "",
+    "texte": "La station la plus tournée vers le ski, avec des hôtels familiaux au bord ou tout près des pistes, certains avec espace bien-être.",
+    "pour": "Les familles qui veulent skier à pied.",
+    "pistes": "Des hôtels sont directement sur les pistes ou à une centaine de mètres.",
+    "services": "Location de matériel et école de ski."
+   },
+   {
+    "nom": "San Valentino",
+    "alt": "",
+    "texte": "L'autre pôle du domaine, relié à Polsa par les pistes.",
+    "pour": "Les skieurs et les amateurs d'activités de neige.",
+    "services": "Location, office de tourisme et patinoire naturelle en plein air."
+   },
+   {
+    "nom": "Brentonico",
+    "alt": "vers 690 m",
+    "texte": "Le bourg du plateau, avec des hôtels dont des adresses bien-être.",
+    "pour": "Les couples et ceux qui préfèrent la vie de village.",
+    "acces": "En voiture pour rejoindre les pistes, d'environ un quart d'heure à une demi-heure selon l'hébergement."
+   }
+  ],
+  "balades": {
+   "resume": "Pour sortir skis aux pieds, choisissez Polsa ; pour une ambiance de village, Brentonico.",
+   "paysage": "Un balcon du Monte Baldo entre sapins et prairies enneigées, non loin du lac de Garde.",
+   "liste": [
+    {
+     "nom": "Raquettes sur le Monte Baldo",
+     "texte": "Des parcours dans les bois, avec location de raquettes à Polsa et San Valentino."
+    },
+    {
+     "nom": "Patinoire naturelle",
+     "texte": "À San Valentino, en plein air, avec location de patins."
+    },
+    {
+     "nom": "Luge et bob",
+     "texte": "Possibles à Polsa comme à San Valentino."
+    },
+    {
+     "nom": "Promenades sur la neige",
+     "texte": "Des chemins blancs et des chalets où faire une halte gourmande."
+    }
+   ]
+  }
  }
 }
