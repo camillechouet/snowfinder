@@ -803,7 +803,7 @@ function acceptSfNotif(){
 <div class="tab-nav-wrap" id="tabNavWrap">
   <div class="tab-nav" id="tabNav">
     <button class="tab-btn active" onclick="switchTab('infos',this)">📖 La station</button>
-    
+    <button class="tab-btn" id="btnSecteurs" onclick="switchTab('secteurs',this)">🏘️ Les secteurs</button>
     <button class="tab-btn" onclick="switchTab('domaine',this)">🔗 Grand domaine</button>
     <button class="tab-btn" onclick="switchTab('plan',this)">🗺️ Plan des pistes</button>
     
@@ -1197,7 +1197,7 @@ function closeStation(){
         </div>
 
         <!-- SECTEURS / VILLAGES -->
-        
+        <div class="section"><div class="section-title">Où loger ? Les secteurs de la station</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">Ambiance, accès aux pistes et balades sans les skis : comparez les secteurs avant de réserver.</p><button type="button" onclick="switchTab('secteurs',document.getElementById('btnSecteurs'));window.scrollTo({top:document.getElementById('tabNavWrap').getBoundingClientRect().top+window.pageYOffset-80,behavior:'smooth'})" style="font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;background:#12365a;color:#fff;border:0;border-radius:8px;padding:10px 16px">Comparer les secteurs →</button></div>
 
         <!-- INFOS PRATIQUES -->
         <div class="section">
@@ -1413,7 +1413,7 @@ function closeStation(){
 
       </div>
 
-      
+      <div class="tab-content" id="tab-secteurs"><div class="section" data-secteurs><div class="section-title">Le village ou La Grande Terche ?</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">Le village est en vallée ; la station est à quelques minutes en voiture.</p><div style="display:grid;gap:10px"><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">Saint-Jean-d'Aulps village <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· Vallée</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">Le village au cœur de la vallée d'Aulps, près de l'ancienne abbaye.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> La vie de village</p></div><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">La Grande Terche <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· Station</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">Le départ de la télécabine, avec l'espace débutants à son arrivée et l'accès au Roc d'Enfer.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> Les familles qui veulent skier sur place</p></div></div><p style="font-size:.78rem;line-height:1.6;color:var(--text-mid);margin-top:10px"></p></div><div class="section"><div class="section-title">Sans les skis : paysages et balades</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid)">La télécabine ouverte aux piétons et une abbaye à visiter.</p><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin:8px 0"><strong>Paysages :</strong> Forêts d'épicéas, alpages et vues sur le Mont-Blanc et les Dents du Midi.</p><ul style="padding-left:18px;margin:0"><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Montée piétonne</strong> : La télécabine de la Grande Terche emmène les piétons vers 1 500 m (forfait piéton).</li><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Abbaye d'Aulps</strong> : Une visite culturelle dans la vallée.</li><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Raquettes</strong> : Des sorties au Roc d'Enfer, de préférence avec un accompagnateur.</li></ul><p style="font-size:.72rem;line-height:1.5;color:var(--text-soft)">Les itinéraires d'hiver dépendent de la neige et de la météo : vérifiez leur ouverture auprès de l'office de tourisme.</p></div></div>
 
       <div class="tab-content" id="tab-domaine">
         <a href="../domaines/portes-du-soleil.html" class="domaine-box">

@@ -778,7 +778,7 @@ function acceptSfNotif(){
 <div class="tab-nav-wrap" id="tabNavWrap">
   <div class="tab-nav" id="tabNav">
     <button class="tab-btn active" onclick="switchTab('infos',this)">📖 La station</button>
-    
+    <button class="tab-btn" id="btnSecteurs" onclick="switchTab('secteurs',this)">🏘️ Les secteurs</button>
     <button class="tab-btn" onclick="switchTab('domaine',this)">🔗 Grand domaine</button>
     
     
@@ -1172,7 +1172,7 @@ function closeStation(){
         </div>
 
         <!-- SECTEURS / VILLAGES -->
-        
+        <div class="section"><div class="section-title">Où loger ? Les secteurs de la station</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">Ambiance, accès aux pistes et balades sans les skis : comparez les secteurs avant de réserver.</p><button type="button" onclick="switchTab('secteurs',document.getElementById('btnSecteurs'));window.scrollTo({top:document.getElementById('tabNavWrap').getBoundingClientRect().top+window.pageYOffset-80,behavior:'smooth'})" style="font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;background:#12365a;color:#fff;border:0;border-radius:8px;padding:10px 16px">Comparer les secteurs →</button></div>
 
         <!-- INFOS PRATIQUES -->
         <div class="section">
@@ -1378,7 +1378,7 @@ function closeStation(){
 
       </div>
 
-      
+      <div class="tab-content" id="tab-secteurs"><div class="section" data-secteurs><div class="section-title">Village, Mont Rond ou La Boulangère ?</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">Trois niveaux reliés par une navette gratuite.</p><div style="display:grid;gap:10px"><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">Le village <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· 1 150 m</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">Le chef-lieu à l'architecture savoyarde, avec église et commerces.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> La vie de village</p></div><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">Le Mont Rond <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· 1 350 m</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">Départ du télésiège du Mont Rond et boucle de ski de fond gratuite.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> Skiers et fondeurs</p></div><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">La Boulangère <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· 1 450 m</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">Le niveau le plus haut, côté domaine.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> Skier dès le matin</p></div></div><p style="font-size:.78rem;line-height:1.6;color:var(--text-mid);margin-top:10px"></p></div><div class="section"><div class="section-title">Sans les skis : paysages et balades</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid)">Piétons gâtés : sentier damé en forêt et télésiège accessible à pied.</p><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin:8px 0"><strong>Paysages :</strong> Panorama sur le Mont-Blanc, le Beaufortain et les Aravis.</p><ul style="padding-left:18px;margin:0"><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Mont Rond</strong> : Montée en télésiège puis itinéraire panoramique d'environ 4 km (1 h 30), à pied ou en raquettes selon la neige.</li><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Au fil du temps</strong> : Un itinéraire piéton sur neige damée en forêt, accessible en navette.</li><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Forêt du Faÿ</strong> : Une petite sortie raquettes familiale d'environ 1 h.</li></ul><p style="font-size:.72rem;line-height:1.5;color:var(--text-soft)">Les itinéraires d'hiver dépendent de la neige et de la météo : vérifiez leur ouverture auprès de l'office de tourisme.</p></div></div>
 
       <div class="tab-content" id="tab-domaine">
         <a href="../domaines/espace-diamant.html" class="domaine-box">

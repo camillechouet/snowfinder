@@ -778,7 +778,7 @@ function acceptSfNotif(){
 <div class="tab-nav-wrap" id="tabNavWrap">
   <div class="tab-nav" id="tabNav">
     <button class="tab-btn active" onclick="switchTab('infos',this)">📖 La station</button>
-    
+    <button class="tab-btn" id="btnSecteurs" onclick="switchTab('secteurs',this)">🏘️ Les secteurs</button>
     
     
     
@@ -1172,7 +1172,7 @@ function closeStation(){
         </div>
 
         <!-- SECTEURS / VILLAGES -->
-        
+        <div class="section"><div class="section-title">Où loger ? Les secteurs de la station</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">Ambiance, accès aux pistes et balades sans les skis : comparez les secteurs avant de réserver.</p><button type="button" onclick="switchTab('secteurs',document.getElementById('btnSecteurs'));window.scrollTo({top:document.getElementById('tabNavWrap').getBoundingClientRect().top+window.pageYOffset-80,behavior:'smooth'})" style="font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;background:#12365a;color:#fff;border:0;border-radius:8px;padding:10px 16px">Comparer les secteurs →</button></div>
 
         <!-- INFOS PRATIQUES -->
         <div class="section">
@@ -1383,7 +1383,7 @@ function closeStation(){
 
       </div>
 
-      
+      <div class="tab-content" id="tab-secteurs"><div class="section" data-secteurs><div class="section-title">La station ou les villages ?</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">Une station piétonne au-dessus des villages de Haute-Maurienne.</p><div style="display:grid;gap:10px"><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">La Norma station <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· 1 350 – 1 450 m</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">Centre entièrement piéton au pied des pistes, entouré de forêt.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> Les familles avec jeunes enfants</p></div><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">Villarodin-Bourget et Avrieux <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· Vallée</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">Les villages de la commune et voisins, avec leur patrimoine, reliés par navette.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> Le calme et un budget village</p></div></div><p style="font-size:.78rem;line-height:1.6;color:var(--text-mid);margin-top:10px"></p></div><div class="section"><div class="section-title">Sans les skis : paysages et balades</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid)">La forêt entoure la station : on y marche dès la sortie du logement.</p><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin:8px 0"><strong>Paysages :</strong> Mélèzes, épicéas et haute montagne de Maurienne.</p><ul style="padding-left:18px;margin:0"><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Raquettes en forêt</strong> : Plusieurs parcours balisés au départ de la station.</li><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Le Beisseil</strong> : Une boucle piétons et raquettes facile d'environ 6,6 km (2 h 45).</li></ul><p style="font-size:.72rem;line-height:1.5;color:var(--text-soft)">Les itinéraires d'hiver dépendent de la neige et de la météo : vérifiez leur ouverture auprès de l'office de tourisme.</p></div></div>
 
       
 

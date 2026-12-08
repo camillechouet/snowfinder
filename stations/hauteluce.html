@@ -786,7 +786,7 @@ function acceptSfNotif(){
 <div class="tab-nav-wrap" id="tabNavWrap">
   <div class="tab-nav" id="tabNav">
     <button class="tab-btn active" onclick="switchTab('infos',this)">📖 La station</button>
-    
+    <button class="tab-btn" id="btnSecteurs" onclick="switchTab('secteurs',this)">🏘️ Les secteurs</button>
     <button class="tab-btn" onclick="switchTab('domaine',this)">🔗 Grand domaine</button>
     
     
@@ -1180,7 +1180,7 @@ function closeStation(){
         </div>
 
         <!-- SECTEURS / VILLAGES -->
-        
+        <div class="section"><div class="section-title">Où loger ? Les secteurs de la station</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">Ambiance, accès aux pistes et balades sans les skis : comparez les secteurs avant de réserver.</p><button type="button" onclick="switchTab('secteurs',document.getElementById('btnSecteurs'));window.scrollTo({top:document.getElementById('tabNavWrap').getBoundingClientRect().top+window.pageYOffset-80,behavior:'smooth'})" style="font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;background:#12365a;color:#fff;border:0;border-radius:8px;padding:10px 16px">Comparer les secteurs →</button></div>
 
         <!-- INFOS PRATIQUES -->
         <div class="section">
@@ -1394,7 +1394,7 @@ function closeStation(){
 
       </div>
 
-      
+      <div class="tab-content" id="tab-secteurs"><div class="section" data-secteurs><div class="section-title">Village, Belleville ou Les Saisies ?</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">La commune s'étend du Val Joly au col des Saisies.</p><div style="display:grid;gap:10px"><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">Hauteluce village <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· 1 150 m</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">Village fleuri et authentique avec église baroque, écomusée, commerces et navettes gratuites.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> Le charme et le calme</p></div><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">Belleville – Val Joly <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· Fond de vallée</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">Un vaste hameau au pied du col du Joly, d'où l'on accède au domaine des Contamines.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> Skier côté Contamines</p></div><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">Les Saisies <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· 1 650 m</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">La station d'altitude de la commune, sur l'Espace Diamant.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> Le ski aux pieds et le ski de fond</p></div></div><p style="font-size:.78rem;line-height:1.6;color:var(--text-mid);margin-top:10px"></p></div><div class="section"><div class="section-title">Sans les skis : paysages et balades</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid)">Une vallée préservée, très agréable à pied ou en raquettes.</p><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin:8px 0"><strong>Paysages :</strong> La vue sur le Mont-Blanc, les alpages et les chalets anciens.</p><ul style="padding-left:18px;margin:0"><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Le village</strong> : Église Saint-Jacques, ruelles, mazots et écomusée.</li><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Hameau de Belleville</strong> : La chapelle Sainte-Agathe et les greniers traditionnels.</li><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Sentiers de la vallée</strong> : Des parcours balisés en forêt ou en alpage, à pied ou en raquettes.</li></ul><p style="font-size:.72rem;line-height:1.5;color:var(--text-soft)">Les itinéraires d'hiver dépendent de la neige et de la météo : vérifiez leur ouverture auprès de l'office de tourisme.</p></div></div>
 
       <div class="tab-content" id="tab-domaine">
         <a href="../domaines/espace-diamant.html" class="domaine-box">
