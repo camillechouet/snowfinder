@@ -10285,5 +10285,323 @@
     }
    ]
   }
+ },
+ "Hinterglemm": {
+  "balades": {
+   "resume": "Au bout de la vallée, des expériences superbes sans les skis.",
+   "paysage": "Fond du Glemmtal (Talschluss), forêts et alpages.",
+   "liste": [
+    {
+     "nom": "Talschluss et Lindlingalm",
+     "texte": "Une promenade au bout de la vallée, ou le trajet en traîneau à chevaux, jusqu'à l'auberge."
+    },
+    {
+     "nom": "Passerelle et sentier des cimes",
+     "texte": "Environ 1 km dans les arbres depuis la Lindlingalm, avec une passerelle suspendue de 200 m ; selon ouverture."
+    },
+    {
+     "nom": "Les promenades de la vallée",
+     "texte": "Des chemins damés le long de l'eau, parmi 140 km de sentiers d'hiver annoncés."
+    },
+    {
+     "nom": "En télécabine à pied",
+     "texte": "Un billet piéton permet de monter sur les remontées autorisées."
+    }
+   ]
+  }
+ },
+ "Leogang": {
+  "titre": "Leogang centre ou Hütten ?",
+  "intro": "Un village plus paisible du Skicircus, face aux Leoganger Steinberge.",
+  "villages": [
+   {
+    "nom": "Leogang centre",
+    "alt": "environ 800 m",
+    "texte": "Le village et ses services.",
+    "pour": "Séjour calme et vie de village",
+    "cadre": "Large bassin face aux sommets rocheux.",
+    "acces": "Chemin d'hiver ou navette vers l'Asitzbahn."
+   },
+   {
+    "nom": "Hütten",
+    "alt": "au pied de l'Asitz",
+    "texte": "L'ancien village minier, au départ de l'Asitzbahn.",
+    "pour": "Skieurs qui veulent la télécabine à côté",
+    "pistes": "Au plus près de la télécabine ; piste de luge à proximité.",
+    "cadre": "Porte de la vallée de Schwarzleo."
+   }
+  ],
+  "balades": {
+   "resume": "Très agréable sans les skis, avec des sentiers en altitude et en vallée.",
+   "paysage": "Vallée ouverte, Birnhorn et forêts.",
+   "liste": [
+    {
+     "nom": "Le Chemin blanc (Weisser Weg)",
+     "texte": "Environ 6 km faciles à moyens du centre à l'Asitzbahn ; il croise une piste, rester attentif."
+    },
+    {
+     "nom": "Vallée de Schwarzleo",
+     "texte": "Une balade romantique et très enneigée depuis le parking de l'Asitzbahn."
+    },
+    {
+     "nom": "Sentier de l'Asitz",
+     "texte": "Monter en télécabine puis marcher face au panorama."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Environ 4 km à l'Asitz, avec soirées éclairées."
+    }
+   ]
+  }
+ },
+ "Schruns": {
+  "titre": "Schruns centre ou Tschagguns ?",
+  "intro": "Le bourg principal du Montafon, au pied du Hochjoch.",
+  "villages": [
+   {
+    "nom": "Schruns",
+    "alt": "environ 700 m",
+    "texte": "Un vrai bourg avec commerces et deux accès au Hochjoch.",
+    "pour": "Non-skieurs et séjour animé",
+    "pistes": "Certains hébergements sont à quelques dizaines de mètres de la Zamangbahn ou sur la descente en vallée.",
+    "services": "Commerces, restaurants, piscine Alpenbad à proximité.",
+    "acces": "Zamangbahn et Hochjochbahn."
+   },
+   {
+    "nom": "Tschagguns",
+    "alt": "en face de Schruns",
+    "texte": "Un centre de village plus tranquille.",
+    "pour": "Calme et balades",
+    "acces": "Bus devant certains hôtels ; remontées à quelques minutes."
+   }
+  ],
+  "balades": {
+   "resume": "De nombreux chemins d'hiver au départ du bourg.",
+   "paysage": "Vallée du Montafon et sommets du Verwall et du Rätikon.",
+   "liste": [
+    {
+     "nom": "De Schruns à Tschagguns",
+     "texte": "Une promenade d'environ 5 km, une heure de marche."
+    },
+    {
+     "nom": "Cloître de Gauenstein",
+     "texte": "Une balade d'environ 6 km."
+    },
+    {
+     "nom": "Au bord de l'Ill",
+     "texte": "Un chemin le long de la rivière entre les villages."
+    },
+    {
+     "nom": "Terrasse du Kapell",
+     "texte": "Vue sur de très nombreux sommets depuis le haut des télécabines, selon l'accès piéton."
+    }
+   ]
+  }
+ },
+ "St. Gallenkirch": {
+  "titre": "Village, Gortipohl ou Garfrescha ?",
+  "intro": "Au centre de Silvretta Montafon, avec accès aux deux versants.",
+  "villages": [
+   {
+    "nom": "St. Gallenkirch village",
+    "alt": "environ 880 m",
+    "texte": "Le village avec les télécabines Valisera et Grasjoch.",
+    "pour": "Skieurs qui veulent tout le domaine",
+    "pistes": "Remontées à pied ou en ski-bus selon l'adresse.",
+    "acces": "Seul village du Montafon avec accès pratique aux deux côtés."
+   },
+   {
+    "nom": "Gortipohl",
+    "alt": "à côté, le long de l'Ill",
+    "texte": "Un hameau plus calme, près de la Garfreschabahn.",
+    "pour": "Familles et tranquillité",
+    "acces": "Ski-bus ou chemin d'hiver vers St. Gallenkirch."
+   },
+   {
+    "nom": "Garfrescha",
+    "alt": "environ 1 500 m",
+    "texte": "Un replat au bord de la piste, au-dessus du village.",
+    "pour": "Ski aux pieds et nuits au calme",
+    "pistes": "Hébergement directement sur la piste.",
+    "acces": "En hiver, uniquement par le télésiège pour l'hôtel du site."
+   }
+  ],
+  "balades": {
+   "resume": "Des balades douces dans la vallée et une grande luge.",
+   "paysage": "Vallée verte l'été, très hivernale, entre Nova et Hochjoch.",
+   "liste": [
+    {
+     "nom": "Chemin de l'Ill vers Gortipohl",
+     "texte": "Environ 3 km à plat sur chemin damé, une heure."
+    },
+    {
+     "nom": "Luge de Garfrescha",
+     "texte": "Une longue piste naturelle de 5,5 km, avec soirées éclairées."
+    },
+    {
+     "nom": "Sentiers d'altitude",
+     "texte": "Des chemins d'hiver balisés dans le domaine Silvretta Montafon."
+    }
+   ]
+  }
+ },
+ "Aletsch Arena": {
+  "titre": "Riederalp, Bettmeralp ou Fiescheralp ?",
+  "intro": "Trois villages sans voitures sur un balcon valaisan, accessibles en téléphérique.",
+  "villages": [
+   {
+    "nom": "Bettmeralp",
+    "alt": "environ 1 950 m",
+    "texte": "Un village de montagne très familial.",
+    "pour": "Familles et vie de village",
+    "pistes": "Ski aux pieds possible : on pose les skis jusque devant l'épicerie.",
+    "services": "Commerces et services pour le séjour."
+   },
+   {
+    "nom": "Riederalp",
+    "alt": "environ 1 925 m",
+    "texte": "Un village paisible, idéal pour débuter.",
+    "pour": "Débutants et amateurs de nature",
+    "pistes": "Logements proches des pistes."
+   },
+   {
+    "nom": "Fiescheralp",
+    "alt": "plus haut côté Fiesch",
+    "texte": "Le troisième village du plateau.",
+    "pour": "Ski et neige d'altitude",
+    "pistes": "Logements au contact du domaine.",
+    "acces": "Téléphérique depuis Fiesch."
+   }
+  ],
+  "balades": {
+   "resume": "Exceptionnel sans les skis : air pur, silence et vue sur le grand glacier.",
+   "paysage": "Plateau face au glacier d'Aletsch (UNESCO) et aux sommets valaisans.",
+   "liste": [
+    {
+     "nom": "Sentiers d'hiver",
+     "texte": "Environ 70 km de chemins annoncés entre les villages et les points de vue."
+    },
+    {
+     "nom": "Points de vue sur le glacier",
+     "texte": "Monter en télécabine pour admirer le plus grand glacier des Alpes."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des itinéraires dans la neige, à l'écart du trafic."
+    },
+    {
+     "nom": "Villages sans voitures",
+     "texte": "Flâner tranquillement, une vraie pause avec des enfants."
+    }
+   ]
+  }
+ },
+ "Mürren": {
+  "titre": "Mürren ou Gimmelwald ?",
+  "intro": "Deux villages sans voitures face à l'Eiger, au Mönch et à la Jungfrau.",
+  "villages": [
+   {
+    "nom": "Mürren",
+    "alt": "environ 1 640 m",
+    "texte": "Un village de chalets en balcon, où tout se fait à pied.",
+    "pour": "Charme alpin et panorama",
+    "services": "Hôtels, restaurants, centre sportif.",
+    "acces": "Train via Grütschalp ou téléphérique depuis Stechelberg."
+   },
+   {
+    "nom": "Gimmelwald",
+    "alt": "en contrebas",
+    "texte": "Un tout petit village agricole, très paisible.",
+    "pour": "Calme absolu et authenticité",
+    "cadre": "Pentes et falaises de la vallée de Lauterbrunnen.",
+    "acces": "Téléphérique vers Mürren et Stechelberg."
+   }
+  ],
+  "balades": {
+   "resume": "Un des plus beaux endroits pour ne pas skier.",
+   "paysage": "Balcon au-dessus de la vallée de Lauterbrunnen.",
+   "liste": [
+    {
+     "nom": "De Grütschalp à Mürren",
+     "texte": "Une large piste d'hiver via Winteregg, le long du train, avec vue presque continue."
+    },
+    {
+     "nom": "Allmendhubel",
+     "texte": "Monter en funiculaire depuis le village pour marcher et profiter de la vue."
+    },
+    {
+     "nom": "Vers Gimmelwald",
+     "texte": "Une descente à pied vers le village voisin, retour en téléphérique ; se renseigner sur l'enneigement."
+    },
+    {
+     "nom": "Schilthorn",
+     "texte": "En téléphérique via Birg jusqu'au sommet panoramique."
+    }
+   ]
+  }
+ },
+ "Glacier du Stubai": {
+  "titre": "Neustift ou Fulpmes ?",
+  "intro": "Le glacier est au fond de la vallée : on loge dans les villages et on monte en ski-bus.",
+  "villages": [
+   {
+    "nom": "Neustift im Stubaital",
+    "alt": "à environ 20 minutes du glacier",
+    "texte": "Le village principal le plus proche.",
+    "pour": "Skieurs du glacier",
+    "services": "Hôtels, appartements, restaurants et bars.",
+    "acces": "Ski-bus gratuit pour les détenteurs d'un forfait."
+   },
+   {
+    "nom": "Fulpmes",
+    "alt": "plus bas dans la vallée",
+    "texte": "Un bourg au pied du domaine de Schlick 2000.",
+    "pour": "Familles et visites d'Innsbruck",
+    "services": "Centre de loisirs avec piscines.",
+    "acces": "Tramway vers Innsbruck, bus vers le glacier."
+   }
+  ],
+  "balades": {
+   "resume": "De belles sorties sans skis, jusqu'à plus de 3 000 m.",
+   "paysage": "Vallée du Stubai, glacier et sommets.",
+   "liste": [
+    {
+     "nom": "Plateforme Top of Tyrol",
+     "texte": "À 3 210 m, une vue immense, avec un billet piéton."
+    },
+    {
+     "nom": "Grotte de glace",
+     "texte": "Une visite au cœur du glacier, selon ouverture."
+    },
+    {
+     "nom": "Sentiers d'hiver de la vallée",
+     "texte": "Plus de 80 km de chemins annoncés."
+    },
+    {
+     "nom": "Elfer à Neustift",
+     "texte": "Une seconde montagne, boisée, aux portes du village."
+    }
+   ]
+  }
+ },
+ "Fieberbrunn": {
+  "balades": {
+   "resume": "Un village tyrolien vivant, avec de jolies marches d'hiver.",
+   "paysage": "Kitzbüheler Alpen, forêts, alpages et Wildseeloder.",
+   "liste": [
+    {
+     "nom": "Vers le lac Lauchsee",
+     "texte": "Une promenade tranquille depuis le centre, par la forêt."
+    },
+    {
+     "nom": "Jusqu'aux Streuböden",
+     "texte": "Environ 6 km et 2 h en montée vers les auberges du domaine ; traverser la piste avec prudence."
+    },
+    {
+     "nom": "Pause en auberge",
+     "texte": "Streuböden Alm et Wildalpgatterl au fil du parcours."
+    }
+   ]
+  }
  }
 }
