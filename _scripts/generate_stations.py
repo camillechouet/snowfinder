@@ -3363,9 +3363,7 @@ def render_saison_html(s):
         liens = ' et '.join(f'<a href="{u}" target="_blank" rel="noopener nofollow" style="color:var(--blue-mid)">{n}</a>' for n, u in data.get('sources', []))
         note = f" {info['note']}" if info.get('note') else ''
         date_html = (f'<p style="font-size:.88rem;line-height:1.7;color:var(--text-mid)">Ouverture annoncée pour la saison {data["saison"]} : '
-                     f'<strong>{fr(info["date"])}</strong>, sous réserve de l\'enneigement.{note}</p>'
-                     f'<p style="font-size:.7rem;color:var(--text-light);margin-top:6px;line-height:1.5">Date concordante chez {liens}, '
-                     f'relevée le {fr(data["releve"], False)}. Confirme-la auprès de la station avant de partir.</p>')
+                     f'<strong>{fr(info["date"])}</strong>, sous réserve de l\'enneigement.{note}</p>')
     from html import escape as _esc
     nom = _esc(s['name'], quote=True)
     cache = '' if date_html else ';display:none'
