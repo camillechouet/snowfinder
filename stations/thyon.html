@@ -566,9 +566,9 @@
     .sf-bn-home-circle{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--blue-dark),var(--blue-mid));display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:0 6px 18px rgba(26,90,138,.4);border:3px solid var(--white)}
   </style>
 <!-- Google tag (gtag.js) -->
-<script src="/consent.js"></script>
-
-<!--sf-i18n--><link rel="alternate" hreflang="fr" href="https://snowfinder.fr/stations/thyon.html"><link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/stations/thyon.html"><link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/stations/thyon.html"><!--/sf-i18n--></head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S0C748Y0DX"></script>
+<script>try{if(localStorage.getItem("sf_cookie_consent")==="refused")window["ga-disable-G-S0C748Y0DX"]=true;}catch(e){}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-S0C748Y0DX");</script>
+</head>
 <body>
 <canvas id="snowCanvas"></canvas>
 <script>
@@ -1381,7 +1381,33 @@ function closeStation(){
 
       </div>
 
-      <div class="tab-content" id="tab-secteurs"><div class="section" data-secteurs><div class="section-title">Thyon 2000 ou Les Collons : que choisir ?</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">Deux bases à des altitudes différentes.</p><div style="display:grid;gap:10px"><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">Thyon 2000 <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· environ 2 100 m</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">La station d'altitude, compacte, avec des logements au bord des pistes.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> Skis aux pieds, skier beaucoup</p></div><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">Les Collons <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· environ 1 800 à 1 950 m</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">Ambiance plus village, avec des chalets étagés dans la forêt et une patinoire. Des navettes gratuites montent vers les pistes.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> Familles, calme, plus d'espace</p></div></div><p style="font-size:.78rem;line-height:1.6;color:var(--text-mid);margin-top:10px"></p></div><div class="section"><div class="section-title">Sans les skis : paysages et balades</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid)">Des sentiers balisés à pied ou en raquettes, depuis Les Collons et Thyon 2000.</p><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin:8px 0"><strong>Paysages :</strong> Forêts et vue sur les grands sommets valaisans, dont la Dent Blanche et le Cervin.</p><ul style="padding-left:18px;margin:0"><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Sentier didactique de la forêt de l'Ours</strong> : Une boucle familiale d'environ 1 h 20 entre 1 800 et 1 900 m, avec des panneaux ludiques sur la faune.</li><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Balade des Chottes</strong> : Environ 1 h jusqu'au restaurant des Chottes, au cœur du domaine skiable.</li><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Ancien bisse de Chervé</strong> : Un parcours panoramique au départ de Thyon 2000, selon l'enneigement.</li></ul><p style="font-size:.72rem;line-height:1.5;color:var(--text-soft)">Les itinéraires d'hiver dépendent de la neige et de la météo : vérifiez leur ouverture auprès de l'office de tourisme.</p></div></div>
+      <div class="tab-content" id="tab-secteurs"><style>
+.sfs-intro{font-size:.84rem;line-height:1.6;color:#5c4a35;margin-bottom:12px}
+.sfs-grille{display:grid;gap:12px}
+.sfs-carte{background:#fff;border:1px solid #eddcbf;border-left:5px solid #1a5a8a;border-radius:14px;padding:13px 14px;box-shadow:0 3px 12px rgba(90,60,30,.07)}
+.sfs-tete{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;justify-content:space-between}
+.sfs-nom{font-family:"DM Serif Display",serif;font-size:1.08rem;line-height:1.25;color:#2a1f14}
+.sfs-alt{font-size:.68rem;font-weight:700;color:#1a5a8a;background:#e8f3fb;border-radius:20px;padding:3px 9px}
+.sfs-pour{margin-top:8px;font-size:.76rem;line-height:1.45;color:#6b4a24;background:#f7efe2;border-radius:9px;padding:6px 10px}
+.sfs-texte{font-size:.81rem;line-height:1.6;color:#5c4a35;margin-top:8px}
+.sfs-plus{margin-top:10px;border-top:1px solid #f1e6d3}
+.sfs-plus summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:10px 0 1px;font-size:.78rem;font-weight:700;color:#1a5a8a}
+.sfs-plus summary::-webkit-details-marker{display:none}
+.sfs-plus summary::after{content:"+";font-size:1.15rem;line-height:1}
+.sfs-plus[open] summary::after{content:"−"}
+.sfs-plus ul{list-style:none;padding:0;margin:8px 0 0}
+.sfs-plus li{display:flex;gap:10px;margin-top:9px;font-size:.78rem;line-height:1.5;color:#5c4a35}
+.sfs-ico{flex:0 0 30px;height:30px;border-radius:9px;background:#e8f3fb;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.sfs-lib{display:block;font-size:.64rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8a7060}
+.sfs-paysage{background:linear-gradient(135deg,#e8f3fb,#f4f9fd);border-radius:12px;padding:11px 13px;font-size:.8rem;line-height:1.55;color:#33506a}
+.sfs-balades{list-style:none;padding:0;margin:6px 0 0}
+.sfs-balades li{position:relative;padding:11px 0 11px 18px;border-bottom:1px solid #f1e6d3;font-size:.79rem;line-height:1.55;color:#5c4a35}
+.sfs-balades li:last-child{border-bottom:0}
+.sfs-balades li::before{content:"";position:absolute;left:1px;top:17px;width:8px;height:8px;border-radius:50%;background:#c49a6c}
+.sfs-balades strong{display:block;color:#2a1f14;font-size:.83rem}
+.sfs-balades span{display:block}
+.sfs-note{font-size:.72rem;line-height:1.5;color:#8a7060;margin-top:10px}
+</style><div class="section" data-secteurs><div class="section-title">Thyon 2000 ou Les Collons : que choisir ?</div><p class="sfs-intro">Deux bases à des altitudes différentes.</p><div class="sfs-grille"><div class="sfs-carte" style="border-left-color:#1a5a8a"><div class="sfs-tete"><div class="sfs-nom">Thyon 2000</div><span class="sfs-alt">environ 2 100 m</span></div><div class="sfs-pour"><strong>Pour qui :</strong> Skis aux pieds, skier beaucoup</div><p class="sfs-texte">La station d'altitude, compacte, avec des logements au bord des pistes.</p></div><div class="sfs-carte" style="border-left-color:#c49a6c"><div class="sfs-tete"><div class="sfs-nom">Les Collons</div><span class="sfs-alt">environ 1 800 à 1 950 m</span></div><div class="sfs-pour"><strong>Pour qui :</strong> Familles, calme, plus d'espace</div><p class="sfs-texte">Ambiance plus village, avec des chalets étagés dans la forêt et une patinoire. Des navettes gratuites montent vers les pistes.</p></div></div></div><div class="section"><div class="section-title">Sans les skis : paysages et balades</div><p class="sfs-intro">Des sentiers balisés à pied ou en raquettes, depuis Les Collons et Thyon 2000.</p><div class="sfs-paysage"><span class="sfs-lib">🏔️ Paysages</span>Forêts et vue sur les grands sommets valaisans, dont la Dent Blanche et le Cervin.</div><ul class="sfs-balades"><li><strong>Sentier didactique de la forêt de l'Ours</strong><span>Une boucle familiale d'environ 1 h 20 entre 1 800 et 1 900 m, avec des panneaux ludiques sur la faune.</span></li><li><strong>Balade des Chottes</strong><span>Environ 1 h jusqu'au restaurant des Chottes, au cœur du domaine skiable.</span></li><li><strong>Ancien bisse de Chervé</strong><span>Un parcours panoramique au départ de Thyon 2000, selon l'enneigement.</span></li></ul><p class="sfs-note">Les itinéraires d'hiver dépendent de la neige et de la météo : vérifiez leur ouverture auprès de l'office de tourisme.</p></div></div>
 
       <div class="tab-content" id="tab-domaine">
         <a href="../domaines/4-vallees.html" class="domaine-box">
@@ -1842,14 +1868,12 @@ document.addEventListener('keydown', function(e){
 </script>
 
 <nav class="sf-bottomnav">
-  <a href="../actus-bons-plans.html" class="sf-bn-item" title="Actus &amp; bons plans">📰</a>
+  <a href="../recherche.html" class="sf-bn-item" title="Trouver ma station">🔍</a>
   <a href="../enneigement.html" class="sf-bn-item" title="Météo & enneigement">❄️</a>
-  <a href="../index.html" class="sf-bn-item sf-bn-home" title="Trouver ma station"><span class="sf-bn-home-circle">🔍</span></a>
+  <a href="../index.html" class="sf-bn-item sf-bn-home" title="Accueil"><span class="sf-bn-home-circle">🏡</span></a>
   <a href="../tinder.html" class="sf-bn-item" title="Tinder du ski">💕</a>
   <a href="../hebergement.html" class="sf-bn-item" title="Hébergement">🛏️</a>
 </nav>
 
-<script src="/offres.js" defer></script>
-<script src="/sf-nav-pc.js" defer></script>
-<!--sf-lang--><a class="sf-lang-switch" href="/en/stations/thyon.html" hreflang="en" lang="en" rel="alternate">🇬🇧 English</a><style>.sf-lang-switch{position:fixed;left:10px;bottom:76px;z-index:900;background:rgba(255,255,255,.94);color:#1d4f7a;border:1px solid #d6dde4;border-radius:20px;padding:6px 12px;font:600 .74rem/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.15)}.sf-lang-switch:hover{background:#fff}</style><!--/sf-lang--></body>
+</body>
 </html>
