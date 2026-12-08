@@ -7215,5 +7215,213 @@
     }
    ]
   }
+ },
+ "La Féclaz": {
+  "balades": {
+   "resume": "Une station très agréable pour marcher, avec de nombreux chemins damés ou balisés.",
+   "paysage": "Plateau et forêts du massif des Bauges, vues depuis les crêtes.",
+   "liste": [
+    {
+     "nom": "Télésiège de l'Orionde en piéton",
+     "texte": "Accès au belvédère, avec des départs piétons à heures fixes."
+    },
+    {
+     "nom": "Boucle de Glaise",
+     "texte": "Piste piétonne damée dans les alpages, quand la station est ouverte."
+    },
+    {
+     "nom": "Balades nocturnes en raquettes",
+     "texte": "Des sorties accompagnées avec en-cas du terroir."
+    }
+   ]
+  }
+ },
+ "Bellevaux-Hirmentaz": {
+  "titre": "Bellevaux ou Hirmentaz ?",
+  "intro": "Un village traditionnel de la vallée du Brevon et un front de neige familial à Hirmentaz.",
+  "villages": [
+   {
+    "nom": "Bellevaux village et hameaux",
+    "alt": "environ 900 à 1 100 m",
+    "texte": "Un bourg authentique et des hameaux aux fermes et chalets de bois et de pierre.",
+    "pour": "La vie de village et la nature",
+    "cadre": "Vallée du Brevon.",
+    "acces": "Voiture pratique pour rejoindre les pistes."
+   },
+   {
+    "nom": "Hirmentaz",
+    "alt": "secteur station",
+    "texte": "Le front de neige, dans une montagne douce et familiale.",
+    "pour": "Skier en famille",
+    "pistes": "Au plus près du domaine ; distance à vérifier selon l'adresse.",
+    "cadre": "Panorama vers le Léman depuis les crêtes."
+   }
+  ],
+  "balades": {
+   "resume": "Lac, forêts et raquettes.",
+   "paysage": "Lac de Vallon et sommets du Chablais.",
+   "liste": [
+    {
+     "nom": "Lac de Vallon",
+     "texte": "Itinéraire raquettes d'environ 5 km, avec la chapelle Saint-Bruno sur les rives."
+    },
+    {
+     "nom": "Plan des Rasses",
+     "texte": "Un parcours d'environ 4 km au dénivelé modéré."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "Des balades en raquettes à Hirmentaz ou à La Chèvrerie."
+    }
+   ]
+  }
+ },
+ "Les Aillons-Margeriaz": {
+  "titre": "Au village ou à Margériaz 1400 ?",
+  "intro": "Une station-village des Bauges, avec son village authentique et son domaine d'altitude.",
+  "villages": [
+   {
+    "nom": "Le village (Aillons 1000)",
+    "alt": "environ 1 000 m",
+    "texte": "Un village typique des Bauges, avec ses produits du terroir.",
+    "pour": "L'authenticité et le calme",
+    "pistes": "Le ski alpin se pratique à Margériaz, à une dizaine de minutes en voiture ou par la navette d'hiver.",
+    "cadre": "Cœur du parc des Bauges."
+   },
+   {
+    "nom": "Margériaz 1400",
+    "alt": "1 400 m",
+    "texte": "Le secteur des pistes, ludique et familial.",
+    "pour": "Skier, luger, glisser autrement",
+    "pistes": "Au contact du domaine alpin.",
+    "cadre": "Larges pistes entre les sapins et vue sur les massifs.",
+    "services": "Location, restaurants, terrasses."
+   }
+  ],
+  "balades": {
+   "resume": "Beaucoup d'activités accessibles sans ski alpin.",
+   "paysage": "Massif des Bauges, Géoparc reconnu par l'UNESCO.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Des itinéraires et des sorties à thème."
+    },
+    {
+     "nom": "Espace luge à Margériaz",
+     "texte": "Une piste sécurisée et gratuite."
+    },
+    {
+     "nom": "Espace nordique",
+     "texte": "Marche nordique et ski de fond."
+    }
+   ]
+  }
+ },
+ "Ceillac-en-Queyras": {
+  "balades": {
+   "resume": "Un village posé sur un vaste plateau, idéal pour la neige en douceur.",
+   "paysage": "Mélèzes, cascades de glace et sommets du Queyras.",
+   "liste": [
+    {
+     "nom": "Les balcons de Ceillac",
+     "texte": "Raquettes en sous-bois puis en balcon, avec vue sur le village."
+    },
+    {
+     "nom": "Lac Miroir",
+     "texte": "Sortie encadrée en raquettes ; en autonomie, c'est une vraie randonnée de montagne."
+    },
+    {
+     "nom": "Télésiège piéton",
+     "texte": "Pour prendre de l'altitude et profiter de la vue, selon l'ouverture."
+    }
+   ]
+  }
+ },
+ "Roubion-Les Buisses": {
+  "titre": "Le village de Roubion ou la station des Buisses ?",
+  "intro": "Un village perché médiéval et une petite station familiale.",
+  "villages": [
+   {
+    "nom": "Le village de Roubion",
+    "alt": "1 336 m",
+    "texte": "Un nid d'aigle aux ruelles pavées, maisons de pierre et vestiges de remparts.",
+    "pour": "Le charme du patrimoine",
+    "cadre": "Vue sur la vallée et le Mercantour.",
+    "acces": "Le cœur du village se parcourt à pied."
+   },
+   {
+    "nom": "Les Buisses",
+    "alt": "secteur station",
+    "texte": "La station familiale, avec ski, luge et activités.",
+    "pour": "Skier en famille",
+    "pistes": "Au plus près des pistes ; à vérifier selon l'adresse.",
+    "services": "Luge, restauration, activités d'hiver."
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes entre mélèzes et crêtes.",
+   "paysage": "Mercantour, mont Mounier et vallée de la Tinée.",
+   "liste": [
+    {
+     "nom": "Depuis la station ou le col de la Couillole",
+     "texte": "Plusieurs circuits raquettes."
+    },
+    {
+     "nom": "Crêtes du Countent",
+     "texte": "Pour les marcheurs plus sportifs, avec de grands panoramas."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une piste en accès libre."
+    }
+   ]
+  }
+ },
+ "La Colmiane": {
+  "titre": "La Colmiane ou les villages du Valdeblore ?",
+  "intro": "La station et, juste à côté, des villages de montagne au caractère affirmé.",
+  "villages": [
+   {
+    "nom": "La Colmiane",
+    "alt": "environ 1 500 m",
+    "texte": "La station familiale entre Tinée et Vésubie.",
+    "pour": "Skier au plus près",
+    "pistes": "Au contact du domaine.",
+    "cadre": "Forêts de mélèzes.",
+    "services": "Luge, tyrolienne, activités selon l'ouverture."
+   },
+   {
+    "nom": "Saint-Dalmas",
+    "alt": "environ 1 300 m",
+    "texte": "Un vieux village sur son plateau, qui garde des vestiges d'enceinte.",
+    "pour": "Le patrimoine et le calme",
+    "acces": "Voiture pratique."
+   },
+   {
+    "nom": "La Roche et La Bolline",
+    "alt": "plus bas dans le Valdeblore",
+    "texte": "Des villages de montagne aux ruelles anciennes.",
+    "pour": "La vie locale",
+    "acces": "Voiture pratique."
+   }
+  ],
+  "balades": {
+   "resume": "La montagne se découvre à pied, en raquettes ou en télésiège.",
+   "paysage": "Parc du Mercantour et vallée du Valdeblore.",
+   "liste": [
+    {
+     "nom": "Itinéraires sécurisés",
+     "texte": "Des parcours pour la raquette et le ski de randonnée sur le domaine."
+    },
+    {
+     "nom": "Télésiège piéton",
+     "texte": "Pour la vue, sans skier."
+    },
+    {
+     "nom": "Espace luge",
+     "texte": "En accès libre."
+    }
+   ]
+  }
  }
 }
