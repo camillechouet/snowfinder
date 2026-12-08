@@ -1333,5 +1333,534 @@
    }
   ],
   "apropos": ""
+ },
+ "Megève": {
+  "titre": "Centre, Rochebrune, Mont d'Arbois ou Jaillet : où loger ?",
+  "intro": "À Megève, les quartiers donnent accès à des versants différents : le choix compte vraiment.",
+  "villages": [
+   {
+    "nom": "Centre du village",
+    "alt": "environ 1 100 m",
+    "texte": "Rues piétonnes, église, commerces et restaurants, avec des remontées accessibles à pied depuis beaucoup d'adresses.",
+    "pour": "Tout faire sans voiture"
+   },
+   {
+    "nom": "Rochebrune",
+    "alt": "près du centre",
+    "texte": "Plus calme et résidentiel, au pied du téléphérique de Rochebrune.",
+    "pour": "Skier en restant près du village"
+   },
+   {
+    "nom": "Mont d'Arbois",
+    "alt": "sur les hauteurs",
+    "texte": "Le quartier le plus huppé, face au Mont-Blanc, avec la liaison vers Saint-Gervais. Plus loin des commerces.",
+    "pour": "Panorama, calme, budget élevé"
+   },
+   {
+    "nom": "Le Jaillet",
+    "alt": "versant opposé",
+    "texte": "Versant tranquille vers Combloux, aux pentes douces. Il n'est pas relié skis aux pieds à Rochebrune ni au Mont d'Arbois.",
+    "pour": "Familles, débutants, vue Mont-Blanc"
+   },
+   {
+    "nom": "Côte 2000",
+    "alt": "à l'écart, en altitude",
+    "texte": "Secteur de ski excentré.",
+    "pour": "Skieurs plus que promeneurs"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Très favorable aux non-skieurs : des sentiers d'hiver balisés, dont certains damés et praticables à pied.",
+   "paysage": "Forêts, hameaux, alpages et vues sur le Mont-Blanc et les Aravis.",
+   "liste": [
+    {
+     "nom": "Chemin de Lady les Granges",
+     "texte": "itinéraire d'hiver facile, environ 5,6 km et 1 h 30."
+    },
+    {
+     "nom": "Boucle du Mont d'Arbois (Pettoreaux)",
+     "texte": "un des itinéraires d'hiver proposés par l'office de tourisme."
+    },
+    {
+     "nom": "Domaine de la Livraz",
+     "texte": "des kilomètres de randonnée à pied en hiver sur le site nordique."
+    },
+    {
+     "nom": "Lac Javen et chemin du Calvaire",
+     "texte": "d'autres promenades citées par la station."
+    },
+    {
+     "nom": "Au village",
+     "texte": "patinoires et rues piétonnes."
+    }
+   ]
+  }
+ },
+ "Saint-Gervais": {
+  "titre": "Le bourg, Le Fayet, Le Bettex ou Saint-Nicolas-de-Véroce ?",
+  "intro": "Saint-Gervais réunit des lieux très différents, de la vallée aux pistes.",
+  "villages": [
+   {
+    "nom": "Saint-Gervais (le bourg)",
+    "alt": "au centre",
+    "texte": "La petite ville : commerces, restaurants et vie à l'année.",
+    "pour": "Ambiance de ville de montagne"
+   },
+   {
+    "nom": "Le Fayet",
+    "alt": "environ 580 m",
+    "texte": "En fond de vallée : gare SNCF, thermes, départ du Tramway du Mont-Blanc et télécabine vers le bourg.",
+    "pour": "Venir en train, bien-être"
+   },
+   {
+    "nom": "Le Bettex",
+    "alt": "environ 1 400 m",
+    "texte": "Front de neige face au massif du Mont-Blanc.",
+    "pour": "Être près des pistes"
+   },
+   {
+    "nom": "Saint-Nicolas-de-Véroce",
+    "alt": "village en hauteur",
+    "texte": "Village plus à l'écart, connu pour son église baroque.",
+    "pour": "Calme et patrimoine"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Une très bonne destination pour un non-skieur : train à crémaillère, thermes et promenades.",
+   "paysage": "Massif du Mont-Blanc, glacier de Bionnassay, vallée du Bonnant.",
+   "liste": [
+    {
+     "nom": "Tramway du Mont-Blanc",
+     "texte": "il emmène les piétons en hiver jusqu'au plateau de Bellevue (1 800 m). Réservation et horaires à vérifier."
+    },
+    {
+     "nom": "Du Bettex au plateau de la Croix",
+     "texte": "promenade en balcon face au Mont-Blanc, accessible à pied l'hiver et adaptée aux familles."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "itinéraires balisés, notamment autour du Bettex et du Mont d'Arbois."
+    },
+    {
+     "nom": "Thermes",
+     "texte": "au Fayet, pour une demi-journée au chaud."
+    }
+   ]
+  }
+ },
+ "Combloux": {
+  "balades": {
+   "resume": "Un village calme face au Mont-Blanc. Attention : plusieurs balades mises en avant sont plutôt des balades sans neige.",
+   "paysage": "Mont-Blanc, chaîne des Aravis et des Fiz.",
+   "liste": [
+    {
+     "nom": "Boucle du patrimoine",
+     "texte": "départ de l'office de tourisme : vieilles fermes, église baroque, plan d'eau. Annoncée ouverte toute l'année."
+    },
+    {
+     "nom": "Balade panoramique du Haut-Combloux",
+     "texte": "belle vue, mais le sentier n'est pas déneigé en hiver."
+    },
+    {
+     "nom": "Plan d'eau biotope",
+     "texte": "la balade « 100 % bio » est annoncée accessible hors période enneigée, de mai à mi-novembre."
+    }
+   ]
+  }
+ },
+ "Les Contamines-Montjoie": {
+  "balades": {
+   "resume": "Un fond de vallée paisible, avec une promenade d'hiver presque plate : idéal pour qui ne skie pas.",
+   "paysage": "Torrent du Bonnant, forêt, hameaux et église baroque au pied du massif.",
+   "liste": [
+    {
+     "nom": "Du village à Notre-Dame de la Gorge",
+     "texte": "très facile, environ 2 h 30 aller-retour le long du Bonnant ; bonnes chaussures de neige, raquettes non indispensables."
+    },
+    {
+     "nom": "Hameaux et domaine nordique",
+     "texte": "la promenade longe le parc de loisirs du Pontet et le site nordique."
+    },
+    {
+     "nom": "Raquettes et chiens de traîneau",
+     "texte": "des itinéraires balisés et des sorties encadrées."
+    }
+   ]
+  }
+ },
+ "Morzine": {
+  "titre": "Centre, Les Prodains ou vallée de la Manche : où loger ?",
+  "intro": "Morzine est une petite ville de montagne étendue : selon l'adresse, on ne vit pas le même séjour.",
+  "villages": [
+   {
+    "nom": "Le centre",
+    "alt": "environ 1 000 m",
+    "texte": "Commerces, restaurants, télécabine du Pléney depuis le village et accès à Super-Morzine.",
+    "pour": "Animation et tout à pied"
+   },
+   {
+    "nom": "Les Prodains",
+    "alt": "au pied d'Avoriaz",
+    "texte": "Téléphérique direct vers Avoriaz, à l'écart du centre (navette).",
+    "pour": "Skieurs qui visent Avoriaz"
+   },
+   {
+    "nom": "Vallée de la Manche",
+    "alt": "au fond de la vallée",
+    "texte": "Secteur sauvage, avec torrent et forêt, sans l'animation du centre.",
+    "pour": "Calme et nature"
+   }
+  ],
+  "apropos": "Voisines : <a href=\"avoriaz.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Avoriaz</a>, station sans voitures, et <a href=\"les-gets.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Les Gets</a>.",
+  "balades": {
+   "resume": "Beaucoup à faire sans les skis, depuis le centre ou avec les remontées ouvertes aux piétons.",
+   "paysage": "Vallée de la Dranse, forêts, crêtes du Pléney, vallée de la Manche.",
+   "liste": [
+    {
+     "nom": "Parc des Dérêches et bords de la Dranse",
+     "texte": "deux balades sans difficulté depuis le centre."
+    },
+    {
+     "nom": "Vallée de la Manche",
+     "texte": "pour le silence, à pied ou en raquettes."
+    },
+    {
+     "nom": "Belvédère du Pléney",
+     "texte": "panorama à 360° avec table d'orientation, accessible par la télécabine."
+    },
+    {
+     "nom": "Forfait piéton",
+     "texte": "il donne accès à plusieurs remontées, dont le Pléney et Super-Morzine."
+    },
+    {
+     "nom": "Lac de Montriond",
+     "texte": "tout proche, un tour facile à faire selon l'enneigement."
+    }
+   ]
+  }
+ },
+ "Les Gets": {
+  "titre": "Village, Chavannes, Perrières ou Mont Chéry ?",
+  "intro": "Aux Gets, les deux versants qui encadrent le village n'ont pas la même ambiance.",
+  "villages": [
+   {
+    "nom": "Le village",
+    "alt": "environ 1 170 m",
+    "texte": "Commerces, restaurants et départ vers les deux versants.",
+    "pour": "Tout à pied"
+   },
+   {
+    "nom": "Les Chavannes",
+    "alt": "environ 1 480 m",
+    "texte": "Le versant le plus accessible, avec le lac des Écoles en contrebas.",
+    "pour": "Familles et débutants"
+   },
+   {
+    "nom": "Les Perrières",
+    "alt": "en bas des pistes",
+    "texte": "Luge sur rail et fromagerie (fruitière) à visiter.",
+    "pour": "Enfants"
+   },
+   {
+    "nom": "Mont Chéry",
+    "alt": "environ 1 535 m en haut de la télécabine",
+    "texte": "Versant plus calme, au ski plus technique, avec une vue sur le Mont-Blanc.",
+    "pour": "Bons skieurs et amateurs de tranquillité"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Très bien équipée pour les piétons : des sentiers d'hiver damés, accessibles sans raquettes.",
+   "paysage": "Alpages et forêts des deux versants, Mont-Blanc depuis le Mont Chéry.",
+   "liste": [
+    {
+     "nom": "Tour du lac des Écoles",
+     "texte": "petite boucle facile, adaptée aux familles."
+    },
+    {
+     "nom": "Sentiers des Chavannes",
+     "texte": "le versant le plus simple pour marcher avec des enfants."
+    },
+    {
+     "nom": "Le Bouchet (Mont Chéry)",
+     "texte": "4,5 km en descente depuis la télécabine, niveau difficile, à travers un hameau."
+    },
+    {
+     "nom": "Télécabines",
+     "texte": "les piétons peuvent monter aux Chavannes et au Mont Chéry."
+    },
+    {
+     "nom": "En plus",
+     "texte": "luge et chiens de traîneau."
+    }
+   ]
+  }
+ },
+ "Châtel": {
+  "titre": "Centre, Petit-Châtel, Linga ou Pré-la-Joux : où loger ?",
+  "intro": "Châtel est étirée : le quartier change beaucoup l'accès au ski. Des navettes relient les secteurs.",
+  "villages": [
+   {
+    "nom": "Le centre",
+    "alt": "environ 1 200 m",
+    "texte": "Commerces, restaurants, télécabine de Super-Châtel vers la Suisse.",
+    "pour": "Animation et tout à pied"
+   },
+   {
+    "nom": "Petit-Châtel et Vonnes",
+    "alt": "sur les hauteurs et près du lac",
+    "texte": "Plus calmes, avec de belles vues ; routes en pente pour Petit-Châtel.",
+    "pour": "Tranquillité"
+   },
+   {
+    "nom": "Le Linga",
+    "alt": "en amont du village",
+    "texte": "Près des remontées, secteur plus sportif, à l'écart des commerces.",
+    "pour": "Bons skieurs qui partent tôt"
+   },
+   {
+    "nom": "Pré-la-Joux",
+    "alt": "environ 6 km du village",
+    "texte": "Au départ de la liaison vers Avoriaz ; voiture ou navette utile.",
+    "pour": "Skieurs qui visent tout le domaine"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "De quoi marcher sans skier, avec des itinéraires faciles près du village.",
+   "paysage": "Vallée d'Abondance, lac de Vonnes, forêts et alpages jusqu'à la frontière suisse.",
+   "liste": [
+    {
+     "nom": "Balcon de Châtel",
+     "texte": "environ 2,5 km et 1 h, facile, vers le lac de Vonnes."
+    },
+    {
+     "nom": "Pas de Morgins",
+     "texte": "itinéraire très facile en forêt jusqu'au lac de Morgins, en Suisse."
+    },
+    {
+     "nom": "Boucle des Ramines",
+     "texte": "au départ de Vonnes, avec une boucle préparée pour les piétons."
+    },
+    {
+     "nom": "Remontées piétonnes",
+     "texte": "cinq remontées acceptent les piétons en hiver, dont la télécabine de Super-Châtel."
+    },
+    {
+     "nom": "À savoir",
+     "texte": "ces sentiers ferment en cas de risque d'avalanche élevé."
+    }
+   ]
+  }
+ },
+ "Avoriaz": {
+  "titre": "Quel quartier choisir à Avoriaz ?",
+  "intro": "Avoriaz est sans voitures : on se déplace à ski, à pied ou en traîneau. Les quartiers se distinguent par l'ambiance et l'accès.",
+  "villages": [
+   {
+    "nom": "Festival",
+    "alt": "cœur de station",
+    "texte": "Le centre.",
+    "pour": "Premier séjour"
+   },
+   {
+    "nom": "Snow",
+    "alt": "en station",
+    "texte": "Le quartier des bars et des sorties.",
+    "pour": "Ambiance du soir"
+   },
+   {
+    "nom": "Les Ruches",
+    "alt": "en station",
+    "texte": "Près du Village des Enfants.",
+    "pour": "Familles avec école de ski"
+   },
+   {
+    "nom": "Les Dromonts",
+    "alt": "quartier historique",
+    "texte": "Calme et architecture caractéristique.",
+    "pour": "Calme avec du cachet"
+   },
+   {
+    "nom": "Crozats et Hauts-Forts",
+    "alt": "en hauteur",
+    "texte": "Au calme, avec la vue.",
+    "pour": "Vue et tranquillité"
+   },
+   {
+    "nom": "Falaise et Amara",
+    "alt": "à l'entrée",
+    "texte": "Les plus proches des parkings.",
+    "pour": "Arrivée en voiture"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Dépaysant même sans skier, grâce à la station piétonne ; les promenades sont à choisir selon la neige.",
+   "paysage": "Plateau à environ 1 800 m, forêts, village des Lindarets.",
+   "liste": [
+    {
+     "nom": "Village des Lindarets",
+     "texte": "balade d'hiver d'environ 6,8 km, avec retour par télésiège (forfait piéton à acheter avant)."
+    },
+    {
+     "nom": "Départ de La Falaise",
+     "texte": "sentiers à pied et en raquettes près de l'espace nordique."
+    },
+    {
+     "nom": "Dans la station",
+     "texte": "calèches et traîneaux dans les rues enneigées."
+    },
+    {
+     "nom": "Au chaud",
+     "texte": "le centre aquatique Aquariaz."
+    }
+   ]
+  }
+ },
+ "Samoëns": {
+  "titre": "Le village, Vercland ou Samoëns 1600 ?",
+  "intro": "À Samoëns, le village est en bas et le ski en hauteur.",
+  "villages": [
+   {
+    "nom": "Samoëns village",
+    "alt": "environ 700 m",
+    "texte": "Un vrai village, avec commerces et vie locale.",
+    "pour": "Charme, non-skieurs"
+   },
+   {
+    "nom": "Vercland",
+    "alt": "près du village",
+    "texte": "Départ d'une télécabine vers le plateau des Saix.",
+    "pour": "Accéder vite aux pistes"
+   },
+   {
+    "nom": "Samoëns 1600",
+    "alt": "environ 1 600 m",
+    "texte": "Principal départ des pistes sur le plateau.",
+    "pour": "Priorité au ski"
+   }
+  ],
+  "apropos": "Même domaine : <a href=\"morillon.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Morillon</a>, <a href=\"les-carroz.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Les Carroz</a> et <a href=\"flaine.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Flaine</a>.",
+  "balades": {
+   "resume": "Un excellent choix pour un non-skieur, avec la vallée du Giffre et le cirque voisin.",
+   "paysage": "Cirque du Fer-à-Cheval (Grand Site de France), cascades gelées, hameaux anciens.",
+   "liste": [
+    {
+     "nom": "Cirque du Fer-à-Cheval",
+     "texte": "à Sixt, chemin damé en hiver, praticable sans raquettes ; accès selon la météo et le risque d'avalanche."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "circuits balisés depuis le village ou Samoëns 1600."
+    },
+    {
+     "nom": "Télécabines",
+     "texte": "un pass piéton permet de monter sans skier."
+    }
+   ]
+  }
+ },
+ "Les Carroz": {
+  "balades": {
+   "resume": "Village sur un plateau ensoleillé, avec des itinéraires en forêt pour qui ne skie pas.",
+   "paysage": "Forêt d'épicéas, Aravis et vallée de l'Arve, vue sur la Pointe Percée depuis les Molliets.",
+   "liste": [
+    {
+     "nom": "Plaine des Molliets",
+     "texte": "itinéraire damé à pied ou en raquettes, au départ du parking du Pas à l'Âne ; non adapté aux poussettes."
+    },
+    {
+     "nom": "Tour de l'Arbaron (côté Flaine)",
+     "texte": "balade damée depuis le col de Pierre Carrée, avec de belles vues."
+    }
+   ]
+  }
+ },
+ "Flaine": {
+  "titre": "Forum, Forêt, Front de Neige ou Hameau : où loger ?",
+  "intro": "Flaine s'étage sur plusieurs niveaux, avec une architecture très marquée des années 1960.",
+  "villages": [
+   {
+    "nom": "Forum",
+    "alt": "environ 1 600 m",
+    "texte": "Le cœur de la station, au départ du téléphérique des Grandes Platières.",
+    "pour": "Tout près des pistes"
+   },
+   {
+    "nom": "Forêt et Front de Neige",
+    "alt": "au-dessus et autour du Forum",
+    "texte": "Les autres quartiers historiques, reliés à pied ou par ascenseurs.",
+    "pour": "Séjour sans voiture"
+   },
+   {
+    "nom": "Le Hameau",
+    "alt": "à l'écart",
+    "texte": "Plus calme et résidentiel, en chalets.",
+    "pour": "Calme, avec plus de navettes"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "L'architecture et les sculptures en plein air intéressent au-delà du ski ; les balades d'hiver sont plutôt sur les hauteurs, côté col de Pierre Carrée.",
+   "paysage": "Cirque minéral de Flaine ; vallée de l'Arve et Aravis depuis le col.",
+   "liste": [
+    {
+     "nom": "Tour de l'Arbaron",
+     "texte": "depuis le col de Pierre Carrée (environ 1 840 m), piste damée à pied ou en raquettes, sans difficulté."
+    },
+    {
+     "nom": "Autour du Hameau",
+     "texte": "chemins balisés pour piétons et raquettes."
+    },
+    {
+     "nom": "Art en station",
+     "texte": "sculptures monumentales, dont des œuvres d'après Picasso et Dubuffet."
+    }
+   ]
+  }
+ },
+ "Morillon": {
+  "titre": "Morillon village ou Les Esserts : où loger ?",
+  "intro": "Morillon se vit à deux étages, reliés par une télécabine.",
+  "villages": [
+   {
+    "nom": "Morillon village",
+    "alt": "700 m",
+    "texte": "Village traditionnel avec commerces, près du Lac Bleu et du ski de fond de la vallée.",
+    "pour": "Vie de village, non-skieurs, fondeurs"
+   },
+   {
+    "nom": "Les Esserts (Morillon 1100)",
+    "alt": "1 100 m",
+    "texte": "Station piétonne en forêt, skis aux pieds.",
+    "pour": "Familles qui veulent partir skis aux pieds"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Agréable sans les skis, aussi bien dans la vallée qu'aux Esserts.",
+   "paysage": "Vallée du Giffre, Lac Bleu, plateau boisé des Esserts.",
+   "liste": [
+    {
+     "nom": "Autour du Lac Bleu",
+     "texte": "promenades faciles au village."
+    },
+    {
+     "nom": "Plateau des Esserts",
+     "texte": "balade à pied ou en raquettes."
+    },
+    {
+     "nom": "Montée aux Esserts",
+     "texte": "relie le village à la station, avec des portions raides et parfois glissantes."
+    },
+    {
+     "nom": "Télécabine",
+     "texte": "un pass piéton permet de monter sans skier."
+    }
+   ]
+  }
  }
 }
