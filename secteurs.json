@@ -9567,7 +9567,7 @@
     },
     {
      "nom": "Luge et patin",
-     "texte": "Piste de luge éclairée, patinage et curling bavarois."
+     "texte": "Piste de luge éclairée, patinage et pétanque sur glace."
     }
    ]
   }
@@ -12831,6 +12831,329 @@
     {
      "nom": "Luge Cuolm Sura – Ilanz",
      "texte": "Près de 9 km par Surcuolm et Flond."
+    }
+   ]
+  }
+ },
+ "Wagrain": {
+  "titre": "Wagrain village ou Kleinarl ?",
+  "intro": "Le village au pied de ses deux télécabines, ou la vallée plus paisible de Kleinarl.",
+  "villages": [
+   {
+    "nom": "Wagrain",
+    "alt": "838 m",
+    "texte": "Le village, avec les télécabines Flying Mozart et Grafenbergbahn. Beaucoup d'hébergements les rejoignent à pied, notamment dans le quartier de Kirchboden ; quelques-uns sont au bord de la piste de retour.",
+    "pour": "Rejoindre les pistes à pied",
+    "pistes": "Quelques adresses au bord de la piste de vallée",
+    "services": "Écoles de ski, location, centre aquatique Wasserwelt",
+    "acces": "Flying Mozart, Grafenbergbahn, skibus"
+   },
+   {
+    "nom": "Kleinarl",
+    "alt": "",
+    "texte": "Village voisin niché dans sa vallée.",
+    "pour": "Le calme et le ski de fond",
+    "cadre": "Vallée de Kleinarl"
+   }
+  ],
+  "balades": {
+   "resume": "De quoi varier les plaisirs sans skis, avec un centre aquatique en prime.",
+   "paysage": "La vallée de Kleinarl et les montagnes de la Salzburger Sportwelt.",
+   "liste": [
+    {
+     "nom": "Promenades d'hiver",
+     "texte": "Dans le village et ses alentours, raquettes possibles."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste à la Jausenstation Ennskraxn."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes Wagrain-Kleinarl et du lac Jägersee, avec haltes gourmandes."
+    },
+    {
+     "nom": "Détente",
+     "texte": "Wasserwelt Wagrain, patinage et traîneau à chevaux."
+    }
+   ]
+  }
+ },
+ "Dienten": {
+  "balades": {
+   "resume": "Petit village du Hochkönig où plusieurs maisons et appartements permettent de partir skis aux pieds, notamment sur le versant ensoleillé ; commerces et école de ski à courte distance selon l'adresse.",
+   "paysage": "La face imposante du Hochkönig.",
+   "liste": [
+    {
+     "nom": "Marche d'hiver",
+     "texte": "Chemins à travers les paysages enneigés."
+    },
+    {
+     "nom": "Grünegg Alm",
+     "texte": "Montée dans la neige vers l'alpage, parfois accompagnée."
+    },
+    {
+     "nom": "Luge et traîneau",
+     "texte": "Descentes en luge et promenades à chevaux."
+    },
+    {
+     "nom": "Ski de fond et raquettes",
+     "texte": "Pour découvrir le calme des environs."
+    }
+   ]
+  }
+ },
+ "Mühlbach am Hochkönig": {
+  "titre": "Au village ou à l'Arthurhaus ?",
+  "intro": "Le village de vallée, ou le secteur d'altitude de l'Arthurhaus au pied du Hochkönig.",
+  "villages": [
+   {
+    "nom": "Mühlbach village",
+    "alt": "853 m",
+    "texte": "Le village, à l'extrémité est du domaine du Hochkönig.",
+    "pour": "La vie de village et l'accès à la vallée",
+    "acces": "Skibus"
+   },
+   {
+    "nom": "Arthurhaus / Hochkeil",
+    "alt": "1500 m",
+    "texte": "À environ 7 km du village, au calme entre Hochkönig et Hochkeil. On part directement sur les pistes, avec des pentes faciles à proximité.",
+    "pour": "Familles et débutants en quête de nature",
+    "pistes": "Ski aux pieds",
+    "cadre": "Zone naturelle protégée, grand calme",
+    "services": "Hôtel, location de matériel",
+    "acces": "Route ; skibus"
+   }
+  ],
+  "balades": {
+   "resume": "Un coin préservé pour marcher, glisser en luge ou faire du fond.",
+   "paysage": "Au pied des parois du Hochkönig.",
+   "liste": [
+    {
+     "nom": "Marche et raquettes",
+     "texte": "Chemins d'hiver, dont plusieurs depuis l'Arthurhaus."
+    },
+    {
+     "nom": "Luge de la Kopphütte",
+     "texte": "Piste naturelle d'environ 4,5 km vers la vallée."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Boucles d'altitude Arthurhaus et Birgkar."
+    },
+    {
+     "nom": "Traîneau",
+     "texte": "Promenades à chevaux."
+    }
+   ]
+  }
+ },
+ "Haus im Ennstal": {
+  "titre": "Au village ou au bord des pistes ?",
+  "intro": "Un village fleuri au pied du Hauser Kaibling, avec des adresses au centre ou sur la piste de retour.",
+  "villages": [
+   {
+    "nom": "Haus village",
+    "alt": "750 m",
+    "texte": "Le village et ses hôtels et fermes, avec la remontée vers le Hauser Kaibling.",
+    "pour": "Une ambiance village et des services à pied",
+    "cadre": "Village tranquille de l'Ennstal",
+    "services": "Hôtels, restaurants, gare",
+    "acces": "Remontées du Hauser Kaibling, skibus"
+   },
+   {
+    "nom": "Bords de piste du Hauser Kaibling",
+    "alt": "",
+    "texte": "Chalets, appartements et fermes situés le long de la piste, certains avec vue sur le Dachstein.",
+    "pour": "Le ski aux pieds",
+    "pistes": "Ski aux pieds possible",
+    "cadre": "Vue sur l'Ennstal et le Dachstein"
+   }
+  ],
+  "balades": {
+   "resume": "Des chemins calmes à travers forêts et prairies pour ceux qui ne skient pas.",
+   "paysage": "La vallée de l'Enns face au Dachstein.",
+   "liste": [
+    {
+     "nom": "Le long de l'Enns",
+     "texte": "Promenade d'hiver en fond de vallée."
+    },
+    {
+     "nom": "Forêts enneigées",
+     "texte": "Marche et raquettes au calme."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes autour du village, dont celle de l'Ennstal."
+    },
+    {
+     "nom": "Traditions",
+     "texte": "Traîneau à chevaux, patinage et pétanque sur glace."
+    }
+   ]
+  }
+ },
+ "Nassfeld": {
+  "titre": "Sonnenalpe ou Tröpolach ?",
+  "intro": "Dormir en altitude au cœur des pistes, ou dans la vallée au départ de la longue télécabine.",
+  "villages": [
+   {
+    "nom": "Sonnenalpe Nassfeld",
+    "alt": "1500 m",
+    "texte": "Le village d'altitude, avec hôtels, appartements et chalets directement sur les pistes et un espace débutants.",
+    "pour": "Le ski aux pieds et les familles",
+    "pistes": "Ski aux pieds",
+    "cadre": "En altitude, à la frontière italienne",
+    "services": "Location, restaurants, spa dans certains hôtels"
+   },
+   {
+    "nom": "Tröpolach",
+    "alt": "610 m",
+    "texte": "Au pied de la télécabine Millennium Express. De nombreux hébergements sont à quelques minutes à pied, et un dépôt à skis à la gare évite de porter le matériel.",
+    "pour": "La vie de village et un budget maîtrisé",
+    "acces": "Millennium Express"
+   }
+  ],
+  "balades": {
+   "resume": "Des activités sans skis dans la vallée comme en altitude.",
+   "paysage": "Les Alpes Carniques, aux portes de l'Italie.",
+   "liste": [
+    {
+     "nom": "Promenades à Tröpolach",
+     "texte": "Marche d'hiver au départ du village."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Piste dans le village."
+    },
+    {
+     "nom": "Millennium Express",
+     "texte": "Longue montée panoramique en télécabine, environ 17 minutes."
+    },
+    {
+     "nom": "Bien-être",
+     "texte": "Spas dans certains hôtels, notamment à la Sonnenalpe."
+    }
+   ]
+  }
+ },
+ "Adelboden": {
+  "balades": {
+   "resume": "Village de chalets avec ses hameaux, et plusieurs montagnes accessibles aux piétons ; un forfait de randonnée hivernale couvre les remontées.",
+   "paysage": "Le Wildstrubel et les alpages de l'Oberland bernois.",
+   "liste": [
+    {
+     "nom": "Engstligenalp",
+     "texte": "Haut plateau en téléphérique : boucle facile d'environ 5,5 km."
+    },
+    {
+     "nom": "Tschentenalp",
+     "texte": "En télécabine depuis le village : chemin du Schwandfeldspitz et vue."
+    },
+    {
+     "nom": "Luge et raquettes",
+     "texte": "Pistes de luge et sentier raquettes à la Tschentenalp."
+    },
+    {
+     "nom": "Autres plaisirs",
+     "texte": "Ski de fond et snowtubing à l'Engstligenalp."
+    }
+   ]
+  }
+ },
+ "Scuol": {
+  "titre": "Scuol, Ftan ou Sent ?",
+  "intro": "La petite ville thermale, ou deux villages engadinois au-dessus de la vallée.",
+  "villages": [
+   {
+    "nom": "Scuol",
+    "alt": "1290 m",
+    "texte": "La télécabine de Motta Naluns part près de la gare, et les bains Bogn Engiadina occupent les après-midis.",
+    "pour": "Ski, bains et arrivée en train",
+    "services": "Commerces, bains thermaux, gare",
+    "acces": "Télécabine Motta Naluns"
+   },
+   {
+    "nom": "Ftan",
+    "alt": "",
+    "texte": "Village de montagne aux maisons engadinoises, avec un télésiège vers le domaine.",
+    "pour": "Le charme et le calme",
+    "cadre": "Maisons traditionnelles",
+    "acces": "Télésiège ; car postal"
+   },
+   {
+    "nom": "Sent",
+    "alt": "",
+    "texte": "Joli village au-dessus de Scuol, avec une pente d'apprentissage à tapis roulant.",
+    "pour": "Les familles avec jeunes enfants",
+    "cadre": "Village engadinois"
+   }
+  ],
+  "balades": {
+   "resume": "L'une des belles destinations pour qui ne skie pas : marche, luge et eaux thermales.",
+   "paysage": "Les Dolomites d'Engadine en face.",
+   "liste": [
+    {
+     "nom": "Motta Naluns – Ftan",
+     "texte": "Montée en télécabine puis descente à pied par Prui, retour possible vers Scuol."
+    },
+    {
+     "nom": "Vers Sent",
+     "texte": "Chemin d'altitude sur les flancs du Piz Champatsch."
+    },
+    {
+     "nom": "Luge Prui – Ftan",
+     "texte": "Descente appréciée, retour en car postal."
+    },
+    {
+     "nom": "Bogn Engiadina",
+     "texte": "Bains minéraux avec bassins extérieurs."
+    }
+   ]
+  }
+ },
+ "Andermatt": {
+  "titre": "Le vieux village ou Andermatt Reuss ?",
+  "intro": "Un village du Gothard et son quartier récent, à distance de marche l'un de l'autre.",
+  "villages": [
+   {
+    "nom": "Vieux village",
+    "alt": "1444 m",
+    "texte": "Le charme d'un village suisse, avec boutiques et restaurants et le téléphérique du Gemsstock à courte marche.",
+    "pour": "L'authenticité et les bons skieurs",
+    "cadre": "Village traditionnel",
+    "services": "Commerces, restaurants",
+    "acces": "Téléphérique du Gemsstock, gare, navette"
+   },
+   {
+    "nom": "Andermatt Reuss",
+    "alt": "",
+    "texte": "Quartier contemporain et piétonnier d'hôtels, appartements et commerces, pratique pour rejoindre Nätschen et Gütsch.",
+    "pour": "Le confort moderne, familles et skieurs intermédiaires",
+    "cadre": "Quartier sans voitures",
+    "services": "Hôtels, boutiques, restaurants",
+    "acces": "Télécabine Gütsch-Express près de la gare"
+   }
+  ],
+  "balades": {
+   "resume": "Une vingtaine de kilomètres de marche d'hiver dans la vallée.",
+   "paysage": "La haute montagne autour du col de l'Oberalp et du Gothard.",
+   "liste": [
+    {
+     "nom": "Nätschen – Schöni",
+     "texte": "Chemin d'hiver facile d'environ 4 km."
+    },
+    {
+     "nom": "Luge à Nätschen",
+     "texte": "Descente au-dessus du village."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties dans la vallée."
+    },
+    {
+     "nom": "Patinage et culture",
+     "texte": "Patinoire naturelle en saison et concerts au village."
     }
    ]
   }
