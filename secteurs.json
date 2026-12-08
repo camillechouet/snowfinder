@@ -16204,5 +16204,337 @@
     }
    ]
   }
+ },
+ "Pampeago": {
+  "balades": {
+   "resume": "Un hameau d'altitude au pied du Latemar, vers 1750 m, avec des hôtels directement sur les pistes ; le village de Tesero se trouve en contrebas.",
+   "paysage": "Les sommets du Latemar et les forêts de conifères du Val di Fiemme.",
+   "liste": [
+    {
+     "nom": "Ski de fond",
+     "texte": "Des pistes à Pampeago et au col de Lavazè."
+    },
+    {
+     "nom": "Stade de Lago di Tesero",
+     "texte": "Haut lieu du ski de fond dans la vallée."
+    },
+    {
+     "nom": "Bien-être",
+     "texte": "Piscine intérieure et espace détente dans certains hôtels."
+    },
+    {
+     "nom": "Tesero",
+     "texte": "Le village de la vallée à découvrir."
+    }
+   ]
+  }
+ },
+ "Speikboden": {
+  "titre": "Campo Tures ou Lutago ?",
+  "intro": "Deux villages au pied du domaine, avec skibus.",
+  "villages": [
+   {
+    "nom": "Campo Tures (Sand in Taufers)",
+    "alt": "env. 865 m",
+    "texte": "Bourg à quelques minutes de la télécabine, avec de nombreux hébergements familiaux.",
+    "pour": "Vie de village et familles",
+    "services": "Hôtels, commerces, location de ski",
+    "acces": "Skibus"
+   },
+   {
+    "nom": "Lutago (Luttach)",
+    "alt": "",
+    "texte": "Village au pied du massif, point d'arrivée de la grande piste de luge.",
+    "pour": "Calme et luge",
+    "services": "Hébergements familiaux",
+    "acces": "Skibus"
+   }
+  ],
+  "balades": {
+   "resume": "De belles activités en altitude comme en bas, y compris sans skis.",
+   "paysage": "La vallée Aurina entre Alpes de Zillertal et Hohe Tauern.",
+   "liste": [
+    {
+     "nom": "Crête du Speikboden",
+     "texte": "Randonnée d'hiver panoramique vers la Sonnklarhütte, accessible grâce à la télécabine."
+    },
+    {
+     "nom": "Luge jusqu'à Lutago",
+     "texte": "Une des plus longues pistes de luge du Tyrol du Sud, environ 9 à 10 km."
+    },
+    {
+     "nom": "Family Funpark",
+     "texte": "Espace de neige pour les enfants près de la station aval."
+    },
+    {
+     "nom": "Parc naturel Rieserferner-Ahrn",
+     "texte": "Paysages préservés tout proches."
+    }
+   ]
+  }
+ },
+ "Gstaad – Saanen – Rougemont": {
+  "titre": "Gstaad, Saanen ou Rougemont ?",
+  "intro": "Trois villages de chalets reliés par le train, chacun avec son ambiance.",
+  "villages": [
+   {
+    "nom": "Gstaad",
+    "alt": "1050 m",
+    "texte": "Centre sans voitures, avec sa promenade bordée de boutiques et de cafés.",
+    "pour": "Élégance et animation",
+    "services": "Hôtels, restaurants, boutiques",
+    "acces": "Gare"
+   },
+   {
+    "nom": "Saanen",
+    "alt": "",
+    "texte": "Village ancien où vivent traditions et artisanat.",
+    "pour": "Authenticité",
+    "services": "Hébergements, commerces",
+    "acces": "Train, bus"
+   },
+   {
+    "nom": "Rougemont",
+    "alt": "992 m",
+    "texte": "Village vaudois francophone aux vieux chalets de bois.",
+    "pour": "Charme et tranquillité",
+    "acces": "Train"
+   }
+  ],
+  "balades": {
+   "resume": "Une destination très agréable même sans skier.",
+   "paysage": "Le Saanenland, ses chalets, ses forêts et ses alpages.",
+   "liste": [
+    {
+     "nom": "La Promenade",
+     "texte": "Flânerie sans voitures à Gstaad."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Parcours entre villages, forêts et montagne."
+    },
+    {
+     "nom": "Glacier 3000",
+     "texte": "Excursion en haute altitude."
+    },
+    {
+     "nom": "Village d'igloos",
+     "texte": "Une curiosité de l'hiver dans la région."
+    }
+   ]
+  }
+ },
+ "Limone Piemonte": {
+  "titre": "Le bourg, Limone 1400 ou Limonetto ?",
+  "intro": "Vie de village, neige à la porte ou hameau tranquille.",
+  "villages": [
+   {
+    "nom": "Limone centre",
+    "alt": "1010 m",
+    "texte": "Bourg historique avec commerces et télécabine vers le domaine.",
+    "pour": "Animation et vie locale",
+    "services": "Hôtels, commerces, location de ski",
+    "acces": "Train, télécabine"
+   },
+   {
+    "nom": "Limone 1400",
+    "alt": "1400 m",
+    "texte": "Hameau d'altitude au départ de télésièges, avec des adresses au bord des pistes.",
+    "pour": "Skier dès le matin",
+    "pistes": "Accès direct selon l'adresse",
+    "services": "Hôtels avec spa, chalets"
+   },
+   {
+    "nom": "Limonetto",
+    "alt": "",
+    "texte": "Petit hameau paisible avec location de matériel, point de départ de randonnées.",
+    "pour": "Calme et nature"
+   }
+  ],
+  "balades": {
+   "resume": "De nombreux itinéraires en raquettes complètent le ski.",
+   "paysage": "Les Alpes Maritimes autour du col de Tende.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Plusieurs parcours pour différents niveaux."
+    },
+    {
+     "nom": "Sorties nocturnes",
+     "texte": "Balades en raquettes accompagnées, selon le programme."
+    },
+    {
+     "nom": "Centre historique",
+     "texte": "Flânerie dans le vieux bourg."
+    },
+    {
+     "nom": "Bien-être",
+     "texte": "Spa dans certains hôtels."
+    }
+   ]
+  }
+ },
+ "Predazzo": {
+  "titre": "Predazzo ou Bellamonte ?",
+  "intro": "Le bourg animé au pied du Latemar ou la terrasse ensoleillée.",
+  "villages": [
+   {
+    "nom": "Predazzo",
+    "alt": "1018 m",
+    "texte": "Bourg avec commerces et musée ; la télécabine du Latemar est à environ 2,3 km du centre.",
+    "pour": "Vie locale",
+    "services": "Hôtels, appartements, commerces",
+    "acces": "Navette, voiture"
+   },
+   {
+    "nom": "Bellamonte",
+    "alt": "",
+    "texte": "Hameau de Predazzo sur une terrasse de prés et de chalets, côté Alpe Lusia.",
+    "pour": "Soleil et familles",
+    "soleil": "Terrasse ensoleillée",
+    "services": "Hôtels dont des adresses familiales"
+   }
+  ],
+  "balades": {
+   "resume": "Beaucoup à voir en dehors des pistes.",
+   "paysage": "Le Latemar, au patrimoine mondial de l'Unesco.",
+   "liste": [
+    {
+     "nom": "Musée géologique des Dolomites",
+     "texte": "Roches et fossiles sur la place centrale."
+    },
+    {
+     "nom": "Tremplins olympiques",
+     "texte": "Site du saut à ski des Jeux de 2026."
+    },
+    {
+     "nom": "Piscine publique",
+     "texte": "Une pause détente dans le bourg."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Promenades en forêt et en terrain ouvert."
+    }
+   ]
+  }
+ },
+ "Pejo 3000": {
+  "titre": "Peio Fonti ou Cogolo ?",
+  "intro": "Au pied du téléphérique et des thermes, ou au village de la vallée.",
+  "villages": [
+   {
+    "nom": "Peio Fonti",
+    "alt": "env. 1400 m",
+    "texte": "Départ des remontées et centre thermal ; plusieurs hôtels sont à quelques pas des deux.",
+    "pour": "Ski et bien-être",
+    "pistes": "Remontées à pied selon l'adresse",
+    "services": "Hôtels, appartements, thermes"
+   },
+   {
+    "nom": "Cogolo",
+    "alt": "",
+    "texte": "Village à quelques kilomètres en contrebas, avec services.",
+    "pour": "Calme",
+    "services": "Appartements, hôtels, commerces",
+    "acces": "Skibus"
+   }
+  ],
+  "balades": {
+   "resume": "Une vallée idéale pour mêler neige, nature et thermes.",
+   "paysage": "Le parc national du Stelvio.",
+   "liste": [
+    {
+     "nom": "Thermes de Pejo",
+     "texte": "Détente après la journée."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Parcours balisés et sorties guidées du parc."
+    },
+    {
+     "nom": "Patinage et luge",
+     "texte": "Loisirs appréciés en famille."
+    },
+    {
+     "nom": "Faune",
+     "texte": "Cerfs et chevreuils peuplent la vallée."
+    }
+   ]
+  }
+ },
+ "San Bernardino": {
+  "balades": {
+   "resume": "Village-station à plus de 1600 m : les pistes de Pian Cales sont au centre du village, idéales pour débuter, et le secteur de Confin fait face.",
+   "paysage": "Un village italophone entouré de montagnes, au pied du col.",
+   "liste": [
+    {
+     "nom": "Ski de fond",
+     "texte": "Pistes et centre nordique avec hébergement."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties hivernales autour du village."
+    },
+    {
+     "nom": "Patinage et luge",
+     "texte": "À la Sport Arena."
+    },
+    {
+     "nom": "Ski nocturne",
+     "texte": "Certains soirs à Pian Cales."
+    }
+   ]
+  }
+ },
+ "Pizol": {
+  "titre": "Bad Ragaz, Wangs ou la montagne ?",
+  "intro": "Une ville thermale, un accès par Wangs ou des nuits sur les pistes.",
+  "villages": [
+   {
+    "nom": "Bad Ragaz",
+    "alt": "",
+    "texte": "Ville thermale reliée au domaine par télécabine, avec la Tamina Therme.",
+    "pour": "Ski et thermes",
+    "services": "Hôtels, commerces, thermes",
+    "acces": "Gare, bus jusqu'à la télécabine"
+   },
+   {
+    "nom": "Wangs",
+    "alt": "",
+    "texte": "Second accès au domaine, près de Sargans.",
+    "pour": "Accès pratique",
+    "acces": "Télécabine"
+   },
+   {
+    "nom": "Sur la montagne (Pardiel, Furt)",
+    "alt": "env. 1630 m à Pardiel",
+    "texte": "Auberges, chalets de groupe et appartements au bord des pistes, certains ouverts l'hiver seulement.",
+    "pour": "Skis aux pieds",
+    "pistes": "Au bord des pistes selon l'adresse",
+    "cadre": "Vue sur la vallée du Rhin"
+   }
+  ],
+  "balades": {
+   "resume": "Marche en altitude puis bain chaud : un duo très réussi.",
+   "paysage": "Les Alpes et la vallée du Rhin saint-galloise.",
+   "liste": [
+    {
+     "nom": "Panorama Höhenweg",
+     "texte": "Chemin d'hiver en altitude."
+    },
+    {
+     "nom": "Tamina Therme",
+     "texte": "Détente à Bad Ragaz."
+    },
+    {
+     "nom": "Luge de nuit",
+     "texte": "De Furt à Maienberg, selon le programme."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties accompagnées."
+    }
+   ]
+  }
  }
 }
