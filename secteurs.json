@@ -24580,5 +24580,245 @@
     }
    ]
   }
+ },
+ "La Forclaz (VS)": {
+  "balades": {
+   "resume": "Un village d'environ 1 730 m avec café-restaurant, magasin d'alimentation, magasin de sport et quelques hébergements : chalets, appartements et mayens rénovés au-dessus des maisons. Certaines adresses sont à 70 à 200 m des téléskis.",
+   "paysage": "Un balcon du Val d'Hérens au-dessus des Haudères, dominé par la Dent Blanche.",
+   "liste": [
+    {
+     "nom": "Montée à la buvette du Tsaté",
+     "texte": "Au sommet des pistes, elle s'atteint aussi en raquettes : produits régionaux et belle terrasse."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des sorties dans un cadre préservé, l'un des grands atouts du village en hiver."
+    },
+    {
+     "nom": "Baby-lift au cœur du village",
+     "texte": "Idéal pour les premiers pas des enfants sur la neige."
+    },
+    {
+     "nom": "Les Haudères",
+     "texte": "Piste de ski de fond et patinoire à quelques kilomètres."
+    }
+   ]
+  }
+ },
+ "Obdach – Rieseralm": {
+  "balades": {
+   "resume": "On peut dormir sur place, à l'auberge Rieseralm qui loue des chambres, au milieu du domaine familial ; quelques chalets et locations complètent l'offre autour d'Obdach.",
+   "paysage": "Des forêts d'arolles (Zirben) et les Alpes de Seetal, loin de l'agitation.",
+   "liste": [
+    {
+     "nom": "Randonnée d'hiver",
+     "texte": "Des promenades tranquilles au milieu des arolles."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Un terrain adapté aux sorties en douceur."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Des descentes en luge appréciées des familles."
+    },
+    {
+     "nom": "Auberge et distillerie",
+     "texte": "Cuisine styrienne et petite distillerie de démonstration pour le schnaps d'arolle."
+    }
+   ]
+  }
+ },
+ "Semmering – Zauberberg": {
+  "balades": {
+   "resume": "Station historique à environ une heure de Vienne et de Graz : on y trouve hôtels, auberges, appartements et maisons entières ; un hôtel sportif est installé directement au bord du domaine.",
+   "paysage": "Le col du Semmering et le Hirschenkogel, avec des vues vers le Schneeberg.",
+   "liste": [
+    {
+     "nom": "Piste de luge de 3 km",
+     "texte": "Depuis le Hirschenkogel, également en soirée, avec jeux de lumière ; location sur place."
+    },
+    {
+     "nom": "Chemin d'hiver vers les points de vue",
+     "texte": "Un itinéraire à pied suit le sentier du chemin de fer vers les plus beaux panoramas."
+    },
+    {
+     "nom": "Pistes illuminées",
+     "texte": "Le grand ski nocturne, un spectacle même pour ceux qui ne skient pas."
+    },
+    {
+     "nom": "Col pour les petits",
+     "texte": "Au col, une pente pour débutants où les parents profitent du soleil à côté."
+    }
+   ]
+  }
+ },
+ "Jeizinen": {
+  "balades": {
+   "resume": "Village d'altitude vers 1 500 m, sur un versant sud : on y loge en appartements et chalets, dans une atmosphère calme. On y monte depuis Gampel par la route ou en environ 8 minutes de téléphérique.",
+   "paysage": "Un balcon ensoleillé sur la vallée du Rhône, face aux 4 000 m des Alpes valaisannes.",
+   "liste": [
+    {
+     "nom": "Üflänge",
+     "texte": "Le télésiège y mène : point de départ des promenades d'hiver et des sorties raquettes."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une piste redescend depuis l'Üflänge, avec location de luges sur place."
+    },
+    {
+     "nom": "Restaurant Üflänge",
+     "texte": "Une halte familiale sur le domaine."
+    },
+    {
+     "nom": "Raquettes dans le calme",
+     "texte": "Pour goûter le silence de la nature enneigée."
+    }
+   ]
+  }
+ },
+ "TschentenAlp": {
+  "balades": {
+   "resume": "On loge généralement à Adelboden : la télécabine part du centre du village et monte en environ 7 minutes sur cette montagne d'environ 1 950 m. Le début de saison peut se faire sans ski régulier.",
+   "paysage": "La montagne « des panoramas » d'Adelboden, avec vue sur le fond de vallée et le Wildstrubel.",
+   "liste": [
+    {
+     "nom": "Boucle d'hiver à pied",
+     "texte": "Un sentier circulaire pour qui cherche le calme."
+    },
+    {
+     "nom": "Descente vers Adelboden",
+     "texte": "Une randonnée d'hiver panoramique d'environ 8 km et 2 heures par Schermtanne."
+    },
+    {
+     "nom": "Luge, aussi en soirée",
+     "texte": "Piste d'environ 3 km, éclairée le mercredi et le samedi soir."
+    },
+    {
+     "nom": "Terrasse panoramique",
+     "texte": "Le restaurant de montagne pour un déjeuner face aux Alpes."
+    }
+   ]
+  }
+ },
+ "Feldis": {
+  "balades": {
+   "resume": "Petit village d'altitude sur une terrasse ensoleillée, vers 1 500 m : berghotel, hébergements au village et nuit possible à la Skihütte Feldis sur le domaine. Accès depuis Rhäzüns par téléphérique, ou en car postal (vérifier les horaires d'hiver).",
+   "paysage": "Les hauts plateaux entre le Domleschg et la vallée du Rhin, avec un large panorama alpin.",
+   "liste": [
+    {
+     "nom": "Chemin panoramique",
+     "texte": "Environ 5 km et 2 heures faciles depuis l'arrivée du télésiège de la Mutta, autour du Tgom Aulta."
+    },
+    {
+     "nom": "Patinoire naturelle de l'Alp Raguta",
+     "texte": "Vers 2 000 m : patin, curling et halte au refuge."
+    },
+    {
+     "nom": "Luge familiale",
+     "texte": "Environ 4,5 km depuis la Mutta jusqu'au village."
+    },
+    {
+     "nom": "Skihütte Feldis",
+     "texte": "Une pause chaleureuse en chemin."
+    }
+   ]
+  }
+ },
+ "Oberstdorf – Söllereck": {
+  "titre": "Sur la montagne, à Kornau ou à Oberstdorf",
+  "intro": "La « montagne des familles » d'Oberstdorf permet de dormir au bord des pistes ou dans la ville.",
+  "villages": [
+   {
+    "nom": "Sur le Söllereck",
+    "alt": "",
+    "texte": "Auberge de montagne au bord de la télécabine et refuge-hébergement au milieu du domaine.",
+    "pour": "Familles et débutants, skis aux pieds",
+    "pistes": "Directement sur les pistes",
+    "cadre": "Panorama sur les montagnes de l'Allgäu"
+   },
+   {
+    "nom": "Kornau",
+    "alt": "environ 820 m",
+    "texte": "Le secteur du départ de la télécabine, avec des appartements de vacances.",
+    "pour": "Être tout près sans dormir en altitude",
+    "pistes": "Près de la télécabine du Söllereck"
+   },
+   {
+    "nom": "Oberstdorf",
+    "alt": "environ 815 m",
+    "texte": "La station-village, avec hôtels et grand choix d'hébergements, certains à environ 1 km du Söllereck.",
+    "pour": "Non-skieurs et vie de station",
+    "services": "Large offre d'hébergements et d'activités"
+   }
+  ],
+  "balades": {
+   "resume": "Au bord des pistes pour les tout-petits skieurs, à Oberstdorf pour les services et les sorties.",
+   "paysage": "Forêts enneigées, lac du Freibergsee et sommets de l'Allgäu.",
+   "liste": [
+    {
+     "nom": "Vers le Freibergsee",
+     "texte": "Une jolie promenade d'hiver jusqu'au lac."
+    },
+    {
+     "nom": "Descente à pied en forêt",
+     "texte": "Des chemins d'hiver traversent les bois jusque dans la vallée."
+    },
+    {
+     "nom": "Allgäu Coaster",
+     "texte": "La luge sur rail fonctionne aussi en hiver."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des balades dans la neige autour du Söller."
+    }
+   ]
+  }
+ },
+ "Grasgehren": {
+  "titre": "Au col ou à Obermaiselstein",
+  "intro": "On dort au refuge, au cœur du domaine, ou dans le village d'Obermaiselstein à quelques minutes.",
+  "villages": [
+   {
+    "nom": "Berghütte Grasgehren",
+    "alt": "1 447 m",
+    "texte": "Un refuge accessible en voiture, avec chambres simples et dortoirs au charme de chalet, restaurant et terrasse ensoleillée.",
+    "pour": "Dormir en montagne, skis aux pieds",
+    "pistes": "Au bord des remontées de Grasgehren",
+    "soleil": "Terrasse et chaises longues",
+    "cadre": "Panorama alpin au col du Riedberg",
+    "acces": "Directement par la route"
+   },
+   {
+    "nom": "Obermaiselstein",
+    "alt": "",
+    "texte": "Le village de l'Allgäu avec appartements de vacances et restaurants.",
+    "pour": "Familles, confort et non-skieurs",
+    "services": "Hébergements variés",
+    "acces": "Skibus vers Grasgehren, gratuit avec la carte d'hôte"
+   }
+  ],
+  "balades": {
+   "resume": "Le refuge pour l'ambiance altitude, le village pour le confort.",
+   "paysage": "Un petit domaine d'altitude face au Riedberger Horn, dans les Alpes de l'Allgäu.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Des sorties directement depuis le refuge."
+    },
+    {
+     "nom": "Randonnée d'hiver",
+     "texte": "Des chemins pour profiter de la neige sans skier."
+    },
+    {
+     "nom": "Terrasse au soleil",
+     "texte": "Une pause en chaise longue devant la vue."
+    },
+    {
+     "nom": "Balades autour d'Obermaiselstein",
+     "texte": "Le village propose aussi des chemins d'hiver."
+    }
+   ]
+  }
  }
 }
