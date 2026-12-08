@@ -8402,5 +8402,225 @@
     }
    ]
   }
+ },
+ "Val d'Ese": {
+  "titre": "Le plateau d'Ese ou Bastelica : où loger",
+  "intro": "La station est sur le plateau d'Ese, au-dessus de Bastelica, village de caractère au pied du Monte Renoso.",
+  "villages": [
+   {
+    "nom": "Le plateau d'Ese",
+    "alt": "",
+    "texte": "Le site de ski, dans le massif du Monte Renoso, à l'ambiance familiale.",
+    "pour": "Skieurs, familles à la journée",
+    "pistes": "Sur place",
+    "cadre": "Panorama qui peut porter jusqu'au golfe d'Ajaccio par temps clair"
+   },
+   {
+    "nom": "Bastelica",
+    "alt": "env. 800 m",
+    "texte": "La base idéale pour dormir : village corse authentique, entre forêts de châtaigniers et alpages. La location de matériel se fait au village.",
+    "pour": "Séjour, gastronomie et patrimoine",
+    "services": "Location de skis, luges et raquettes (sur réservation)",
+    "acces": "Environ 20 minutes de la station ; équipements d'hiver nécessaires"
+   }
+  ],
+  "balades": {
+   "resume": "La neige avec vue vers la Méditerranée",
+   "paysage": "Un plateau d'altitude au cœur de la montagne corse, avec des vues qui portent loin par temps clair.",
+   "liste": [
+    {
+     "nom": "Raquettes accompagnées",
+     "texte": "Des sorties encadrées sont proposées sur réservation."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Aux côtés du ski, de quoi occuper petits et grands sur le plateau."
+    },
+    {
+     "nom": "Bastelica",
+     "texte": "La statue de Sampiero Corso et le caractère du village à découvrir."
+    }
+   ]
+  }
+ },
+ "Turini-Camp d'Argent": {
+  "balades": {
+   "resume": "Mélèzes, forêt et massif de l'Authion",
+   "paysage": "À une heure environ du littoral, à l'entrée du Parc national du Mercantour.",
+   "liste": [
+    {
+     "nom": "Sentier musical",
+     "texte": "Balade en raquettes dans la forêt de la Calmette."
+    },
+    {
+     "nom": "Massif de l'Authion",
+     "texte": "Accessible en raquettes depuis le secteur du col de Turini, une montagne chargée d'histoire."
+    },
+    {
+     "nom": "Luge et tubing",
+     "texte": "Pistes de luge pour les enfants et snow tubing ; location de luges et raquettes au col de Turini."
+    }
+   ]
+  }
+ },
+ "Les Estables-Mézenc": {
+  "balades": {
+   "resume": "Les paysages volcaniques du Mézenc",
+   "paysage": "Des panoramas sur le mont Mézenc et les anciens volcans, depuis un village où les pistes alpines sont toutes proches.",
+   "liste": [
+    {
+     "nom": "Circuits raquettes",
+     "texte": "Des sentiers balisés pour plusieurs niveaux ; location chez les loueurs du village."
+    },
+    {
+     "nom": "Luge sur rails",
+     "texte": "Au Lugik Parc, activité quatre saisons proche des pistes."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "Randonnées guidées et chiens de traîneau pour découvrir le massif."
+    }
+   ]
+  }
+ },
+ "La Croix de Bauzon": {
+  "balades": {
+   "resume": "Sous les sapins du Tanargue",
+   "paysage": "Un site en forêt domaniale ; du haut du domaine, la vue s'étend du mont Lozère au plateau ardéchois.",
+   "liste": [
+    {
+     "nom": "Petit circuit raquettes",
+     "texte": "Boucle balisée d'environ 1,5 km, idéale en famille."
+    },
+    {
+     "nom": "Grands circuits",
+     "texte": "Des itinéraires balisés d'environ 7 km, et jusqu'à 24 km aller-retour vers Bel-Air."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une piste de luge au pied de la station, location sur place."
+    }
+   ]
+  }
+ },
+ "Le Ballon d'Alsace": {
+  "titre": "La Gentiane ou le Sommet : deux ambiances",
+  "intro": "Le Ballon d'Alsace réunit plusieurs secteurs aux ambiances variées, au cœur du Parc naturel régional des Ballons des Vosges.",
+  "villages": [
+   {
+    "nom": "Secteur Gentiane",
+    "alt": "",
+    "texte": "Le coin pratique pour le ski alpin : école de ski, jardin des neiges, location et bar-restaurant au pied des pistes.",
+    "pour": "Familles, débutants",
+    "pistes": "Au pied des téléskis",
+    "services": "ESF, location, bar-restaurant"
+   },
+   {
+    "nom": "Secteur Sommet",
+    "alt": "environ 1170 m",
+    "texte": "L'espace des grands horizons : ski nordique, raquettes et luge pour les petits.",
+    "pour": "Fondeurs, promeneurs, non-skieurs",
+    "cadre": "Par temps favorable, vue sur les Alpes suisses et le mont Blanc",
+    "services": "Location de matériel nordique, luges et raquettes"
+   }
+  ],
+  "balades": {
+   "resume": "Cimes, chaumes et forêts enneigées",
+   "paysage": "Un grand site classé, aux confins de l'Alsace, de la Lorraine et de la Franche-Comté.",
+   "liste": [
+    {
+     "nom": "Circuits raquettes",
+     "texte": "5 itinéraires en accès libre, d'environ 2 à 5 km, au départ de la Maison du tourisme et de la Gentiane."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Des zones réservées, dont une au sommet."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "Des accompagnateurs en montagne proposent des sorties, et des initiations avec les chiens de traîneau existent."
+    }
+   ]
+  }
+ },
+ "Les Fourgs": {
+  "balades": {
+   "resume": "Les grands espaces du toit du Doubs",
+   "paysage": "Un village authentique à la frontière suisse, entouré de vastes étendues propices à la raquette.",
+   "liste": [
+    {
+     "nom": "Pistes raquettes",
+     "texte": "Des itinéraires sur le site nordique (un pass balade peut être demandé)."
+    },
+    {
+     "nom": "Chapelle du Tourillot",
+     "texte": "Beau point de vue sur le village et les sommets suisses, accessible en raquettes l'hiver."
+    },
+    {
+     "nom": "Chiens de traîneau",
+     "texte": "Initiation à l'attelage ou balades au départ du village."
+    }
+   ]
+  }
+ },
+ "Ghisoni - Capanelle": {
+  "titre": "Capannelle ou le village de Ghisoni",
+  "intro": "La station est au pied du Monte Renoso, à une vingtaine de kilomètres du village de Ghisoni.",
+  "villages": [
+   {
+    "nom": "Capannelle",
+    "alt": "",
+    "texte": "Dormir au plus près de la neige, en gîte ou auberge, sur le tracé du GR20.",
+    "pour": "Amoureux de montagne, randonneurs",
+    "pistes": "À proximité immédiate",
+    "cadre": "Pied du Monte Renoso",
+    "services": "Gîte et auberge"
+   },
+   {
+    "nom": "Ghisoni",
+    "alt": "",
+    "texte": "Le village, pour un séjour au calme avec la montagne en toile de fond.",
+    "pour": "Séjour découverte",
+    "acces": "Une vingtaine de kilomètres de la station"
+   }
+  ],
+  "balades": {
+   "resume": "La haute montagne corse, avec la mer au loin",
+   "paysage": "Des vues sur la plaine orientale et les grands sommets de l'île.",
+   "liste": [
+    {
+     "nom": "Autour de la station",
+     "texte": "Balades en raquettes selon l'enneigement."
+    },
+    {
+     "nom": "Lac de Bastani",
+     "texte": "Randonnée en raquettes pour marcheurs entraînés, de préférence accompagnés."
+    },
+    {
+     "nom": "Monte Renoso",
+     "texte": "Ascension exigeante, à réserver aux montagnards avertis et selon les conditions de neige."
+    }
+   ]
+  }
+ },
+ "Larche": {
+  "balades": {
+   "resume": "Mélèzes, torrents et vallon du Lauzanier",
+   "paysage": "Aux portes du Parc national du Mercantour, une nature sauvage et préservée sous le col de Larche.",
+   "liste": [
+    {
+     "nom": "Itinéraires raquettes",
+     "texte": "Parcours balisés (non damés) au départ du village. Restez sur le balisage : certains secteurs d'été sont exposés aux avalanches."
+    },
+    {
+     "nom": "Sentiers piétons",
+     "texte": "L'espace nordique propose aussi des cheminements pour marcheurs."
+    },
+    {
+     "nom": "Chiens de traîneau",
+     "texte": "Une autre façon de découvrir la haute Ubaye. Dans le cœur du parc national, les chiens des visiteurs sont interdits."
+    }
+   ]
+  }
  }
 }
