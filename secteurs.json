@@ -1382,13 +1382,24 @@
     "nom": "La Rosière Centre",
     "alt": "1 850 m",
     "texte": "Le quartier d'origine, avec remontées, commerces, bars et restaurants.",
-    "pour": "Qui veut les services"
+    "pour": "Qui veut les services",
+    "pistes": "Des adresses skis aux pieds ; d'autres rejoignent le front de neige à pied ou en navette gratuite.",
+    "soleil": "Station exposée plein sud.",
+    "services": "Commerces, bars et restaurants.",
+    "acces": "Navette gratuite dans la station.",
+    "resa": "La Rosière"
    },
    {
     "nom": "Les Eucherts",
     "alt": "environ 1 850 m",
     "texte": "Quartier plus récent et familial : front de neige, commerces, patinoire.",
-    "pour": "Familles"
+    "pour": "Familles",
+    "pistes": "Plusieurs résidences au pied des pistes, avec départ et retour skis aux pieds.",
+    "soleil": "Plein sud, avec vue sur la Tarentaise.",
+    "cadre": "Résidences de style chalet, à l'entrée de la station.",
+    "services": "Commerces, patinoire, école de ski, résidences avec piscine.",
+    "acces": "Navette gratuite vers le centre.",
+    "resa": "La Rosière Les Eucherts"
    }
   ],
   "apropos": "Les deux quartiers sont reliés à pied (environ 15 minutes, chemin damé et éclairé) ou par navette.",
@@ -1466,16 +1477,48 @@
     "nom": "Valloire village",
     "alt": "environ 1 430 m",
     "texte": "Commerces, restaurants et télécabines vers le domaine.",
-    "pour": "Vie de village"
+    "pour": "Vie de village",
+    "pistes": "Certaines adresses sont tout près des télécabines.",
+    "cadre": "Vrai village autour de son église baroque, fermes et chapelles.",
+    "services": "Commerces, restaurants, patinoire couverte.",
+    "acces": "Navettes entre le village et les hameaux.",
+    "resa": "Valloire"
    },
    {
     "nom": "Les Verneys, Moulin Benjamin",
     "alt": "en amont du village",
     "texte": "Quartiers au calme, avec un accès au ski par télésiège.",
-    "pour": "Calme"
+    "pour": "Calme",
+    "pistes": "Aux Verneys, télésiège et téléski débutant à proximité de plusieurs logements.",
+    "cadre": "Hameau calme à environ 2 km du centre, vue sur le Galibier.",
+    "services": "Boulangerie, location de ski et restaurants aux Verneys ; ski de fond tout proche.",
+    "acces": "Navette gratuite et régulière vers le centre.",
+    "resa": "Valloire Les Verneys"
    }
   ],
-  "apropos": "Le domaine Galibier-Thabor relie Valloire à <a href=\"valmeinier.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Valmeinier</a>."
+  "apropos": "Le domaine Galibier-Thabor relie Valloire à <a href=\"valmeinier.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Valmeinier</a>.",
+  "balades": {
+   "resume": "Beaucoup à vivre sans les skis : patrimoine, sentiers en altitude et sculptures de neige.",
+   "paysage": "Au pied du Galibier, entre Vanoise et Écrins.",
+   "liste": [
+    {
+     "nom": "Sentiers piétons du domaine",
+     "texte": "L'office de tourisme annonce 3 sentiers piétons et raquettes sur le domaine skiable, avec accès par les remontées (forfait piéton)."
+    },
+    {
+     "nom": "Église Notre-Dame-de-l'Assomption",
+     "texte": "Un joyau de l'art baroque savoyard du XVIIe siècle, au cœur du village."
+    },
+    {
+     "nom": "Sculptures sur glace et sur neige",
+     "texte": "Des concours internationaux animent le village en janvier."
+    },
+    {
+     "nom": "Patinoire et cani-rando",
+     "texte": "Patinoire couverte et balades avec des chiens sur les sentiers enneigés."
+    }
+   ]
+  }
  },
  "Valmeinier": {
   "titre": "Valmeinier 1500 ou 1800 ?",
@@ -2635,16 +2678,44 @@
     "nom": "Pra-Loup 1600",
     "alt": "1 600 m",
     "texte": "Le cœur de station : commerces, école de ski, départs principaux. Animé pendant les vacances.",
-    "pour": "Tout à pied, enfants à l'école de ski"
+    "pour": "Tout à pied, enfants à l'école de ski",
+    "pistes": "De nombreux logements au pied des pistes ou à quelques dizaines de mètres.",
+    "cadre": "Entouré de forêts de mélèzes.",
+    "services": "Galerie commerçante, restaurants, écoles de ski, patinoire.",
+    "acces": "Navettes gratuites entre les quartiers (selon périodes) ; on fait tout à pied au centre.",
+    "resa": "Pra Loup 1600"
    },
    {
     "nom": "Pra-Loup 1500 (Les Molanès)",
     "alt": "1 500 m",
     "texte": "Résidentiel, boisé et paisible. Télécabine vers le domaine.",
-    "pour": "Familles qui cherchent le calme"
+    "pour": "Familles qui cherchent le calme",
+    "pistes": "Départ du domaine par la télécabine ; certaines résidences donnent accès aux pistes.",
+    "cadre": "Chalets et petites résidences dans un écrin boisé, au calme.",
+    "services": "Location de ski sur place.",
+    "acces": "Navette vers Pra-Loup 1600.",
+    "resa": "Pra Loup 1500 Les Molanès"
    }
   ],
-  "apropos": ""
+  "apropos": "",
+  "balades": {
+   "resume": "De belles sorties dans la neige entre forêts de mélèzes et vallée de l'Ubaye.",
+   "paysage": "Mélèzes, crêtes et vallée de l'Ubaye, aux portes du Mercantour.",
+   "liste": [
+    {
+     "nom": "Itinéraires raquettes",
+     "texte": "L'office de tourisme annonce 7 itinéraires balisés ; un forfait piéton permet d'en rejoindre certains en altitude."
+    },
+    {
+     "nom": "Patinoire et jeux",
+     "texte": "Au centre de la station, pour les petits et les grands."
+    },
+    {
+     "nom": "Barcelonnette",
+     "texte": "À une dizaine de kilomètres : la petite ville et ses villas mexicaines."
+    }
+   ]
+  }
  },
  "Orcières Merlette 1850": {
   "titre": "Merlette 1850 ou Orcières village ?",
@@ -3991,13 +4062,23 @@
     "nom": "La station (Les Orgières)",
     "alt": "1 600 m",
     "texte": "Compacte et ensoleillée : commerces, cinéma, centre aquatique et pistes accessibles à pied.",
-    "pour": "Les familles qui veulent tout à pied"
+    "pour": "Les familles qui veulent tout à pied",
+    "pistes": "Station skis aux pieds : la grande majorité des logements donne accès aux pistes.",
+    "soleil": "Versant sud, très ensoleillé.",
+    "cadre": "Station à taille humaine, vue sur la Meije et les Écrins, forêt d'épicéas.",
+    "services": "Commerces, restaurants, club enfants et école de ski à proximité.",
+    "acces": "Tout se fait facilement à pied.",
+    "resa": "Auris-en-Oisans"
    },
    {
     "nom": "Les hameaux",
     "alt": "Autour de la station",
     "texte": "Des hameaux de caractère, dont Les Cours et son musée rural.",
-    "pour": "Le charme et le calme, avec une voiture"
+    "pour": "Le charme et le calme, avec une voiture",
+    "soleil": "Répartis sur le versant sud.",
+    "cadre": "Maisons de pierre et toits d'ardoise, ambiance authentique.",
+    "acces": "La station et les pistes se rejoignent depuis les hameaux, plus facilement en voiture.",
+    "resa": "Auris-en-Oisans"
    }
   ],
   "balades": {
@@ -4027,19 +4108,33 @@
     "nom": "Front de neige et centre",
     "alt": "2 000 m",
     "texte": "Le cœur de la station, au départ des pistes, avec la télécabine de Pélevos et les commerces.",
-    "pour": "Le ski aux pieds"
+    "pour": "Le ski aux pieds",
+    "pistes": "De nombreux logements skis aux pieds, certains avec accès direct par la galerie commerciale.",
+    "soleil": "Des appartements exposés sud face aux pistes.",
+    "services": "Galerie commerciale, restaurants et activités.",
+    "acces": "Navette gratuite en hiver.",
+    "resa": "Isola 2000 Front de Neige"
    },
    {
     "nom": "Le Hameau",
     "alt": "2 000 m environ",
     "texte": "Le quartier côté route du col de la Lombarde, d'où part l'itinéraire à pied vers le col.",
-    "pour": "Un peu plus au calme"
+    "pour": "Un peu plus au calme",
+    "pistes": "De nombreux logements skis aux pieds (selon l'enneigement) ou desservis par navette.",
+    "soleil": "Secteur réputé très ensoleillé, avec des résidences orientées sud.",
+    "cadre": "En balcon, au calme, au-dessus du front de neige.",
+    "acces": "Navette gratuite et funiculaire vers le centre.",
+    "resa": "Isola 2000 Le Hameau"
    },
    {
     "nom": "Isola village",
     "alt": "Vallée",
     "texte": "Le village de la commune, plus bas : une ambiance différente de la station d'altitude.",
-    "pour": "Un séjour village, avec une voiture"
+    "pour": "Un séjour village, avec une voiture",
+    "pistes": "La station et les pistes se rejoignent en montant depuis la vallée.",
+    "cadre": "Village de vallée à environ 870 m.",
+    "services": "Piscine municipale.",
+    "resa": "Isola village"
    }
   ],
   "balades": {
