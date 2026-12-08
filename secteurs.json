@@ -21192,5 +21192,262 @@
     }
    ]
   }
+ },
+ "Niederau": {
+  "titre": "Au village ou sur le Markbachjoch",
+  "intro": "Niederau est le premier des quatre villages de la Wildschönau en montant de Wörgl : on loge au village, près de la télécabine, ou là-haut sur le domaine.",
+  "villages": [
+   {
+    "nom": "Niederau village",
+    "alt": "828 m",
+    "texte": "Village de départ de la télécabine du Markbachjoch, avec plusieurs auberges et des appartements, certains à distance de marche de la télécabine et de la piste.",
+    "pour": "Familles, séjour à pied",
+    "pistes": "Certains hébergements sont à côté de la remontée et de la piste.",
+    "cadre": "Village de montagne tyrolien entouré de fermes et de prairies.",
+    "acces": "Premier village de la vallée en venant de Wörgl."
+   },
+   {
+    "nom": "Markbachjoch",
+    "alt": "environ 1450 m",
+    "texte": "Quelques hébergements en altitude, comme un appartement près de la gare d'arrivée de la télécabine, au milieu de la piste, avec un restaurant juste en dessous.",
+    "pour": "Skieurs, calme et vue",
+    "pistes": "Ski aux pieds depuis le logement près de la gare d'arrivée.",
+    "cadre": "Large vue sur la vallée et les sommets.",
+    "acces": "Télécabine du Markbachjoch depuis Niederau."
+   }
+  ],
+  "balades": {
+   "resume": "Logez au village près de la télécabine pour profiter à la fois des pistes, de la randonnée du Markbachjoch et de la luge.",
+   "paysage": "Pentes douces, bosquets et vieilles fermes, avec vue sur la Wildschönau et le Brixental.",
+   "liste": [
+    {
+     "nom": "Randonnée Markbachjoch – Niederau",
+     "texte": "Randonnée hivernale de difficulté moyenne : montée en télécabine puis descente à pied par des pentes douces et des passages en forêt, devant les fermes de Penningdörfl et Rotenau, avec des auberges en chemin et à l'arrivée."
+    },
+    {
+     "nom": "Luge au Lanerköpfl",
+     "texte": "Piste de luge naturelle à Niederau même ; la vallée en compte d'autres et on peut louer une luge sur place."
+    },
+    {
+     "nom": "Marche et raquettes",
+     "texte": "Chemins d'hiver dégagés le long des fermes et des chapelles, ou sortie en raquettes avec un guide."
+    },
+    {
+     "nom": "Promenades en calèche",
+     "texte": "La Wildschönau propose aussi des balades en calèche dans la neige."
+    }
+   ]
+  }
+ },
+ "Kitzbüheler Horn": {
+  "balades": {
+   "resume": "On loge à Kitzbühel et on monte avec la Hornbahn : l'Alpenhaus, à l'arrivée du deuxième tronçon, est le point de départ des promenades, et le Gipfelhaus accueille au sommet.",
+   "paysage": "Montagne en balcon face aux Alpes de Kitzbühel, avec un panorama à 360° au sommet.",
+   "liste": [
+    {
+     "nom": "Vers le sommet du Horn",
+     "texte": "Depuis l'Alpenhaus, le chemin d'hiver monte jusqu'au sommet du Kitzbüheler Horn."
+    },
+    {
+     "nom": "Cuvette de la Trattalm",
+     "texte": "Pour une promenade plus plate : on rejoint le départ avec le télésiège de l'Alpenhaus."
+    },
+    {
+     "nom": "Karstweg",
+     "texte": "Itinéraire panoramique avec vue sur le Großvenediger, le Großglockner et les Alpes du Zillertal."
+    },
+    {
+     "nom": "Gipfelhaus",
+     "texte": "Au sommet, auberge avec terrasse panoramique et carte pour les enfants."
+    }
+   ]
+  }
+ },
+ "Laterns – Gapfohl": {
+  "balades": {
+   "resume": "Le plus pratique : un hébergement près de la gare de départ du télésiège Gapfohl, vers 1000 m, comme l'hôtel familial situé au bord de la piste. Location de skis, de raquettes et de luges sur place.",
+   "paysage": "Vallée du Laternsertal, forêts d'épicéas et alpage de Gapfohl au-dessus de la vallée du Rhin.",
+   "liste": [
+    {
+     "nom": "Piste de luge naturelle",
+     "texte": "4 km pour 355 m de dénivelé ; on monte avec le télésiège Gapfohl (billet luge) ou à pied à travers la forêt d'épicéas."
+    },
+    {
+     "nom": "Montée vers le Berghof",
+     "texte": "Le chemin part du Kühboden, près du bas des remontées, passe devant la maison Marienruh vers l'alpage de Gapfohl jusqu'à l'auberge Berghof."
+    },
+    {
+     "nom": "Terrasse au soleil",
+     "texte": "Les non-skieurs profitent des chaises longues de la Falba Stuba, avec vue sur la montagne et sur le jardin des enfants."
+    },
+    {
+     "nom": "Raquettes et marche",
+     "texte": "Le Laternsertal se prête à la randonnée d'hiver et aux sorties en raquettes."
+    }
+   ]
+  }
+ },
+ "Vogel": {
+  "titre": "En haut sur le domaine ou au bord du lac",
+  "intro": "Le domaine de Vogel se rejoint en téléphérique depuis Ukanc : on dort soit en altitude sur les pistes, soit dans la vallée de Bohinj.",
+  "villages": [
+   {
+    "nom": "Village d'alpage de Vogel",
+    "alt": "environ 1535 m",
+    "texte": "Des chalets à quelques minutes à pied de l'arrivée du téléphérique, directement sur les pistes.",
+    "pour": "Ski aux pieds, ambiance de montagne",
+    "pistes": "Chalets au bord des pistes.",
+    "cadre": "Vue sur le lac de Bohinj et les Alpes juliennes, au sein du massif du Triglav.",
+    "acces": "Téléphérique depuis Ukanc."
+   },
+   {
+    "nom": "Vallée de Bohinj",
+    "alt": "",
+    "texte": "Hôtels et maisons d'hôtes autour du lac : Ukanc est le village le plus proche du téléphérique, Stara Fužina est un autre point de chute.",
+    "pour": "Non-skieurs, familles, balades au lac",
+    "cadre": "Lac de Bohinj au pied des montagnes.",
+    "acces": "La voiture est pratique ; parking au départ du téléphérique."
+   }
+  ],
+  "balades": {
+   "resume": "Pour les non-skieurs, la vallée de Bohinj est une base agréable : lac, sentiers et téléphérique pour monter admirer la vue.",
+   "paysage": "Lac glaciaire, vallées boisées et sommets des Alpes juliennes face au Triglav.",
+   "liste": [
+    {
+     "nom": "Monter en téléphérique",
+     "texte": "Accessible aux piétons : panorama sur le lac de Bohinj et le Triglav, puis déjeuner en altitude."
+    },
+    {
+     "nom": "Autour du lac de Bohinj",
+     "texte": "Chemins d'hiver dégagés autour du lac et dans la vallée."
+    },
+    {
+     "nom": "Gorges de la Mostnica",
+     "texte": "Une sortie nature appréciée depuis la vallée, à faire selon les conditions."
+    },
+    {
+     "nom": "Raquettes et patin",
+     "texte": "Sorties guidées en raquettes et patinage parmi les activités d'hiver de Bohinj."
+    }
+   ]
+  }
+ },
+ "Vichères-Liddes": {
+  "balades": {
+   "resume": "Deux options : un logement à Vichères, près des pistes, pour skier en famille, ou à Liddes, village valaisan habité à l'année (vers 1350 m) dans le Val d'Entremont.",
+   "paysage": "Nature préservée du Pays du Saint-Bernard, à l'entrée de la réserve de la Combe de l'A.",
+   "liste": [
+    {
+     "nom": "Raquettes balisées",
+     "texte": "Plusieurs itinéraires balisés autour de Liddes et Vichères, dont le n° 4 vers Plan Beu."
+    },
+    {
+     "nom": "Marche sur neige",
+     "texte": "Un chemin damé permet de se promener à pied en hiver."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Deux courtes pistes : environ 5 km près de Liddes et 3 km au hameau de Dranse."
+    },
+    {
+     "nom": "Pause au pied des pistes",
+     "texte": "Un restaurant en libre-service se trouve au bas du domaine."
+    }
+   ]
+  }
+ },
+ "Sarn Heinzenberg": {
+  "balades": {
+   "resume": "Logez en appartement de vacances ou en auberge sur le Heinzenberg ; à la gare de départ de Sarn (Lescha), on trouve un grand parking gratuit et la Hexa-Hütta pour la pause.",
+   "paysage": "Plateau ensoleillé au-dessus de Thusis, avec ses pentes douces et ses hameaux enneigés.",
+   "liste": [
+    {
+     "nom": "Plus de 27 km de marche",
+     "texte": "Le Heinzenberg propose des chemins de randonnée hivernale balisés avec de belles vues."
+    },
+    {
+     "nom": "Grande piste de luge",
+     "texte": "3,8 km et 400 m de dénivelé entre Dultschinas et Lescha, pour enfants et adultes ; on remonte en télésiège."
+    },
+    {
+     "nom": "Luge de nuit",
+     "texte": "Des soirées de luge sont organisées : dates à vérifier auprès de la station."
+    },
+    {
+     "nom": "Terrasses",
+     "texte": "Restaurants d'altitude avec terrasse au soleil, accessibles notamment par le télésiège."
+    }
+   ]
+  }
+ },
+ "Monte Verena": {
+  "titre": "Au pied des pistes ou dans les villages de Roana",
+  "intro": "Le domaine s'élève dans les sapinières au-dessus de Mezzaselva di Roana : on dort à Verenetta, au pied des remontées, ou dans les villages du plateau.",
+  "villages": [
+   {
+    "nom": "Verenetta",
+    "alt": "",
+    "texte": "Auberge-refuge au pied du Monte Verena, à la base du domaine.",
+    "pour": "Skieurs, nature et tranquillité",
+    "pistes": "Au départ du domaine ; location de matériel directement sur les pistes.",
+    "cadre": "Vastes forêts de sapins.",
+    "acces": "Environ 30 minutes en voiture d'Asiago."
+   },
+   {
+    "nom": "Mezzaselva et Roana",
+    "alt": "",
+    "texte": "Chambres d'hôtes, hôtels et appartements à quelques kilomètres des pistes.",
+    "pour": "Familles, vie de village",
+    "cadre": "Plateau d'Asiago.",
+    "services": "Patinoire à Roana ; ski de fond à Campolongo à quelques minutes.",
+    "acces": "À environ 8 km d'Asiago ; voiture conseillée pour rejoindre le domaine."
+   }
+  ],
+  "balades": {
+   "resume": "Les villages de Roana permettent de profiter à la fois du domaine, du ski de fond de Campolongo et d'Asiago.",
+   "paysage": "Sapinières du plateau des Sept Communes et sommet panoramique chargé d'histoire.",
+   "liste": [
+    {
+     "nom": "Raquettes jusqu'au Forte Verena",
+     "texte": "Sorties guidées au départ du parking du refuge Verenetta vers le sommet et son fort de la Grande Guerre."
+    },
+    {
+     "nom": "Soirée au refuge",
+     "texte": "Certaines sorties associent raquettes au coucher du soleil, dîner au refuge et retour en motoneige."
+    },
+    {
+     "nom": "Matériel sur place",
+     "texte": "Location de raquettes et de luges-bobs au bord des pistes."
+    },
+    {
+     "nom": "Patinage et Asiago",
+     "texte": "Patinoire à Roana et excursion à Asiago, à quelques kilomètres."
+    }
+   ]
+  }
+ },
+ "Planneralm": {
+  "balades": {
+   "resume": "On loge dans le village d'altitude, à 1600 m, avec des hébergements au bord de la piste : la voiture peut rester au parking pendant le séjour. Accès par une route de montagne sans péage d'environ 12 km.",
+   "paysage": "Plus haut village de ski de Styrie, dans un cirque de montagne entre forêt et pins couchés enneigés.",
+   "liste": [
+    {
+     "nom": "Chemin d'hiver du Plannerkessel",
+     "texte": "Boucle facile d'environ 3,7 km (1 h, 185 m de montée) : le long de la piste de luge et de la loipe, puis la forêt et un beau panorama dans le cirque."
+    },
+    {
+     "nom": "Luge éclairée",
+     "texte": "Piste naturelle d'environ 1 km, éclairée en soirée ; luges à louer dans le village."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Un terrain apprécié pour les sorties en raquettes."
+    },
+    {
+     "nom": "Marche aux flambeaux",
+     "texte": "Une animation d'hiver à vivre le soir dans le village."
+    }
+   ]
+  }
  }
 }
