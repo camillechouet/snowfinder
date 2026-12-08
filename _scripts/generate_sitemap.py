@@ -57,6 +57,7 @@ RULES = [
     ("actus-bons-plans.html", "0.8", "daily"),
     ("enneigement.html",      "0.9", "daily"),
     ("domaines.html",         "0.9", "weekly"),
+    ("toutes-les-stations.html","0.8", "weekly"),
     ("station-du-moment.html","0.8", "weekly"),
     ("comparateur.html",      "0.8", "weekly"),
     ("hebergement.html",      "0.8", "weekly"),

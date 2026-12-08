@@ -5299,7 +5299,7 @@ function hideOfficialSheet(){{
 
 <footer class="footer">
   <strong>SnowFinder</strong> — Le guide complet des stations de ski en Europe<br>
-  <a href="../index.html">Accueil</a> · <a href="../recherche.html">Recherche</a> · <a href="../comparateur.html">Comparateur</a> · <a href="../mentions-legales.html">Mentions légales</a><br>
+  <a href="../index.html">Accueil</a> · <a href="../recherche.html">Recherche</a> · <a href="../comparateur.html">Comparateur</a> · <a href="../toutes-les-stations.html">Toutes les stations</a> · <a href="../mentions-legales.html">Mentions légales</a><br>
   <span style="font-size:.7rem;opacity:.7">Données indicatives · Forfaits haute saison adulte · À vérifier sur le site officiel de chaque station</span>
 </footer>
 
@@ -6053,7 +6053,7 @@ def render_domaine_page(slug, d):
 
 <footer class="footer">
   <strong>SnowFinder</strong> — Le guide complet des stations de ski en Europe<br>
-  <a href="../index.html">Accueil</a> · <a href="../recherche.html">Recherche</a> · <a href="../comparateur.html">Comparateur</a> · <a href="../mentions-legales.html">Mentions légales</a><br>
+  <a href="../index.html">Accueil</a> · <a href="../recherche.html">Recherche</a> · <a href="../comparateur.html">Comparateur</a> · <a href="../toutes-les-stations.html">Toutes les stations</a> · <a href="../mentions-legales.html">Mentions légales</a><br>
   <span style="font-size:.7rem;opacity:.7">Données indicatives · Forfaits haute saison adulte · À vérifier sur le site officiel du domaine</span>
 </footer>
 
@@ -6142,6 +6142,75 @@ def _partenaires_liste():
                 "p": (('/' + photos[0][3:]) if photos and photos[0].startswith('../') else (photos[0] if photos else '')), "km": s.get('km'), "sc": s.get('score'),
             })
     return sorted(out, key=lambda x: x['n'])
+
+def render_toutes_stations():
+    """Page « Toutes les stations » : un simple lien texte par station, classé par pays puis massif.
+    Sert de plan du site pour les visiteurs et pour Google (liens internes vers toutes les fiches)."""
+    ordre = ["FR", "CH", "IT", "AT", "ES", "AD", "DE", "SI", "LI"]
+    groupes = {}
+    for s in DATA:
+        groupes.setdefault(pays_code(s), {}).setdefault(s.get('massif') or 'Autres', []).append(s)
+    total = sum(len(v) for g in groupes.values() for v in g.values())
+    blocs = []
+    for pc in [p for p in ordre if p in groupes] + [p for p in groupes if p not in ordre]:
+        nb = sum(len(v) for v in groupes[pc].values())
+        blocs.append(f'<section class="ts-pays"><h2>{PAYS_NOM.get(pc, pc)} <small>{nb} stations</small></h2>')
+        for massif in sorted(groupes[pc]):
+            items = sorted(groupes[pc][massif], key=lambda x: x['name'].lower())
+            liens = " ".join(f'<a href="stations/{slugify(x["name"])}.html">{x["name"]}</a>' for x in items)
+            blocs.append(f'<div class="ts-massif"><h3>{massif}</h3><p>{liens}</p></div>')
+        blocs.append('</section>')
+    corps = "\n".join(blocs)
+    return f"""<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Toutes les stations de ski | SnowFinder</title>
+<meta name="description" content="Les {total} stations de ski suivies par SnowFinder, classées par pays et par massif : France, Suisse, Italie, Autriche, Espagne, Andorre.">
+<link rel="canonical" href="https://snowfinder.fr/toutes-les-stations.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SnowFinder">
+<meta property="og:title" content="Toutes les stations de ski">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  :root{{--blue:#5b9fd4;--blue-light:#e8f3fb;--blue-mid:#3a7db8;--blue-dark:#1a5a8a;--text:#2a1f14;--text-mid:#5c4a35;--navy:#0d2a4a}}
+  *{{box-sizing:border-box;margin:0;padding:0}}
+  html,body{{overflow-x:hidden;max-width:100%}}
+  body{{font-family:"DM Sans",sans-serif;color:var(--text);background:linear-gradient(135deg,#e8f3fb 0%,#d0e7f5 50%,#e8f3fb 100%);background-attachment:fixed;min-height:100vh;padding-bottom:84px}}
+  a{{color:inherit}}
+  .ts-hero{{background:linear-gradient(160deg,var(--blue-dark) 0%,var(--blue-mid) 50%,var(--blue) 100%);color:#fff;padding:40px 20px 34px;text-align:center}}
+  .ts-hero h1{{font-family:"DM Serif Display",serif;font-size:2rem;margin-bottom:9px;line-height:1.15}}
+  .ts-hero p{{opacity:.9;font-size:.92rem;max-width:560px;margin:0 auto}}
+  .ts-wrap{{max-width:1000px;margin:0 auto;padding:22px 18px 10px}}
+  .ts-pays{{background:#fff;border-radius:16px;padding:20px 20px 8px;margin-bottom:16px;box-shadow:0 4px 18px rgba(20,60,120,.08)}}
+  .ts-pays h2{{font-family:"DM Serif Display",serif;font-size:1.4rem;color:var(--navy);margin-bottom:10px}}
+  .ts-pays h2 small{{font-family:"DM Sans",sans-serif;font-size:.75rem;color:var(--text-mid);font-weight:600;margin-left:6px}}
+  .ts-massif{{margin-bottom:14px}}
+  .ts-massif h3{{font-size:.82rem;text-transform:uppercase;letter-spacing:.04em;color:var(--blue-dark);margin-bottom:5px}}
+  .ts-massif p{{line-height:2;font-size:.88rem}}
+  .ts-massif p a{{display:inline-block;margin:0 10px 0 0;color:var(--blue-dark);text-decoration:none;font-weight:600}}
+  .ts-massif p a:hover{{text-decoration:underline}}
+  .footer{{text-align:center;padding:26px 20px 20px;font-size:.8rem;color:var(--text-mid)}}
+  .footer a{{color:var(--blue-dark);text-decoration:none;font-weight:600}}
+</style>
+</head>
+<body>
+<div class="ts-hero">
+  <h1>Toutes les stations de ski</h1>
+  <p>Les {total} stations suivies par SnowFinder, par pays et par massif. Cliquez sur une station pour voir sa fiche : pistes, enneigement, forfaits, hébergements.</p>
+</div>
+<div class="ts-wrap">
+{corps}
+</div>
+<footer class="footer">
+  <strong>SnowFinder</strong> — Le guide complet des stations de ski en Europe<br>
+  <a href="index.html">Accueil</a> · <a href="recherche.html">Recherche</a> · <a href="comparateur.html">Comparateur</a> · <a href="domaines.html">Domaines skiables</a> · <a href="mentions-legales.html">Mentions légales</a>
+</footer>
+</body>
+</html>
+"""
 
 def render_partenaires():
     liste = _partenaires_liste()
@@ -6890,3 +6959,11 @@ try:
     print("✓ domaines.html généré à la racine")
 except Exception as e:
     print("Erreur domaines.html :", e)
+
+# Page « Toutes les stations » (liens vers toutes les fiches, pour les visiteurs et Google)
+try:
+    with open(os.path.join(root_dir, 'toutes-les-stations.html'), 'w', encoding='utf-8') as f:
+        f.write(render_toutes_stations())
+    print("✓ toutes-les-stations.html généré à la racine")
+except Exception as e:
+    print("Erreur toutes-les-stations.html :", e)

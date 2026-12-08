@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "SnowFinder Bot"
           git config user.email "bot@snowfinder.fr"
-          git add stations/ domaines/ domaines.html partenaires.html partenaires-data.js sitemap.xml
+          git add stations/ domaines/ domaines.html toutes-les-stations.html partenaires.html partenaires-data.js sitemap.xml
           git diff --staged --quiet || git commit -m "🤖 Régénération automatique des pages stations"
           # un autre robot peut avoir poussé entre-temps : on se replace dessus et on réessaie
           for i in 1 2 3 4 5; do
