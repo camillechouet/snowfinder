@@ -18350,5 +18350,275 @@
     }
    ]
   }
+ },
+ "Alpe Cermis": {
+  "balades": {
+   "resume": "On loge surtout à Cavalese (hôtels et appartements, certains à pied du téléphérique, sinon ski-bus). Quelques chalets sont perchés directement sur les pistes de l'Alpe Cermis, pour des soirées au grand calme.",
+   "paysage": "Forêts du Val di Fiemme et chaîne du Lagorai.",
+   "liste": [
+    {
+     "nom": "Sentier du Paion",
+     "texte": "Parcours balisé raquettes et crampons d'environ 1,3 km, de 2000 à 2230 m."
+    },
+    {
+     "nom": "Sortie accompagnée",
+     "texte": "Randonnée raquettes avec un guide alpin annoncée le dimanche en saison."
+    },
+    {
+     "nom": "Montée en télécabine",
+     "texte": "Bar et terrasse en altitude accessibles sans skis."
+    },
+    {
+     "nom": "Cavalese",
+     "texte": "Le bourg pour la balade et le dîner."
+    }
+   ]
+  }
+ },
+ "Lofer": {
+  "titre": "Lofer, St. Martin ou Weißbach",
+  "intro": "L'Almbahn part du centre de Lofer ; les villages voisins offrent un cadre plus calme.",
+  "villages": [
+   {
+    "nom": "Lofer",
+    "alt": "626 m",
+    "texte": "Village au pied de l'Almenwelt, avec des appartements tout près de la télécabine.",
+    "pour": "Tout à pied",
+    "pistes": "Almbahn au départ du centre ; quelques chalets d'alpage au bord des pistes",
+    "services": "Commerces, restaurants, location de luges"
+   },
+   {
+    "nom": "St. Martin bei Lofer",
+    "alt": "",
+    "texte": "Village voisin paisible, avec luge naturelle et ski de fond.",
+    "pour": "Familles et amoureux de nature",
+    "pistes": "Ski-bus vers l'Almenwelt",
+    "cadre": "Fond de vallée enneigé"
+   },
+   {
+    "nom": "Weißbach bei Lofer",
+    "alt": "",
+    "texte": "Petit village avec sa piste de luge éclairée.",
+    "pour": "Séjour tranquille",
+    "cadre": "Vallée de la Saalach",
+    "acces": "Se renseigner sur le ski-bus ou prévoir la voiture"
+   }
+  ],
+  "balades": {
+   "resume": "Très belle destination pour ceux qui ne skient pas.",
+   "paysage": "Alpage ensoleillé de la Loferer Alm et montagnes de la vallée de la Saalach.",
+   "liste": [
+    {
+     "nom": "Loferer Alm",
+     "texte": "Chemins d'hiver jusque vers 1400 m, avec auberges à terrasses."
+    },
+    {
+     "nom": "Luge de Maria Kirchental",
+     "texte": "Piste naturelle d'environ 2 km à St. Martin, éclairée aux flambeaux certains soirs."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Boucles dans la vallée à Lofer et St. Martin."
+    },
+    {
+     "nom": "Traîneau à chevaux",
+     "texte": "Promenades dans les paysages enneigés."
+    }
+   ]
+  }
+ },
+ "Rauris": {
+  "balades": {
+   "resume": "On loge dans le bourg de Rauris et ses hameaux (hôtels, appartements, chalets) ; certains chalets sont tout près des remontées, sinon un ski-bus gratuit dessert la télécabine. Au fond de la vallée, des auberges offrent un séjour nature.",
+   "paysage": "Vallée sauvage du parc national des Hohe Tauern, face au Sonnblick.",
+   "liste": [
+    {
+     "nom": "Kolm Saigurn",
+     "texte": "Marche d'hiver d'environ 5,5 km depuis le secteur de Bodenhaus, avec auberges à l'arrivée."
+    },
+    {
+     "nom": "Raurisertal",
+     "texte": "Environ 35 km de chemins d'hiver annoncés dans la vallée."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Descente en forêt depuis Kolm Saigurn."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Environ 30 km de pistes tracées."
+    }
+   ]
+  }
+ },
+ "Balderschwang": {
+  "balades": {
+   "resume": "Petit village de haute vallée réputé enneigé : plusieurs hôtels et auberges sont au bord des pistes ou des loipes, d'autres proposent une navette.",
+   "paysage": "Large vallée de l'Allgäu autour du Riedberger Horn.",
+   "liste": [
+    {
+     "nom": "Le long de la Bolgenach",
+     "texte": "Chemin d'hiver vers le village."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Dont une descente d'environ 3 km après montée à pied vers l'Obere Socheralpe."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Environ 40 km avec liaison vers l'Autriche."
+    },
+    {
+     "nom": "Traîneau et snowtubing",
+     "texte": "Autres plaisirs de neige sur place."
+    }
+   ]
+  }
+ },
+ "Oberstdorf – Fellhorn/Kanzelwand": {
+  "titre": "Oberstdorf, Riezlern ou le pied du Fellhorn",
+  "intro": "Domaine à deux portes, côté allemand et côté autrichien.",
+  "villages": [
+   {
+    "nom": "Oberstdorf",
+    "alt": "815 m",
+    "texte": "Ville de montagne animée, avec un très large choix d'hébergements, à environ 7 km du domaine.",
+    "pour": "Vie de station et non-skieurs",
+    "pistes": "Ski-bus ou voiture jusqu'au Fellhorn",
+    "services": "Commerces, restaurants, hôtels bien-être",
+    "acces": "Ski-bus, gare à Oberstdorf"
+   },
+   {
+    "nom": "Riezlern (Kleinwalsertal, Autriche)",
+    "alt": "",
+    "texte": "Village du Kleinwalsertal au départ de la Kanzelwandbahn.",
+    "pour": "Skier au plus près",
+    "pistes": "Plusieurs hébergements au bord du domaine",
+    "acces": "Ski-bus"
+   },
+   {
+    "nom": "Pied du Fellhorn",
+    "alt": "",
+    "texte": "Quelques hébergements près de la station de départ.",
+    "pour": "Premiers sur les pistes",
+    "pistes": "Remontée à proximité",
+    "cadre": "Vallée au calme"
+   }
+  ],
+  "balades": {
+   "resume": "Oberstdorf est une excellente base pour les non-skieurs.",
+   "paysage": "Sommets de l'Allgäu et du Kleinwalsertal.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Vaste réseau de sentiers déneigés autour d'Oberstdorf."
+    },
+    {
+     "nom": "Nebelhorn",
+     "texte": "Montée en remontée et sentier panoramique Nordwandsteig, praticable aussi en hiver selon les conditions."
+    },
+    {
+     "nom": "Terrasses d'altitude",
+     "texte": "Terrasses ensoleillées au Fellhorn et à la Kanzelwand."
+    },
+    {
+     "nom": "Ski de fond et raquettes",
+     "texte": "À pratiquer autour du village."
+    }
+   ]
+  }
+ },
+ "Bellwald": {
+  "balades": {
+   "resume": "Village ensoleillé de chalets : beaucoup de locations sont au bord des pistes, avec retour à ski possible. Certains chalets du haut du village ne s'atteignent qu'à pied, vérifier l'accès avant de réserver.",
+   "paysage": "Mélèzes et vue sur les sommets du Valais.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Sentiers au départ du village, dans le prolongement du chemin d'altitude de la vallée de Conches."
+    },
+    {
+     "nom": "Espace enfants",
+     "texte": "Parc outdoor et jardin de neige près des remontées."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Possible à proximité du village."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Pratique dans les environs."
+    }
+   ]
+  }
+ },
+ "Les Mosses": {
+  "titre": "Les Mosses ou La Lécherette",
+  "intro": "Deux villages reliés sur un même plateau ensoleillé.",
+  "villages": [
+   {
+    "nom": "Les Mosses",
+    "alt": "1445 m",
+    "texte": "Au col, le point central de la station, avec l'Espace Nordique.",
+    "pour": "Ski de fond et activités",
+    "pistes": "Départs du domaine au col",
+    "cadre": "Plateau ouvert et ensoleillé",
+    "services": "Espace Nordique, snowtubing"
+   },
+   {
+    "nom": "La Lécherette",
+    "alt": "",
+    "texte": "Petit village entre le col et L'Etivaz, point de départ de randonnées en raquettes.",
+    "pour": "Calme et familles",
+    "pistes": "Certains chalets, notamment pour groupes, sont directement sur les pistes",
+    "cadre": "Nature préservée"
+   }
+  ],
+  "balades": {
+   "resume": "Un vrai paradis nordique pour ceux qui ne skient pas.",
+   "paysage": "Plateau ensoleillé des Préalpes vaudoises.",
+   "liste": [
+    {
+     "nom": "Les Mosses – La Lécherette",
+     "texte": "Chemin d'hiver préparé et facile d'environ 7 km (1 h 30)."
+    },
+    {
+     "nom": "Monts-Chevreuils",
+     "texte": "Montée en raquettes depuis La Lécherette, environ 8 km."
+    },
+    {
+     "nom": "L'Arsat",
+     "texte": "Parcours raquettes d'environ 3 km (1 h)."
+    },
+    {
+     "nom": "Ski de fond et luge",
+     "texte": "Plus de 30 km de pistes de fond annoncés."
+    }
+   ]
+  }
+ },
+ "Tschiertschen": {
+  "balades": {
+   "resume": "Village de maisons en bois à la mode walser, au-dessus de Coire. Le domaine commence au village et des descentes y ramènent ; on loge sur place, avec ski-bus gratuit et parkings à l'entrée.",
+   "paysage": "Forêts enneigées du Schanfigg dans une ambiance très paisible.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Réseau balisé d'une vingtaine de kilomètres, certains menant aux restaurants d'altitude."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Itinéraires à travers forêts et paysages vierges."
+    },
+    {
+     "nom": "Luge et Gögel",
+     "texte": "Piste d'environ 3 km, avec le « Gögel », spécialité locale."
+    },
+    {
+     "nom": "Ruelles du village",
+     "texte": "Balade entre les vieilles maisons et l'église."
+    }
+   ]
+  }
  }
 }
