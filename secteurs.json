@@ -15079,7 +15079,7 @@
     "alt": "",
     "texte": "Bourg avec sa propre télécabine vers le Speiereck ; certains hôtels sont à quelques minutes à pied.",
     "pour": "Départ à pied selon l'adresse",
-    "services": "Hôtels, commerces, restaurants",
+    "services": "Hébergements et services",
     "acces": "Télécabine du Speiereck"
    }
   ],
@@ -15535,7 +15535,7 @@
     "texte": "Village principal, avec des hôtels à quelques pas de la télécabine Panoramabahn.",
     "pour": "Skier depuis le village",
     "pistes": "Selon l'adresse",
-    "services": "Hôtels, commerces, restaurants",
+    "services": "Hébergements et services",
     "acces": "Panoramabahn"
    },
    {
@@ -17056,7 +17056,7 @@
     "alt": "1020 m",
     "texte": "Le principal village, agréable à vivre, à deux pas de Passo del Lupo.",
     "pour": "Vie de village",
-    "services": "Hôtels, commerces, restaurants"
+    "services": "Hébergements et services"
    },
    {
     "nom": "Passo del Lupo",
@@ -19153,7 +19153,7 @@
     },
     {
      "nom": "Ski de fond",
-     "texte": "Loipes classique et skating sur l'alpe."
+     "texte": "Boucle d'environ 3,5 km sur l'alpe."
     },
     {
      "nom": "Igloo fondue et cabane à raclette",
@@ -19224,7 +19224,7 @@
     "texte": "Refuges avec hébergement et restaurant au milieu des pistes.",
     "pour": "Soirée au calme et skis aux pieds",
     "pistes": "Refuges sur le domaine",
-    "cadre": "Au pied du groupe des Campelli",
+    "cadre": "Refuges en pleine montagne",
     "acces": "Cabine depuis Barzio, penser à ses horaires"
    },
    {
@@ -19239,7 +19239,7 @@
   ],
   "balades": {
    "resume": "Une montagne facile d'accès, même sans skier.",
-   "paysage": "Préalpes lombardes au-dessus du lac de Côme.",
+   "paysage": "Plateau de montagne au-dessus de la Valsassina.",
    "liste": [
     {
      "nom": "Parcours Pequeno",
@@ -19271,7 +19271,7 @@
     "pour": "Proximité et authenticité",
     "pistes": "Station à une vingtaine de minutes en voiture",
     "cadre": "Fond de vallée près du parc naturel",
-    "services": "Hôtels ruraux, restaurants"
+    "services": "Hébergements de village"
    },
    {
     "nom": "Camprodon",
@@ -19279,7 +19279,7 @@
     "texte": "Petite ville avec son pont médiéval, référence de la vallée pour les services.",
     "pour": "Animation et choix",
     "cadre": "Ville ancienne",
-    "services": "Hôtels, commerces, restaurants",
+    "services": "Hébergements et services",
     "acces": "Voiture jusqu'aux pistes"
    },
    {
@@ -19287,7 +19287,7 @@
     "alt": "",
     "texte": "Village paisible plus à l'écart.",
     "pour": "Séjour tranquille",
-    "acces": "Environ 40 minutes des pistes"
+    "acces": "Voiture jusqu'aux pistes"
    }
   ],
   "balades": {
@@ -19296,7 +19296,7 @@
    "liste": [
     {
      "nom": "Raquettes",
-     "texte": "Itinéraires depuis la station, par exemple vers le refuge d'Ulldeter selon les conditions."
+     "texte": "Sorties à raquettes à la station."
     },
     {
      "nom": "Luge",
@@ -19315,7 +19315,7 @@
  },
  "Nara": {
   "balades": {
-   "resume": "On loge à Leontica ou ailleurs dans le Val Blenio ; le télésiège monte depuis Leontica. En altitude, quelques hébergements simples offrent une nuit au calme.",
+   "resume": "On loge à Leontica ou ailleurs dans le Val Blenio ; le télésiège monte depuis Leontica.",
    "paysage": "Versant ensoleillé face à l'Adula et au Gothard.",
    "liste": [
     {
