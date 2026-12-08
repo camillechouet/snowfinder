@@ -395,31 +395,50 @@
     "nom": "Val d'Isère centre",
     "alt": "1 850 m",
     "texte": "Village de pierre et de bois, commerces, restaurants, vie nocturne, accès à Bellevarde et Solaise.",
-    "pour": "Premier séjour, tout à pied"
+    "pour": "Premier séjour, tout à pied",
+    "pistes": "De nombreux hébergements skis aux pieds près des remontées Olympique et Solaise.",
+    "services": "Commerces, restaurants et soirées.",
+    "acces": "Cœur de village piéton ; navettes gratuites.",
+    "resa": "Val d'Isère centre"
    },
    {
     "nom": "La Daille",
     "alt": "environ 1 785 m",
     "texte": "À l'entrée de la station, immeubles au pied des pistes et funiculaire vers Bellevarde.",
-    "pour": "Skis aux pieds, soirées calmes"
+    "pour": "Skis aux pieds, soirées calmes",
+    "pistes": "Certaines résidences sont directement sur les pistes ; funiculaire Funival vers Bellevarde.",
+    "services": "Supermarché, location de skis, quelques bars et restaurants.",
+    "cadre": "Immeubles fonctionnels, souvent moins chers.",
+    "acces": "Navette gratuite (environ 5 minutes) ; à pied, compter environ 25 minutes jusqu'au centre.",
+    "resa": "Val d'Isère La Daille"
    },
    {
     "nom": "Le Laisinant",
     "alt": "juste après le centre",
     "texte": "Petit hameau résidentiel, environ 15 minutes à pied des restaurants.",
-    "pour": "Calme"
+    "pour": "Calme",
+    "pistes": "Retour à skis possible depuis le secteur de Solaise.",
+    "services": "Très peu de commerces sur place.",
+    "acces": "Navette sur la route principale, ou environ 15 minutes à pied."
    },
    {
     "nom": "Le Fornet",
     "alt": "environ 1 930 m",
     "texte": "Vieux hameau préservé au bout de la vallée, départ du téléphérique vers le glacier.",
-    "pour": "Authenticité, bons skieurs"
+    "pour": "Authenticité, bons skieurs",
+    "pistes": "La remontée est à quelques minutes à pied.",
+    "cadre": "Chalets de pierre et de bois, très paisible.",
+    "acces": "À environ 5 km du centre ; navette gratuite (environ 10 minutes).",
+    "resa": "Val d'Isère Le Fornet"
    },
    {
     "nom": "Le Châtelard, La Legettaz",
     "alt": "sur les hauteurs",
     "texte": "Quartiers de chalets tranquilles à l'écart du centre.",
-    "pour": "Familles et groupes qui veulent la paix"
+    "pour": "Familles et groupes qui veulent la paix",
+    "pistes": "Beaucoup de chalets et d'appartements skis aux pieds.",
+    "cadre": "Petits hameaux calmes, proches des pistes débutants.",
+    "resa": "Val d'Isère La Legettaz"
    }
   ],
   "apropos": "Des navettes gratuites relient les secteurs."
@@ -433,35 +452,52 @@
     "alt": "1 850 m",
     "texte": "La vitrine de la station : hôtels de luxe, tables étoilées, commerces et animation.",
     "pour": "Qui veut le haut de gamme et être au centre",
-    "resa": "Courchevel 1850"
+    "resa": "Courchevel 1850",
+    "pistes": "De nombreux hébergements skis aux pieds, au départ des grandes remontées.",
+    "services": "Le plus de boutiques, de tables et de sorties.",
+    "acces": "Télécabines et navettes gratuites entre les villages."
    },
    {
     "nom": "Courchevel Moriond (1650)",
     "alt": "1 650 m",
     "texte": "Ensoleillé et plus détendu que 1850, avec un front de neige et des prix généralement plus doux.",
     "pour": "Familles et skieurs qui veulent du soleil",
-    "resa": "Courchevel Moriond"
+    "resa": "Courchevel Moriond",
+    "pistes": "Front de neige et accès facile, avec la télécabine de l'Ariondaz.",
+    "soleil": "Considéré comme le village le plus ensoleillé.",
+    "services": "Commerces et après-ski, ambiance plus détendue.",
+    "acces": "Télécabines et navettes gratuites entre les villages."
    },
    {
     "nom": "Courchevel Village (1550)",
     "alt": "1 550 m",
     "texte": "Quartier calme et familial, relié à 1850 par télécabine.",
     "pour": "Familles, budget plus serré",
-    "resa": "Courchevel Village 1550"
+    "resa": "Courchevel Village 1550",
+    "pistes": "Relié à 1850 par télécabine ; des logements skis aux pieds.",
+    "services": "Peu de commerces.",
+    "cadre": "Résidentiel et calme.",
+    "acces": "Télécabines et navettes gratuites entre les villages."
    },
    {
     "nom": "Courchevel Le Praz (1300)",
     "alt": "1 300 m",
     "texte": "Un vrai village savoyard avec son lac et les tremplins olympiques de 1992.",
     "pour": "Charme, calme, balades",
-    "resa": "Courchevel Le Praz"
+    "resa": "Courchevel Le Praz",
+    "pistes": "Télécabine au départ du village, retour par des pistes en forêt.",
+    "cadre": "Village ancien en forêt, au bord de son lac.",
+    "acces": "Télécabines et navettes gratuites entre les villages."
    },
    {
     "nom": "La Tania",
     "alt": "1 400 m",
     "texte": "Petit village piéton au milieu de la forêt d'épicéas.",
     "pour": "Tranquillité et nature",
-    "resa": "La Tania"
+    "resa": "La Tania",
+    "pistes": "Village conçu pour partir et rentrer à skis.",
+    "cadre": "Au milieu de la forêt, compact et piéton.",
+    "acces": "Télécabines et navettes gratuites entre les villages."
    }
   ],
   "apropos": "Des télécabines et des navettes gratuites relient les villages. La Tania a aussi sa <a href=\"la-tania.html\" style=\"color:var(--blue-mid);text-decoration:underline\">propre fiche</a>.",
@@ -779,39 +815,57 @@
     "alt": "environ 1 035 m",
     "texte": "La ville : commerces, restaurants, téléphérique de l'Aiguille du Midi, accès au Brévent.",
     "pour": "Premier séjour, sans voiture, non-skieurs",
-    "resa": "Chamonix centre"
+    "resa": "Chamonix centre",
+    "pistes": "Pas skis aux pieds en général : on rejoint les domaines par les remontées du centre ou en bus.",
+    "services": "Tous les commerces, restaurants et la vie du soir.",
+    "acces": "Centre piéton ; bus de la vallée et train."
    },
    {
     "nom": "Les Praz",
     "alt": "environ 1 060 m",
     "texte": "Village au calme à environ 3 km du centre, départ vers la Flégère.",
-    "pour": "Calme près du centre"
+    "pour": "Calme près du centre",
+    "pistes": "Près de la télécabine de la Flégère (domaine Brévent-Flégère).",
+    "soleil": "Au pied du versant sud des Aiguilles Rouges, parmi les mieux ensoleillés de la vallée.",
+    "cadre": "Hameau résidentiel avec forêt et golf.",
+    "services": "Commerces limités sur place.",
+    "acces": "Bus et train vers le centre ; environ 20 minutes à pied."
    },
    {
     "nom": "Argentière",
     "alt": "environ 1 250 m",
     "texte": "Village de montagne au pied des Grands Montets.",
     "pour": "Bons skieurs",
-    "resa": "Argentière Chamonix"
+    "resa": "Argentière Chamonix",
+    "pistes": "Au pied des Grands Montets.",
+    "cadre": "Village de montagne au cachet savoyard, plus tranquille.",
+    "acces": "Bus et train vers Chamonix, à une dizaine de kilomètres."
    },
    {
     "nom": "Le Tour et Vallorcine",
     "alt": "1 250 à 1 450 m",
     "texte": "Au bout de la vallée, accès au domaine de Balme.",
-    "pour": "Tranquillité"
+    "pour": "Tranquillité",
+    "pistes": "Domaine de Balme ; à la Vormaine, un espace dédié aux débutants.",
+    "cadre": "Le bout de la vallée, très calme."
    },
    {
     "nom": "Les Houches",
     "alt": "environ 1 000 m",
     "texte": "Domaine plus forestier et séparé, à l'entrée de la vallée.",
     "pour": "Familles",
-    "resa": "Les Houches"
+    "resa": "Les Houches",
+    "pistes": "Domaine propre, avec des pistes en forêt.",
+    "cadre": "Familial et boisé.",
+    "acces": "Bus de la vallée gratuits sous conditions (forfait ou carte d'hôte)."
    },
    {
     "nom": "Les Bossons",
     "alt": "entre Les Houches et Chamonix",
     "texte": "Hameau calme au pied du glacier des Bossons.",
-    "pour": "Calme, budget"
+    "pour": "Calme, budget",
+    "cadre": "Côté mont Blanc, avec vue sur les glaciers.",
+    "acces": "Entre Les Houches et le centre de Chamonix."
    }
   ],
   "apropos": "Train et bus relient les villages (gratuits avec la carte d'hôte). Voir aussi la fiche <a href=\"les-houches.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Les Houches</a>.",
@@ -834,6 +888,18 @@
     {
      "nom": "À savoir",
      "texte": "Plusieurs sentiers connus, comme le Petit Balcon Sud ou ceux du Plan de l'Aiguille, ne sont pas des promenades d'hiver."
+    },
+    {
+     "nom": "Lac des Gaillands",
+     "texte": "Une balade tranquille près de Chamonix, avec vue sur le massif."
+    },
+    {
+     "nom": "D'Argentière au Lavancher",
+     "texte": "Itinéraire damé, accessible à pied ou en raquettes, au départ du centre d'Argentière."
+    },
+    {
+     "nom": "Plateau du Prarion (Les Houches)",
+     "texte": "En haut de la télécabine, tracés piétons entre clairières et forêt, selon les conditions (accès payant)."
     }
    ]
   }
@@ -882,32 +948,75 @@
   }
  },
  "Val Thorens": {
-  "titre": "Balcons, Plein Sud, Péclet ou centre : où loger ?",
-  "intro": "La station est compacte et en grande partie piétonne ; les quartiers diffèrent surtout par l'ensoleillement, la vue et l'animation.",
+  "titre": "Quel quartier choisir à Val Thorens ?",
+  "intro": "La station, en grande partie piétonne, compte six quartiers (Soleil, Grande Rue, Balcons, Plein Sud, Slalom, Lombarde). Ils diffèrent par l'accès aux pistes, le soleil, la vue et l'animation.",
   "villages": [
    {
     "nom": "Centre (Grande Rue)",
     "alt": "2 300 m",
     "texte": "Commerces, restaurants et loisirs à pied.",
-    "pour": "Qui veut tout sous la main"
+    "pour": "Qui veut tout sous la main",
+    "pistes": "Au cœur de la station, près de la place Caron et de sa télécabine.",
+    "cadre": "Animé le soir, donc moins calme.",
+    "services": "Le plus de boutiques, bars et restaurants.",
+    "acces": "Navette gratuite en journée ; la station se parcourt aussi à pied.",
+    "resa": "Val Thorens Grande Rue"
+   },
+   {
+    "nom": "Soleil",
+    "alt": "bas de la station",
+    "texte": "Le long du front de neige, près des jardins d'enfants, des cours de ski et de la garderie.",
+    "pour": "Familles et débutants",
+    "pistes": "Au bord du front de neige.",
+    "acces": "Navette gratuite en journée ; la station se parcourt aussi à pied."
+   },
+   {
+    "nom": "Slalom",
+    "alt": "haut de la station",
+    "texte": "Un quartier très calme en bordure de pistes.",
+    "pour": "Le ski aux pieds au calme",
+    "pistes": "En bordure de pistes.",
+    "soleil": "Belle luminosité et panorama sur la vallée.",
+    "acces": "Navette gratuite en journée ; la station se parcourt aussi à pied."
+   },
+   {
+    "nom": "Lombarde",
+    "alt": "près du centre",
+    "texte": "Proche à la fois des pistes et du cœur de station.",
+    "pour": "Le compromis pistes et commerces",
+    "pistes": "Proche des pistes.",
+    "acces": "Navette gratuite en journée ; la station se parcourt aussi à pied."
    },
    {
     "nom": "Les Balcons",
     "alt": "partie haute",
     "texte": "Quartier résidentiel et calme, avec les vues dégagées.",
-    "pour": "Familles, tranquillité"
+    "pour": "Familles, tranquillité",
+    "pistes": "Sur les hauteurs ; les débutants prennent la navette pour rejoindre les pistes vertes.",
+    "soleil": "Bien ensoleillé et dégagé.",
+    "cadre": "En belvédère, calme, avec de nombreuses résidences haut de gamme.",
+    "acces": "À une quinzaine de minutes à pied du centre ; navette gratuite.",
+    "resa": "Val Thorens Les Balcons"
    },
    {
     "nom": "Plein Sud",
     "alt": "dans la station",
     "texte": "Le secteur le plus ensoleillé.",
-    "pour": "Amateurs de soleil"
+    "pour": "Amateurs de soleil",
+    "pistes": "Skis aux pieds, en haut de la station.",
+    "soleil": "Le quartier le plus lumineux.",
+    "cadre": "Calme, avec une vue dégagée.",
+    "acces": "Navette gratuite en journée ; la station se parcourt aussi à pied.",
+    "resa": "Val Thorens Plein Sud"
    },
    {
     "nom": "Péclet",
     "alt": "dans la station",
     "texte": "Accès direct vers le glacier et les premières pistes.",
-    "pour": "Skier dès la porte"
+    "pour": "Skier dès la porte",
+    "pistes": "Accès très direct aux pistes.",
+    "services": "Galerie commerciale avec commerces et services.",
+    "acces": "Navette gratuite en journée ; la station se parcourt aussi à pied."
    }
   ],
   "apropos": "Des navettes gratuites relient les quartiers.",
@@ -921,7 +1030,7 @@
     },
     {
      "nom": "Sentier de la Montagnette",
-     "texte": "Chemin piéton au départ du quartier des Balcons."
+     "texte": "Chemin facile et peu pentu au départ du côté des Balcons, exposé plein sud, avec vue sur la vallée des Belleville (environ 1 h 30 aller-retour)."
     },
     {
      "nom": "Raquettes et sentiers piétons",
