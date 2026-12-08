@@ -17492,5 +17492,274 @@
     }
    ]
   }
+ },
+ "Krvavec": {
+  "titre": "Sur la montagne ou dans la vallée",
+  "intro": "On monte au domaine en télécabine depuis la vallée de Cerklje, ou en voiture. Beaucoup de visiteurs logent en bas, quelques-uns dorment sur la montagne.",
+  "villages": [
+   {
+    "nom": "Sur la montagne",
+    "alt": "env. 1500-1600 m",
+    "texte": "L'Hotel Krvavec, accès direct aux pistes, et quelques chalets, dont les chalets Alpinka en bord de piste à Kriška planina.",
+    "pour": "Ski aux pieds et soirées au calme en altitude",
+    "pistes": "Directement sur les pistes",
+    "services": "Hôtel avec restaurant et sauna ; chalets en location",
+    "cadre": "Face aux Alpes kamniques",
+    "acces": "Télécabine ou voiture ; se renseigner sur l'accès hivernal à son hébergement"
+   },
+   {
+    "nom": "Cerklje et la vallée",
+    "alt": "",
+    "texte": "Bourg et villages au pied de la montagne, à environ 25 km de Ljubljana et près de l'aéroport.",
+    "pour": "Combiner ski et visites en Slovénie",
+    "pistes": "Télécabine panoramique jusqu'à Gospinec",
+    "services": "Commerces et hébergements de la vallée",
+    "acces": "Ski-bus depuis Ljubljana les week-ends de la saison"
+   }
+  ],
+  "balades": {
+   "resume": "La montagne se profite aussi sans skier, jusqu'en soirée.",
+   "paysage": "Alpages et panoramas sur les Alpes kamniques et la vallée illuminée.",
+   "liste": [
+    {
+     "nom": "Luge de jour et de nuit",
+     "texte": "Piste de luge, éclairée en soirée avec vue sur la vallée."
+    },
+    {
+     "nom": "Télécabine panoramique",
+     "texte": "Montée à Gospinec, vers 1450 m."
+    },
+    {
+     "nom": "Parc pour enfants",
+     "texte": "Espace de jeux sur la neige."
+    },
+    {
+     "nom": "Ljubljana",
+     "texte": "La capitale slovène est à environ 40-45 minutes."
+    }
+   ]
+  }
+ },
+ "Port Ainé": {
+  "titre": "Au pied des pistes ou dans la vallée",
+  "intro": "La station est en altitude, au-dessus de Rialp ; on loge soit à l'hôtel de la station, soit dans les villages de la vallée.",
+  "villages": [
+   {
+    "nom": "Cote 2000",
+    "alt": "2000 m",
+    "texte": "L'Hotel Port Ainé 2000, dans la station même, au pied des pistes avec accès direct aux remontées.",
+    "pour": "Familles et groupes qui veulent tout sur place",
+    "pistes": "Au pied des pistes",
+    "services": "Hôtel avec restaurant, piscine, parking et activités enfants",
+    "cadre": "Tranquillité et vue sur les Pyrénées, au voisinage du parc naturel de l'Alt Pirineu"
+   },
+   {
+    "nom": "Rialp et Sort",
+    "alt": "",
+    "texte": "Villages du Pallars Sobirà avec hôtels, appartements et auberge, et davantage d'animation le soir.",
+    "pour": "Ambiance de village et après-ski",
+    "pistes": "Trajet par la route jusqu'à la station",
+    "services": "Hôtels, restaurants, vie de village",
+    "cadre": "Vallée de la Noguera Pallaresa"
+   }
+  ],
+  "balades": {
+   "resume": "La station propose plusieurs activités en dehors des pistes.",
+   "paysage": "Panoramas des Pyrénées catalanes.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Parcours depuis la station."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Piste de luge."
+    },
+    {
+     "nom": "Parc ludique",
+     "texte": "Espace pour les plus petits."
+    },
+    {
+     "nom": "Rialp et Sort",
+     "texte": "Découverte des villages de la vallée."
+    }
+   ]
+  }
+ },
+ "Uttendorf – Weissee": {
+  "titre": "En altitude, au départ ou au village",
+  "intro": "Trois façons de loger : tout en haut à côté des pistes, à Enzingerboden au départ de la télécabine, ou à Uttendorf avec le ski-bus.",
+  "villages": [
+   {
+    "nom": "Rudolfshütte",
+    "alt": "2315 m",
+    "texte": "Hôtel de montagne à l'arrivée de la télécabine, au milieu du domaine, accessible uniquement par les remontées.",
+    "pour": "Ski aux pieds et coupure totale",
+    "pistes": "Ski aux pieds",
+    "services": "Restaurant, bar à cheminée, bien-être, mur d'escalade et salle de jeux",
+    "cadre": "Au-dessus du Weißsee, entouré de sommets et de glaciers des Hohe Tauern",
+    "acces": "Télécabine depuis Enzingerboden, sans voiture"
+   },
+   {
+    "nom": "Enzingerboden",
+    "alt": "1482 m",
+    "texte": "Départ de la télécabine, avec auberges, appartements et lodges à proximité immédiate.",
+    "pour": "Être les premiers aux remontées",
+    "pistes": "Au pied de la télécabine",
+    "cadre": "Fond du Stubachtal",
+    "acces": "Route du Stubachtal et ski-bus"
+   },
+   {
+    "nom": "Uttendorf",
+    "alt": "",
+    "texte": "Village du Pinzgau avec hébergements variés et services.",
+    "pour": "Vie de village et accès à la vallée",
+    "pistes": "Ski-bus gratuit jusqu'à Enzingerboden",
+    "services": "Commerces et hébergements",
+    "acces": "Train du Pinzgau (Pinzgaubahn) jusqu'à Uttendorf"
+   }
+  ],
+  "balades": {
+   "resume": "Marcheurs et contemplatifs ont de quoi faire.",
+   "paysage": "Lacs, glaciers et sommets du parc national des Hohe Tauern.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver d'Uttendorf",
+     "texte": "Environ 20 km de chemins déneigés annoncés."
+    },
+    {
+     "nom": "Terrasse de la Rudolfshütte",
+     "texte": "Montée en télécabine pour le soleil et le panorama."
+    },
+    {
+     "nom": "Station intermédiaire Grünsee",
+     "texte": "Restaurant et espace pour les enfants."
+    },
+    {
+     "nom": "Cascades de glace",
+     "texte": "Voies d'escalade sur cascades gelées, à pratiquer encadré."
+    }
+   ]
+  }
+ },
+ "Melchsee-Frutt": {
+  "balades": {
+   "resume": "Hameau sans voitures à 1920 m au bord du lac. L'hiver, on y monte uniquement en télécabine depuis la Stöckalp, où se trouve le parking ; hôtels et appartements sur le plateau, dont un hôtel familial ski aux pieds.",
+   "paysage": "Haut plateau ensoleillé autour du Melchsee gelé.",
+   "liste": [
+    {
+     "nom": "Boucle vers la Tannalp",
+     "texte": "Randonnée d'hiver facile entre le Melchsee et la Tannalp."
+    },
+    {
+     "nom": "Luge jusqu'à la Stöckalp",
+     "texte": "Descente de 8 km, également éclairée en soirée."
+    },
+    {
+     "nom": "Pêche sur glace",
+     "texte": "Sur le Melchsee gelé."
+    },
+    {
+     "nom": "Raquettes et ski de fond",
+     "texte": "Itinéraires sur le plateau."
+    }
+   ]
+  }
+ },
+ "Waidring": {
+  "balades": {
+   "resume": "Village tyrolien vers 780 m, avec la télécabine de la Steinplatte ; hébergements au village, certains à quelques minutes à pied des remontées, parking gratuit au départ.",
+   "paysage": "Plateau panoramique de la Steinplatte, dans le Pillerseetal.",
+   "liste": [
+    {
+     "nom": "Sentier de la plateforme panoramique",
+     "texte": "Chemin d'hiver d'environ 1 km depuis l'arrivée de la télécabine."
+    },
+    {
+     "nom": "Triassic Park",
+     "texte": "Parc sur le thème de la préhistoire, avec aire de jeux sur la neige et grotte reconstituée."
+    },
+    {
+     "nom": "Luge d'Oberweißbach",
+     "texte": "Piste de luge à Waidring ; la luge est interdite sur les pistes de ski."
+    },
+    {
+     "nom": "Raquettes et ski de fond",
+     "texte": "Itinéraires autour du village."
+    }
+   ]
+  }
+ },
+ "Madrisa (Klosters)": {
+  "balades": {
+   "resume": "Montagne familiale de Klosters, avec télécabine depuis Klosters Dorf, près de la gare ; loger à Klosters Dorf permet de la rejoindre à pied. Remontées et restaurants pensés aussi pour les personnes en situation de handicap.",
+   "paysage": "Versant ensoleillé au-dessus de Klosters.",
+   "liste": [
+    {
+     "nom": "Randonnées d'hiver",
+     "texte": "Plusieurs itinéraires adaptés à tous les âges."
+    },
+    {
+     "nom": "Luge vers Saas",
+     "texte": "Longue descente d'environ 8 km depuis la Saaseralp, retour en bus à Klosters Dorf."
+    },
+    {
+     "nom": "Madrisa-Land",
+     "texte": "Espace neige pour les enfants."
+    },
+    {
+     "nom": "Terrasses au soleil",
+     "texte": "Montée en télécabine pour profiter de la vue."
+    }
+   ]
+  }
+ },
+ "Hoch-Ybrig": {
+  "balades": {
+   "resume": "Domaine préalpin à environ une heure de Zurich. On loge à Oberiberg, proche du départ de Laucheren, ou à Unteriberg ; le Bärghus se trouve à l'arrivée du téléphérique Weglosen – Seebli.",
+   "paysage": "Paysages ouverts des Préalpes autour du petit lac Seeblisee.",
+   "liste": [
+    {
+     "nom": "Tour du Seeblisee",
+     "texte": "Randonnée d'hiver tranquille autour du lac."
+    },
+    {
+     "nom": "Steinboden – Fuederegg – Seebli",
+     "texte": "Itinéraire facile avec auberges d'altitude."
+    },
+    {
+     "nom": "Luge de Laucheren",
+     "texte": "Piste d'environ 2,5 km pour tous les âges, avec location au départ."
+    },
+    {
+     "nom": "Druesberghütte – Weglosen",
+     "texte": "Longue descente en luge, depuis un refuge accessible à pied."
+    }
+   ]
+  }
+ },
+ "San Domenico": {
+  "balades": {
+   "resume": "Hameau de Varzo à 1420 m, avec hôtels et chambres d'hôtes à quelques pas ou quelques minutes des remontées ; d'autres hébergements à Varzo, à une dizaine de minutes.",
+   "paysage": "Au pied du Monte Leone, à l'entrée du parc naturel Alpe Veglia et Devero.",
+   "liste": [
+    {
+     "nom": "Raquettes en forêt",
+     "texte": "Balades dans les bois autour du hameau."
+    },
+    {
+     "nom": "Pra del Bosco",
+     "texte": "Parcours raquettes adapté aux familles."
+    },
+    {
+     "nom": "Varzo et ses hameaux",
+     "texte": "Villages de la vallée à découvrir."
+    },
+    {
+     "nom": "Domodossola",
+     "texte": "Ville de l'Ossola pour une journée hors neige."
+    }
+   ]
+  }
  }
 }
