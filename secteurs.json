@@ -16921,5 +16921,310 @@
     }
    ]
   }
+ },
+ "Rifflsee": {
+  "titre": "Mandarfen ou Plangeross ?",
+  "intro": "Au pied du téléphérique ou dans un hameau tranquille de la haute vallée.",
+  "villages": [
+   {
+    "nom": "Mandarfen",
+    "alt": "env. 1700 m",
+    "texte": "Hameau au départ du téléphérique du Rifflsee, avec des hôtels tout à côté et un espace enfants.",
+    "pour": "Ski à la porte et familles",
+    "pistes": "Retour skis aux pieds selon l'adresse",
+    "services": "Hôtels, appartements, école de ski"
+   },
+   {
+    "nom": "Plangeross",
+    "alt": "",
+    "texte": "Petit hameau de St. Leonhard à environ 2 km des remontées, avec la piste de fond à proximité.",
+    "pour": "Calme et ski de fond",
+    "services": "Appartements"
+   }
+  ],
+  "balades": {
+   "resume": "Une haute vallée magnifique pour marcher et glisser autrement.",
+   "paysage": "Le fond du Pitztal, entre lac d'altitude et glacier.",
+   "liste": [
+    {
+     "nom": "Tour du Rifflsee",
+     "texte": "Randonnée d'hiver ensoleillée d'environ 5,8 km vers 2200 m, après le téléphérique."
+    },
+    {
+     "nom": "Mandarfen – Tieflehn",
+     "texte": "Boucle familiale sur chemin préparé."
+    },
+    {
+     "nom": "Pistes de fond d'altitude",
+     "texte": "Au Rifflsee et au glacier."
+    },
+    {
+     "nom": "Refuges",
+     "texte": "Pauses à la Sunna Alm ou à la Rifflseehütte."
+    }
+   ]
+  }
+ },
+ "Gerlitzen": {
+  "titre": "Au sommet, à Kanzelhöhe ou au bord du lac ?",
+  "intro": "La neige à la porte ou le charme du lac d'Ossiach.",
+  "villages": [
+   {
+    "nom": "Sommet et alpage",
+    "alt": "jusqu'à env. 1900 m",
+    "texte": "Hôtels et résidences au milieu du domaine, avec de grandes vues.",
+    "pour": "Skier dès le réveil",
+    "pistes": "Accès direct pour de nombreuses adresses",
+    "cadre": "Panorama"
+   },
+   {
+    "nom": "Kanzelhöhe",
+    "alt": "env. 1440 m",
+    "texte": "Station intermédiaire avec appartements et hôtels près des pistes.",
+    "pour": "Familles",
+    "pistes": "Du logement à la piste selon l'adresse",
+    "acces": "Route, remontée"
+   },
+   {
+    "nom": "Annenheim",
+    "alt": "",
+    "texte": "Village au bord du lac, au départ de la Kanzelbahn.",
+    "pour": "Ski et lac",
+    "acces": "Kanzelbahn"
+   },
+   {
+    "nom": "Bodensdorf",
+    "alt": "",
+    "texte": "Autre village du lac, avec navette vers les remontées selon les hébergements.",
+    "pour": "Tranquillité au bord de l'eau",
+    "acces": "Navette, voiture"
+   }
+  ],
+  "balades": {
+   "resume": "Un balcon superbe, même sans skier.",
+   "paysage": "Le lac d'Ossiach et, au loin, les Alpes juliennes.",
+   "liste": [
+    {
+     "nom": "Chemins d'altitude",
+     "texte": "Sentiers dégagés avec vue sur le lac."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Un plaisir apprécié en famille."
+    },
+    {
+     "nom": "Observatoire",
+     "texte": "Au sommet, observation du ciel proposée par un hôtel."
+    },
+    {
+     "nom": "Villach",
+     "texte": "Ville proche à découvrir."
+    }
+   ]
+  }
+ },
+ "Kappl": {
+  "balades": {
+   "resume": "Village familial du Paznaun : choisissez le centre ou une adresse près de la station aval ; le skibus dessert les logements, et Ischgl est à environ 10 minutes.",
+   "paysage": "Un versant ensoleillé du Paznaun.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Six itinéraires pour marcher au calme."
+    },
+    {
+     "nom": "Sunny Mountain",
+     "texte": "Parc d'aventures pour les enfants."
+    },
+    {
+     "nom": "Luge au clair de lune",
+     "texte": "Selon le programme."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties dans la montagne enneigée."
+    }
+   ]
+  }
+ },
+ "Cimone": {
+  "titre": "Sestola, Passo del Lupo ou Le Polle ?",
+  "intro": "Village de caractère ou hébergement près des remontées.",
+  "villages": [
+   {
+    "nom": "Sestola",
+    "alt": "1020 m",
+    "texte": "Le principal village, agréable à vivre, à deux pas de Passo del Lupo.",
+    "pour": "Vie de village",
+    "services": "Hôtels, commerces, restaurants"
+   },
+   {
+    "nom": "Passo del Lupo",
+    "alt": "",
+    "texte": "Porte d'entrée du domaine, avec hôtel, location et restaurants.",
+    "pour": "Proximité des pistes",
+    "pistes": "Près des remontées",
+    "services": "Hôtel, location de ski"
+   },
+   {
+    "nom": "Le Polle",
+    "alt": "",
+    "texte": "Secteur de Riolunato avec hôtel, refuge et location.",
+    "pour": "Calme près des pistes",
+    "services": "Hôtel, location de ski"
+   },
+   {
+    "nom": "Fanano",
+    "alt": "",
+    "texte": "Village voisin, accès notamment vers le Cimoncino.",
+    "pour": "Authenticité",
+    "services": "Hôtels, restaurants"
+   }
+  ],
+  "balades": {
+   "resume": "Villages et refuges de l'Apennin complètent les journées de neige.",
+   "paysage": "Le Monte Cimone, point culminant de l'Apennin du Nord.",
+   "liste": [
+    {
+     "nom": "Sestola",
+     "texte": "Flânerie dans le village."
+    },
+    {
+     "nom": "Lago della Ninfa",
+     "texte": "Refuges et restaurant près du lac."
+    },
+    {
+     "nom": "Fanano",
+     "texte": "Village à découvrir."
+    },
+    {
+     "nom": "Tables de montagne",
+     "texte": "De nombreux refuges et restaurants autour des départs."
+    }
+   ]
+  }
+ },
+ "Betelberg (Lenk)": {
+  "balades": {
+   "resume": "On loge à Lenk, d'où la télécabine monte au Betelberg ; un hôtel de montagne se trouve aussi à la station du Leiterli.",
+   "paysage": "Une vue magnifique sur le Wildstrubel et le Wildhorn.",
+   "liste": [
+    {
+     "nom": "Leiterli – Stoss",
+     "texte": "Chemin d'hiver facile d'environ 3 km."
+    },
+    {
+     "nom": "Boucle Leiterli – Steinstoss",
+     "texte": "Environ 3,2 km en altitude."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Environ 6 km du Leiterli jusqu'à Pöschenried."
+    },
+    {
+     "nom": "Luge au Mauren",
+     "texte": "Tout près du village."
+    }
+   ]
+  }
+ },
+ "Sörenberg": {
+  "balades": {
+   "resume": "Station-village à taille humaine : au centre, certains appartements sont à moins de 300 m de la télécabine, avec commerces et restaurants à pied.",
+   "paysage": "La réserve de biosphère Unesco de l'Entlebuch, ses forêts et ses marais.",
+   "liste": [
+    {
+     "nom": "Vers le Glaubenbielenpass",
+     "texte": "Randonnée d'hiver sur la route fermée aux voitures, face au Rothorn."
+    },
+    {
+     "nom": "Brienzer Rothorn",
+     "texte": "Montée en téléphérique ouverte aux piétons."
+    },
+    {
+     "nom": "Piscine couverte",
+     "texte": "Bassin et toboggan, parfaits en famille."
+    },
+    {
+     "nom": "Husegg",
+     "texte": "Promenade dans le paysage de marais."
+    }
+   ]
+  }
+ },
+ "Elm": {
+  "balades": {
+   "resume": "Dernier village du Sernftal, préservé : un bus gratuit relie le village à la télécabine, et un chemin d'hiver y mène aussi.",
+   "paysage": "Les Tschingelhörner et le Martinsloch, au patrimoine mondial de l'Unesco.",
+   "liste": [
+    {
+     "nom": "Autour d'Elm",
+     "texte": "Chemin d'hiver au départ du vieux village."
+    },
+    {
+     "nom": "Luge Ämpächli – Elm",
+     "texte": "Environ 4 km jusqu'à la station aval."
+    },
+    {
+     "nom": "Bischofalp",
+     "texte": "Belle randonnée d'hiver avec vue sur le Martinsloch."
+    },
+    {
+     "nom": "Centre Sardona",
+     "texte": "Exposition sur la formation des Alpes, dans le village."
+    }
+   ]
+  }
+ },
+ "Hinterstoder – Höss": {
+  "titre": "En bas au village ou sur les Hutterer Böden ?",
+  "intro": "La vie de la vallée ou la neige à la porte.",
+  "villages": [
+   {
+    "nom": "Hinterstoder",
+    "alt": "591 m",
+    "texte": "Village de la vallée, avec la télécabine et un skibus gratuit.",
+    "pour": "Vie de village",
+    "services": "Hôtels, appartements",
+    "acces": "Télécabine, skibus"
+   },
+   {
+    "nom": "Hutterer Böden",
+    "alt": "env. 1400 m",
+    "texte": "Plateau ensoleillé au milieu du domaine, avec hôtels, chalets et jardin de neige.",
+    "pour": "Ski aux pieds et familles",
+    "soleil": "Plateau ensoleillé",
+    "pistes": "Accès direct pour de nombreuses adresses",
+    "acces": "Télécabine ou route à péage"
+   },
+   {
+    "nom": "Vorderstoder",
+    "alt": "",
+    "texte": "Village voisin à environ 6 km.",
+    "pour": "Grand calme"
+   }
+  ],
+  "balades": {
+   "resume": "Neige et montagne se savourent aussi à pied.",
+   "paysage": "Les sommets du Totes Gebirge, dont le Priel et la Spitzmauer.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Deux itinéraires sur la Höss."
+    },
+    {
+     "nom": "Ski de fond d'altitude",
+     "texte": "Boucle d'environ 4,4 km."
+    },
+    {
+     "nom": "Luge naturelle",
+     "texte": "Près du village, en direction de Vorderstoder."
+    },
+    {
+     "nom": "Chalets d'alpage",
+     "texte": "Pauses gourmandes sur la montagne."
+    }
+   ]
+  }
  }
 }
