@@ -22594,5 +22594,327 @@
     }
    ]
   }
+ },
+ "Schwarzsee": {
+  "balades": {
+   "resume": "Fermes, maisons, chalets et hôtels sont dispersés autour du lac : on y trouve des adresses en bord d'eau avec vue sur les montagnes, certaines à environ 1 km des remontées. Vérifiez la distance au domaine à la réservation.",
+   "paysage": "Un lac de montagne entouré de forêts, au pied de la Kaiseregg, aux portes du parc naturel du Gantrisch.",
+   "liste": [
+    {
+     "nom": "Tour du lac",
+     "texte": "Le sentier au bord de l'eau est aussi accessible en hiver."
+    },
+    {
+     "nom": "Raquettes et randonnées d'hiver",
+     "texte": "Environ 13 km de sentiers raquettes et 9 km de chemins d'hiver balisés."
+    },
+    {
+     "nom": "Palais de glace",
+     "texte": "Une tradition hivernale du Lac Noir faite de grottes et de sculptures givrées ; vérifiez l'ouverture avant de venir."
+    },
+    {
+     "nom": "Patin sur le lac",
+     "texte": "Seulement lorsque la glace est assez épaisse et le lac déclaré praticable."
+    }
+   ]
+  }
+ },
+ "Brunni (Engelberg)": {
+  "titre": "Au village d'Engelberg ou au Ristis, en altitude",
+  "intro": "Le Brunni est le versant ensoleillé d'Engelberg, face au Titlis : on dort au village ou directement sur la montagne.",
+  "villages": [
+   {
+    "nom": "Engelberg",
+    "alt": "vers 1 000 m",
+    "texte": "Le village, avec son large choix d'hébergements et le départ du téléphérique du Brunni.",
+    "pour": "La majorité des vacanciers.",
+    "acces": "Navettes depuis la gare jusqu'au téléphérique du Brunni."
+   },
+   {
+    "nom": "Ristis (Berglodge)",
+    "alt": "vers 1 600 m",
+    "texte": "Un lodge de montagne avec restaurant et grande terrasse, pour dormir au calme au-dessus de la vallée.",
+    "pour": "Les familles, les groupes et les amoureux de levers et couchers de soleil.",
+    "pistes": "Au bord des pistes et des chemins.",
+    "soleil": "Côté soleil d'Engelberg.",
+    "acces": "Uniquement par le téléphérique, aux heures de service.",
+    "services": "Salle de bains partagée dans les chambres du lodge."
+   }
+  ],
+  "balades": {
+   "resume": "Pour la facilité, logez à Engelberg ; pour une nuit à part, au Ristis.",
+   "paysage": "Un balcon ensoleillé avec vue sur le Titlis et les montagnes d'Engelberg.",
+   "liste": [
+    {
+     "nom": "Ristis – Rigidalalp – Brunnihütte",
+     "texte": "Un chemin d'hiver d'environ 3 km, compter 1 h 15, jusqu'à la terrasse du refuge."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des itinéraires balisés au départ du Ristis, de 45 minutes à 2 heures."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Deux pistes de luge."
+    },
+    {
+     "nom": "Yeti Park",
+     "texte": "Un espace de neige pour les enfants au Ristis."
+    }
+   ]
+  }
+ },
+ "Präbichl": {
+  "titre": "Au col du Präbichl, à Vordernberg ou à Eisenerz",
+  "intro": "On dort au col, au pied des pistes, ou dans les bourgs voisins de la région de l'Erzberg.",
+  "villages": [
+   {
+    "nom": "Col du Präbichl",
+    "alt": "vers 1 200 m",
+    "texte": "Chalets en bois, certains avec sauna et poêle, auberges et appartements.",
+    "pour": "Les skieurs et les familles.",
+    "pistes": "Plusieurs hébergements ont un accès direct aux pistes, selon l'enneigement.",
+    "cadre": "Les Alpes d'Eisenerz, en pleine nature."
+   },
+   {
+    "nom": "Vordernberg",
+    "alt": "",
+    "texte": "Le bourg dont dépend le col.",
+    "pour": "Ceux qui préfèrent un village.",
+    "services": "Patinage possible au bourg.",
+    "acces": "À environ 6 km ; bus vers le col."
+   },
+   {
+    "nom": "Eisenerz",
+    "alt": "",
+    "texte": "La ville au pied de l'Erzberg, la montagne de fer.",
+    "pour": "Les curieux de patrimoine et de détente.",
+    "services": "Bain Vitalbad et patinage.",
+    "acces": "À environ 8 km."
+   }
+  ],
+  "balades": {
+   "resume": "Pour skier depuis la porte, visez un chalet au col et vérifiez l'accès à la piste.",
+   "paysage": "Les Alpes d'Eisenerz, avec l'Erzberg tout proche.",
+   "liste": [
+    {
+     "nom": "Erzwanderweg en raquettes",
+     "texte": "Environ 6,5 km et 2 h 30, avec départ en bus depuis la place de Vordernberg."
+    },
+    {
+     "nom": "Handlalmrunde",
+     "texte": "Une boucle facile d'environ 6,4 km, compter 2 h 30."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une piste de luge au Präbichl, éclairée le soir."
+    },
+    {
+     "nom": "Ski de fond à proximité",
+     "texte": "Des pistes à l'Eisenerzer Ramsau et près de Trofaiach."
+    }
+   ]
+  }
+ },
+ "Kranjska Gora": {
+  "titre": "Centre, Podkoren ou Gozd Martuljek : où loger",
+  "intro": "Kranjska Gora s'étire dans la haute vallée de la Save, au pied des Alpes juliennes, avec des villages voisins plus calmes.",
+  "villages": [
+   {
+    "nom": "Centre de Kranjska Gora",
+    "alt": "vers 800 m",
+    "texte": "Hôtels, resorts avec piscine pour certains, pensions et restaurants.",
+    "pour": "Les familles et ceux qui veulent tout à pied.",
+    "pistes": "Plusieurs hôtels sont proches des pistes.",
+    "services": "Commerces, cafés et office de tourisme.",
+    "acces": "Le lac Jasna se rejoint à pied."
+   },
+   {
+    "nom": "Podkoren",
+    "alt": "",
+    "texte": "Un village voisin, à côté de la piste de la Coupe du monde.",
+    "pour": "Les amateurs de ski et de calme.",
+    "acces": "Relié au centre par une promenade."
+   },
+   {
+    "nom": "Gozd Martuljek",
+    "alt": "",
+    "texte": "Un village voisin au pied du massif du Špik.",
+    "pour": "Les amoureux de paysages et de balades.",
+    "cadre": "Départ vers la gorge et les cascades de Martuljek."
+   }
+  ],
+  "balades": {
+   "resume": "Pour l'animation et les services, logez au centre ; pour le calme, Podkoren ou Gozd Martuljek.",
+   "paysage": "La vallée des Alpes juliennes, avec ses lacs et ses sommets.",
+   "liste": [
+    {
+     "nom": "Lac Jasna",
+     "texte": "Une promenade facile depuis le centre ; patin uniquement si la glace est déclarée sûre."
+    },
+    {
+     "nom": "Vers Podkoren",
+     "texte": "Une balade depuis l'office de tourisme, en traversant la rivière jusqu'au village."
+    },
+    {
+     "nom": "Martuljek",
+     "texte": "Une marche d'hiver facile avec vue sur le Špik ; la cascade supérieure demande un vrai équipement de montagne."
+    },
+    {
+     "nom": "Zelenci et Planica",
+     "texte": "La réserve naturelle de Zelenci et le centre nordique de Planica, à quelques kilomètres."
+    }
+   ]
+  }
+ },
+ "Eischoll": {
+  "balades": {
+   "resume": "On loge au village, sur une terrasse au-dessus de la vallée du Rhône, surtout en appartements, chalets et chambres d'hôtes. Il est accessible en voiture et par téléphérique depuis Raron, ce qui facilite un séjour en train.",
+   "paysage": "Un village valaisan entre mélèzes et grands panoramas sur la vallée du Rhône.",
+   "liste": [
+    {
+     "nom": "Chemin panoramique Unterbäch – Eischoll",
+     "texte": "Une randonnée d'hiver facile d'environ 6,4 km, compter 1 h 50."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Environ 3 km depuis Strygge jusqu'au village."
+    },
+    {
+     "nom": "Terrasse au soleil",
+     "texte": "Un restaurant avec grande terrasse sur le domaine, près du téléski des enfants."
+    },
+    {
+     "nom": "Patinage à proximité",
+     "texte": "Possible à Bürchen, Raron ou Viège."
+    }
+   ]
+  }
+ },
+ "Bolsterlang": {
+  "titre": "Bolsterlang, Sonderdorf ou Kierwang",
+  "intro": "La commune, sur un plateau de l'Allgäu, se compose de plusieurs petits villages au pied de la Hörnerbahn.",
+  "villages": [
+   {
+    "nom": "Bolsterlang",
+    "alt": "vers 900 m",
+    "texte": "Le village principal, où se trouvent la plupart des hébergements.",
+    "pour": "La majorité des vacanciers.",
+    "pistes": "Au Dorflift, des appartements et pensions sont au bord des pistes.",
+    "acces": "Environ 400 m du centre au domaine."
+   },
+   {
+    "nom": "Sonderdorf",
+    "alt": "",
+    "texte": "Un petit village voisin, près du Dorflift.",
+    "pour": "Les familles qui cherchent le calme près des remontées.",
+    "acces": "Environ 300 m jusqu'au domaine."
+   },
+   {
+    "nom": "Kierwang",
+    "alt": "",
+    "texte": "Un hameau un peu à l'écart.",
+    "pour": "Ceux qui privilégient la tranquillité.",
+    "acces": "Environ 1,4 km jusqu'au domaine."
+   }
+  ],
+  "balades": {
+   "resume": "On peut aussi dormir en refuge-auberge sur le domaine (Hörnerhaus, Berghaus Schwaben). Pour skier à pied, visez les abords du Dorflift.",
+   "paysage": "Les Alpes de l'Allgäu, avec Oberstdorf à quelques kilomètres.",
+   "liste": [
+    {
+     "nom": "Chemin panoramique de la Hörnerbahn",
+     "texte": "Environ 7 km et 2 h au départ de la gare haute, sur chemin préparé vers 1 500 m."
+    },
+    {
+     "nom": "Télécabine sans ski",
+     "texte": "Pour monter admirer le panorama sur l'Allgäu."
+    },
+    {
+     "nom": "Randonnées d'hiver",
+     "texte": "Plus d'une vingtaine de chemins dans les Hörnerdörfer."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Des descentes en luge, avec des sorties proposées en saison."
+    }
+   ]
+  }
+ },
+ "Gressoney-Saint-Jean": {
+  "balades": {
+   "resume": "On loge au village, labellisé Bandiera Arancione par le Touring Club Italiano : les adresses proches du centre et du lac Gover permettent de profiter du fond, des promenades et du patin à pied.",
+   "paysage": "La vallée walser du Lys, face au massif du Mont-Rose.",
+   "liste": [
+    {
+     "nom": "Castel Savoia",
+     "texte": "Le château de la reine Marguerite, à visiter (vérifiez les horaires d'hiver)."
+    },
+    {
+     "nom": "Parcours d'hiver Castel Savoia",
+     "texte": "Environ 6,5 km faciles, à pied sur neige damée ou en raquettes en neige fraîche, avec plusieurs points de départ."
+    },
+    {
+     "nom": "Lac Gover",
+     "texte": "Une grande patinoire naturelle quand le lac gelé est ouvert au public."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Environ 25 km de boucles au départ du village."
+    }
+   ]
+  }
+ },
+ "Corno del Renon": {
+  "titre": "Collalbo, Soprabolzano ou Pemmern : où loger sur le Renon",
+  "intro": "Le haut plateau du Renon, au-dessus de Bolzano, se parcourt facilement avec son petit train historique entre Soprabolzano et Collalbo.",
+  "villages": [
+   {
+    "nom": "Collalbo",
+    "alt": "",
+    "texte": "Le centre du plateau, avec commerces et hôtels.",
+    "pour": "Les familles et les non-skieurs.",
+    "services": "Commerces et hôtellerie.",
+    "cadre": "Départ vers les pyramides de terre.",
+    "acces": "Pemmern, départ du domaine, dépend de Collalbo."
+   },
+   {
+    "nom": "Soprabolzano",
+    "alt": "",
+    "texte": "Le village où arrive le téléphérique de Bolzano, avec des pistes faciles pour débuter.",
+    "pour": "Ceux qui veulent visiter Bolzano sans voiture.",
+    "cadre": "Vues sur les Dolomites et pyramides de terre à proximité.",
+    "acces": "Téléphérique depuis Bolzano et train vers Collalbo en une vingtaine de minutes."
+   },
+   {
+    "nom": "Pemmern",
+    "alt": "",
+    "texte": "Le pied de la télécabine du Corno del Renon.",
+    "pour": "Les skieurs qui veulent être au départ.",
+    "pistes": "Les pistes redescendent à Pemmern."
+   }
+  ],
+  "balades": {
+   "resume": "Collalbo pour les services, Soprabolzano pour combiner avec Bolzano, Pemmern pour le ski.",
+   "paysage": "Un plateau ensoleillé de bois et de prairies, avec un panorama à 360° depuis le Corno.",
+   "liste": [
+    {
+     "nom": "Tour panoramique du Corno",
+     "texte": "Un chemin d'hiver damé depuis l'arrivée de la télécabine près du Lac Noir jusqu'au sommet."
+    },
+    {
+     "nom": "Pyramides de terre",
+     "texte": "À environ 30 minutes à pied du centre de Collalbo."
+    },
+    {
+     "nom": "Promenade Freud",
+     "texte": "De Soprabolzano à Collalbo ; vérifiez l'état du chemin sur place."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une piste de luge naturelle au Corno del Renon."
+    }
+   ]
+  }
  }
 }
