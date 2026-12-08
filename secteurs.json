@@ -14748,5 +14748,318 @@
     }
    ]
   }
+ },
+ "Wildkogel (Neukirchen – Bramberg)": {
+  "titre": "Neukirchen ou Bramberg ?",
+  "intro": "Deux villages du parc national des Hohe Tauern, chacun avec sa télécabine vers le même domaine.",
+  "villages": [
+   {
+    "nom": "Neukirchen am Großvenediger",
+    "alt": "856 m",
+    "texte": "Joli village avec des hôtels au départ même de la Wildkogelbahn.",
+    "pour": "Tout faire à pied",
+    "services": "Commerces, restaurants, hôtels",
+    "acces": "Wildkogelbahn"
+   },
+   {
+    "nom": "Bramberg am Wildkogel",
+    "alt": "env. 820 m",
+    "texte": "Village au départ de la Smaragdbahn, où arrive la grande piste de luge ; certains appartements sont au bord des pistes.",
+    "pour": "Familles et luge",
+    "services": "Hébergements, commerces",
+    "acces": "Smaragdbahn"
+   }
+  ],
+  "balades": {
+   "resume": "Un des meilleurs domaines pour s'amuser sans skis : environ 55 km de chemins d'hiver annoncés.",
+   "paysage": "Vue sur le Großvenediger.",
+   "liste": [
+    {
+     "nom": "Luge de 14 km",
+     "texte": "Longue piste éclairée du Wildkogel à Bramberg."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Sur la montagne et dans les vallées, avec auberges."
+    },
+    {
+     "nom": "Parc national",
+     "texte": "Sorties avec les gardes du parc des Hohe Tauern."
+    },
+    {
+     "nom": "En vallée",
+     "texte": "Ski de fond, patinage, traîneaux à chevaux."
+    }
+   ]
+  }
+ },
+ "Damüls": {
+  "titre": "Le village, Uga ou Oberdamüls ?",
+  "intro": "Un village d'altitude très enneigé, où beaucoup d'adresses sont dans le domaine.",
+  "villages": [
+   {
+    "nom": "Damüls centre",
+    "alt": "1431 m",
+    "texte": "Le cœur du village, avec des hôtels dont certains skis aux pieds.",
+    "pour": "La vie de village",
+    "pistes": "Ski aux pieds selon l'adresse",
+    "services": "Hôtels, restaurants",
+    "acces": "Bus local gratuit"
+   },
+   {
+    "nom": "Uga",
+    "alt": "",
+    "texte": "Quartier au cœur du domaine, avec des hôtels directement au bord des pistes.",
+    "pour": "Chausser à la porte",
+    "pistes": "Ski aux pieds",
+    "acces": "Uga-Express, bus local"
+   },
+   {
+    "nom": "Oberdamüls",
+    "alt": "",
+    "texte": "Hameau paisible en balcon, apprécié des marcheurs et des fondeurs.",
+    "pour": "Le calme et la nature",
+    "cadre": "Alpages enneigés",
+    "acces": "Bus local"
+   }
+  ],
+  "balades": {
+   "resume": "Un réseau d'environ 20 km de chemins d'hiver préparés, accessibles sans forfait.",
+   "paysage": "Les paysages très enneigés du Bregenzerwald.",
+   "liste": [
+    {
+     "nom": "Grande boucle d'Oberdamüls",
+     "texte": "Environ 6,5 km avec vue."
+    },
+    {
+     "nom": "Boucle d'Uga",
+     "texte": "Environ 2,6 km."
+    },
+    {
+     "nom": "Traîneau à chevaux",
+     "texte": "Balades romantiques dans la neige."
+    },
+    {
+     "nom": "Fond et luge",
+     "texte": "Piste ensoleillée à Oberdamüls et descentes en luge."
+    }
+   ]
+  }
+ },
+ "Astún": {
+  "titre": "Au pied des pistes ou dans la vallée ?",
+  "intro": "La station est compacte ; l'offre sur place est réduite et la vallée complète.",
+  "villages": [
+   {
+    "nom": "Astún station",
+    "alt": "1660 m",
+    "texte": "Un hôtel et des appartements au pied des pistes, avec les services de base.",
+    "pour": "Skier sans reprendre la voiture",
+    "pistes": "Au pied des pistes",
+    "cadre": "Haute montagne"
+   },
+   {
+    "nom": "Canfranc Estación",
+    "alt": "",
+    "texte": "Village avec des hôtels, dont certains avec spa, et la célèbre gare internationale devenue hôtel.",
+    "pour": "Confort et patrimoine",
+    "services": "Hôtels, restaurants",
+    "acces": "Route, quelques minutes"
+   },
+   {
+    "nom": "Jaca",
+    "alt": "",
+    "texte": "Ville historique à environ 33 km, avec large choix et animation.",
+    "pour": "Budget varié et vie en ville",
+    "services": "Commerces, restaurants, hôtels",
+    "acces": "Route, bus"
+   }
+  ],
+  "balades": {
+   "resume": "Pyrénées aragonaises et patrimoine dans la vallée.",
+   "paysage": "Le haut de la vallée de l'Aragon, près du col du Somport.",
+   "liste": [
+    {
+     "nom": "Gare de Canfranc",
+     "texte": "Monument emblématique à découvrir."
+    },
+    {
+     "nom": "Jaca",
+     "texte": "Rues historiques et commerces."
+    },
+    {
+     "nom": "Détente",
+     "texte": "Spa dans plusieurs hôtels de la vallée."
+    }
+   ]
+  }
+ },
+ "Saas-Grund": {
+  "balades": {
+   "resume": "On loge au village, au cœur de maisons et ruelles anciennes, avec la télécabine vers Kreuzboden et Hohsaas ; Saas-Fee est tout proche.",
+   "paysage": "Face à la chaîne des Mischabel et aux 4000 du Saastal.",
+   "liste": [
+    {
+     "nom": "Kreuzboden",
+     "texte": "Promenades d'hiver et raquettes au soleil, accès en télécabine."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Descente d'environ 11 km de Kreuzboden au village, selon l'enneigement."
+    },
+    {
+     "nom": "Panorama de Hohsaas",
+     "texte": "Vue sur les sommets de plus de 4000 m."
+    },
+    {
+     "nom": "Vallée",
+     "texte": "Ski de fond le long de la Vispa."
+    }
+   ]
+  }
+ },
+ "Anzère": {
+  "balades": {
+   "resume": "La place du village, piétonne, rassemble commerces, restaurants et accès aux remontées ; une navette gratuite et des appartements proches des pistes complètent l'offre.",
+   "paysage": "Balcon ensoleillé à 1500 m au-dessus de la vallée du Rhône.",
+   "liste": [
+    {
+     "nom": "Spa & Wellness",
+     "texte": "Bains en famille et espace bien-être réservé aux adultes."
+    },
+    {
+     "nom": "Tour du Gô",
+     "texte": "Balade familiale entre chalets et sapins, sans raquettes."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Plusieurs parcours balisés."
+    },
+    {
+     "nom": "Luge et patinoire",
+     "texte": "Plaisirs de neige pour tous."
+    }
+   ]
+  }
+ },
+ "Villars-sur-Ollon": {
+  "titre": "Villars centre, Chesières ou Arveyes ?",
+  "intro": "L'animation près des remontées, ou des quartiers plus paisibles face aux Dents du Midi.",
+  "villages": [
+   {
+    "nom": "Villars centre",
+    "alt": "1300 m",
+    "texte": "Commerces, restaurants et appartements souvent à quelques minutes à pied de la télécabine.",
+    "pour": "Tout faire à pied",
+    "services": "Commerces, restaurants, bains",
+    "acces": "Gare, télécabine du Roc d'Orsay"
+   },
+   {
+    "nom": "Chesières",
+    "alt": "",
+    "texte": "Quartier voisin, plus calme, avec de belles vues.",
+    "pour": "La tranquillité",
+    "cadre": "Panorama sur les montagnes",
+    "acces": "Bus"
+   },
+   {
+    "nom": "Arveyes",
+    "alt": "",
+    "texte": "Village paisible de chalets, à environ un quart d'heure à pied du centre.",
+    "pour": "Les chalets au soleil",
+    "cadre": "Calme",
+    "acces": "Petit train et bus"
+   }
+  ],
+  "balades": {
+   "resume": "Une station-village agréable toute l'année.",
+   "paysage": "Les Alpes vaudoises face aux Dents du Midi.",
+   "liste": [
+    {
+     "nom": "Bains de Villars",
+     "texte": "Espace aquatique pour se détendre."
+    },
+    {
+     "nom": "Village",
+     "texte": "Flânerie entre boutiques et cafés."
+    },
+    {
+     "nom": "Panoramas",
+     "texte": "Marches autour du village."
+    },
+    {
+     "nom": "Glacier 3000",
+     "texte": "Excursion possible vers les Diablerets."
+    }
+   ]
+  }
+ },
+ "Campitello di Fassa": {
+  "balades": {
+   "resume": "Village ladin compact au pied du Col Rodella : plusieurs hôtels sont à quelques centaines de mètres du téléphérique, certains avec espace bien-être, et le skibus dessert les autres.",
+   "paysage": "Le Sassolungo et la Val Duron.",
+   "liste": [
+    {
+     "nom": "Val Duron",
+     "texte": "Vallée paisible d'alpages, avec refuge ouvert l'hiver."
+    },
+    {
+     "nom": "Col Rodella",
+     "texte": "Balcon panoramique, accès par téléphérique."
+    },
+    {
+     "nom": "Au bord de l'Avisio",
+     "texte": "Promenade vers Canazei."
+    },
+    {
+     "nom": "Loisirs",
+     "texte": "Raquettes, patinage et marchés de Noël en saison."
+    }
+   ]
+  }
+ },
+ "Gitschberg Jochtal": {
+  "titre": "Maranza ou Valles ?",
+  "intro": "Deux villages ensoleillés du Tyrol du Sud (Meransen et Vals), chacun avec ses remontées.",
+  "villages": [
+   {
+    "nom": "Maranza (Meransen)",
+    "alt": "1400 m",
+    "texte": "Village en terrasse, avec des adresses proches de la télécabine du Gitschberg et des skishuttles.",
+    "pour": "Soleil et panorama",
+    "cadre": "Terrasse au-dessus du Pustertal",
+    "acces": "Télécabine du Gitschberg"
+   },
+   {
+    "nom": "Valles (Vals)",
+    "alt": "env. 1350 m",
+    "texte": "Village au creux de sa vallée, avec des hôtels et chalets proches ou au bord des pistes.",
+    "pour": "Familles et nature",
+    "pistes": "Certaines adresses sur les pistes",
+    "acces": "Télécabine du Jochtal"
+   }
+  ],
+  "balades": {
+   "resume": "Alpages, refuges et luge pour tous.",
+   "paysage": "Les montagnes entre Pustertal et Dolomites.",
+   "liste": [
+    {
+     "nom": "Fane Alm",
+     "texte": "Hameau d'alpage très apprécié en marche d'hiver."
+    },
+    {
+     "nom": "Altfasstal",
+     "texte": "Promenade d'hiver près de Meransen."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Pistes naturelles à Meransen et Vals."
+    },
+    {
+     "nom": "Refuges",
+     "texte": "Nombreuses haltes gourmandes ouvertes l'hiver."
+    }
+   ]
+  }
  }
 }
