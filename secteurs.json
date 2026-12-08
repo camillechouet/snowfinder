@@ -11206,5 +11206,334 @@
     }
    ]
   }
+ },
+ "Masella": {
+  "titre": "Au pied des pistes ou à Alp : où loger pour Masella ?",
+  "intro": "Sur le versant nord de la Tosa d'Alp, Masella se vit depuis la station ou depuis les villages de Cerdagne.",
+  "villages": [
+   {
+    "nom": "Masella 1600",
+    "alt": "1 600 m",
+    "texte": "Quelques hébergements au pied des pistes (hôtel, appartements, auberge) pour chausser sans reprendre la voiture.",
+    "pour": "Skis aux pieds, ski de nuit",
+    "pistes": "Départ direct sur le domaine.",
+    "services": "Restaurant au Pla de Masella.",
+    "cadre": "Pistes en forêt sur le versant nord."
+   },
+   {
+    "nom": "Alp",
+    "alt": "",
+    "texte": "Village de la plaine de Cerdagne, avec ambiance locale, restaurants et hébergements ruraux ; on rejoint les pistes en voiture.",
+    "pour": "Vie de village, avec voiture",
+    "services": "Restaurants, gare à Alp.",
+    "acces": "Voiture conseillée pour combiner Alp, Masella et La Molina."
+   }
+  ],
+  "balades": {
+   "resume": "La télécabine permet aux non-skieurs de profiter de l'altitude, et la Cerdagne offre de belles sorties.",
+   "paysage": "Forêts du versant nord et panoramas sur la Cerdagne.",
+   "liste": [
+    {
+     "nom": "Promenade en télécabine",
+     "texte": "Montée panoramique sans skis."
+    },
+    {
+     "nom": "Raquettes vers le Niu de l'Àliga",
+     "texte": "Depuis la station intermédiaire de la télécabine, jusqu'au refuge."
+    },
+    {
+     "nom": "Bains de forêt et sorties guidées",
+     "texte": "Activités nature proposées par la station."
+    },
+    {
+     "nom": "Puigcerdà et Llívia",
+     "texte": "Escapades dans les villes de Cerdagne, avec le lac de Puigcerdà."
+    }
+   ]
+  }
+ },
+ "Marilleva": {
+  "titre": "Marilleva 1400 ou 900 : où loger ?",
+  "intro": "Deux niveaux reliés par télécabine : en haut les skis aux pieds, en bas la proximité du village de Mezzana.",
+  "villages": [
+   {
+    "nom": "Marilleva 1400",
+    "alt": "1 400 m",
+    "texte": "Résidences et hôtels de station, pour la plupart collés aux pistes : on part à ski depuis chez soi.",
+    "pour": "Skis aux pieds, familles",
+    "pistes": "Accès direct aux remontées Folgarida-Marilleva.",
+    "services": "Écoles de ski, location, quelques restaurants.",
+    "cadre": "Forêts du Val di Sole."
+   },
+   {
+    "nom": "Marilleva 900",
+    "alt": "900 m",
+    "texte": "Au bas de la télécabine, au calme et près de Mezzana : 5 à 6 minutes de montée pour rejoindre les pistes.",
+    "pour": "Calme, accès voiture et vallée",
+    "pistes": "Télécabine vers Marilleva 1400.",
+    "services": "Mezzana à quelques centaines de mètres.",
+    "acces": "Accès aux pistes de fond de Commezzadura."
+   }
+  ],
+  "balades": {
+   "resume": "Des itinéraires raquettes battus et sécurisés par les guides alpins au départ de la station.",
+   "paysage": "Entre Stelvio et Adamello Brenta, bois enneigés face aux Dolomites.",
+   "liste": [
+    {
+     "nom": "Madonnina delle Cime",
+     "texte": "Environ 2 km aller-retour, 1 h, facile, depuis Marilleva 1400 (près de la résidence Artuik)."
+    },
+    {
+     "nom": "Laghi del Malghet",
+     "texte": "Itinéraire raquettes plus long, de 1 400 à 2 000 m environ."
+    },
+    {
+     "nom": "Village de Mezzana",
+     "texte": "Le vrai village voisin, pour ses restaurants."
+    }
+   ]
+  }
+ },
+ "Val Senales": {
+  "titre": "Maso Corto, Vernago ou Madonna di Senales : où loger ?",
+  "intro": "Une longue vallée : le glacier au bout, les villages en contrebas.",
+  "villages": [
+   {
+    "nom": "Maso Corto (Kurzras)",
+    "alt": "2 011 m",
+    "texte": "Au pied du téléphérique du glacier, le choix pour chausser tôt, avec des hébergements skis aux pieds.",
+    "pour": "Skieurs, altitude",
+    "pistes": "Téléphérique du glacier au village.",
+    "services": "Restaurants, hôtels avec piscine.",
+    "cadre": "Haute montagne au fond de la vallée."
+   },
+   {
+    "nom": "Vernago (Vernagt)",
+    "alt": "",
+    "texte": "Hameau au bord du lac de retenue, à environ 7 km du glacier.",
+    "pour": "Calme, paysages",
+    "cadre": "Lac et mélèzes.",
+    "acces": "Voiture ou bus pour rejoindre les pistes."
+   },
+   {
+    "nom": "Madonna di Senales (Unser Frau)",
+    "alt": "",
+    "texte": "Village de pèlerinage avec le parc archéologique consacré à Ötzi, à environ 10 km des pistes.",
+    "pour": "Culture, familles, non-skieurs",
+    "services": "archeoParc.",
+    "acces": "Ligne de bus dans la vallée."
+   }
+  ],
+  "balades": {
+   "resume": "Riche en chemins d'hiver et raquettes, de l'altitude jusqu'aux villages.",
+   "paysage": "Sommets de plus de 3 000 m, lac de Vernago et fermes de montagne.",
+   "liste": [
+    {
+     "nom": "Boucle de Lazaun",
+     "texte": "Environ 1 h, depuis le haut de la télécabine Lazaun, avec vue sur les 3 000."
+    },
+    {
+     "nom": "Vernago – Finailhof",
+     "texte": "Environ 45 min depuis l'extrémité du lac."
+    },
+    {
+     "nom": "Unser Frau – Mastaunhof",
+     "texte": "De 30 min à 1 h environ vers une ferme-auberge."
+    },
+    {
+     "nom": "archeoParc",
+     "texte": "Musée de plein air sur l'époque d'Ötzi."
+    }
+   ]
+  }
+ },
+ "Glacier du Kaunertal": {
+  "balades": {
+   "resume": "On loge dans la vallée, surtout à Feichten : un ski-bus gratuit avec le forfait monte au glacier, et certains hébergements sont à quelques minutes de l'arrêt.",
+   "paysage": "Vallée préservée du parc naturel du Kaunergrat, menant au glacier.",
+   "liste": [
+    {
+     "nom": "Winterwandern au Kaunergrat",
+     "texte": "Randonnées d'hiver et raquettes dans le parc naturel."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Environ 2 km à Feichten et 4,5 km à Fendels."
+    },
+    {
+     "nom": "Quellalpin",
+     "texte": "Espace bien-être à Feichten."
+    },
+    {
+     "nom": "Patinoire de Feichten",
+     "texte": "Glisse en plein village."
+    }
+   ]
+  }
+ },
+ "Cerler": {
+  "titre": "Cerler ou Benasque : où loger ?",
+  "intro": "Un village de montagne au pied des pistes, ou la petite ville de Benasque en contrebas.",
+  "villages": [
+   {
+    "nom": "Village de Cerler",
+    "alt": "1 500 m",
+    "texte": "Village au-dessus de Benasque, à quelques minutes de la base des pistes.",
+    "pour": "Skieurs, familles",
+    "pistes": "Secteur Cerler au village, relié au secteur Ampriu.",
+    "services": "Hôtels et appartements, écoles de ski, location.",
+    "cadre": "Face aux grands sommets des Pyrénées.",
+    "acces": "Stationnement près du télésiège El Molino."
+   },
+   {
+    "nom": "Benasque",
+    "alt": "",
+    "texte": "La ville de la vallée, avec davantage d'hôtels, dont certains avec spa.",
+    "pour": "Non-skieurs, vie de vallée",
+    "services": "Hôtels, spa, restaurants.",
+    "acces": "Montée à Cerler ou à l'Ampriu pour skier."
+   }
+  ],
+  "balades": {
+   "resume": "La station propose un vrai programme sans skis, en particulier à l'Ampriu.",
+   "paysage": "Vue sur l'Aneto, la Maladeta et le Posets.",
+   "liste": [
+    {
+     "nom": "Télésiège piéton",
+     "texte": "Montée à plus de 2 000 m sans savoir skier."
+    },
+    {
+     "nom": "Circuit raquettes de l'Ampriu",
+     "texte": "Boucle balisée d'environ 3 km, 1 h, location sur place."
+    },
+    {
+     "nom": "Ampriu Park",
+     "texte": "Luge avec tapis, jeux de neige, terrasse."
+    },
+    {
+     "nom": "Llanos del Hospital",
+     "texte": "Raquettes et ski de fond à environ 15 minutes de Benasque."
+    }
+   ]
+  }
+ },
+ "Brunico – Kronplatz": {
+  "titre": "Vieille ville ou Riscone : où loger au Kronplatz ?",
+  "intro": "Une vraie ville de montagne au pied de son domaine.",
+  "villages": [
+   {
+    "nom": "Vieille ville de Brunico",
+    "alt": "838 m",
+    "texte": "Entre la colline du château et la Rienza : rue commerçante, restaurants et soirées sans voiture.",
+    "pour": "Couples, non-skieurs, culture",
+    "services": "Boutiques, musées, gare.",
+    "acces": "La télécabine part de Riscone, à quelques kilomètres."
+   },
+   {
+    "nom": "Riscone (Reischach)",
+    "alt": "",
+    "texte": "Village au pied des télécabines, riche en hôtels avec spa ; certains sont à 100 m du départ.",
+    "pour": "Skieurs, familles",
+    "pistes": "Départ des télécabines et pistes.",
+    "services": "Location, écoles et jardins de neige, restaurants."
+   }
+  ],
+  "balades": {
+   "resume": "Excellent choix mixte : ville animée et musées jusqu'au sommet.",
+   "paysage": "Vallée du Val Pusteria, Dolomites et chaîne principale des Alpes.",
+   "liste": [
+    {
+     "nom": "Vieille ville",
+     "texte": "Maisons colorées de la Via Centrale, à parcourir à pied."
+    },
+    {
+     "nom": "MMM Corones",
+     "texte": "Musée de la montagne de Reinhold Messner au sommet, accessible en télécabine."
+    },
+    {
+     "nom": "Château de Brunico",
+     "texte": "Abrite le MMM Ripa, autre musée Messner."
+    },
+    {
+     "nom": "Marché de Noël",
+     "texte": "En bordure de la vieille ville, pendant l'Avent."
+    }
+   ]
+  }
+ },
+ "Ellmau": {
+  "balades": {
+   "resume": "La télécabine Hartkaiser donne accès à la SkiWelt ; certains hébergements sont à côté du départ ou en bord de piste, et le ski-bus est gratuit avec la carte d'hôte.",
+   "paysage": "Village au pied du spectaculaire Wilder Kaiser.",
+   "liste": [
+    {
+     "nom": "Hartkaiser",
+     "texte": "Montée en télécabine puis boucles panoramiques, dont un petit sentier en forêt avec cadre-photo sur le Kaiser."
+    },
+    {
+     "nom": "Wochenbrunner Alm",
+     "texte": "Environ 9 km aller-retour, 3 h 30, par la forêt jusqu'à un parc animalier."
+    },
+    {
+     "nom": "Luge de l'Astberg",
+     "texte": "Environ 4,5 km, départ accessible par remontée."
+    },
+    {
+     "nom": "KaiserBad",
+     "texte": "Piscine couverte, saunas et escalade."
+    }
+   ]
+  }
+ },
+ "Sestrière": {
+  "titre": "Col, Borgata ou Grangesises : où loger à Sestrière ?",
+  "intro": "Une station d'altitude organisée autour du col, avec des hameaux plus calmes.",
+  "villages": [
+   {
+    "nom": "Sestriere Colle",
+    "alt": "2 035 m",
+    "texte": "Le centre au col : remontées à quelques pas, commerces et nombreux hébergements face aux pistes.",
+    "pour": "Skieurs, animation",
+    "pistes": "Remontées au centre ; plusieurs hébergements skis aux pieds.",
+    "services": "Commerces, restaurants, piscine, bien-être."
+   },
+   {
+    "nom": "Borgata",
+    "alt": "",
+    "texte": "Hameau côté Val Chisone, plus résidentiel, avec des logements près des pistes.",
+    "pour": "Calme, budget",
+    "pistes": "Certains appartements à quelques dizaines de mètres des pistes."
+   },
+   {
+    "nom": "Grangesises",
+    "alt": "1 840 m",
+    "texte": "Hameau piéton à environ 3 km du col, relié l'hiver par une navette.",
+    "pour": "Familles, tranquillité",
+    "cadre": "Sur les pentes du mont Sises, vue sur le haut Val Chisone.",
+    "acces": "Navette gratuite vers Sestriere en hiver."
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes, refuges et détente rendent la station intéressante même sans skier.",
+   "paysage": "Vaste panorama d'altitude entre Val Chisone et Val de Suse.",
+   "liste": [
+    {
+     "nom": "Mont Alpette",
+     "texte": "Itinéraire raquettes apprécié."
+    },
+    {
+     "nom": "Vers Grangesises",
+     "texte": "Balade jusqu'au hameau piéton."
+    },
+    {
+     "nom": "Environs du col",
+     "texte": "Points de vue autour du col de Sestriere."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Boucles en terrain ouvert."
+    }
+   ]
+  }
  }
 }
