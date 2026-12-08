@@ -12170,5 +12170,307 @@
     }
    ]
   }
+ },
+ "Saint-Luc / Chandolin": {
+  "titre": "Saint-Luc ou Chandolin : où loger ?",
+  "intro": "Deux villages du Val d'Anniviers qui partagent le même domaine, chacun avec son caractère.",
+  "villages": [
+   {
+    "nom": "Saint-Luc",
+    "alt": "",
+    "texte": "Un village à taille humaine, avec le funiculaire qui monte à Tignousa, au départ des pistes.",
+    "pour": "Vie de village et accès facile au domaine",
+    "pistes": "Funiculaire vers Tignousa : vérifier la distance à pied selon l'hébergement.",
+    "cadre": "Vrai village de montagne, avec son hôtel historique Bella Tola."
+   },
+   {
+    "nom": "Chandolin",
+    "alt": "",
+    "texte": "L'un des plus hauts villages d'Europe habités à l'année, relié au même domaine.",
+    "pour": "Calme, altitude et panorama",
+    "pistes": "Vérifier la proximité des remontées et des pistes selon l'adresse.",
+    "cadre": "Village perché, entouré d'alpages et de forêts."
+   }
+  ],
+  "balades": {
+   "resume": "Un très beau terrain pour les non-skieurs : sentiers d'hiver, raquettes, luge et astronomie.",
+   "paysage": "Balcons du Val d'Anniviers face aux grands sommets, forêts et alpages.",
+   "liste": [
+    {
+     "nom": "Chemin des Planètes",
+     "texte": "De Tignousa (funiculaire) à l'hôtel Weisshorn, chemin damé d'environ 10,6 km aller-retour, pour bons marcheurs."
+    },
+    {
+     "nom": "Observatoire de Tignousa",
+     "texte": "Tout près de l'arrivée du funiculaire, avec le Planet Park à côté du restaurant."
+    },
+    {
+     "nom": "Au Prilet",
+     "texte": "À environ 15 minutes de Saint-Luc à pied : petite luge et patinoire naturelle."
+    },
+    {
+     "nom": "Raquettes en forêt",
+     "texte": "Itinéraires entre Saint-Luc et Chandolin, notamment par la forêt des Teppes."
+    }
+   ]
+  }
+ },
+ "Nauders": {
+  "balades": {
+   "resume": "Un village complet pour un séjour avec ou sans skis, avec ski-bus vers le domaine de Bergkastel selon l'adresse.",
+   "paysage": "Le plateau du col de Resia, aux portes de la Suisse et de l'Italie, avec son château de Naudersberg.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Environ 110 km annoncés de sentiers déneigés et préparés."
+    },
+    {
+     "nom": "Ancienne route vers le col de Resia",
+     "texte": "Marche tranquille le long de la Via Claudia Augusta, près du château."
+    },
+    {
+     "nom": "Luge de Bergkastel",
+     "texte": "Environ 8 km depuis l'arrivée de la télécabine, accessible aux non-skieurs."
+    },
+    {
+     "nom": "Ski de fond, patin et tubing",
+     "texte": "Pistes de fond transfrontalières et animations au village."
+    }
+   ]
+  }
+ },
+ "Bad Gastein": {
+  "titre": "Centre Belle Époque ou Böckstein : où loger à Bad Gastein ?",
+  "intro": "Une ville thermale spectaculaire, avec un village plus calme au fond de la vallée.",
+  "villages": [
+   {
+    "nom": "Centre et quartier de la gare",
+    "alt": "",
+    "texte": "Les grands bâtiments Belle Époque autour de la cascade, en pente, avec les thermes et la télécabine du Stubnerkogel à proximité.",
+    "pour": "Ambiance, thermes et sorties",
+    "pistes": "Télécabine du Stubnerkogel accessible à pied depuis de nombreuses adresses.",
+    "services": "Felsentherme face à la gare, restaurants.",
+    "acces": "Gare ferroviaire."
+   },
+   {
+    "nom": "Böckstein",
+    "alt": "",
+    "texte": "Village plus calme au bout de la vallée, entre Sportgastein et le Stubnerkogel.",
+    "pour": "Familles, calme et nature",
+    "acces": "Trajet court en ski-bus ou voiture vers les remontées et Sportgastein.",
+    "cadre": "Village alpin, chemins de promenade."
+   }
+  ],
+  "balades": {
+   "resume": "L'une des destinations autrichiennes les plus agréables sans les skis, grâce à ses eaux thermales.",
+   "paysage": "Cascade en pleine ville, pentes boisées et panoramas des Hohe Tauern.",
+   "liste": [
+    {
+     "nom": "Pont suspendu du Stubnerkogel",
+     "texte": "Montée en télécabine : passerelle d'environ 140 m et points de vue."
+    },
+    {
+     "nom": "Felsentherme",
+     "texte": "Bassins thermaux creusés dans la montagne, avec vue."
+    },
+    {
+     "nom": "Promenades à Böckstein",
+     "texte": "Marches dans un paysage d'hiver au bout de la vallée."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Itinéraires et sorties guidées dans la vallée, notamment à l'Angertal."
+    }
+   ]
+  }
+ },
+ "La Thuile": {
+  "titre": "Au Planibel ou au village : où loger à La Thuile ?",
+  "intro": "Une station italienne avec un ensemble au pied des remontées et un vieux village à découvrir.",
+  "villages": [
+   {
+    "nom": "Planibel et Entrèves",
+    "alt": "",
+    "texte": "Le grand ensemble hôtel et résidence au départ des remontées.",
+    "pour": "Skis aux pieds, familles",
+    "pistes": "Accès aux pistes à pied ou skis aux pieds, à quelques pas des remontées.",
+    "services": "Piscine et espace bien-être, école de ski à proximité."
+   },
+   {
+    "nom": "Village et hameaux",
+    "alt": "",
+    "texte": "Les maisons de pierre du centre historique et des hameaux.",
+    "pour": "Charme et calme",
+    "pistes": "Vérifier la distance à pied jusqu'aux remontées selon l'adresse.",
+    "services": "Hôtels, chambres d'hôtes, spas."
+   }
+  ],
+  "balades": {
+   "resume": "Marches balisées, raquettes et patrimoine : de quoi remplir les journées sans skis.",
+   "paysage": "Pinèdes, anciennes mines et vues vers le massif du Mont-Blanc.",
+   "liste": [
+    {
+     "nom": "Maison Blanche et Area Pic-nic",
+     "texte": "Tracés piétons damés et balisés ; La Crétaz est plus sportif."
+    },
+    {
+     "nom": "Sentier des mines",
+     "texte": "Sortie en raquettes à travers la pinède jusqu'à l'ancienne mine d'anthracite."
+    },
+    {
+     "nom": "Lac d'Arpy",
+     "texte": "Depuis le col San Carlo, chemin en forêt souvent battu ; navette ou voiture."
+    },
+    {
+     "nom": "Vieux village",
+     "texte": "Promenades guidées proposées par la Maison Musée Berton."
+    }
+   ]
+  }
+ },
+ "Wengen": {
+  "balades": {
+   "resume": "Village sans voitures, desservi par le train depuis Lauterbrunnen ; certains hôtels sont skis aux pieds, près de la gare et du téléphérique.",
+   "paysage": "Une terrasse au-dessus de la vallée de Lauterbrunnen, face à la Jungfrau.",
+   "liste": [
+    {
+     "nom": "Männlichen",
+     "texte": "Téléphérique depuis le village puis panorama de crête."
+    },
+    {
+     "nom": "Crête du Männlichen vers la Kleine Scheidegg",
+     "texte": "Célèbre marche facile en altitude ; vérifier l'ouverture en hiver."
+    },
+    {
+     "nom": "Train de la Wengernalp",
+     "texte": "Montée panoramique vers la Kleine Scheidegg, au pied de l'Eiger."
+    },
+    {
+     "nom": "Courses du Lauberhorn",
+     "texte": "Un grand rendez-vous de janvier à suivre depuis le village."
+    }
+   ]
+  }
+ },
+ "Bardonecchia": {
+  "titre": "Campo Smith, centre ou hameaux : où loger à Bardonecchia ?",
+  "intro": "Une petite ville de montagne dont les départs de ski sont en bord de village et dans les hameaux.",
+  "villages": [
+   {
+    "nom": "Campo Smith",
+    "alt": "",
+    "texte": "Le départ de remontées en lisière de ville, avec l'école de ski et les pistes débutants.",
+    "pour": "Skis aux pieds, familles",
+    "pistes": "Certaines résidences sont directement sur les pistes.",
+    "cadre": "Pinède.",
+    "acces": "Navette gratuite vers le centre."
+   },
+   {
+    "nom": "Via Medail et Borgo Vecchio",
+    "alt": "",
+    "texte": "La rue commerçante et le vieux village autour de l'église, plus calme en haut.",
+    "pour": "Vie de ville et non-skieurs",
+    "services": "Commerces, cafés, restaurants.",
+    "acces": "À pied ou en bus gratuit vers Campo Smith ; gare ferroviaire.",
+    "cadre": "Maisons anciennes à cadrans solaires."
+   },
+   {
+    "nom": "Les Arnauds et Melezet",
+    "alt": "",
+    "texte": "Des hameaux au calme, avec leurs propres départs vers le domaine Colomion.",
+    "pour": "Calme et accès aux remontées",
+    "pistes": "Télésièges sur place ; vérifier la distance selon l'adresse."
+   }
+  ],
+  "balades": {
+   "resume": "De belles vallées latérales pour marcher et faire des raquettes.",
+   "paysage": "Bois de conifères, prés et hameaux d'alpage jusqu'à la frontière française.",
+   "liste": [
+    {
+     "nom": "Boucle de Pian del Colle",
+     "texte": "Environ 2,9 km, facile, entre bois et prés."
+    },
+    {
+     "nom": "Valle Stretta",
+     "texte": "Montée d'environ 5 km vers les Grange et leurs refuges ; navette d'hiver jusqu'à Pian del Colle."
+    },
+    {
+     "nom": "Decauville",
+     "texte": "Itinéraire en forêt sur le tracé d'une ancienne petite voie ferrée, au Jafferau."
+    },
+    {
+     "nom": "Patinoire, tubing et fond",
+     "texte": "Autres activités sur la neige."
+    }
+   ]
+  }
+ },
+ "Hopfgarten": {
+  "titre": "Au bourg ou à Kelchsau : où loger à Hopfgarten ?",
+  "intro": "Un bourg du Brixental au pied de la Hohe Salve, avec la vallée de Kelchsau en complément.",
+  "villages": [
+   {
+    "nom": "Le bourg",
+    "alt": "",
+    "texte": "Au pied de la Salvenbahn, avec commerces et services.",
+    "pour": "Accès direct à la SkiWelt",
+    "pistes": "Plusieurs hébergements sont à quelques minutes à pied du départ, certains au bord de la piste.",
+    "services": "Écoles de ski et location à la station aval."
+   },
+   {
+    "nom": "Kelchsau",
+    "alt": "",
+    "texte": "Une vallée paisible à environ 8 km, avec ses propres petites remontées.",
+    "pour": "Tranquillité et nature",
+    "acces": "Ski-bus gratuit plusieurs fois par jour vers Hopfgarten.",
+    "cadre": "Vallée entourée de montagnes."
+   }
+  ],
+  "balades": {
+   "resume": "La montagne se découvre aussi sans skis, entre panorama, luge et chemins d'hiver.",
+   "paysage": "Le Brixental et la Hohe Salve, d'où l'on voit plus de 70 sommets de plus de 3 000 m.",
+   "liste": [
+    {
+     "nom": "Hohe Salve",
+     "texte": "Montée en télécabine pour le panorama ; vérifier l'accès piéton."
+    },
+    {
+     "nom": "Luge naturelle",
+     "texte": "Piste d'environ 4 km dans le secteur."
+    },
+    {
+     "nom": "Kelchsau",
+     "texte": "Marches dans une vallée calme."
+    },
+    {
+     "nom": "Ski de fond et jardin de neige",
+     "texte": "Pistes de fond et espace enfants avec tapis."
+    }
+   ]
+  }
+ },
+ "Bad Hofgastein": {
+  "balades": {
+   "resume": "Un centre plat avec zone piétonne et thermes : très confortable pour les non-skieurs ; la télécabine de la Schlossalm est à pied ou en ski-bus selon l'adresse.",
+   "paysage": "La large vallée de Gastein, sous la Schlossalm, avec parc thermal et forêts.",
+   "liste": [
+    {
+     "nom": "Schlossalmblick",
+     "texte": "Chemin d'hiver d'environ 2,2 km depuis l'arrivée de la Schlossalmbahn jusqu'à une plateforme panoramique."
+    },
+    {
+     "nom": "Alpentherme",
+     "texte": "Eaux thermales au cœur du village ; certains hôtels y ont un accès direct."
+    },
+    {
+     "nom": "Luge à l'Aeroplan",
+     "texte": "De jour et certains soirs sous les projecteurs."
+    },
+    {
+     "nom": "Ski de fond, traîneau et patin",
+     "texte": "Boucle éclairée au parc thermal, promenades à cheval et patinoire."
+    }
+   ]
+  }
  }
 }
