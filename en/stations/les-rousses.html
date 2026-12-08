@@ -763,7 +763,7 @@ function acceptSfNotif(){
 </div>
 <!-- NAVIGATION ONGLETS — coulissante horizontalement, avec indice de scroll visible -->
 <div class="tab-nav-wrap" id="tabNavWrap">
-<div class="tab-nav" id="tabNav"><button class="tab-btn active" onclick="switchTab('infos',this)">📖 The resort</button> <button class="tab-btn" onclick="switchTab('plan',this)">🗺️ Piste map</button> <button class="tab-btn" onclick="switchTab('pourqui',this)">👥 Who is it for?</button> <button class="tab-btn" onclick="switchTab('meteo',this)">🌤 Weather &amp; snow</button></div>
+<div class="tab-nav" id="tabNav"><button class="tab-btn active" onclick="switchTab('infos',this)">📖 The resort</button> <button class="tab-btn" id="btnSecteurs" onclick="switchTab('secteurs',this)">🏘️ The sectors</button> <button class="tab-btn" onclick="switchTab('plan',this)">🗺️ Piste map</button> <button class="tab-btn" onclick="switchTab('pourqui',this)">👥 Who's it for?</button> <button class="tab-btn" onclick="switchTab('meteo',this)">🌤 Weather &amp; snow</button></div>
 <div class="tab-scroll-hint" id="tabScrollHint"><span>▶</span></div>
 </div>
 <script>
@@ -1136,6 +1136,7 @@ function closeStation(){
 </div>
 </div>
 <!-- SECTEURS / VILLAGES -->
+<div class="section"><div class="section-title">Where to stay? The resort's sectors</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">Atmosphere, access to the runs and walks without skis: compare the sectors before you book.</p><button onclick="switchTab('secteurs',document.getElementById('btnSecteurs'));window.scrollTo({top:document.getElementById('tabNavWrap').getBoundingClientRect().top+window.pageYOffset-80,behavior:'smooth'})" style="font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;background:#12365a;color:#fff;border:0;border-radius:8px;padding:10px 16px" type="button">Compare the sectors →</button></div>
 <!-- INFOS PRATIQUES -->
 <div class="section">
 <div class="section-title">Practical information</div>
@@ -1303,6 +1304,33 @@ function closeStation(){
 <a href="/en/recherche.html" style="display:block;text-align:center;margin-top:12px;padding:9px;background:#f7efe2;border-radius:8px;font-size:.82rem;font-weight:600;color:#3a7db8;border:1.5px solid #eddcbf">See all resorts →</a>
 </div>
 </div>
+<div class="tab-content" id="tab-secteurs"><style>
+.sfs-intro{font-size:.84rem;line-height:1.6;color:#5c4a35;margin-bottom:12px}
+.sfs-grille{display:grid;gap:12px}
+.sfs-carte{background:#fff;border:1px solid #eddcbf;border-left:5px solid #1a5a8a;border-radius:14px;padding:13px 14px;box-shadow:0 3px 12px rgba(90,60,30,.07)}
+.sfs-tete{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;justify-content:space-between}
+.sfs-nom{font-family:"DM Serif Display",serif;font-size:1.08rem;line-height:1.25;color:#2a1f14}
+.sfs-alt{font-size:.68rem;font-weight:700;color:#1a5a8a;background:#e8f3fb;border-radius:20px;padding:3px 9px}
+.sfs-pour{margin-top:8px;font-size:.76rem;line-height:1.45;color:#6b4a24;background:#f7efe2;border-radius:9px;padding:6px 10px}
+.sfs-texte{font-size:.81rem;line-height:1.6;color:#5c4a35;margin-top:8px}
+.sfs-plus{margin-top:10px;border-top:1px solid #f1e6d3}
+.sfs-plus summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:10px 0 1px;font-size:.78rem;font-weight:700;color:#1a5a8a}
+.sfs-plus summary::-webkit-details-marker{display:none}
+.sfs-plus summary::after{content:"+";font-size:1.15rem;line-height:1}
+.sfs-plus[open] summary::after{content:"−"}
+.sfs-plus ul{list-style:none;padding:0;margin:8px 0 0}
+.sfs-plus li{display:flex;gap:10px;margin-top:9px;font-size:.78rem;line-height:1.5;color:#5c4a35}
+.sfs-ico{flex:0 0 30px;height:30px;border-radius:9px;background:#e8f3fb;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.sfs-lib{display:block;font-size:.64rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8a7060}
+.sfs-paysage{background:linear-gradient(135deg,#e8f3fb,#f4f9fd);border-radius:12px;padding:11px 13px;font-size:.8rem;line-height:1.55;color:#33506a}
+.sfs-balades{list-style:none;padding:0;margin:6px 0 0}
+.sfs-balades li{position:relative;padding:11px 0 11px 18px;border-bottom:1px solid #f1e6d3;font-size:.79rem;line-height:1.55;color:#5c4a35}
+.sfs-balades li:last-child{border-bottom:0}
+.sfs-balades li::before{content:"";position:absolute;left:1px;top:17px;width:8px;height:8px;border-radius:50%;background:#c49a6c}
+.sfs-balades strong{display:block;color:#2a1f14;font-size:.83rem}
+.sfs-balades span{display:block}
+.sfs-note{font-size:.72rem;line-height:1.5;color:#8a7060;margin-top:10px}
+</style><div class="section" data-secteurs=""><div class="section-title">Les Rousses, Prémanon, Lamoura or Bois-d'Amont?</div><p class="sfs-intro">One resort, four villages with different charms, linked by free shuttle buses.</p><div class="sfs-grille"><div class="sfs-carte" style="border-left-color:#1a5a8a"><div class="sfs-tete"><div class="sfs-nom">Les Rousses</div><span class="sfs-alt">main town</span></div><div class="sfs-pour"><strong>Best for:</strong> Liveliness</div><p class="sfs-texte">The lively main town, with its shops.</p><details class="sfs-plus"><summary>Practical information</summary><ul><li><span class="sfs-ico">🛍️</span><div><span class="sfs-lib">On site</span><span>Shops and restaurants.</span></div></li></ul></details></div><div class="sfs-carte" style="border-left-color:#c49a6c"><div class="sfs-tete"><div class="sfs-nom">Prémanon</div><span class="sfs-alt">resort village</span></div><div class="sfs-pour"><strong>Best for:</strong> Families and beginners</div><p class="sfs-texte">A village that houses the Espace des Mondes Polaires.</p><details class="sfs-plus"><summary>Practical information</summary><ul><li><span class="sfs-ico">🌲</span><div><span class="sfs-lib">Setting</span><span>Calm atmosphere.</span></div></li><li><span class="sfs-ico">🛍️</span><div><span class="sfs-lib">On site</span><span>Espace des Mondes Polaires.</span></div></li></ul></details></div><div class="sfs-carte" style="border-left-color:#2f7d6d"><div class="sfs-tete"><div class="sfs-nom">Lamoura</div><span class="sfs-alt">resort village</span></div><div class="sfs-pour"><strong>Best for:</strong> nature, cross-country skiing and snowshoeing</div><p class="sfs-texte">A small village on the edge of its lake, frozen in winter.</p><details class="sfs-plus"><summary>Practical information</summary><ul><li><span class="sfs-ico">🌲</span><div><span class="sfs-lib">Setting</span><span>Lake and combes of the Jura.</span></div></li></ul></details></div><div class="sfs-carte" style="border-left-color:#7a5c99"><div class="sfs-tete"><div class="sfs-nom">Bois-d'Amont</div><span class="sfs-alt">resort village</span></div><div class="sfs-pour"><strong>Best for:</strong> cross-country skiers and lovers of tranquillity</div><p class="sfs-texte">A village known for its woodcraft, quiet and peaceful.</p><details class="sfs-plus"><summary>Practical information</summary><ul><li><span class="sfs-ico">🚌</span><div><span class="sfs-lib">Getting around</span><span>A few minutes' drive to the alpine slopes.</span></div></li></ul></details></div></div></div><div class="section"><div class="section-title">Without skis: landscapes and walks</div><p class="sfs-intro">One of the great snowshoeing areas in the Jura, spread across the four villages.</p><div class="sfs-paysage"><span class="sfs-lib">🏔️ Scenery</span>Combes, forests and wide open spaces of the Haut-Jura.</div><ul class="sfs-balades"><li><strong>Snowshoe trails and routes</strong><span>Starting from the four villages; a pass may be required.</span></li><li><strong>Espace des Mondes Polaires</strong><span>An unusual visit in Prémanon.</span></li><li><strong>Lac de Lamoura</strong><span>A peaceful winter setting.</span></li></ul><p class="sfs-note">Winter routes depend on snow and weather conditions: check whether they are open with the tourist office.</p></div></div>
 <div class="tab-content" id="tab-plan"><figure class="plan-fig">
 <button aria-label="Enlarge the piste map" class="plan-open" onclick="openPlan('/plan-des-pistes/plan-lesrousses.webp','Plan des pistes des Rousses')" type="button"><img alt="Piste map of Les Rousses" loading="lazy" src="/plan-des-pistes/plan-lesrousses.webp"/> <span class="plan-hint">🔍 Tap to enlarge and zoom</span></button>
 <figcaption class="plan-credit">Piste map © Les Rousses resort – reproduced with the resort's permission.</figcaption>
