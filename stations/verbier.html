@@ -566,9 +566,9 @@
     .sf-bn-home-circle{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--blue-dark),var(--blue-mid));display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:0 6px 18px rgba(26,90,138,.4);border:3px solid var(--white)}
   </style>
 <!-- Google tag (gtag.js) -->
-<script src="/consent.js"></script>
-
-<!--sf-i18n--><link rel="alternate" hreflang="fr" href="https://snowfinder.fr/stations/verbier.html"><link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/stations/verbier.html"><link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/stations/verbier.html"><!--/sf-i18n--></head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S0C748Y0DX"></script>
+<script>try{if(localStorage.getItem("sf_cookie_consent")==="refused")window["ga-disable-G-S0C748Y0DX"]=true;}catch(e){}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-S0C748Y0DX");</script>
+</head>
 <body>
 <canvas id="snowCanvas"></canvas>
 <script>
@@ -778,7 +778,7 @@ function acceptSfNotif(){
 <div class="tab-nav-wrap" id="tabNavWrap">
   <div class="tab-nav" id="tabNav">
     <button class="tab-btn active" onclick="switchTab('infos',this)">📖 La station</button>
-    
+    <button class="tab-btn" id="btnSecteurs" onclick="switchTab('secteurs',this)">🏘️ Les secteurs</button>
     <button class="tab-btn" onclick="switchTab('domaine',this)">🔗 Grand domaine</button>
     
     
@@ -1172,7 +1172,7 @@ function closeStation(){
         </div>
 
         <!-- SECTEURS / VILLAGES -->
-        
+        <div class="section"><div class="section-title">Où loger ? Les secteurs de la station</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">Ambiance, accès aux pistes et balades sans les skis : comparez les secteurs avant de réserver.</p><button type="button" onclick="switchTab('secteurs',document.getElementById('btnSecteurs'));window.scrollTo({top:document.getElementById('tabNavWrap').getBoundingClientRect().top+window.pageYOffset-80,behavior:'smooth'})" style="font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;background:#12365a;color:#fff;border:0;border-radius:8px;padding:10px 16px">Comparer les secteurs →</button></div>
 
         <!-- INFOS PRATIQUES -->
         <div class="section">
@@ -1405,7 +1405,7 @@ function closeStation(){
 
       </div>
 
-      
+      <div class="tab-content" id="tab-secteurs"><div class="section" data-secteurs><div class="section-title">Médran, centre, Les Esserts, Savoleyres ou Le Châble : que choisir ?</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">Verbier est étendue : l'emplacement du logement change le quotidien. Des navettes gratuites relient les quartiers en hiver.</p><div style="display:grid;gap:10px"><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">Médran <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· environ 1 500 m</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">Au départ de la télécabine principale vers Les Ruinettes et Les Attelas, à environ 8 minutes à pied de la Place Centrale.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> Skier sans voiture, accès rapide au grand domaine</p></div><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">Centre · Place Centrale <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· environ 1 500 m</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">Commerces, restaurants et après-ski à pied.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> L'animation</p></div><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">Les Esserts <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· un peu au-dessus du centre</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">Quartier résidentiel plus calme, avec des pistes pour débuter à proximité.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> Familles, débutants, tranquillité</p></div><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">Savoleyres <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· à l'opposé de Médran</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">Côté plus calme et ensoleillé, avec sa télécabine ; environ 25 minutes à pied depuis Médran.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> Skieurs tranquilles, vue</p></div><div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px"><div style="font-weight:700;font-size:.88rem">Le Châble <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· environ 820 m</span></div><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">Dans la vallée, avec la gare et la télécabine qui monte à Verbier du matin au soir.</p><p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> Budget plus doux, venir en train</p></div></div><p style="font-size:.78rem;line-height:1.6;color:var(--text-mid);margin-top:10px"></p></div><div class="section"><div class="section-title">Sans les skis : paysages et balades</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid)">Pas besoin de skier pour prendre de l'altitude : remontées ouvertes aux piétons, sentiers d'hiver damés et itinéraires raquettes.</p><p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin:8px 0"><strong>Paysages :</strong> Le Val de Bagnes et le massif du Grand Combin.</p><ul style="padding-left:18px;margin:0"><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Télécabines piétons</strong> : La liaison Le Châble – Verbier et d'autres remontées sont accessibles sans skis.</li><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Sentiers d'hiver et raquettes</strong> : Des sentiers damés et des itinéraires raquettes balisés.</li><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Savoleyres – La Tzoumaz</strong> : Les deux télécabines permettent aux piétons de basculer jusqu'à La Tzoumaz (en journée).</li><li style="margin-bottom:9px;font-size:.8rem;line-height:1.6;color:var(--text-mid)"><strong>Luge</strong> : À La Tzoumaz, une longue piste de luge depuis Savoleyres.</li></ul><p style="font-size:.72rem;line-height:1.5;color:var(--text-soft)">Les itinéraires d'hiver dépendent de la neige et de la météo : vérifiez leur ouverture auprès de l'office de tourisme.</p></div></div>
 
       <div class="tab-content" id="tab-domaine">
         <a href="../domaines/4-vallees.html" class="domaine-box">
@@ -1866,14 +1866,12 @@ document.addEventListener('keydown', function(e){
 </script>
 
 <nav class="sf-bottomnav">
-  <a href="../actus-bons-plans.html" class="sf-bn-item" title="Actus &amp; bons plans">📰</a>
+  <a href="../recherche.html" class="sf-bn-item" title="Trouver ma station">🔍</a>
   <a href="../enneigement.html" class="sf-bn-item" title="Météo & enneigement">❄️</a>
-  <a href="../index.html" class="sf-bn-item sf-bn-home" title="Trouver ma station"><span class="sf-bn-home-circle">🔍</span></a>
+  <a href="../index.html" class="sf-bn-item sf-bn-home" title="Accueil"><span class="sf-bn-home-circle">🏡</span></a>
   <a href="../tinder.html" class="sf-bn-item" title="Tinder du ski">💕</a>
   <a href="../hebergement.html" class="sf-bn-item" title="Hébergement">🛏️</a>
 </nav>
 
-<script src="/offres.js" defer></script>
-<script src="/sf-nav-pc.js" defer></script>
-<!--sf-lang--><a class="sf-lang-switch" href="/en/stations/verbier.html" hreflang="en" lang="en" rel="alternate">🇬🇧 English</a><style>.sf-lang-switch{position:fixed;left:10px;bottom:76px;z-index:900;background:rgba(255,255,255,.94);color:#1d4f7a;border:1px solid #d6dde4;border-radius:20px;padding:6px 12px;font:600 .74rem/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.15)}.sf-lang-switch:hover{background:#fff}</style><!--/sf-lang--></body>
+</body>
 </html>
