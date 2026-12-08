@@ -25992,5 +25992,279 @@
     }
    ]
   }
+ },
+ "Les Paccots": {
+  "balades": {
+   "resume": "Les Paccots, vers 1 060 m, sont au-dessus de Châtel-Saint-Denis, gare où un bus prend le relais jusqu'à la station. On y trouve hôtels et chambres d'hôtes, certains à quelques pas du domaine, ainsi que la location de skis, raquettes et luges.",
+   "paysage": "Forêts, clairières et alpages des Préalpes fribourgeoises, avec des vues jusqu'au lac Léman.",
+   "liste": [
+    {
+     "nom": "Raquettes à Corbetta",
+     "texte": "Boucle d'environ 7 km et 2 h (350 m de dénivelé), au départ du parking des Rosalys, par la forêt et les alpages."
+    },
+    {
+     "nom": "Raquettes à Rathvel",
+     "texte": "Environ 8 km et 3 h (450 m de dénivelé), au départ du parking des Pueys."
+    },
+    {
+     "nom": "Les Rosalys – Les Joncs",
+     "texte": "Une randonnée d'hiver d'environ 2 km, avec des restaurants et leurs terrasses sur le parcours."
+    },
+    {
+     "nom": "Ski de fond à La Cuva",
+     "texte": "Boucle de 4 km, en classique et en skating."
+    }
+   ]
+  }
+ },
+ "Rüschegg-Eywald": {
+  "balades": {
+   "resume": "Rüschegg est une commune du parc naturel du Gantrisch, à environ 30 minutes de Berne, Thoune et Fribourg. L'hébergement se fait plutôt en logements de vacances ; le domaine, avec deux téléskis, compte un restaurant d'altitude et sa terrasse face aux Alpes.",
+   "paysage": "Les Préalpes bernoises : de belles descentes en forêt et la vue sur les Alpes depuis le haut.",
+   "liste": [
+    {
+     "nom": "Marche d'hiver",
+     "texte": "Le parc du Gantrisch propose un réseau de chemins d'hiver."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Le centre nordique du Gantrisch entretient 45 km de pistes tracées."
+    },
+    {
+     "nom": "Terrasse d'altitude",
+     "texte": "Le restaurant de montagne ouvre au rythme des remontées."
+    },
+    {
+     "nom": "Un téléski hors norme",
+     "texte": "Long de 2 263 m, il est présenté comme le quatrième plus long de Suisse."
+    }
+   ]
+  }
+ },
+ "Willingen": {
+  "titre": "Willingen ou Usseln",
+  "intro": "La principale station de ski de la Hesse, avec son grand tremplin et beaucoup à faire sans skier.",
+  "villages": [
+   {
+    "nom": "Willingen",
+    "alt": "environ 580 m",
+    "texte": "Le centre : télécabine de l'Ettelsberg, pistes, patinoire couverte, parc aquatique Lagunen-Erlebnisbad et luge en nocturne sur la Dorfwiese.",
+    "pour": "Un séjour animé, avec les loisirs à portée",
+    "cadre": "Station-village du Sauerland",
+    "services": "Patinoire, piscine, restaurants"
+   },
+   {
+    "nom": "Usseln",
+    "alt": "",
+    "texte": "Village de la commune, avec ses propres téléskis et des départs de pistes de ski de fond.",
+    "pour": "Les débutants, les fondeurs et ceux qui veulent plus de calme",
+    "pistes": "Téléskis sur place",
+    "cadre": "Village"
+   }
+  ],
+  "balades": {
+   "resume": "Willingen pour l'animation et les loisirs, Usseln pour un séjour plus tranquille.",
+   "paysage": "Les hauteurs boisées du Sauerland autour de l'Ettelsberg.",
+   "liste": [
+    {
+     "nom": "Marche d'hiver",
+     "texte": "Environ 40 km de chemins d'hiver préparés."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Pistes à la Dorfwiese et au Ritzhagen, avec tapis remontant ; interdit de luger sur les pistes de ski."
+    },
+    {
+     "nom": "Traîneau à cheval",
+     "texte": "Des promenades à travers le paysage enneigé."
+    },
+    {
+     "nom": "Tremplin et patinoire",
+     "texte": "La visite de la Mühlenkopfschanze et la patinoire complètent la journée."
+    }
+   ]
+  }
+ },
+ "Sassotetto": {
+  "titre": "Sur les pistes ou à Sarnano",
+  "intro": "Un domaine des monts Sibyllins, au-dessus du bourg médiéval et thermal de Sarnano.",
+  "villages": [
+   {
+    "nom": "Sassotetto – Santa Maria Maddalena",
+    "alt": "environ 1 300 m",
+    "texte": "Les deux pôles du domaine, avec remontées, snowpark, ski éclairé en soirée et quelques hébergements proches des départs.",
+    "pour": "Skier dès l'ouverture",
+    "pistes": "Au pied des pistes pour certains hébergements",
+    "cadre": "Montagne du parc national"
+   },
+   {
+    "nom": "Sarnano",
+    "alt": "",
+    "texte": "Bourg médiéval au pied des monts Sibyllins, avec hôtels, résidences, locations et un établissement thermal avec spa.",
+    "pour": "Allier ski, patrimoine et détente",
+    "pistes": "Domaine à rejoindre en voiture ou navette selon les périodes",
+    "cadre": "Bourg historique",
+    "services": "Thermes, restaurants, commerces"
+   }
+  ],
+  "balades": {
+   "resume": "Dormir près des remontées pour la neige, ou à Sarnano pour la vie de village et les thermes.",
+   "paysage": "Les sommets de Sassotetto et de la Maddalena et les hauts plateaux des Piani di Ragnolo ; la côte adriatique n'est pas loin.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Sur les crêtes de Sassotetto, de la Maddalena et des Piani di Ragnolo."
+    },
+    {
+     "nom": "Ski de fond et ski de randonnée",
+     "texte": "Les mêmes espaces s'y prêtent."
+    },
+    {
+     "nom": "Bourg de Sarnano",
+     "texte": "Ses ruelles médiévales se visitent à pied."
+    },
+    {
+     "nom": "Thermes de Sarnano",
+     "texte": "Une pause bien-être pour les non-skieurs ; vérifiez les ouvertures."
+    }
+   ]
+  }
+ },
+ "Veitsch – Brunnalm": {
+  "titre": "Brunnalm ou Veitsch",
+  "intro": "Un domaine familial du versant ensoleillé du Mürztal, au pied de la Hohe Veitsch, à environ une heure de Vienne et de Graz.",
+  "villages": [
+   {
+    "nom": "Brunnalm",
+    "alt": "environ 1 050 m",
+    "texte": "Le pied des pistes : télésiège panoramique 4 places, location de ski et de raquettes, restaurants au départ.",
+    "pour": "Être sur les pistes sans trajet",
+    "pistes": "Départ du domaine",
+    "soleil": "Versant ensoleillé",
+    "cadre": "Alpage face à la vallée",
+    "services": "Location, restaurants"
+   },
+   {
+    "nom": "Village de Veitsch",
+    "alt": "environ 676 m",
+    "texte": "Le village de la vallée, avec pensions et appartements de vacances.",
+    "pour": "Un séjour de village",
+    "pistes": "Domaine à rejoindre par la route",
+    "cadre": "Village du Mürztal"
+   }
+  ],
+  "balades": {
+   "resume": "Veitsch pour loger en village, la Brunnalm pour la journée au pied des pistes.",
+   "paysage": "Un beau panorama sur le Mürztal, sous la Hohe Veitsch.",
+   "liste": [
+    {
+     "nom": "Raquettes de la Brunnalm",
+     "texte": "Environ 3,9 km et 1 h 45 (370 m de montée) vers l'auberge Scheikl, au calme ; couloirs raides au-dessus : renseignez-vous sur les conditions de neige."
+    },
+    {
+     "nom": "Auberge Scheikl",
+     "texte": "Une halte appréciée, et un point de départ pour le ski de randonnée."
+    },
+    {
+     "nom": "Location de raquettes",
+     "texte": "Possible à la station inférieure."
+    },
+    {
+     "nom": "Montée en télésiège",
+     "texte": "Le télésiège porte bien son nom de panoramique."
+    }
+   ]
+  }
+ },
+ "Eggberge": {
+  "balades": {
+   "resume": "Les Eggberge sont une terrasse orientée sud-ouest au-dessus d'Altdorf, vers 1 450 m, reliée à Flüelen par téléphérique en moins de dix minutes. On peut dormir sur place, notamment à l'auberge de montagne Eggberge ; le téléski se rejoint par une courte marche.",
+   "paysage": "Une terrasse ensoleillée, souvent au-dessus du brouillard, face aux montagnes d'Uri et au lac des Quatre-Cantons.",
+   "liste": [
+    {
+     "nom": "Chemin d'hiver du Fleschseeli",
+     "texte": "Balisé depuis l'arrivée du téléphérique, à travers la forêt, praticable sans raquettes quand la neige le permet."
+    },
+    {
+     "nom": "Raquettes Eggberge – Ruogig",
+     "texte": "Itinéraire balisé 895, environ 5,4 km et 2 h 30."
+    },
+    {
+     "nom": "Point de vue de la Hüenderegg",
+     "texte": "Un sentier de raquettes balisé monte à 1 874 m."
+    },
+    {
+     "nom": "Location de raquettes",
+     "texte": "À la station inférieure du téléphérique."
+    }
+   ]
+  }
+ },
+ "Biel-Kinzig": {
+  "balades": {
+   "resume": "Biel est un site de montagne sans voitures, à 15 minutes en téléphérique de Bürglen. L'Alphotel Biel-Kinzig, à côté de l'arrivée du téléphérique et au départ des remontées, permet de chausser à la porte ; il y a aussi la maison Edelweiss et des appartements de vacances.",
+   "paysage": "Une terrasse ensoleillée et largement épargnée par le brouillard, face aux Alpes d'Uri.",
+   "liste": [
+    {
+     "nom": "Schächentaler Höhenweg",
+     "texte": "Randonnée d'hiver facile de Biel vers Ratzi, retour par le téléphérique de Ratzi (vérifiez horaires et ouverture du chemin)."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Location possible à l'Alphotel."
+    },
+    {
+     "nom": "Terrasse et fondue",
+     "texte": "Restaurant panoramique avec chalet à fondue."
+    },
+    {
+     "nom": "Ski de randonnée",
+     "texte": "De nombreux itinéraires pour les skieurs expérimentés et équipés."
+    }
+   ]
+  }
+ },
+ "Annaberg": {
+  "titre": "Aux pistes ou au village",
+  "intro": "Un domaine familial du Mostviertel, avec vue sur l'Ötscher.",
+  "villages": [
+   {
+    "nom": "Près des Annaberger Lifte",
+    "alt": "",
+    "texte": "Le secteur des remontées, avec le centre Reidl et ses pentes douces pour enfants et débutants. Le JUFA Hotel Annaberg est directement sur la piste.",
+    "pour": "Les familles qui veulent skier depuis l'hébergement",
+    "pistes": "Au pied des pistes",
+    "services": "École de ski, location, chalets-restaurants"
+   },
+   {
+    "nom": "Village d'Annaberg",
+    "alt": "",
+    "texte": "Le bourg, que l'on peut rejoindre à pied depuis le parking du domaine, avec pensions et restaurants.",
+    "pour": "Un séjour plus calme",
+    "cadre": "Village de montagne"
+   }
+  ],
+  "balades": {
+   "resume": "Loger près des remontées pour la commodité, ou au village pour son ambiance.",
+   "paysage": "Les Préalpes du Mostviertel face à l'Ötscher.",
+   "liste": [
+    {
+     "nom": "Balade jusqu'au village",
+     "texte": "Promenade d'hiver du parking du domaine à Annaberg, avec pause au restaurant."
+    },
+    {
+     "nom": "Luge",
+     "texte": "La piste de luge de Joachimsberg, avec ses virages."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Des pistes tracées pour débutants et confirmés."
+    },
+    {
+     "nom": "Marche d'hiver",
+     "texte": "Le secteur s'y prête, au milieu des paysages enneigés."
+    }
+   ]
+  }
  }
 }
