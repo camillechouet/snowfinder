@@ -7709,5 +7709,247 @@
     }
    ]
   }
+ },
+ "Sainte-Anne-la-Condamine": {
+  "titre": "La station Sainte-Anne ou le village ?",
+  "intro": "Une station d'altitude au calme et, en contrebas, un village de charme de l'Ubaye.",
+  "villages": [
+   {
+    "nom": "La station de Sainte-Anne",
+    "alt": "environ 1 830 m",
+    "texte": "Une station à taille humaine, au milieu des mélèzes et des grands espaces.",
+    "pour": "Skier au plus près et couper avec la ville",
+    "pistes": "Au contact du domaine ; distance à vérifier selon l'adresse."
+   },
+   {
+    "nom": "La Condamine-Châtelard",
+    "alt": "environ 1 300 m",
+    "texte": "Le village, avec quelques commerces, sur la route entre Barcelonnette et l'Italie.",
+    "pour": "La vie de village",
+    "acces": "Voiture pratique pour monter à la station."
+   }
+  ],
+  "balades": {
+   "resume": "Des circuits balisés pour les raquettes et des expériences nature.",
+   "paysage": "Haute Ubaye et massif du Parpaillon.",
+   "liste": [
+    {
+     "nom": "Circuits raquettes",
+     "texte": "Des itinéraires balisés au départ de la station et du village."
+    },
+    {
+     "nom": "Chapelle Sainte-Anne",
+     "texte": "Une boucle depuis le parking de la station."
+    },
+    {
+     "nom": "Chiens de traîneau",
+     "texte": "Des baptêmes à travers les mélèzes, selon l'offre de la saison."
+    }
+   ]
+  }
+ },
+ "Chastreix-Sancy": {
+  "titre": "La station ou le village de Chastreix ?",
+  "intro": "Une petite station sans immeubles et un village d'altitude au caractère préservé.",
+  "villages": [
+   {
+    "nom": "La station de Chastreix-Sancy",
+    "alt": "environ 1 350 à 1 400 m",
+    "texte": "Le départ du ski, du fond et des raquettes.",
+    "pour": "Profiter de la neige dès le matin",
+    "pistes": "Au plus près du domaine.",
+    "cadre": "Versant ouest du Sancy."
+   },
+   {
+    "nom": "Le village de Chastreix",
+    "alt": "à environ 6 km de la station",
+    "texte": "Un village d'altitude préservé, porte de la réserve naturelle.",
+    "pour": "Le calme et l'authenticité",
+    "acces": "Voiture pratique."
+   }
+  ],
+  "balades": {
+   "resume": "Un versant sauvage du Sancy, idéal pour marcher.",
+   "paysage": "Réserve naturelle de Chastreix-Sancy et sommets volcaniques.",
+   "liste": [
+    {
+     "nom": "Plateau de Chambourguet",
+     "texte": "Une boucle raquettes à découvert, face au puy de Sancy."
+    },
+    {
+     "nom": "Randonnées accompagnées",
+     "texte": "Des sorties avec un guide local, sur les crêtes ou en forêt."
+    },
+    {
+     "nom": "Chiens de traîneau",
+     "texte": "Des circuits balisés près de la station."
+    }
+   ]
+  }
+ },
+ "Crévoux": {
+  "titre": "Crévoux village ou La Chalp ?",
+  "intro": "Une station-village au-dessus d'Embrun, avec un hameau dédié au nordique.",
+  "villages": [
+   {
+    "nom": "Crévoux chef-lieu",
+    "alt": "village",
+    "texte": "Un village de montagne authentique.",
+    "pour": "La vie de village",
+    "cadre": "Massif du Parpaillon."
+   },
+   {
+    "nom": "La Chalp",
+    "alt": "environ 1 700 m",
+    "texte": "Le hameau du nordique : fond, biathlon, raquettes et luge.",
+    "pour": "Les familles et les non-skieurs",
+    "pistes": "Départ du domaine nordique.",
+    "cadre": "Clairières et forêts de mélèzes.",
+    "services": "Foyer nordique avec location, terrasse."
+   }
+  ],
+  "balades": {
+   "resume": "Un très beau terrain pour les raquettes et les balades.",
+   "paysage": "Mélèzes, torrent et cascade de Razis.",
+   "liste": [
+    {
+     "nom": "Itinéraire du Jaffueil",
+     "texte": "En raquettes à travers le plateau, avec vue sur la cascade de Razis gelée."
+    },
+    {
+     "nom": "Pistes raquettes de La Chalp",
+     "texte": "Des parcours damés et balisés."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Au domaine nordique, en famille."
+    }
+   ]
+  }
+ },
+ "Saint-Pierre-de-Chartreuse": {
+  "titre": "Le bourg, Le Planolet ou Saint-Hugues ?",
+  "intro": "Trois ambiances au cœur du parc de Chartreuse.",
+  "villages": [
+   {
+    "nom": "Saint-Pierre bourg",
+    "alt": "environ 900 m",
+    "texte": "Le village, point de départ de balades en forêt.",
+    "pour": "La vie de village",
+    "cadre": "Face à Chamechaude."
+   },
+   {
+    "nom": "Le Planolet",
+    "alt": "secteur ski alpin",
+    "texte": "Le front de neige, avec un secteur débutant.",
+    "pour": "Skier au plus près",
+    "pistes": "Au contact du domaine alpin."
+   },
+   {
+    "nom": "Saint-Hugues",
+    "alt": "secteur nordique",
+    "texte": "Le hameau du ski de fond et des raquettes.",
+    "pour": "Le nordique et le calme",
+    "cadre": "Vue sur le Grand Som et Chamechaude."
+   }
+  ],
+  "balades": {
+   "resume": "Les balades d'hiver sont très variées.",
+   "paysage": "Sommets et forêts de Chartreuse.",
+   "liste": [
+    {
+     "nom": "Chapelle du Rosaire",
+     "texte": "Une balade facile au-dessus du village, avec un joli point de vue."
+    },
+    {
+     "nom": "Autour du monastère de la Grande Chartreuse",
+     "texte": "Une sortie en raquettes dans un décor remarquable."
+    },
+    {
+     "nom": "Plateau de Flin",
+     "texte": "Boucle raquettes depuis Saint-Hugues, avec quelques passages techniques."
+    }
+   ]
+  }
+ },
+ "Mijoux-La Valserine": {
+  "titre": "Mijoux ou le col de la Faucille ?",
+  "intro": "Un village au bord de la Valserine et un col panoramique, reliés par télésiège.",
+  "villages": [
+   {
+    "nom": "Mijoux village",
+    "alt": "environ 1 000 m",
+    "texte": "Le village, au départ du télésiège du Val Mijoux et de boucles de ski de fond.",
+    "pour": "La vie de village",
+    "pistes": "Télésiège depuis le village.",
+    "cadre": "Parc naturel régional du Haut-Jura."
+   },
+   {
+    "nom": "Col de la Faucille",
+    "alt": "environ 1 320 m",
+    "texte": "Le site d'altitude, avec ses vues sur le Léman et les Alpes.",
+    "pour": "Les panoramas",
+    "pistes": "Au contact du domaine alpin.",
+    "cadre": "Porte des crêtes du Jura."
+   }
+  ],
+  "balades": {
+   "resume": "Les crêtes sont accessibles aux marcheurs en raquettes.",
+   "paysage": "Lac Léman, Alpes et mont Blanc par temps clair.",
+   "liste": [
+    {
+     "nom": "Sentiers raquettes du col",
+     "texte": "Des parcours balisés au départ du col de la Faucille."
+    },
+    {
+     "nom": "Télécombi du Mont-Rond",
+     "texte": "Pour gagner les crêtes plus facilement, selon l'ouverture."
+    },
+    {
+     "nom": "Télésiège du Val Mijoux",
+     "texte": "La montée est ouverte aux piétons et aux raquettes, selon l'ouverture."
+    }
+   ]
+  }
+ },
+ "Mont Serein": {
+  "balades": {
+   "resume": "La neige en Provence, avec des activités simples et familiales.",
+   "paysage": "Face nord du mont Ventoux.",
+   "liste": [
+    {
+     "nom": "Circuits raquettes balisés",
+     "texte": "De la balade familiale à la sortie plus sportive."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Un espace face au chalet d'accueil quand la neige est suffisante (hors pistes de ski)."
+    },
+    {
+     "nom": "Navette d'hiver",
+     "texte": "Une liaison depuis Carpentras existe ; horaires à vérifier."
+    }
+   ]
+  }
+ },
+ "Le Markstein": {
+  "balades": {
+   "resume": "Un très bon site pour marcher et glisser sur la route des Crêtes.",
+   "paysage": "Hautes-Vosges, plaine d'Alsace et Alpes par temps clair.",
+   "liste": [
+    {
+     "nom": "Circuits raquettes",
+     "texte": "Plusieurs parcours au départ de la station."
+    },
+    {
+     "nom": "Luge sur rail et luge sur neige",
+     "texte": "Pour toute la famille, selon l'ouverture."
+    },
+    {
+     "nom": "Domaine nordique",
+     "texte": "Des pistes de fond jusqu'au Grand Ballon."
+    }
+   ]
+  }
  }
 }
