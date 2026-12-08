@@ -7091,5 +7091,129 @@
     }
    ]
   }
+ },
+ "Chalmazel": {
+  "balades": {
+   "resume": "Raquettes vers les Hautes Chaumes et patrimoine au village.",
+   "paysage": "Hautes Chaumes du Forez, forêt et Pierre-sur-Haute.",
+   "liste": [
+    {
+     "nom": "Sentiers raquettes",
+     "texte": "Trois parcours gratuits d'environ 2,5 à 6 km."
+    },
+    {
+     "nom": "Circuit du Renard",
+     "texte": "Vers les Hautes Chaumes avec le télésiège des Jasseries : vérifier qu'il fonctionne ; déconseillé par mauvais temps."
+    },
+    {
+     "nom": "Château de Chalmazel",
+     "texte": "Une forteresse médiévale qui domine le village."
+    }
+   ]
+  }
+ },
+ "La Bresse-Hohneck": {
+  "balades": {
+   "resume": "Raquettes, télésiège piéton et lacs au cœur des Hautes-Vosges.",
+   "paysage": "Crêtes, lacs et forêts autour du Hohneck.",
+   "liste": [
+    {
+     "nom": "Télésiège piéton et raquettes",
+     "texte": "Un aller-retour pour profiter du sommet sans skier."
+    },
+    {
+     "nom": "Sorties raquettes accompagnées",
+     "texte": "En journée ou au coucher du soleil, avec un accompagnateur en montagne."
+    },
+    {
+     "nom": "Lac des Corbeaux",
+     "texte": "Une belle sortie en forêt, selon les conditions."
+    },
+    {
+     "nom": "Luge sur rails",
+     "texte": "Un loisir en station, aussi pour les non-skieurs."
+    }
+   ]
+  }
+ },
+ "Lans-en-Vercors": {
+  "balades": {
+   "resume": "Un village-station vivant, avec de grands espaces pour marcher.",
+   "paysage": "Val de Lans et crêtes orientales du Vercors.",
+   "liste": [
+    {
+     "nom": "Val de Lans",
+     "texte": "Balades à pied ou en raquettes depuis le village, à la rencontre des fermes."
+    },
+    {
+     "nom": "Montagnes de Lans",
+     "texte": "Des itinéraires raquettes balisés partent du secteur d'altitude, hors des pistes."
+    },
+    {
+     "nom": "Au village",
+     "texte": "Commerces, marchés et espace ski-luge."
+    }
+   ]
+  }
+ },
+ "Ancelle": {
+  "balades": {
+   "resume": "Un village-station aux reliefs doux, idéal pour la raquette.",
+   "paysage": "Plateau et vallée du Champsaur.",
+   "liste": [
+    {
+     "nom": "Itinéraires raquettes",
+     "texte": "Une douzaine de parcours de niveaux variés."
+    },
+    {
+     "nom": "Croix Saint-Philippe",
+     "texte": "Une balade classique, récompensée par un beau panorama."
+    },
+    {
+     "nom": "Calèche et traîneau à chiens",
+     "texte": "Pour profiter de la neige tranquillement, selon la saison."
+    }
+   ]
+  }
+ },
+ "Saint-Léger-les-Mélèzes": {
+  "balades": {
+   "resume": "Un petit village dans sa forêt de mélèzes.",
+   "paysage": "Forêt de mélèzes et montagnes du Champsaur.",
+   "liste": [
+    {
+     "nom": "Itinéraires au départ du village",
+     "texte": "Plusieurs parcours balisés pour piétons et raquettes."
+    },
+    {
+     "nom": "Plateau de Libouze",
+     "texte": "Une belle sortie en raquettes entre forêt et champs."
+    },
+    {
+     "nom": "Écomusée",
+     "texte": "Une visite pour les jours sans ski."
+    }
+   ]
+  }
+ },
+ "Réallon": {
+  "balades": {
+   "resume": "Des panoramas remarquables sur le lac de Serre-Ponçon.",
+   "paysage": "Lac de Serre-Ponçon et Aiguilles de Chabrières.",
+   "liste": [
+    {
+     "nom": "Sentier panoramique des crêtes",
+     "texte": "1 h 30 à 2 h avec plusieurs belvédères, accès par télésiège ; vérifier les conditions."
+    },
+    {
+     "nom": "Serre du Mouton",
+     "texte": "Raquettes de niveau moyen à travers les mélèzes, avec vue sur le lac."
+    },
+    {
+     "nom": "Cabane Joubelle",
+     "texte": "Une première balade facile depuis le haut du parking de la station."
+    }
+   ]
+  }
  }
 }
