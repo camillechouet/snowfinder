@@ -376,6 +376,477 @@
      "texte": "La station indique des balades possibles avec une poussette à grosses roues."
     }
    ]
+  },
+  "titre": "Centre, La Daille ou Le Fornet : que choisir ?",
+  "intro": "Val d'Isère s'étire le long de la vallée : tous les secteurs ne se parcourent pas à pied.",
+  "villages": [
+   {
+    "nom": "Val d'Isère centre",
+    "alt": "1 850 m",
+    "texte": "Village de pierre et de bois, commerces, restaurants, vie nocturne, accès à Bellevarde et Solaise.",
+    "pour": "Premier séjour, tout à pied"
+   },
+   {
+    "nom": "La Daille",
+    "alt": "environ 1 785 m",
+    "texte": "À l'entrée de la station, immeubles au pied des pistes et funiculaire vers Bellevarde.",
+    "pour": "Skis aux pieds, soirées calmes"
+   },
+   {
+    "nom": "Le Laisinant",
+    "alt": "juste après le centre",
+    "texte": "Petit hameau résidentiel, environ 15 minutes à pied des restaurants.",
+    "pour": "Calme"
+   },
+   {
+    "nom": "Le Fornet",
+    "alt": "environ 1 930 m",
+    "texte": "Vieux hameau préservé au bout de la vallée, départ du téléphérique vers le glacier.",
+    "pour": "Authenticité, bons skieurs"
+   },
+   {
+    "nom": "Le Châtelard, La Legettaz",
+    "alt": "sur les hauteurs",
+    "texte": "Quartiers de chalets tranquilles à l'écart du centre.",
+    "pour": "Familles et groupes qui veulent la paix"
+   }
+  ],
+  "apropos": "Des navettes gratuites relient les secteurs."
+ },
+ "Courchevel": {
+  "titre": "1850, Moriond, Village ou Le Praz : que choisir ?",
+  "intro": "Courchevel, ce sont plusieurs villages étagés, avec des budgets et des ambiances très différents.",
+  "villages": [
+   {
+    "nom": "Courchevel 1850",
+    "alt": "1 850 m",
+    "texte": "La vitrine de la station : hôtels de luxe, tables étoilées, commerces et animation.",
+    "pour": "Qui veut le haut de gamme et être au centre"
+   },
+   {
+    "nom": "Courchevel Moriond (1650)",
+    "alt": "1 650 m",
+    "texte": "Ensoleillé et plus détendu que 1850, avec un front de neige et des prix généralement plus doux.",
+    "pour": "Familles et skieurs qui veulent du soleil"
+   },
+   {
+    "nom": "Courchevel Village (1550)",
+    "alt": "1 550 m",
+    "texte": "Quartier calme et familial, relié à 1850 par télécabine.",
+    "pour": "Familles, budget plus serré"
+   },
+   {
+    "nom": "Courchevel Le Praz (1300)",
+    "alt": "1 300 m",
+    "texte": "Un vrai village savoyard avec son lac et les tremplins olympiques de 1992.",
+    "pour": "Charme, calme, balades"
+   },
+   {
+    "nom": "La Tania",
+    "alt": "1 400 m",
+    "texte": "Petit village piéton au milieu de la forêt d'épicéas.",
+    "pour": "Tranquillité et nature"
+   }
+  ],
+  "apropos": "Des télécabines et des navettes gratuites relient les villages. La Tania a aussi sa <a href=\"la-tania.html\" style=\"color:var(--blue-mid);text-decoration:underline\">propre fiche</a>.",
+  "balades": {
+   "resume": "Bon choix pour qui ne skie pas : la station entretient des sentiers piétons en hiver, avec forêt et lacs, et vend un forfait piéton.",
+   "paysage": "Forêts d'épicéas, lacs du Praz et de la Rosière, Dent du Villard.",
+   "liste": [
+    {
+     "nom": "Lac de la Rosière",
+     "texte": "Depuis Moriond, la balade en forêt la plus connue (la boucle prend environ 2 h). Certains passages près de la passerelle ne sont pas damés : suivez le balisage."
+    },
+    {
+     "nom": "Le Praz",
+     "texte": "Le tour du Praz et le chemin du Paradis, entre le village, Saint-Bon et les tremplins olympiques."
+    },
+    {
+     "nom": "De Courchevel Village au Praz",
+     "texte": "Un chemin piéton descend par la forêt."
+    },
+    {
+     "nom": "Prendre de la hauteur",
+     "texte": "Le forfait piéton permet de monter en télécabine pour la vue et les restaurants d'altitude."
+    }
+   ]
+  }
+ },
+ "Méribel": {
+  "titre": "Centre, Mottaret, Village ou Les Allues : que choisir ?",
+  "intro": "La vallée de Méribel s'étage sur environ 650 m de dénivelé : le choix du village change le séjour.",
+  "villages": [
+   {
+    "nom": "Méribel Centre",
+    "alt": "environ 1 450 m",
+    "texte": "Le cœur animé : commerces, bars, parc olympique et front de neige de la Chaudanne.",
+    "pour": "Premier séjour, groupes, non-skieurs"
+   },
+   {
+    "nom": "Méribel-Mottaret",
+    "alt": "environ 1 750 m",
+    "texte": "Le plus haut, presque entièrement skis aux pieds, au pied du Mont Vallon. Soirées plus tranquilles.",
+    "pour": "Qui vient d'abord pour skier"
+   },
+   {
+    "nom": "Méribel Village",
+    "alt": "environ 1 400 m",
+    "texte": "Petit hameau de chalets en bois et pierre, relié au domaine par le télésiège du Golf.",
+    "pour": "Calme et charme"
+   },
+   {
+    "nom": "Les Allues",
+    "alt": "environ 1 100 m",
+    "texte": "Le village historique, relié au domaine par la télécabine de l'Olympe.",
+    "pour": "Budget plus doux, vie de village"
+   }
+  ],
+  "apropos": "Des navettes gratuites (Méribus) relient les villages.",
+  "balades": {
+   "resume": "Très bon choix pour qui ne skie pas : l'office de tourisme balise en hiver des sentiers piétons et raquettes, et un forfait piéton ouvre des remontées.",
+   "paysage": "Forêt de pins cembro de la réserve de Tuéda, lac, Mont Vallon, forêt de l'Altiport.",
+   "liste": [
+    {
+     "nom": "Lac de Tuéda (Mottaret)",
+     "texte": "Boucle damée et facile autour du lac, environ 3,3 km et 1 h, dans une réserve naturelle."
+    },
+    {
+     "nom": "Forêt de l'Altiport",
+     "texte": "Sentiers piétons depuis Méribel Centre ou Méribel Village, et promenades en traîneau à cheval."
+    },
+    {
+     "nom": "Circuit des villages",
+     "texte": "Depuis Les Allues, un itinéraire passe par les hameaux de la vallée."
+    },
+    {
+     "nom": "En famille",
+     "texte": "Parc olympique à Méribel Centre : piscine, patinoire, espace bien-être."
+    }
+   ]
+  }
+ },
+ "Tignes": {
+  "titre": "Val Claret, Le Lac, 1800 ou Les Brévières : que choisir ?",
+  "intro": "Tignes réunit des villages très différents, entre 1 550 et 2 100 m.",
+  "villages": [
+   {
+    "nom": "Val Claret",
+    "alt": "environ 2 100 m",
+    "texte": "Le plus haut et le plus animé, au pied du glacier de la Grande Motte.",
+    "pour": "Skieurs passionnés, soirées"
+   },
+   {
+    "nom": "Tignes le Lac",
+    "alt": "2 100 m",
+    "texte": "Le centre de la station, autour du lac, avec le plus de commerces.",
+    "pour": "Qui veut tout sous la main"
+   },
+   {
+    "nom": "Le Lavachet",
+    "alt": "environ 2 050 m",
+    "texte": "Petit quartier voisin du Lac, plus calme.",
+    "pour": "Calme sans s'éloigner"
+   },
+   {
+    "nom": "Tignes 1800 (Les Boisses)",
+    "alt": "1 800 m",
+    "texte": "Village de chalets plus récent, familial, avec vue sur le lac du Chevril.",
+    "pour": "Familles"
+   },
+   {
+    "nom": "Les Brévières",
+    "alt": "1 550 m",
+    "texte": "Le village traditionnel sous le barrage, plus petit et peu animé, relié par télécabine.",
+    "pour": "Authenticité et calme"
+   }
+  ],
+  "apropos": "Des navettes gratuites desservent les villages ; la télécabine des Brévières relie ce village à Tignes 1800.",
+  "balades": {
+   "resume": "Station de haute altitude : les paysages sont grandioses mais il y a peu de forêt en haut. Pour marcher, les secteurs de Tignes 1800 et des Brévières sont les plus agréables.",
+   "paysage": "Lac de Tignes, glacier de la Grande Motte, lac du Chevril, vues vers le Mont-Blanc.",
+   "liste": [
+    {
+     "nom": "Tignes 1800 et Les Brévières",
+     "texte": "Un circuit piéton fait découvrir le patrimoine des deux villages, avec un point de vue sur le lac du Chevril."
+    },
+    {
+     "nom": "Télécabine des Brévières",
+     "texte": "Gratuite pour les piétons, avec vue sur le Mont-Blanc."
+    },
+    {
+     "nom": "Autour du lac de Tignes",
+     "texte": "Activités d'hiver à l'écart du ski alpin."
+    },
+    {
+     "nom": "Sur le glacier",
+     "texte": "Neuf remontées sont accessibles aux piétons (forfait nécessaire pour la plupart), jusqu'à la Grande Motte à plus de 3 400 m."
+    }
+   ]
+  }
+ },
+ "Serre Chevalier": {
+  "titre": "Briançon, Chantemerle, Villeneuve ou Le Monêtier : que choisir ?",
+  "intro": "Serre Chevalier suit la vallée de la Guisane : quatre portes d'entrée, quatre ambiances.",
+  "villages": [
+   {
+    "nom": "Briançon",
+    "alt": "environ 1 200 à 1 300 m",
+    "texte": "Une vraie ville avec sa cité fortifiée Vauban, classée à l'Unesco, reliée au domaine par téléphérique.",
+    "pour": "Non-skieurs, patrimoine, budget"
+   },
+   {
+    "nom": "Chantemerle (Saint-Chaffrey)",
+    "alt": "environ 1 350 m",
+    "texte": "Pied de pistes et accès rapide au secteur historique.",
+    "pour": "Skier sans perdre de temps"
+   },
+   {
+    "nom": "Villeneuve (La Salle-les-Alpes)",
+    "alt": "1 400 m",
+    "texte": "Position centrale sur le domaine, accès direct aux pistes.",
+    "pour": "Familles et groupes"
+   },
+   {
+    "nom": "Le Monêtier-les-Bains",
+    "alt": "environ 1 500 m",
+    "texte": "Le village le plus haut et le plus calme, avec les bains thermaux des Grands Bains.",
+    "pour": "Détente, charme, non-skieurs"
+   }
+  ],
+  "apropos": "Les quatre secteurs sont reliés par le domaine skiable.",
+  "balades": {
+   "resume": "L'une des meilleures options pour qui ne skie pas : une vraie ville à visiter, des bains thermaux et des forêts.",
+   "paysage": "Forêts de mélèzes et de pins cembro, rivière Guisane, abords du Parc national des Écrins.",
+   "liste": [
+    {
+     "nom": "Les Grands Bains du Monêtier",
+     "texte": "Bassins intérieurs et extérieurs alimentés par une source chaude naturelle."
+    },
+    {
+     "nom": "La vieille ville de Briançon",
+     "texte": "Fortifications Vauban et ruelles anciennes."
+    },
+    {
+     "nom": "Vers Le Casset",
+     "texte": "Balade dans la neige depuis le hameau du Casset, que l'on peut aussi démarrer au Monêtier (environ 1 h de plus)."
+    },
+    {
+     "nom": "Raquettes et piétons",
+     "texte": "Des sentiers balisés parcourent la vallée ; un pass piéton permet de monter par les remontées."
+    }
+   ]
+  }
+ },
+ "Alpe d'Huez": {
+  "titre": "Vieil Alpe, Bergers, Éclose ou Huez : où loger ?",
+  "intro": "La station se compose de quartiers distincts, plus un village en contrebas.",
+  "villages": [
+   {
+    "nom": "Vieil Alpe",
+    "alt": "dans la station",
+    "texte": "Le quartier historique, au charme de village avec restaurants et commerces.",
+    "pour": "Ambiance village"
+   },
+   {
+    "nom": "Les Bergers",
+    "alt": "dans la station",
+    "texte": "Quartier plus moderne, surtout des résidences, avec un accès rapide aux pistes et un espace débutants.",
+    "pour": "Familles, débutants"
+   },
+   {
+    "nom": "L'Éclose",
+    "alt": "dans la station",
+    "texte": "Quartier plus résidentiel, près du centre sportif et des congrès.",
+    "pour": "Calme"
+   },
+   {
+    "nom": "Les Jeux et Cognet",
+    "alt": "dans la station",
+    "texte": "Près des remontées et des commerces ; piscine extérieure et patinoire côté Jeux.",
+    "pour": "Qui veut des activités à côté"
+   },
+   {
+    "nom": "Huez village",
+    "alt": "1 450 m",
+    "texte": "Petit village traditionnel sous la station, relié par la télécabine Télévillage.",
+    "pour": "Calme et authenticité"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Station ensoleillée en altitude, plutôt dégagée que boisée : on y marche surtout pour les panoramas.",
+   "paysage": "Grand panorama sur l'Oisans, lacs d'altitude, massifs de Belledonne et du Taillefer.",
+   "liste": [
+    {
+     "nom": "Vers le lac Besson",
+     "texte": "Chemin piéton damé depuis la station en direction des lacs ; en hiver ils sont couverts de neige. Restez à l'écart des pistes de ski."
+    },
+    {
+     "nom": "Crêtes du Signal",
+     "texte": "La station propose un itinéraire piéton d'hiver sur ce secteur."
+    },
+    {
+     "nom": "Forfait piéton",
+     "texte": "Il donne accès aux remontées ouvertes aux piétons, pour les vues et les restaurants d'altitude."
+    }
+   ]
+  }
+ },
+ "Les Deux Alpes": {
+  "titre": "Centre, 1800, Alpe de Venosc ou Venosc village : que choisir ?",
+  "intro": "La station s'étire sur un plateau, avec un village en contrebas relié par télécabine.",
+  "villages": [
+   {
+    "nom": "Centre (Jandri)",
+    "alt": "environ 1 650 m",
+    "texte": "La partie la plus animée, départ vers le glacier, tout à pied.",
+    "pour": "Animation et commerces"
+   },
+   {
+    "nom": "1800",
+    "alt": "environ 1 800 m",
+    "texte": "En bout de station, plus tranquille.",
+    "pour": "Calme"
+   },
+   {
+    "nom": "Alpe de Venosc",
+    "alt": "environ 1 650 m",
+    "texte": "Ambiance de village de station avec boutiques et restaurants, départ de la télécabine de Venosc.",
+    "pour": "Compromis calme et services"
+   },
+   {
+    "nom": "Venosc village",
+    "alt": "environ 960 m",
+    "texte": "Vieux village de l'Oisans aux ruelles pavées et aux artisans, à 8 minutes en télécabine. La neige y est souvent absente et on redescend par la télécabine.",
+    "pour": "Authenticité, budget plus doux"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Intéressant pour qui ne skie pas surtout grâce au glacier accessible à pied et au village de Venosc.",
+   "paysage": "Glacier, massif des Écrins, la Muzelle, vallée du Vénéon.",
+   "liste": [
+    {
+     "nom": "Le glacier à pied",
+     "texte": "Les remontées piétons mènent à environ 3 400 m : grotte de glace et belvédère des Écrins (selon ouverture, forfait piéton)."
+    },
+    {
+     "nom": "Venosc",
+     "texte": "Ruelles piétonnes, artisans et marché ; balades à pied autour du village."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des boucles, dont celle de la Molière en forêt, seules ou avec un accompagnateur."
+    }
+   ]
+  }
+ },
+ "Chamonix": {
+  "titre": "Centre, Les Praz, Argentière, Les Houches : où loger ?",
+  "intro": "La vallée est longue et les domaines de ski ne sont pas tous reliés : choisissez selon l'endroit où vous irez le plus.",
+  "villages": [
+   {
+    "nom": "Chamonix centre",
+    "alt": "environ 1 035 m",
+    "texte": "La ville : commerces, restaurants, téléphérique de l'Aiguille du Midi, accès au Brévent.",
+    "pour": "Premier séjour, sans voiture, non-skieurs"
+   },
+   {
+    "nom": "Les Praz",
+    "alt": "environ 1 060 m",
+    "texte": "Village au calme à environ 3 km du centre, départ vers la Flégère.",
+    "pour": "Calme près du centre"
+   },
+   {
+    "nom": "Argentière",
+    "alt": "environ 1 250 m",
+    "texte": "Village de montagne au pied des Grands Montets.",
+    "pour": "Bons skieurs"
+   },
+   {
+    "nom": "Le Tour et Vallorcine",
+    "alt": "1 250 à 1 450 m",
+    "texte": "Au bout de la vallée, accès au domaine de Balme.",
+    "pour": "Tranquillité"
+   },
+   {
+    "nom": "Les Houches",
+    "alt": "environ 1 000 m",
+    "texte": "Domaine plus forestier et séparé, à l'entrée de la vallée.",
+    "pour": "Familles"
+   },
+   {
+    "nom": "Les Bossons",
+    "alt": "entre Les Houches et Chamonix",
+    "texte": "Hameau calme au pied du glacier des Bossons.",
+    "pour": "Calme, budget"
+   }
+  ],
+  "apropos": "Train et bus relient les villages (gratuits avec la carte d'hôte). Voir aussi la fiche <a href=\"les-houches.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Les Houches</a>.",
+  "balades": {
+   "resume": "Excellente destination pour qui ne skie pas : on peut voir la haute montagne et les glaciers sans chausser de skis.",
+   "paysage": "Mont-Blanc, aiguilles de Chamonix, Mer de Glace, rivière Arve.",
+   "liste": [
+    {
+     "nom": "Aiguille du Midi",
+     "texte": "Téléphérique depuis le centre jusqu'à 3 842 m (selon météo, forfait payant)."
+    },
+    {
+     "nom": "Montenvers et Mer de Glace",
+     "texte": "Train à crémaillère puis grotte de glace."
+    },
+    {
+     "nom": "Bords de l'Arve",
+     "texte": "Promenade facile et presque plate entre Chamonix et Les Praz."
+    },
+    {
+     "nom": "À savoir",
+     "texte": "Plusieurs sentiers connus, comme le Petit Balcon Sud ou ceux du Plan de l'Aiguille, ne sont pas des promenades d'hiver."
+    }
+   ]
+  }
+ },
+ "La Clusaz": {
+  "titre": "Village, Les Confins ou L'Étale : où loger ?",
+  "intro": "La Clusaz a gardé son village au centre, entouré de plusieurs massifs.",
+  "villages": [
+   {
+    "nom": "Le village",
+    "alt": "environ 1 100 m",
+    "texte": "Église, commerces, restaurants et départ des télécabines, dont Beauregard.",
+    "pour": "Premier séjour, tout à pied"
+   },
+   {
+    "nom": "Les Confins",
+    "alt": "environ 4 km du village",
+    "texte": "Vallée au pied des Aravis, lac et ski de fond, accessible en navette.",
+    "pour": "Nature et calme"
+   },
+   {
+    "nom": "L'Étale",
+    "alt": "hors du centre",
+    "texte": "Secteur plus tranquille et moins fréquenté.",
+    "pour": "Skieurs qui fuient la foule"
+   }
+  ],
+  "apropos": "",
+  "balades": {
+   "resume": "Très agréable sans les skis : une vraie vie de village et des balades panoramiques.",
+   "paysage": "Chaîne des Aravis, forêts d'épicéas, alpages, vue vers le Mont-Blanc depuis Beauregard.",
+   "liste": [
+    {
+     "nom": "Plateau de Beauregard",
+     "texte": "Télécabine au départ du village, puis sentiers piétons et raquettes balisés face aux Aravis."
+    },
+    {
+     "nom": "Les Confins",
+     "texte": "Grand site nordique au pied des combes des Aravis, à rejoindre en navette depuis le village."
+    },
+    {
+     "nom": "Déjeuner en altitude",
+     "texte": "La télécabine de la Patinoire et celle de Beauregard sont accessibles aux piétons."
+    }
+   ]
   }
  }
 }
