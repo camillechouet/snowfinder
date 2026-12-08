@@ -7423,5 +7423,152 @@
     }
    ]
   }
+ },
+ "Les Monts d'Olmes": {
+  "balades": {
+   "resume": "La station est aussi un point de départ pour les balades en raquettes.",
+   "paysage": "Massif de Tabe et chaîne des Pyrénées.",
+   "liste": [
+    {
+     "nom": "Étang de Fagebelle",
+     "texte": "Un itinéraire raquettes balisé, en accès libre depuis la station."
+    },
+    {
+     "nom": "Randonnées hivernales",
+     "texte": "Des sorties pour découvrir les paysages pyrénéens."
+    },
+    {
+     "nom": "Luge et ski-joëring",
+     "texte": "Pistes de luge et initiations au ski-joëring, selon l'ouverture."
+    }
+   ]
+  }
+ },
+ "Arvieux-en-Queyras": {
+  "titre": "La Chalp, Arvieux ou Brunissard ?",
+  "intro": "Une vallée de hameaux étagés, au cœur du parc du Queyras.",
+  "villages": [
+   {
+    "nom": "La Chalp",
+    "alt": "environ 1 680 m",
+    "texte": "Le hameau le plus animé en hiver, au départ des pistes.",
+    "pour": "Skier au plus près",
+    "pistes": "Départ des pistes de ski.",
+    "cadre": "Pied des forêts, vallée de l'Izoard."
+   },
+   {
+    "nom": "Arvieux chef-lieu",
+    "alt": "vallée d'Arvieux",
+    "texte": "Le village principal, avec son habitat de montagne.",
+    "pour": "La vie de village",
+    "acces": "Voiture pratique pour rejoindre La Chalp."
+   },
+   {
+    "nom": "Brunissard",
+    "alt": "haut de la vallée",
+    "texte": "Un hameau traditionnel avec chapelles et four à pain à campanile.",
+    "pour": "Le calme et la nature",
+    "cadre": "Au pied de la montée vers le col d'Izoard.",
+    "acces": "Voiture pratique."
+   }
+  ],
+  "balades": {
+   "resume": "Un très beau terrain de raquettes, entre hameaux et mélèzes.",
+   "paysage": "Parc naturel régional du Queyras.",
+   "liste": [
+    {
+     "nom": "La Pinatelle",
+     "texte": "Depuis La Chalp, une balade raquettes à travers bois jusqu'au hameau des Maisons."
+    },
+    {
+     "nom": "De hameau en hameau",
+     "texte": "Les différents quartiers d'Arvieux se découvrent en raquettes."
+    },
+    {
+     "nom": "Ski nordique",
+     "texte": "Un domaine nordique complète le séjour."
+    }
+   ]
+  }
+ },
+ "Chaillol": {
+  "balades": {
+   "resume": "Des itinéraires balisés pour les raquettes, au départ de la station-village.",
+   "paysage": "Panorama sur la vallée du Champsaur.",
+   "liste": [
+    {
+     "nom": "Plateau de Libouze",
+     "texte": "Un terrain idéal pour s'initier, au départ de Chaillol 1600."
+    },
+    {
+     "nom": "Sorties accompagnées",
+     "texte": "Des balades en raquettes encadrées, notamment avec l'ESF."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une piste de luge pour les familles."
+    }
+   ]
+  }
+ },
+ "Ascou-Pailhères": {
+  "balades": {
+   "resume": "Raquettes et luge dans un cadre paisible, près d'Ax-les-Thermes.",
+   "paysage": "Forêts de sapins et col de Pailhères.",
+   "liste": [
+    {
+     "nom": "Raquettes en forêt",
+     "texte": "Des balades au départ de la station."
+    },
+    {
+     "nom": "Plateau de Pailhères",
+     "texte": "Une sortie d'altitude à faire de préférence avec un accompagnateur."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Un espace pour les familles."
+    }
+   ]
+  }
+ },
+ "Le Mourtis": {
+  "balades": {
+   "resume": "Une station au milieu des sapins, très agréable à parcourir en raquettes.",
+   "paysage": "Forêt pyrénéenne et vues sur les sommets.",
+   "liste": [
+    {
+     "nom": "Circuits en forêt",
+     "texte": "Des itinéraires raquettes balisés."
+    },
+    {
+     "nom": "Pistes de luge",
+     "texte": "Des espaces aménagés pour les familles."
+    },
+    {
+     "nom": "Chiens de traîneau",
+     "texte": "Des balades au cœur des sapins, selon la saison."
+    }
+   ]
+  }
+ },
+ "Artouste": {
+  "balades": {
+   "resume": "Un village au bord du lac de Fabrèges, entouré de sommets.",
+   "paysage": "Lac de Fabrèges et vue sur l'Ossau.",
+   "liste": [
+    {
+     "nom": "Randonnées en raquettes",
+     "texte": "Des promenades dans un environnement sauvage."
+    },
+    {
+     "nom": "Espace bien-être",
+     "texte": "Pour se détendre après la neige."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une activité simple à partager en famille."
+    }
+   ]
+  }
  }
 }
