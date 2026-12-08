@@ -24295,5 +24295,290 @@
     }
    ]
   }
+ },
+ "Wiriehorn": {
+  "balades": {
+   "resume": "On peut dormir au cœur du domaine : le Berghotel Wiriehorn se trouve à l'arrivée du télésiège, et des appartements de vacances et maisons de groupe sont installés directement au bord des pistes.",
+   "paysage": "Le parc naturel du Diemtigtal, une vallée de l'Oberland bernois avec forêts de sapins enneigées.",
+   "liste": [
+    {
+     "nom": "Grande descente en luge",
+     "texte": "Environ 5,6 km de Nüegg à la vallée, à travers les sapins, avec location de luges au départ des remontées."
+    },
+    {
+     "nom": "Luge et ski le vendredi soir",
+     "texte": "Par bonnes conditions, la montagne ouvre en soirée, avec fondue possible au Berghotel ; prévoir une lampe frontale pour la luge."
+    },
+    {
+     "nom": "Randonnée d'hiver et raquettes",
+     "texte": "Des itinéraires pour découvrir la neige sans skier, dont un sentier raquettes au Wiriehorn."
+    },
+    {
+     "nom": "Grande terrasse au soleil",
+     "texte": "Pour profiter d'une belle journée d'hiver sans chausser."
+    }
+   ]
+  }
+ },
+ "Arber": {
+  "titre": "Bodenmais ou Bayerisch Eisenstein",
+  "intro": "On ne dort généralement pas au pied des pistes : on choisit l'un des villages autour du Grand Arber.",
+  "villages": [
+   {
+    "nom": "Bodenmais",
+    "alt": "",
+    "texte": "Station climatique au pied du Grand Arber, avec hôtels, pensions, appartements et chalets, et de nombreux chemins d'hiver.",
+    "pour": "Marcheurs, familles et non-skieurs",
+    "cadre": "Forêts enneigées de la Forêt de Bavière",
+    "services": "Large choix d'hébergements",
+    "acces": "Skibus vers le Grand Arber et le Silberberg"
+   },
+   {
+    "nom": "Bayerisch Eisenstein",
+    "alt": "",
+    "texte": "Du côté du Grand Arber, près de la frontière tchèque, un secteur réputé pour son enneigement.",
+    "pour": "Ski alpin et ski de fond",
+    "cadre": "Aux portes de la forêt de Bohême",
+    "services": "Appartements et hébergements, ski de fond"
+   }
+  ],
+  "balades": {
+   "resume": "Bodenmais pour l'ambiance de station et les balades, Bayerisch Eisenstein pour être près de la montagne.",
+   "paysage": "Le point culminant de la Forêt de Bavière (1 456 m), avec un large panorama sur la Bavière et la Bohême.",
+   "liste": [
+    {
+     "nom": "Tour du plateau sommital",
+     "texte": "Un sentier d'hiver d'environ 2 km autour du sommet."
+    },
+    {
+     "nom": "Grand Arbersee",
+     "texte": "Le joli lac au pied de la montagne, pour une promenade hivernale."
+    },
+    {
+     "nom": "Auberges d'altitude",
+     "texte": "Un ascenseur vitré relie la gare d'arrivée aux auberges de montagne et à leur cuisine bavaroise."
+    },
+    {
+     "nom": "Chemins d'hiver de Bodenmais",
+     "texte": "Des dizaines de kilomètres de sentiers déneigés ou damés, avec raquettes possibles."
+    }
+   ]
+  }
+ },
+ "Alpe di Mera": {
+  "titre": "L'alpage ou Scopello",
+  "intro": "On dort en haut, dans un hameau sans voitures sur les pistes, ou en bas à Scopello, dans la vallée.",
+  "villages": [
+   {
+    "nom": "Alpe di Mera",
+    "alt": "environ 1 500 m",
+    "texte": "Un petit village d'altitude très tranquille, avec refuge, chalets et de nombreux appartements au bord des pistes.",
+    "pour": "Séjour skis aux pieds et repos",
+    "pistes": "Plusieurs hébergements donnent directement sur les pistes",
+    "cadre": "Panorama sur le massif du Mont Rose, sans voitures",
+    "services": "Écoles de ski, bars, restaurants ; transport des bagages en motoneige au refuge Camparient",
+    "acces": "Remontée depuis Scopello, ou parking du Trogo puis descente à skis et télésiège"
+   },
+   {
+    "nom": "Scopello",
+    "alt": "environ 660 m",
+    "texte": "Le village de départ de la remontée, en Valsesia.",
+    "pour": "Garder la voiture à portée et rayonner dans la vallée",
+    "acces": "Au pied de la montée vers Mera"
+   }
+  ],
+  "balades": {
+   "resume": "En haut pour le calme et les pistes devant la porte, à Scopello pour la vallée.",
+   "paysage": "Bois enneigés et grand panorama sur le Mont Rose.",
+   "liste": [
+    {
+     "nom": "Parcours jaune en raquettes",
+     "texte": "Une balade facile du Trogo à l'Alpe di Mera, jusqu'à l'oratoire de la Madonna della Neve."
+    },
+    {
+     "nom": "Parcours vert",
+     "texte": "Environ 3,8 km et 2 heures, du Trogo au Boschetto."
+    },
+    {
+     "nom": "De l'oratoire au Boschetto",
+     "texte": "Le parcours fuchsia, avec halte au bar du Boschetto."
+    },
+    {
+     "nom": "Jeux de neige",
+     "texte": "Près de l'arrivée de la remontée, un village de jeux en bois reste accessible en hiver ; luges et bobs à louer."
+    }
+   ]
+  }
+ },
+ "Flattnitz – Hirnkopf": {
+  "balades": {
+   "resume": "On loge sur le plateau de la Flattnitz, vers 1 400 m : auberge de montagne et hameau de chalets offrent de belles possibilités, avec des trajets courts vers les remontées.",
+   "paysage": "Un haut plateau entre les vallées de la Mur et de la Gurk, connu pour sa neige et son calme.",
+   "liste": [
+    {
+     "nom": "Chemin d'hiver vers le lac",
+     "texte": "Un sentier balisé mène du secteur des chalets jusqu'au lac de la Flattnitz."
+    },
+    {
+     "nom": "Hirnkopfhütte",
+     "texte": "Un refuge à 1 830 m près de l'arrivée de la remontée, avec vue sur les montagnes de Carinthie."
+    },
+    {
+     "nom": "Soirées de pleine lune",
+     "texte": "Randonnées à pied ou en raquettes vers la Hirnkopfhütte, ouverte tard ces soirs-là (à confirmer sur place)."
+    },
+    {
+     "nom": "Piste de fond ensoleillée",
+     "texte": "La « Sonnenloipe » d'environ 15 km, pour les amateurs de glisse douce."
+    }
+   ]
+  }
+ },
+ "Golte": {
+  "balades": {
+   "resume": "On peut loger sur le plateau même : l'hôtel Montis, avec espace bien-être et restaurants, et ses appartements permettent de dormir tout près des pistes. L'accès se fait par la télécabine, avec parking à la gare du bas.",
+   "paysage": "Un haut plateau panoramique au-dessus de Mozirje, face aux Alpes de Kamnik et de la Savinja et à la vallée de la Savinja.",
+   "liste": [
+    {
+     "nom": "Promenades sur le plateau",
+     "texte": "Marcher dans le calme et profiter des vues, sans skier."
+    },
+    {
+     "nom": "Bien-être à l'hôtel",
+     "texte": "Un moment de détente au centre wellness."
+    },
+    {
+     "nom": "Télécabine",
+     "texte": "La montée depuis la vallée, avec le panorama en arrivant."
+    },
+    {
+     "nom": "Espace enfants",
+     "texte": "Une zone avec tapis roulant pour découvrir la neige en douceur."
+    }
+   ]
+  }
+ },
+ "Sigriswil-Schwanden": {
+  "titre": "Schwanden, Sigriswil ou les rives du lac",
+  "intro": "La commune compte plusieurs villages étagés au-dessus du lac de Thoune : l'ambiance change selon l'altitude.",
+  "villages": [
+   {
+    "nom": "Schwanden",
+    "alt": "environ 1 050 à 1 100 m",
+    "texte": "Le village du principal téléski, avec terrasse ensoleillée et petit restaurant au départ.",
+    "pour": "Skieurs et fondeurs",
+    "pistes": "Au départ du téléski Schwanden",
+    "soleil": "Terrasse ensoleillée",
+    "services": "Parking gratuit, restauration, pistes de fond",
+    "acces": "Bus STI depuis Thoune"
+   },
+   {
+    "nom": "Sigriswil",
+    "alt": "",
+    "texte": "Le village proche du petit domaine de la Wilerallmi, à quelques minutes du centre.",
+    "pour": "Vie de village et débutants",
+    "pistes": "Wilerallmi à quelques minutes en voiture",
+    "cadre": "Au-dessus du lac"
+   },
+   {
+    "nom": "Gunten",
+    "alt": "bord du lac",
+    "texte": "Au bord du lac de Thoune, en contrebas.",
+    "pour": "Combiner lac et montagne",
+    "cadre": "Rives du lac de Thoune"
+   }
+  ],
+  "balades": {
+   "resume": "En haut pour la neige, au bord du lac pour la douceur et les excursions vers Thoune.",
+   "paysage": "Vue sur le lac de Thoune et les Alpes bernoises.",
+   "liste": [
+    {
+     "nom": "Justistal",
+     "texte": "La vallée invite à la randonnée d'hiver."
+    },
+    {
+     "nom": "Luge dans le Justistal",
+     "texte": "Un autre plaisir de neige accessible à tous."
+    },
+    {
+     "nom": "Panorama sur le lac",
+     "texte": "Le grand atout du secteur, à admirer depuis les terrasses."
+    },
+    {
+     "nom": "Ski de fond en soirée",
+     "texte": "Une petite boucle nocturne à Schwanden."
+    }
+   ]
+  }
+ },
+ "Piancavallo": {
+  "balades": {
+   "resume": "Station d'altitude de la commune d'Aviano : on loge sur place, à proximité des pistes, des animations et des départs de raquettes.",
+   "paysage": "Bois, clairières enneigées et anciennes casere (bergeries) au-dessus de la plaine du Frioul.",
+   "liste": [
+    {
+     "nom": "Raquettes en forêt",
+     "texte": "Des parcours à travers les bois, avec des sorties guidées de jour, au coucher du soleil ou à la pleine lune."
+    },
+    {
+     "nom": "Promenade des alpages",
+     "texte": "Un itinéraire facile entre les malghe et casere, à faire en raquettes quand il y a de la neige."
+    },
+    {
+     "nom": "Nevelandia",
+     "texte": "Un grand parc de jeux sur neige pour les enfants, avec snowtubing."
+    },
+    {
+     "nom": "Animations des fêtes",
+     "texte": "Spectacles, musique et raquettes en famille : un programme gratuit est annoncé pour les fêtes 2026-2027."
+    }
+   ]
+  }
+ },
+ "Kellerjoch": {
+  "titre": "Schwaz ou le Pillberg",
+  "intro": "Le domaine domine la vallée de l'Inn : on dort en ville à Schwaz ou sur les hauteurs, du côté de Pill et Grafenast.",
+  "villages": [
+   {
+    "nom": "Schwaz",
+    "alt": "environ 550 m",
+    "texte": "La ville dans la vallée, au pied de sa montagne ; la grande piste de luge y descend quand l'enneigement le permet.",
+    "pour": "Ville, services et non-skieurs",
+    "services": "Vie en ville",
+    "acces": "Route de montagne vers Grafenast"
+   },
+   {
+    "nom": "Pillberg – Grafenast",
+    "alt": "",
+    "texte": "Sur les hauteurs, au plus près du départ du télésiège ; des locations de vacances sont installées au bord du parcours de luge.",
+    "pour": "Neige et calme près des remontées",
+    "pistes": "Parking et télésiège à Grafenast",
+    "services": "Location de luges à Grafenast",
+    "cadre": "Vue sur la vallée de l'Inn et le Karwendel",
+    "acces": "En voiture depuis Schwaz ou Pill"
+   }
+  ],
+  "balades": {
+   "resume": "Schwaz pour les services, le Pillberg pour se réveiller près de la neige.",
+   "paysage": "Le Kellerjoch, montagne de Schwaz dans les Alpes de Tux, face au Karwendel.",
+   "liste": [
+    {
+     "nom": "Très longue piste de luge",
+     "texte": "L'une des plus longues du Tyrol, depuis le Hecherhaus jusqu'à Schwaz si la neige le permet."
+    },
+    {
+     "nom": "Hecherhaus",
+     "texte": "Une halte gourmande avec panorama, accessible avec le télésiège."
+    },
+    {
+     "nom": "Randonnées d'hiver",
+     "texte": "Des chemins à travers la forêt enneigée."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Un réseau étendu d'itinéraires pour raquettes."
+    }
+   ]
+  }
  }
 }
