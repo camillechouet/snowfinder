@@ -1,0 +1,238 @@
+{
+ "Les Arcs": {
+  "titre": "Arc 1600, 1800, 1950 ou 2000 : quel village choisir ?",
+  "intro": "Les Arcs, ce sont quatre villages d'altitude reliés par les pistes, plus Bourg-Saint-Maurice en vallée. L'ambiance change beaucoup de l'un à l'autre.",
+  "villages": [
+   {
+    "nom": "Arc 1600",
+    "alt": "1 600 m",
+    "texte": "Le premier village, né en 1968 : petit, calme, avec l'architecture d'origine classée « Patrimoine du XXe siècle ». C'est ici qu'arrive le funiculaire (environ 7 minutes depuis Bourg-Saint-Maurice) et le parking extérieur est gratuit.",
+    "pour": "Familles qui veulent du calme, séjour en train"
+   },
+   {
+    "nom": "Arc 1800",
+    "alt": "1 800 m",
+    "texte": "Le plus grand et le plus animé, en quatre quartiers piétons : les Villards (le cœur commerçant), le Charvet (juste à côté, très vivant), Charmettoger (plus calme, au milieu des arbres) et le Chantel (le plus en hauteur, avec la vue).",
+    "pour": "Qui veut des commerces, des activités et de l'ambiance"
+   },
+   {
+    "nom": "Arc 1950",
+    "alt": "1 950 m",
+    "texte": "Le plus récent (années 2000) : un village piéton au style montagnard, très différent du reste de la station, avec des résidences haut de gamme et le départ skis aux pieds.",
+    "pour": "Familles et couples qui veulent du confort et flâner"
+   },
+   {
+    "nom": "Arc 2000",
+    "alt": "2 000 m",
+    "texte": "Le plus haut, au pied du massif de l'Aiguille Rouge, skis aux pieds. L'esprit y est plus sportif que village.",
+    "pour": "Bons skieurs, priorité à la neige et à la haute altitude"
+   },
+   {
+    "nom": "Bourg-Saint-Maurice",
+    "alt": "850 m",
+    "texte": "La ville en vallée, vivante toute l'année, avec la gare TGV et le funiculaire vers Arc 1600.",
+    "pour": "Dormir en vallée et monter skier"
+   }
+  ],
+  "apropos": "Des navettes gratuites relient Arc 1600, 1800, 1950 et 2000 (environ toutes les 20 à 30 minutes, de 7 h à 23 h en hiver). À Arc 1800, 1950 et 2000, le stationnement se réserve. Le domaine comprend aussi <a href=\"peisey-vallandry.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Peisey-Vallandry</a>, côté forêt, d'où part le Vanoise Express vers <a href=\"la-plagne.html\" style=\"color:var(--blue-mid);text-decoration:underline\">La Plagne</a>."
+ },
+ "Peisey-Vallandry": {
+  "titre": "Plan-Peisey, Vallandry ou Peisey village : que choisir ?",
+  "intro": "« Peisey-Vallandry » désigne plusieurs villages étagés sur deux communes. Ils n'offrent pas du tout le même séjour.",
+  "villages": [
+   {
+    "nom": "Plan-Peisey",
+    "alt": "1 650 m",
+    "texte": "Le berceau touristique de la station, au pied des pistes, avec la gare du Vanoise Express vers La Plagne.",
+    "pour": "Qui veut profiter de tout Paradiski"
+   },
+   {
+    "nom": "Vallandry",
+    "alt": "1 600 m",
+    "texte": "Village-station né dans les années 1980, sur la commune de Landry, au pied des pistes et du côté d'Arc 1800. On y trouve les services courants.",
+    "pour": "Familles, séjour pratique skis aux pieds"
+   },
+   {
+    "nom": "Peisey village",
+    "alt": "1 320 m",
+    "texte": "Le chef-lieu historique, à l'architecture traditionnelle. Nouveauté 2026-2027 : la télécabine Télévillage, gratuite, monte à Plan-Peisey en moins de 4 minutes (du 19 décembre 2026 au 24 avril 2027, de 8 h 30 à 19 h 30).",
+    "pour": "Qui préfère un vrai village de montagne"
+   },
+   {
+    "nom": "Nancroix",
+    "alt": "1 450 m",
+    "texte": "Hameau paisible, porte d'entrée du domaine nordique et du Parc national de la Vanoise.",
+    "pour": "Ski de fond, raquettes, calme"
+   },
+   {
+    "nom": "Landry",
+    "alt": "780 m",
+    "texte": "Le village en vallée, avec la gare SNCF et une navette vers la station.",
+    "pour": "Arrivée en train"
+   }
+  ],
+  "tableau": {
+   "titre": "Côté Peisey-Vallandry ou côté Montchavin-Les Coches ?",
+   "colonnes": [
+    "Village",
+    "Altitude",
+    "Côté du domaine",
+    "Vanoise Express",
+    "Esprit"
+   ],
+   "lignes": [
+    [
+     "Plan-Peisey",
+     "1 650 m",
+     "Les Arcs",
+     "Gare de départ sur place",
+     "Cœur touristique, au pied des pistes"
+    ],
+    [
+     "Vallandry",
+     "1 600 m",
+     "Les Arcs",
+     "Voisin de Plan-Peisey",
+     "Village-station familial"
+    ],
+    [
+     "Les Coches",
+     "1 450 m",
+     "La Plagne",
+     "À quelques virages",
+     "Plus contemporain"
+    ],
+    [
+     "Montchavin",
+     "1 250 m",
+     "La Plagne",
+     "Monter d'abord vers Les Coches",
+     "Vieux village savoyard"
+    ]
+   ],
+   "note": "Le Vanoise Express traverse la vallée en moins de 4 minutes et réunit les deux côtés. Le forfait local ne couvre que son côté ; pour skier sur les 425 km, il faut un forfait Paradiski."
+  },
+  "apropos": "Voir aussi <a href=\"les-arcs.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Les Arcs</a> et <a href=\"montchavin-les-coches.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Montchavin-Les Coches</a>."
+ },
+ "Montchavin-Les Coches": {
+  "titre": "Montchavin ou Les Coches : quelle différence ?",
+  "intro": "Deux villages face au Mont-Blanc, reliés par la télécabine des Coches, tous deux labellisés Famille Plus.",
+  "villages": [
+   {
+    "nom": "Montchavin",
+    "alt": "1 250 m",
+    "texte": "Un ancien village savoyard rénové : chalets de bois et de pierre, chapelle, ferme encore en activité et centre piéton.",
+    "pour": "Qui cherche le charme et l'authenticité"
+   },
+   {
+    "nom": "Les Coches",
+    "alt": "1 450 m",
+    "texte": "Plus haut et plus contemporain, à quelques virages du Vanoise Express vers Les Arcs.",
+    "pour": "Priorité au ski et à l'accès à tout Paradiski"
+   }
+  ],
+  "tableau": {
+   "titre": "Côté Peisey-Vallandry ou côté Montchavin-Les Coches ?",
+   "colonnes": [
+    "Village",
+    "Altitude",
+    "Côté du domaine",
+    "Vanoise Express",
+    "Esprit"
+   ],
+   "lignes": [
+    [
+     "Plan-Peisey",
+     "1 650 m",
+     "Les Arcs",
+     "Gare de départ sur place",
+     "Cœur touristique, au pied des pistes"
+    ],
+    [
+     "Vallandry",
+     "1 600 m",
+     "Les Arcs",
+     "Voisin de Plan-Peisey",
+     "Village-station familial"
+    ],
+    [
+     "Les Coches",
+     "1 450 m",
+     "La Plagne",
+     "À quelques virages",
+     "Plus contemporain"
+    ],
+    [
+     "Montchavin",
+     "1 250 m",
+     "La Plagne",
+     "Monter d'abord vers Les Coches",
+     "Vieux village savoyard"
+    ]
+   ],
+   "note": "Le Vanoise Express traverse la vallée en moins de 4 minutes et réunit les deux côtés. Le forfait local ne couvre que son côté ; pour skier sur les 425 km, il faut un forfait Paradiski."
+  },
+  "apropos": "Voir aussi <a href=\"peisey-vallandry.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Peisey-Vallandry</a>, juste en face, et <a href=\"la-plagne.html\" style=\"color:var(--blue-mid);text-decoration:underline\">La Plagne</a>."
+ },
+ "La Plagne": {
+  "titre": "Les villages de La Plagne : lequel choisir ?",
+  "intro": "La Plagne n'est pas un seul lieu : villages d'altitude et villages plus bas offrent des séjours très différents.",
+  "villages": [
+   {
+    "nom": "Plagne Centre",
+    "alt": "environ 1 970 m",
+    "texte": "Le village d'origine (1961), avec commerces, services et animation.",
+    "pour": "Tout avoir sous la main"
+   },
+   {
+    "nom": "Plagne Aime 2000",
+    "alt": "2 100 m",
+    "texte": "Le plus haut, reconnaissable à son grand immeuble surnommé le « Paquebot des neiges », avec vue panoramique.",
+    "pour": "Skieurs, amateurs de vue"
+   },
+   {
+    "nom": "Belle Plagne",
+    "alt": "2 050 m",
+    "texte": "Entièrement piétonne, en deux quartiers (haut et bas), avec une ambiance de village.",
+    "pour": "Familles"
+   },
+   {
+    "nom": "Plagne Bellecôte",
+    "alt": "1 930 m",
+    "texte": "Un carrefour du domaine, reliée à Belle Plagne par télécabine et point de départ vers le secteur des glaciers.",
+    "pour": "Skier beaucoup et partir vite"
+   },
+   {
+    "nom": "Plagne Villages et Plagne Soleil",
+    "alt": "2 050 m",
+    "texte": "Deux petits villages voisins, calmes, skis aux pieds.",
+    "pour": "Tranquillité en altitude"
+   },
+   {
+    "nom": "Plagne 1800",
+    "alt": "1 800 m",
+    "texte": "Ancien village de mineurs, calme, avec chalets et résidences au style montagnard.",
+    "pour": "Cocooning"
+   },
+   {
+    "nom": "Montalbert",
+    "alt": "1 350 m",
+    "texte": "Village familial plus bas, avec des pistes en forêt.",
+    "pour": "Familles, jours de mauvaise visibilité"
+   },
+   {
+    "nom": "<a href=\"montchavin-les-coches.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Montchavin-Les Coches</a>",
+    "alt": "1 250 et 1 450 m",
+    "texte": "Côté forêt, face au Mont-Blanc, près du Vanoise Express.",
+    "pour": "Charme et accès aux Arcs"
+   },
+   {
+    "nom": "<a href=\"champagny-en-vanoise.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Champagny-en-Vanoise</a>",
+    "alt": "1 250 m",
+    "texte": "Village sur le versant sud du domaine, aux portes de la Vanoise.",
+    "pour": "Vrai village et soleil"
+   }
+  ],
+  "apropos": "Le Vanoise Express, au départ du secteur Montchavin-Les Coches, rejoint <a href=\"les-arcs.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Les Arcs</a> avec un forfait Paradiski."
+ }
+}

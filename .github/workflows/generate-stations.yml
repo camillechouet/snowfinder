@@ -7,6 +7,7 @@ on:
       - 'stations-data.js'
       - '_scripts/generate_stations.py'
       - 'ouvertures.json'
+      - 'secteurs.json'
   workflow_dispatch:   # permet de relancer manuellement
 
 jobs:

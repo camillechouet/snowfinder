@@ -290,8 +290,8 @@ DOMAINES = {
         "name": "Les Portes du Soleil", "massif": "Alpes du Nord",
         "pays": ["France", "Suisse"],
         "stations": ["Avoriaz","Morzine","Montriond","Les Gets","Saint-Jean-d'Aulps","Abondance","La Chapelle d'Abondance","Châtel"],
-        "km_propre": {"Avoriaz":75,"Morzine":50,"Les Gets":120,"Châtel":85,
-                       "Montriond":15,"Saint-Jean-d'Aulps":40,"Abondance":25,"La Chapelle d'Abondance":40},
+        "km_propre": {"Avoriaz":75,"Morzine":50,"Les Gets":120,
+                       "Montriond":15,"Saint-Jean-d'Aulps":40,"Abondance":25},
         "remontees_propre": {"Avoriaz":34},
         "alt_max_propre": {"Avoriaz":2200},
         "km_total": 600, "remontees_total": 208, "forfait_domaine": 73,
@@ -323,8 +323,8 @@ DOMAINES = {
     "paradiski": {
         "name": "Paradiski", "massif": "Alpes du Nord", "pays": ["France"],
         "stations": ["La Plagne","Les Arcs","Peisey-Vallandry","Montchavin-Les Coches","Champagny-en-Vanoise"],
-        "km_propre": {"La Plagne":225,"Les Arcs":200,"Peisey-Vallandry":60,"Montchavin-Les Coches":225,"Champagny-en-Vanoise":225},
-        "remontees_propre": {"Montchavin-Les Coches":77,"Champagny-en-Vanoise":77},
+        "km_propre": {"La Plagne":225,"Les Arcs":200,"Montchavin-Les Coches":225,"Champagny-en-Vanoise":225},
+        "remontees_propre": {"La Plagne":77,"Les Arcs":53,"Montchavin-Les Coches":77,"Champagny-en-Vanoise":77},
         "km_total": 425, "remontees_total": 130, "forfait_domaine": 78,
         "alt_min": 1200, "alt_max": 3250,
         "pistes": {"v":31,"b":106,"r":62,"n":31},
@@ -3278,6 +3278,37 @@ def region_prep(r):
     return "en", r
 
 
+def render_secteurs_html(s):
+    """Bloc « Quel village choisir ? » pour les stations à plusieurs secteurs (secteurs.json)."""
+    try:
+        with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'secteurs.json'), encoding='utf-8') as f:
+            info = json.load(f).get(s['name'])
+    except (OSError, ValueError):
+        return ''
+    if not info:
+        return ''
+    cartes = ''.join(
+        '<div style="border:1px solid var(--border);border-radius:12px;padding:12px 14px">'
+        f'<div style="font-weight:700;font-size:.88rem">{v["nom"]} <span style="font-weight:400;font-size:.74rem;color:var(--text-soft)">· {v["alt"]}</span></div>'
+        f'<p style="font-size:.8rem;line-height:1.6;color:var(--text-mid);margin-top:4px">{v["texte"]}</p>'
+        f'<p style="font-size:.76rem;line-height:1.5;margin-top:6px"><strong>Pour qui :</strong> {v["pour"]}</p>'
+        '</div>' for v in info['villages'])
+    tableau = ''
+    t = info.get('tableau')
+    if t:
+        cell = 'padding:7px 8px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top'
+        tete = ''.join(f'<th style="{cell}">{c}</th>' for c in t['colonnes'])
+        corps = ''.join('<tr>' + ''.join(f'<td style="{cell}">{c}</td>' for c in ligne) + '</tr>' for ligne in t['lignes'])
+        tableau = (f'<div style="font-weight:700;font-size:.88rem;margin:16px 0 6px">{t["titre"]}</div>'
+                   f'<div style="overflow-x:auto"><table style="width:100%;min-width:480px;border-collapse:collapse;font-size:.76rem">'
+                   f'<thead><tr>{tete}</tr></thead><tbody>{corps}</tbody></table></div>'
+                   f'<p style="font-size:.74rem;line-height:1.55;color:var(--text-soft);margin-top:6px">{t["note"]}</p>')
+    return (f'<div class="section"><div class="section-title">{info["titre"]}</div>'
+            f'<p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">{info["intro"]}</p>'
+            f'<div style="display:grid;gap:10px">{cartes}</div>{tableau}'
+            f'<p style="font-size:.78rem;line-height:1.6;color:var(--text-mid);margin-top:10px">{info.get("apropos","")}</p></div>')
+
+
 def render_saison_html(s):
     """Date d'ouverture vérifiée (ouvertures.json) et relevé de neige du jour (station-neige.js)."""
     if pays_code(s) != 'FR':
@@ -3591,6 +3622,10 @@ def render_page(s):
             f"{display_alt_max} m, desservi par {display_remontees} remontées mécaniques.")
     if s['name'] in INFOS_DOMAINE_OVERRIDE:
         infos_domaine_txt = INFOS_DOMAINE_OVERRIDE[s['name']]
+    _km_partage = {"Peisey-Vallandry": "Pistes (Les Arcs–Peisey)", "Châtel": "Pistes (Espace Liberté)",
+                   "La Chapelle d'Abondance": "Pistes (Espace Liberté)"}
+    if s['name'] in _km_partage:
+        km_lbl = _km_partage[s['name']]; remontees_lbl = "Remontées (domaine partagé)"
     if s['name'] == "Morillon":
         # Chiffres du domaine Village (office du tourisme), pas du secteur Morillon seul
         display_km = s['km']; km_lbl = "Pistes (domaine Village)"
@@ -4849,6 +4884,9 @@ function closeStation(){{
           {apercu_pistes_html}
           {cout_vie_block_html}
         </div>
+
+        <!-- SECTEURS / VILLAGES -->
+        {render_secteurs_html(s)}
 
         <!-- INFOS PRATIQUES -->
         <div class="section">
