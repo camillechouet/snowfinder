@@ -9349,5 +9349,326 @@
     }
    ]
   }
+ },
+ "Soldeu": {
+  "titre": "Soldeu village, La Pleta ou la Vall d'Incles ?",
+  "intro": "Un village de Grandvalira avec sa télécabine au centre.",
+  "villages": [
+   {
+    "nom": "Soldeu village",
+    "alt": "environ 1 800 m",
+    "texte": "Les hôtels et commerces autour de la télécabine.",
+    "pour": "Skieurs qui veulent partir à pied",
+    "pistes": "Plusieurs établissements sont au pied de la télécabine, d'autres à quelques minutes.",
+    "services": "Hôtels, restaurants, commerces."
+   },
+   {
+    "nom": "La Pleta de Soldeu",
+    "alt": "dans le village",
+    "texte": "Un quartier résidentiel entouré de nature.",
+    "pour": "Appartements et familles",
+    "pistes": "Pistes toutes proches ; télécabine à quelques minutes à pied selon les résidences."
+   },
+   {
+    "nom": "Entrée de la Vall d'Incles",
+    "alt": "à deux pas de Soldeu",
+    "texte": "Quelques hôtels et appartements au calme, aux portes d'une vallée réputée.",
+    "pour": "Nature et tranquillité",
+    "cadre": "Vallée de montagne préservée.",
+    "acces": "Télécabine à quelques minutes en voiture."
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes dans les forêts de Soldeu et la Vall d'Incles.",
+   "paysage": "Des forêts et des vallées pyrénéennes, avec la Vall d'Incles toute proche.",
+   "liste": [
+    {
+     "nom": "Forêts de Soldeu en raquettes",
+     "texte": "Des itinéraires dans les bois, avec des guides de jour comme de nuit."
+    },
+    {
+     "nom": "Vall d'Incles",
+     "texte": "L'une des belles vallées d'Andorre, à découvrir en raquettes."
+    },
+    {
+     "nom": "Flâner dans le village",
+     "texte": "Une base agréable pour explorer le reste du pays."
+    }
+   ]
+  }
+ },
+ "El Tarter": {
+  "titre": "El Tarter, la Vall d'Incles ou Ransol ?",
+  "intro": "Un petit village de Grandvalira où l'on reste proche des pistes.",
+  "villages": [
+   {
+    "nom": "El Tarter",
+    "alt": "environ 1 700 m",
+    "texte": "Le village, avec télécabine, télésiège et hébergements.",
+    "pour": "Skieurs et familles",
+    "pistes": "Certains hôtels et appartements sont au pied des pistes, d'autres à environ 5 minutes à pied.",
+    "services": "Restaurants et après-ski."
+   },
+   {
+    "nom": "Vall d'Incles",
+    "alt": "entre El Tarter et Soldeu",
+    "texte": "Une vallée plus paisible.",
+    "pour": "Le calme et la nature",
+    "cadre": "Chalets et prairies de montagne.",
+    "acces": "Prévoir un court trajet ; certains chalets se rejoignent à pied l'hiver."
+   },
+   {
+    "nom": "Ransol",
+    "alt": "un peu plus bas dans la vallée",
+    "texte": "Le coin le plus tranquille du secteur.",
+    "pour": "Séjour au calme",
+    "acces": "Court trajet vers la télécabine."
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes dans la Vall d'Incles et télécabine ouverte aux piétons.",
+   "paysage": "La Vall d'Incles, l'une des belles vallées d'Andorre, commence tout près du village.",
+   "liste": [
+    {
+     "nom": "Vall d'Incles en raquettes",
+     "texte": "Des balades dans la vallée enneigée, au départ proche d'El Tarter."
+    },
+    {
+     "nom": "Monter en télécabine",
+     "texte": "Les non-skieurs peuvent rejoindre les skieurs en altitude avec un accès piéton."
+    },
+    {
+     "nom": "Sommet de la télécabine",
+     "texte": "Une terrasse d'après-ski à quelques mètres de l'arrivée."
+    }
+   ]
+  }
+ },
+ "Obergurgl – Hochgurgl": {
+  "titre": "Obergurgl ou Hochgurgl ?",
+  "intro": "Deux stations d'altitude au fond de l'Ötztal ; la plupart des logements sont sur les pistes ou à quelques pas.",
+  "villages": [
+   {
+    "nom": "Obergurgl",
+    "alt": "environ 1 930 m",
+    "texte": "Le village, avec hôtels, pensions et appartements.",
+    "pour": "L'ambiance village et le ski aux pieds",
+    "pistes": "De nombreuses adresses sont directement sur les pistes, près des remontées.",
+    "cadre": "Fond de vallée entouré de hauts sommets, près de la forêt de pins cembros.",
+    "services": "Hôtels, restaurants, commerces, école de ski."
+   },
+   {
+    "nom": "Hochgurgl",
+    "alt": "environ 2 150 m",
+    "texte": "Un site plus haut, avec des hôtels face au panorama.",
+    "pour": "Skier dès la porte et profiter de la vue",
+    "pistes": "Hôtels en situation ski aux pieds.",
+    "cadre": "Vue dégagée sur les montagnes."
+   }
+  ],
+  "balades": {
+   "resume": "Sentiers d'hiver, forêt de pins cembros et luge.",
+   "paysage": "Un décor de haute montagne avec le Zirbenwald, forêt de pins cembros classée monument naturel.",
+   "liste": [
+    {
+     "nom": "Zirbenwald",
+     "texte": "Une promenade parmi des arbres pouvant atteindre 300 ans."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Des sentiers entretenus au départ du village."
+    },
+    {
+     "nom": "Luge et bien-être",
+     "texte": "Parties de luge puis détente dans les spas des hôtels."
+    }
+   ]
+  }
+ },
+ "Corvatsch": {
+  "titre": "Surlej, Silvaplana ou Sils ?",
+  "intro": "Le domaine se rejoint depuis Surlej et Sils, de part et d'autre du lac de Silvaplana.",
+  "villages": [
+   {
+    "nom": "Surlej",
+    "alt": "au pied du Corvatsch",
+    "texte": "Le quartier de Silvaplana où part le téléphérique.",
+    "pour": "Skieurs",
+    "pistes": "Certains hébergements sont juste à côté du Corvatschbahn."
+   },
+   {
+    "nom": "Silvaplana",
+    "alt": "au bord du lac",
+    "texte": "Le village, avec de nombreux appartements.",
+    "pour": "Le lac et la vie de village",
+    "cadre": "Au bord du lac de Silvaplana.",
+    "acces": "Liaisons en transports publics vers la station aval."
+   },
+   {
+    "nom": "Sils",
+    "alt": "à l'autre bout du lac",
+    "texte": "Le second accès au domaine, vers Furtschellas.",
+    "pour": "Charme et promenades",
+    "cadre": "Paysage de lacs et de forêts.",
+    "acces": "Bus entre Sils et Surlej."
+   }
+  ],
+  "balades": {
+   "resume": "Marche entre les lacs de Haute-Engadine et forêts enneigées.",
+   "paysage": "Un chapelet de lacs au pied de grands sommets.",
+   "liste": [
+    {
+     "nom": "Au bord des lacs",
+     "texte": "Des chemins d'hiver entre Saint-Moritz, Silvaplana et Sils ; sur les lacs gelés, suivre uniquement les itinéraires officiellement ouverts."
+    },
+    {
+     "nom": "Hahnensee",
+     "texte": "Une montée récompensée par une belle vue sur l'Engadine."
+    },
+    {
+     "nom": "Sils Maria",
+     "texte": "Promenades en forêt et piste de luge."
+    }
+   ]
+  }
+ },
+ "Serfaus": {
+  "balades": {
+   "resume": "Village sans voitures, métro gratuit, longs chemins d'hiver et luge.",
+   "paysage": "Un plateau tyrolien au-dessus de la vallée de l'Inn. Le centre est fermé à la circulation et la Dorfbahn, métro gratuit à quatre stations, mène aux remontées : on peut loger dans tout le village.",
+   "liste": [
+    {
+     "nom": "Komperdell",
+     "texte": "La télécabine donne accès aux promenades d'altitude, dont le tour d'environ 1,5 km du lac de retenue avec ses stations thématiques."
+    },
+    {
+     "nom": "Panorama-Genussweg",
+     "texte": "De la gare intermédiaire du Komperdell vers la Möseralm, avec vue sur les 3 000."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une piste d'environ 4 km qui redescend vers Serfaus."
+    }
+   ]
+  }
+ },
+ "Fiss": {
+  "balades": {
+   "resume": "Ruelles tyroliennes, chemins d'hiver, raquettes et luge éclairée.",
+   "paysage": "Un village traditionnel de ruelles et de fermes anciennes sur le plateau de Serfaus-Fiss-Ladis. Les remontées se rejoignent à pied en quelques minutes depuis beaucoup d'adresses, avec dépôt de skis en bas.",
+   "liste": [
+    {
+     "nom": "Le vieux village",
+     "texte": "Une balade entre les ruelles sinueuses et l'architecture tyrolienne."
+    },
+    {
+     "nom": "Raquettes et marche d'hiver",
+     "texte": "Des itinéraires sur le plateau, face aux montagnes."
+    },
+    {
+     "nom": "Luge et patin",
+     "texte": "Piste de luge éclairée, patinage et curling bavarois."
+    }
+   ]
+  }
+ },
+ "Crans-Montana": {
+  "titre": "Crans, les Barzettes ou Aminona ?",
+  "intro": "Une grande station sur un plateau face aux sommets valaisans.",
+  "villages": [
+   {
+    "nom": "Crans et Montana",
+    "alt": "environ 1 500 m",
+    "texte": "Le cœur animé, autour des rues commerçantes et des lacs.",
+    "pour": "Shopping, animation et non-skieurs",
+    "cadre": "Lacs, golf et vue sur les 4 000.",
+    "services": "Commerces, restaurants, hôtels.",
+    "acces": "Navettes gratuites dans la station."
+   },
+   {
+    "nom": "Les Barzettes",
+    "alt": "à l'est de la station",
+    "texte": "Un quartier résidentiel au pied de la télécabine des Violettes.",
+    "pour": "Skieurs et familles",
+    "pistes": "Accès direct au domaine par la télécabine.",
+    "services": "Commerces de proximité.",
+    "acces": "Une dizaine de minutes de navette vers Crans."
+   },
+   {
+    "nom": "Aminona",
+    "alt": "à l'extrémité est",
+    "texte": "Un secteur plus nature, en bordure de forêt.",
+    "pour": "Le calme et les balades",
+    "cadre": "Forêts et alpages.",
+    "acces": "Bus et navettes."
+   }
+  ],
+  "balades": {
+   "resume": "Lacs, chemin illuminé et sentiers panoramiques.",
+   "paysage": "Un haut plateau avec une vue remarquable sur la chaîne des 4 000 valaisans.",
+   "liste": [
+    {
+     "nom": "Autour des lacs et du golf",
+     "texte": "Des promenades faciles, notamment vers le lac de la Moubra."
+    },
+    {
+     "nom": "Chemin des Lanternes",
+     "texte": "Un sentier illuminé près des lacs pour une balade en soirée, selon ouverture."
+    },
+    {
+     "nom": "Aminona",
+     "texte": "Le chemin panoramique vers Montana et le sentier Aprili (environ 7,8 km), entre forêts et alpages."
+    }
+   ]
+  }
+ },
+ "Arosa": {
+  "titre": "Près de la gare, Innerarosa ou Prätschli ?",
+  "intro": "Une station au bout de sa vallée, où le bus local permet de se passer de voiture l'hiver.",
+  "villages": [
+   {
+    "nom": "Obersee et gare",
+    "alt": "environ 1 775 m",
+    "texte": "Le centre autour du lac et de la gare.",
+    "pour": "Arrivée en train, animation et non-skieurs",
+    "pistes": "Téléphérique du Weisshorn au départ de ce secteur.",
+    "services": "Commerces, hôtels.",
+    "acces": "Bus local."
+   },
+   {
+    "nom": "Innerarosa",
+    "alt": "le haut du village",
+    "texte": "Un quartier de montagne avec la télécabine Kulm et un espace enfants.",
+    "pour": "Familles et skieurs",
+    "pistes": "Télécabine Kulm ; certains logements sont proches des pistes.",
+    "acces": "Bus local."
+   },
+   {
+    "nom": "Prätschli",
+    "alt": "au-dessus du village",
+    "texte": "Un coin en hauteur avec zone débutants.",
+    "pour": "Le calme et les débutants",
+    "pistes": "Téléski et espace enfants.",
+    "acces": "Bus depuis Arosa."
+   }
+  ],
+  "balades": {
+   "resume": "Écureuils, ours, plus de 60 km de chemins et luge.",
+   "paysage": "Forêts d'épicéas, deux lacs et un cadre de haute vallée.",
+   "liste": [
+    {
+     "nom": "Eichhörnliweg",
+     "texte": "Une promenade d'environ 1,7 km en forêt, à la rencontre des écureuils, jusqu'à Maran."
+    },
+    {
+     "nom": "Bärenland",
+     "texte": "Le refuge pour ours, près de la station intermédiaire du Weisshorn."
+    },
+    {
+     "nom": "Prätschli - Innerarosa",
+     "texte": "Une marche facile avec de belles vues ; il existe aussi une piste de luge de Prätschli vers l'Obersee."
+    }
+   ]
+  }
  }
 }
