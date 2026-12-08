@@ -17226,5 +17226,271 @@
     }
    ]
   }
+ },
+ "Panticosa": {
+  "titre": "Le village ou le Balneario : deux ambiances",
+  "intro": "La télécabine part du village lui-même. Le Balneario de Panticosa se trouve plus haut dans la vallée, à environ 8 km.",
+  "villages": [
+   {
+    "nom": "Panticosa village",
+    "alt": "1150 m",
+    "texte": "Village avec commerces et services, d'où la télécabine monte aux pistes. Une piste redescend jusqu'au cœur du bourg. Hôtels familiaux à quelques minutes à pied de la télécabine.",
+    "pour": "Tout faire à pied, sans conduire sur la neige",
+    "pistes": "Télécabine au départ du village et piste de retour",
+    "services": "Commerces, restaurants, location de matériel au pied de la télécabine",
+    "cadre": "Village de la vallée de Tena à l'architecture respectée",
+    "acces": "Parking de la télécabine, qui se remplit tôt les jours de neige"
+   },
+   {
+    "nom": "Balneario de Panticosa",
+    "alt": "",
+    "texte": "Site thermal à l'écart du village, sur la route du Balneario, avec hôtel-balnéaire.",
+    "pour": "Séjour détente où le spa compte autant que le ski",
+    "pistes": "Se rejoint par la route jusqu'à la télécabine du village",
+    "services": "Soins thermaux et hébergement",
+    "cadre": "Au fond de la vallée, en amont du village"
+   }
+  ],
+  "balades": {
+   "resume": "La télécabine se prend aussi sans skis : en une vingtaine de minutes on passe du village à la neige.",
+   "paysage": "Montagnes et forêts de la vallée de Tena.",
+   "liste": [
+    {
+     "nom": "Mirador de Yandel",
+     "texte": "Parcours raquettes d'environ 2,5 km depuis Petrosos, à l'arrivée de la télécabine, avec vue sur la vallée."
+    },
+    {
+     "nom": "Télécabine panoramique",
+     "texte": "Billet piéton aller-retour pour accéder aux points de vue et déjeuner en altitude."
+    },
+    {
+     "nom": "Petrosos Park",
+     "texte": "Descentes en luge à côté de l'arrivée de la télécabine."
+    },
+    {
+     "nom": "Balneario de Panticosa",
+     "texte": "Parenthèse thermale en amont du village."
+    }
+   ]
+  }
+ },
+ "Vercorin": {
+  "balades": {
+   "resume": "Village perché à 1300 m autour de son clocher roman. On y vient en car postal depuis Sierre ou par le téléphérique de Chalais ; la télécabine monte du village au Crêt-du-Midi.",
+   "paysage": "Maisons et anciens greniers sur un plateau qui surplombe la vallée du Rhône, à l'entrée du val d'Anniviers.",
+   "liste": [
+    {
+     "nom": "Boucle forestière de l'étable",
+     "texte": "Boucle raquettes d'environ 3 km (1 h 10) en forêt, depuis la station intermédiaire de Sigeroulaz."
+    },
+    {
+     "nom": "Chemins piétons d'hiver",
+     "texte": "Itinéraires de marche balisés au départ du village."
+    },
+    {
+     "nom": "Espace du Lavioz",
+     "texte": "À cinq minutes à pied du village : luge, patinoire et jardin des neiges, accès gratuit."
+    },
+    {
+     "nom": "Crêt-du-Midi",
+     "texte": "Montée en télécabine pour le panorama sur les Alpes valaisannes."
+    }
+   ]
+  }
+ },
+ "Nax Mont-Noble": {
+  "titre": "Au village ou directement sur les pistes",
+  "intro": "Nax, le « balcon du ciel », domine la vallée du Rhône à une vingtaine de minutes de Sion ; quelques hébergements simples sont posés sur le domaine.",
+  "villages": [
+   {
+    "nom": "Nax village",
+    "alt": "1300 m",
+    "texte": "Village de montagne avec chalets et appartements en location, et vue panoramique sur la vallée du Rhône.",
+    "pour": "Familles et amateurs de calme avec vue",
+    "pistes": "Le domaine est au-dessus du village ; Espace Loisirs Mont-Noble pour les débutants",
+    "services": "Luge, snowtubing, ski de fond, jardin des neiges à l'Espace Loisirs",
+    "cadre": "Balcon naturel, forêt à proximité du haut du village",
+    "acces": "À environ 19 minutes de Sion"
+   },
+   {
+    "nom": "Sur le domaine (la Dzorniva et chalets d'alpage)",
+    "alt": "env. 1900 m",
+    "texte": "La Dzorniva (restaurant et logement) et des chalets d'alpage ouverts l'hiver, comme le Chiesso ou le Poyèso, permettent de dormir sur les pistes.",
+    "pour": "Groupes qui veulent chausser en sortant",
+    "pistes": "Directement sur les pistes",
+    "services": "Restaurant à la Dzorniva ; confort simple",
+    "cadre": "En pleine nature"
+   }
+  ],
+  "balades": {
+   "resume": "Raquettes et marche d'hiver complètent le ski.",
+   "paysage": "Panorama sur les Alpes et la vallée du Rhône.",
+   "liste": [
+    {
+     "nom": "Sentiers raquettes",
+     "texte": "Environ 2 km de sentiers raquettes balisés."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Environ 2 km de randonnée hivernale balisée."
+    },
+    {
+     "nom": "Espace Loisirs Mont-Noble",
+     "texte": "Luge, snowtubing et ski joëring au village."
+    },
+    {
+     "nom": "Mase et Vernamiège",
+     "texte": "Les deux autres villages de la commune de Mont-Noble."
+    }
+   ]
+  }
+ },
+ "Arolla": {
+  "balades": {
+   "resume": "Hameau de haute montagne vers 2000 m, avec quelques hôtels et chalets proches des départs ; certaines adresses permettent de partir et revenir skis aux pieds.",
+   "paysage": "Forêt d'arolles, glaciers, Mont-Collon et Pigne d'Arolla.",
+   "liste": [
+    {
+     "nom": "Lac Bleu",
+     "texte": "Sortie raquettes vers le lac gelé, selon les conditions."
+    },
+    {
+     "nom": "Forêt d'arolles",
+     "texte": "Balade contemplative sous les arbres enneigés, accessible à tous."
+    },
+    {
+     "nom": "Le long de la Borgne",
+     "texte": "Sentier d'hiver passant par les hameaux de Monta, Pramousse et Satarma."
+    },
+    {
+     "nom": "Ski de fond et ski de randonnée",
+     "texte": "Pistes de fond dans la vallée et itinéraires de peau de phoque au départ du village."
+    }
+   ]
+  }
+ },
+ "St. Jakob im Defereggental": {
+  "balades": {
+   "resume": "Village de montagne tyrolien. Plusieurs hébergements sont proches de la gare de départ de la Brunnalm, en lisière de forêt, avec départ des pistes de fond et des balades.",
+   "paysage": "Vallée préservée du parc national des Hohe Tauern, réputée pour sa grande forêt d'arolles.",
+   "liste": [
+    {
+     "nom": "Alpe Stalle",
+     "texte": "Piste de luge familiale d'environ 2,8 km, éclairée le soir, accessible à pied en une heure environ ou par navette tractée."
+    },
+    {
+     "nom": "Randonnées d'hiver et raquettes",
+     "texte": "Départs possibles depuis le secteur de la station de la Brunnalm."
+    },
+    {
+     "nom": "Forêt d'arolles d'Oberhaus",
+     "texte": "Grand massif d'arolles au fond de la vallée."
+    },
+    {
+     "nom": "Ski de fond et patinage",
+     "texte": "Pistes de fond et glace dans la vallée."
+    }
+   ]
+  }
+ },
+ "Dachstein West": {
+  "titre": "Gosau, Russbach ou Annaberg",
+  "intro": "Trois villages reliés au même domaine, avec dans chacun des hébergements près des pistes et des navettes gratuites.",
+  "villages": [
+   {
+    "nom": "Gosau",
+    "alt": "env. 770 m",
+    "texte": "Village de Haute-Autriche face au Gosaukamm. Le Dachsteinkönig, hôtel pour familles, est au pied d'une remontée ; au centre, un skibus rejoint les pistes.",
+    "pour": "Familles et amoureux des paysages",
+    "pistes": "Départs à Gosau-Mittertal et Gosau-Hintertal",
+    "cadre": "Proche du lac de Gosau, vue sur le Dachstein",
+    "services": "Écoles de ski, location, pistes de fond",
+    "acces": "Skibus et navettes gratuits"
+   },
+   {
+    "nom": "Russbach",
+    "alt": "",
+    "texte": "Village de Salzbourg au col Gschütt, avec des hébergements à distance de marche des remontées.",
+    "pour": "Séjour village proche des pistes",
+    "pistes": "Départ de la Hornbahn",
+    "acces": "Skibus et navettes gratuits"
+   },
+   {
+    "nom": "Annaberg",
+    "alt": "env. 780 m",
+    "texte": "Village du Lammertal avec le domaine tout proche du centre. À Astauwinkel, l'Alpendorf propose une centaine de maisons de vacances au bord des pistes.",
+    "pour": "Familles et groupes en maison de vacances",
+    "pistes": "Remontées près du centre et au Donnerkogel (Annaberg-Lungötz)",
+    "services": "Maisons équipées à l'Alpendorf",
+    "cadre": "Au pied du Tennengebirge",
+    "acces": "Skibus et navettes gratuits"
+   }
+  ],
+  "balades": {
+   "resume": "La région se présente aussi comme destination de marche, avec ski de fond dans les vallées.",
+   "paysage": "Panoramas sur le Dachstein, le Gosaukamm et le Tennengebirge.",
+   "liste": [
+    {
+     "nom": "Lac de Gosau",
+     "texte": "Site emblématique face au Dachstein, à proximité de Gosau."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Vaste réseau de pistes autour d'Abtenau, d'Annaberg-Lungötz et de St. Martin, et boucles à Gosau."
+    },
+    {
+     "nom": "Cabanes",
+     "texte": "Pauses dans les chalets d'alpage de la région."
+    }
+   ]
+  }
+ },
+ "Vals": {
+  "balades": {
+   "resume": "Village de montagne des Grisons, connu pour la Therme 7132 signée Peter Zumthor ; la télécabine monte du village à Gadastatt, au pied du Dachberg.",
+   "paysage": "Culture walser, haute montagne et Zervreilahorn, le « Cervin des Grisons ».",
+   "liste": [
+    {
+     "nom": "Therme 7132",
+     "texte": "Bains en quartzite de Vals, ouverts toute l'année."
+    },
+    {
+     "nom": "Gadastatt – Zervreila",
+     "texte": "Randonnée d'hiver panoramique facile d'environ 5,3 km (2 h 15) depuis l'arrivée de la télécabine."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Plusieurs pistes de luge, dont celle de Zervreila ; vérifier l'ouverture du restaurant qui loue les luges."
+    },
+    {
+     "nom": "Gadastatt – Leis – Vals",
+     "texte": "Itinéraire d'hiver d'environ 6 km pour redescendre vers le village."
+    }
+   ]
+  }
+ },
+ "Reit im Winkl – Winklmoosalm": {
+  "balades": {
+   "resume": "Village bavarois d'où un skibus gratuit rejoint le domaine Winklmoosalm-Steinplatte. Blindau est un quartier calme, avec accès direct aux pistes de fond et aux chemins d'hiver ; regarder la distance à l'arrêt de bus.",
+   "paysage": "Alpages de la Winklmoos et de la Hemmersuppenalm, dans les Alpes du Chiemgau.",
+   "liste": [
+    {
+     "nom": "Hemmersuppenalm",
+     "texte": "Marche d'hiver, raquettes et ski de fond, avec navette depuis le parking de Blindau."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Longue piste d'environ 4 km qui redescend dans la vallée."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Large réseau dans la vallée et en altitude vers 1100 m."
+    },
+    {
+     "nom": "Snowtubing et petites remontées",
+     "texte": "Au village, aux Benz-Eck-Lifte."
+    }
+   ]
+  }
  }
 }
