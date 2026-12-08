@@ -2241,5 +2241,68 @@
     }
    ]
   }
+ },
+ "Le Lioran": {
+  "titre": "Centre station, Rocher du Cerf, Font d'Alagnon ou gare : que choisir ?",
+  "intro": "Au Lioran, le secteur choisi change vraiment le séjour : animation au centre, soirées face au couchant, nature à Font d'Alagnon ou arrivée en train.",
+  "villages": [
+   {
+    "nom": "Centre station · Prairie des Sagnes",
+    "alt": "cœur de la station",
+    "texte": "Le cœur de la station, autour de la Prairie des Sagnes : front de neige, école de ski, location et départ du téléphérique du Plomb du Cantal.",
+    "pour": "Tout faire à pied, familles"
+   },
+   {
+    "nom": "Rocher du Cerf",
+    "alt": "sur les hauteurs du centre",
+    "texte": "Un quartier résidentiel calme qui surplombe la station, à quelques minutes du centre et relié par la piste bleue du Rocher du Cerf. Des logements tournés vers l'ouest profitent des couchers de soleil (l'orientation varie d'un appartement à l'autre : vérifiez-la en réservant).",
+    "pour": "Le calme près du centre, les couchers de soleil"
+   },
+   {
+    "nom": "Masseboeuf",
+    "alt": "près du centre",
+    "texte": "Un secteur de résidences calme, côté Masseboeuf et Rombière, avec des logements au pied des pistes et près des sentiers.",
+    "pour": "Skis aux pieds au calme"
+   },
+   {
+    "nom": "Font d'Alagnon",
+    "alt": "environ 1 200 m",
+    "texte": "Un hameau au pied d'un cirque glaciaire, avec son parking, son départ de télésiège et un loueur de skis. C'est le côté le plus nature : forêt, voie blanche et départ vers les crêtes.",
+    "pour": "Les amoureux de nature, les balades dans les bois"
+   },
+   {
+    "nom": "Secteur de la gare",
+    "alt": "en contrebas, à environ 1,5 km du centre",
+    "texte": "Nettement plus bas que le centre, près de la gare SNCF du Lioran. Un téléski part de la gare vers le domaine, et la piste de la gare permet de redescendre skis aux pieds (selon l'enneigement).",
+    "pour": "Venir en train, rester à l'écart"
+   }
+  ],
+  "apropos": "La gare du Lioran est l'un des atouts rares de la station : on peut arriver en train et rejoindre les pistes. Avant de réserver, vérifiez la distance exacte du logement jusqu'aux pistes et les horaires des navettes.",
+  "balades": {
+   "resume": "Un très bon choix pour qui ne skie pas : forêts de sapins, voie blanche à Font d'Alagnon, téléphérique ouvert aux piétons et sentiers raquettes.",
+   "paysage": "Les volcans du Cantal : Plomb du Cantal (1 855 m), cirque glaciaire de Font d'Alagnon, forêts et longues crêtes.",
+   "liste": [
+    {
+     "nom": "Voie blanche de Font d'Alagnon",
+     "texte": "Une boucle facile de 3,5 km avec peu de relief (110 m de dénivelé), pour les piétons, les raquettes et le ski de fond."
+    },
+    {
+     "nom": "Téléphérique du Plomb du Cantal",
+     "texte": "Accessible aux piétons, avec un large panorama sur les volcans. Comptez une vingtaine de minutes de marche pour le sommet, avec des chaussures adaptées et seulement si les conditions le permettent."
+    },
+    {
+     "nom": "Col de Prat de Bouc",
+     "texte": "De l'autre côté du Plomb du Cantal : environ 20 km de sentiers raquettes et une piste piétonne damée."
+    },
+    {
+     "nom": "Les crêtes : Bec de l'Aigle, Téton de Vénus",
+     "texte": "Départ depuis Font d'Alagnon, d'abord en forêt puis sur la ligne de crête. Superbe à la belle saison. En hiver, ce n'est pas une balade : neige, verglas et passages raides les réservent aux randonneurs équipés et expérimentés, ou accompagnés d'un guide."
+    },
+    {
+     "nom": "Luge et patinoire",
+     "texte": "Des pistes de luge (Prairie des Sagnes, Font d'Alagnon, Font de Cère) et une patinoire en plein air."
+    }
+   ]
+  }
  }
 }

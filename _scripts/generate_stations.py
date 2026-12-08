@@ -3305,7 +3305,7 @@ def render_secteurs_html(s):
                    f'<thead><tr>{tete}</tr></thead><tbody>{corps}</tbody></table></div>'
                    f'<p style="font-size:.74rem;line-height:1.55;color:var(--text-soft);margin-top:6px">{t["note"]}</p>')
     if info.get('villages'):
-        html = (f'<div class="section"><div class="section-title">{info["titre"]}</div>'
+        html = (f'<div class="section" data-secteurs><div class="section-title">{info["titre"]}</div>'
                 f'<p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">{info["intro"]}</p>'
                 f'<div style="display:grid;gap:10px">{cartes}</div>{tableau}'
                 f'<p style="font-size:.78rem;line-height:1.6;color:var(--text-mid);margin-top:10px">{info.get("apropos","")}</p></div>')
@@ -3417,6 +3417,18 @@ def render_page(s):
     pts_html = "\n".join(f'<li style="padding:5px 0;border-bottom:1px solid #f7efe2">{p}</li>' for p in pts)
     anecdote_html = render_anecdote_html(s['name'])
     expo_html = render_expo_html(s)
+    # ── Onglet « Les secteurs » : seulement si on a des infos sur les villages/secteurs.
+    #    Sinon le bloc « Sans les skis » reste dans l'onglet « La station ».
+    secteurs_html = render_secteurs_html(s)
+    secteurs_en_onglet = 'data-secteurs' in secteurs_html
+    secteurs_tab_btn = '<button class="tab-btn" id="btnSecteurs" onclick="switchTab(\'secteurs\',this)">🏘️ Les secteurs</button>' if secteurs_en_onglet else ''
+    secteurs_tab_html = f'<div class="tab-content" id="tab-secteurs">{secteurs_html}</div>' if secteurs_en_onglet else ''
+    secteurs_infos_html = secteurs_html
+    if secteurs_en_onglet:
+        secteurs_infos_html = ('<div class="section"><div class="section-title">Où loger ? Les secteurs de la station</div>'
+                               '<p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">Ambiance, accès aux pistes et balades sans les skis : comparez les secteurs avant de réserver.</p>'
+                               '<button type="button" onclick="switchTab(\'secteurs\',document.getElementById(\'btnSecteurs\'));window.scrollTo({top:document.getElementById(\'tabNavWrap\').getBoundingClientRect().top+window.pageYOffset-80,behavior:\'smooth\'})" '
+                               'style="font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;background:#12365a;color:#fff;border:0;border-radius:8px;padding:10px 16px">Comparer les secteurs →</button></div>')
     expo_tab_btn = '<button class="tab-btn" onclick="switchTab(\'expo\',this)">🧭 Exposition</button>' if expo_html else ''
     # ── Plan des pistes (onglet présent uniquement si un plan existe dans plan-des-pistes/) ──
     plan_src, plan_credit = get_plan_pistes(s['name'])
@@ -4570,6 +4582,7 @@ def render_page(s):
 <div class="tab-nav-wrap" id="tabNavWrap">
   <div class="tab-nav" id="tabNav">
     <button class="tab-btn active" onclick="switchTab('infos',this)">📖 La station</button>
+    {secteurs_tab_btn}
     {domaine_tab_btn}
     {plan_tab_btn}
     {expo_tab_btn}
@@ -4899,7 +4912,7 @@ function closeStation(){{
         </div>
 
         <!-- SECTEURS / VILLAGES -->
-        {render_secteurs_html(s)}
+        {secteurs_infos_html}
 
         <!-- INFOS PRATIQUES -->
         <div class="section">
@@ -4970,6 +4983,8 @@ function closeStation(){{
         {similar_html}
 
       </div>
+
+      {secteurs_tab_html}
 
       {domaine_tab_html}
 
