@@ -25428,5 +25428,274 @@
     }
    ]
   }
+ },
+ "San Candido – Baranci": {
+  "titre": "Au centre de San Candido ou à Versciaco : où loger ?",
+  "intro": "Le Baranci est la piste familiale du village ; pour skier toute la journée, le secteur voisin de Versciaco ouvre la porte des 3 Cime.",
+  "villages": [
+   {
+    "nom": "San Candido",
+    "alt": "1175 m",
+    "texte": "Bourg animé avec zone piétonne, boutiques, cafés et auberges anciennes. Les pistes du Baranci sont à une courte marche ou un trajet en bus du centre.",
+    "pour": "Familles et non-skieurs",
+    "pistes": "Pistes douces tout près du centre.",
+    "cadre": "Dominé par les parois du Baranci.",
+    "services": "Commerces, restaurants, hôtels et appartements."
+   },
+   {
+    "nom": "Versciaco",
+    "alt": "",
+    "texte": "Hameau de San Candido, quelques kilomètres à l'est, avec hébergements.",
+    "pour": "Skieurs qui visent le grand ski",
+    "pistes": "Départ du secteur des 3 Cime voisin."
+   }
+  ],
+  "balades": {
+   "resume": "Loger au centre permet de tout faire à pied ; Versciaco est pratique pour partir skier plus loin.",
+   "paysage": "Haut Val Pusteria, face aux Dolomites.",
+   "liste": [
+    {
+     "nom": "Centre piétonnier",
+     "texte": "Flâner entre boutiques et vieilles auberges."
+    },
+    {
+     "nom": "Collégiale",
+     "texte": "La grande église romane de San Candido."
+    },
+    {
+     "nom": "Promenades d'hiver",
+     "texte": "De nombreuses possibilités dans les environs immédiats."
+    },
+    {
+     "nom": "Fond, luge et nocturne",
+     "texte": "Pistes de fond et de luge à proximité ; ski en soirée au Baranci."
+    }
+   ]
+  }
+ },
+ "Maurach – Rofan": {
+  "titre": "Au bord de l'Achensee ou là-haut : où loger ?",
+  "intro": "Le téléphérique relie Maurach, au sud du lac, au domaine ensoleillé du Rofan en environ cinq minutes.",
+  "villages": [
+   {
+    "nom": "Maurach",
+    "alt": "958 m",
+    "texte": "Village au bord de l'Achensee, avec hôtels et appartements, au départ du téléphérique du Rofan.",
+    "pour": "Familles, non-skieurs, séjours lac et neige",
+    "cadre": "Entre Rofan et Karwendel, près du lac."
+   },
+   {
+    "nom": "En altitude, au Rofan",
+    "alt": "1840 m",
+    "texte": "La Erfurter Hütte et le Berggasthof Rofan accueillent aussi des hôtes pour la nuit.",
+    "pour": "Amateurs de nuits en montagne",
+    "soleil": "Terrasses ensoleillées avec vue sur l'Achensee.",
+    "acces": "Accès par le téléphérique, à vérifier selon ses horaires."
+   }
+  ],
+  "balades": {
+   "resume": "Maurach pour le confort au bord du lac ; une nuit au refuge pour les couchers de soleil en altitude.",
+   "paysage": "Parois du Rofan et vue plongeante sur le plus grand lac du Tyrol.",
+   "liste": [
+    {
+     "nom": "Chemin d'altitude vers la Mauritzalm",
+     "texte": "Boucle d'hiver balisée et préparée depuis la gare d'arrivée."
+    },
+    {
+     "nom": "Rive est du lac",
+     "texte": "Un chemin longe l'Achensee, en partie ensoleillé même en hiver."
+    },
+    {
+     "nom": "Raquettes et ski de randonnée",
+     "texte": "Des sorties en altitude, selon les conditions."
+    },
+    {
+     "nom": "Pause panoramique",
+     "texte": "Montée en cabine pour profiter de la neige et de la vue sans skier."
+    }
+   ]
+  }
+ },
+ "Hohentauern": {
+  "balades": {
+   "resume": "Village de col où l'on peut loger tout près de la neige : le village de chalets Feriendorf Hohentauern borde la piste, à environ 100 m d'une remontée, sur un versant ensoleillé.",
+   "paysage": "Au cœur des Tauern de Rottenmann, entre forêts et prairies enneigées.",
+   "liste": [
+    {
+     "nom": "Tauernloipe",
+     "texte": "Piste de fond au départ du domaine, distinguée par un label de qualité de Styrie."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Des chemins préparés le long de la piste de fond, accessibles aux familles."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des sorties au calme dans la nature."
+    },
+    {
+     "nom": "Plaisirs de glace et de neige",
+     "texte": "Patin, luge et promenades en traîneau à chevaux sont annoncés ; se renseigner sur place."
+    }
+   ]
+  }
+ },
+ "Stari vrh": {
+  "balades": {
+   "resume": "Station de proximité, à environ 40 minutes de Ljubljana et de Kranj : on peut la rejoindre à la journée ou loger dans la région de Škofja Loka.",
+   "paysage": "Collines de Škofja Loka, avec vue sur la vallée de la Poljane et les Alpes de Kamnik-Savinja.",
+   "liste": [
+    {
+     "nom": "Škofja Loka",
+     "texte": "Une promenade dans la vieille ville complète bien une journée de neige."
+    },
+    {
+     "nom": "Parc à neige",
+     "texte": "Espace avec tapis pour les petits skieurs et lugeurs."
+    },
+    {
+     "nom": "Ski en soirée",
+     "texte": "Pistes éclairées du mardi au samedi, de 19 h à 22 h."
+    },
+    {
+     "nom": "Luge",
+     "texte": "La station précise que la luge de nuit ne fonctionne pas en 2026/27."
+    }
+   ]
+  }
+ },
+ "Selital": {
+  "balades": {
+   "resume": "Domaine très calme autour de 1500 m : la cabane du ski-club, hébergement de groupe, est directement au bord de la piste. Accès possible en transports publics.",
+   "paysage": "Parc naturel du Gantrisch, vue sur la chaîne du Gantrisch et les Préalpes.",
+   "liste": [
+    {
+     "nom": "Schwefelbergbad Trail",
+     "texte": "Boucle d'hiver d'environ 4,3 km qui revient au Selital."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Découverte du parc naturel."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Environ 45 km de pistes dans le Gantrisch, avec location possible à proximité."
+    },
+    {
+     "nom": "Selibär Winterpark",
+     "texte": "Aire de neige pour les enfants à côté du restaurant."
+    }
+   ]
+  }
+ },
+ "Ebenalp": {
+  "titre": "En vallée : Wasserauen, Schwende ou Appenzell ?",
+  "intro": "L'Ebenalp se rejoint en téléphérique depuis Wasserauen, terminus du train d'Appenzell. Le téléski du Horn se trouve à Schwende.",
+  "villages": [
+   {
+    "nom": "Wasserauen et Schwende",
+    "alt": "",
+    "texte": "Au plus près du téléphérique et du téléski du Horn, dans un cadre rural.",
+    "pour": "Skieurs et marcheurs",
+    "pistes": "Accès rapide aux remontées.",
+    "cadre": "Au pied de l'Alpstein."
+   },
+   {
+    "nom": "Appenzell",
+    "alt": "",
+    "texte": "Base possible en ville, reliée à Wasserauen par le train.",
+    "pour": "Non-skieurs et séjours découverte",
+    "acces": "Train jusqu'au pied du téléphérique."
+   }
+  ],
+  "balades": {
+   "resume": "Wasserauen et Schwende pour être au pied des remontées ; Appenzell pour la vie de bourg.",
+   "paysage": "Vue impressionnante sur l'Alpstein enneigé et le Säntis.",
+   "liste": [
+    {
+     "nom": "Chemin panoramique",
+     "texte": "Petit parcours depuis la gare d'arrivée vers le sommet de l'Ebenalp."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Un itinéraire balisé, avec des raquettes prêtées gratuitement à l'arrivée selon skiinfo."
+    },
+    {
+     "nom": "Terrasse du Berggasthaus",
+     "texte": "Grande terrasse au soleil par beau temps."
+    },
+    {
+     "nom": "Ski en soirée au Horn",
+     "texte": "Pistes éclairées à Schwende le mardi et le vendredi."
+    }
+   ]
+  }
+ },
+ "Campo Stella": {
+  "titre": "À Campo Stella ou à Leonessa : où loger ?",
+  "intro": "Sur le versant de Leonessa du Terminillo, on peut dormir près de la neige ou dans le bourg médiéval.",
+  "villages": [
+   {
+    "nom": "Campo Stella",
+    "alt": "",
+    "texte": "L'Hotel Campo Stella, de style chalet avec restaurant, est sur la route du Terminillo et annonce un accès skis aux pieds.",
+    "pour": "Amateurs de nature et de calme",
+    "pistes": "Remontées Foglia et Rubbio, tapis pour débutants.",
+    "cadre": "Entouré de bois et de montagnes."
+   },
+   {
+    "nom": "Leonessa",
+    "alt": "970 m",
+    "texte": "Bourg d'art d'aspect médiéval avec une belle place historique ; l'Hotel La Torre y propose piscine et espace détente.",
+    "pour": "Non-skieurs et amateurs de patrimoine",
+    "services": "Hôtels et restaurants."
+   }
+  ],
+  "balades": {
+   "resume": "Campo Stella pour la tranquillité en pleine nature ; Leonessa pour le charme et les services.",
+   "paysage": "Apennins du Latium, forêts et pentes du Terminillo.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Des sorties dans la neige sur le versant de Leonessa, peu fréquenté."
+    },
+    {
+     "nom": "Balades en forêt",
+     "texte": "Des promenades dans les bois autour de Campo Stella."
+    },
+    {
+     "nom": "Leonessa",
+     "texte": "La visite du centre ancien et de sa place."
+    },
+    {
+     "nom": "Table locale",
+     "texte": "La pomme de terre de Leonessa fait partie des spécialités."
+    }
+   ]
+  }
+ },
+ "Pertisau – Karwendel": {
+  "balades": {
+   "resume": "La télécabine part du centre de Pertisau : appartements de vacances et hôtels de standing permettent souvent de la rejoindre à pied (l'hôtel Pfandler l'a à sa porte).",
+   "paysage": "L'Achensee entre Karwendel et Rofan, avec une vue superbe depuis le Zwölferkopf.",
+   "liste": [
+    {
+     "nom": "Vallées du Karwendel",
+     "texte": "Le grand atout hivernal : marche et ski de fond."
+    },
+    {
+     "nom": "Luge du Zwölferkopf",
+     "texte": "Une descente d'environ 4,8 km."
+    },
+    {
+     "nom": "Terrasse là-haut",
+     "texte": "L'Alpengasthaus Karwendel, à côté de l'arrivée de la télécabine."
+    },
+    {
+     "nom": "Tubing et patin",
+     "texte": "Du snow-tubing près des petits téléskis, et du patin à glace."
+    }
+   ]
+  }
  }
 }
