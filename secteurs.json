@@ -1286,19 +1286,34 @@
     "nom": "Le Bourg",
     "alt": "environ 1 400 m",
     "texte": "La rue piétonne : commerces, restaurants, animations, départ de la télécabine de Planchamp.",
-    "pour": "Tout à pied"
+    "pour": "Tout à pied",
+    "pistes": "Au cœur de la station skis aux pieds, au départ de la télécabine de Planchamp.",
+    "cadre": "Rue piétonne de style village.",
+    "services": "Commerces, restaurants, écoles de ski et animations.",
+    "acces": "Tout se fait à pied.",
+    "resa": "Valmorel"
    },
    {
     "nom": "Les hameaux (Crève-Cœur, Fontaine, Mottet…)",
     "alt": "autour du Bourg",
     "texte": "Résidences plus tranquilles, reliées au centre par le Télébourg, des chemins piétons et des navettes.",
-    "pour": "Calme et skis aux pieds"
+    "pour": "Calme et skis aux pieds",
+    "pistes": "De nombreuses résidences skis aux pieds, notamment au Mottet.",
+    "soleil": "Orientation variable selon la résidence.",
+    "cadre": "Hameaux au calme, avec de belles vues sur le village depuis Crève-Cœur.",
+    "services": "Écoles de ski près du Mottet ; commerces à Crève-Cœur.",
+    "acces": "Télébourg entre le Bourg, Crève-Cœur et le Mottet ; navette gratuite.",
+    "resa": "Valmorel"
    },
    {
     "nom": "Doucy-Combelouvière",
     "alt": "station voisine",
     "texte": "Petite station boisée et plus rurale, sur le même domaine.",
-    "pour": "Familles qui veulent la paix"
+    "pour": "Familles qui veulent la paix",
+    "pistes": "Des résidences à environ 200 m des pistes, avec retour skis aux pieds pour certaines.",
+    "soleil": "Certaines résidences sont orientées plein sud.",
+    "cadre": "Station boisée à taille humaine, vue sur la Tarentaise.",
+    "resa": "Doucy-Combelouvière"
    }
   ],
   "apropos": "",
@@ -1329,25 +1344,42 @@
     "nom": "Lanslebourg",
     "alt": "environ 1 400 m",
     "texte": "Au milieu du domaine, avec commerces et écoles de ski.",
-    "pour": "Qui veut les services"
+    "pour": "Qui veut les services",
+    "pistes": "Des résidences skis aux pieds, notamment près du télésiège de la Ramasse.",
+    "cadre": "Vrai village de montagne.",
+    "services": "Commerces et écoles de ski.",
+    "acces": "Navette gratuite entre les villages.",
+    "resa": "Lanslebourg-Mont-Cenis"
    },
    {
     "nom": "Lanslevillard",
     "alt": "vers 1 450 à 1 500 m",
     "texte": "Plus résidentiel et joli, au pied des pistes ; Val Cenis le Haut est au départ d'une télécabine.",
-    "pour": "Familles et débutants"
+    "pour": "Familles et débutants",
+    "pistes": "Nombreux logements au pied des pistes ou en front de neige.",
+    "soleil": "Village réputé ensoleillé.",
+    "cadre": "Maisons de pierre et toits de lauze.",
+    "acces": "Navette gratuite entre les villages.",
+    "resa": "Lanslevillard"
    },
    {
     "nom": "Termignon",
     "alt": "plus bas dans la vallée",
     "texte": "Le plus calme des trois villages reliés aux pistes.",
-    "pour": "Tranquillité"
+    "pour": "Tranquillité",
+    "pistes": "Certaines résidences sont au pied des pistes et des remontées.",
+    "cadre": "Village de caractère, porte du Parc de la Vanoise.",
+    "acces": "Navette gratuite vers Lanslebourg et Lanslevillard.",
+    "resa": "Termignon"
    },
    {
     "nom": "Sollières-Sardières et Bramans",
     "alt": "en vallée",
     "texte": "Villages traditionnels tournés vers le ski de fond et les balades ; voiture ou navette utiles.",
-    "pour": "Nature et calme"
+    "pour": "Nature et calme",
+    "cadre": "Villages traditionnels de vallée.",
+    "services": "Ski de fond et balades.",
+    "resa": "Val-Cenis Bramans"
    }
   ],
   "apropos": "Des navettes gratuites circulent entre Lanslebourg et Lanslevillard.",
@@ -1528,13 +1560,24 @@
     "nom": "Valmeinier Villages",
     "alt": "1 500 m",
     "texte": "Le village traditionnel, plus familial et très calme le soir.",
-    "pour": "Authenticité et calme"
+    "pour": "Authenticité et calme",
+    "pistes": "Départ à skis possible depuis le village.",
+    "cadre": "Petit village savoyard authentique.",
+    "services": "Commerces à proximité du centre.",
+    "acces": "Navette gratuite vers Valmeinier 1800.",
+    "resa": "Valmeinier 1500"
    },
    {
     "nom": "Valmeinier 1800",
     "alt": "1 800 m",
     "texte": "Station d'altitude skis aux pieds, plus animée.",
-    "pour": "Skieurs et groupes"
+    "pour": "Skieurs et groupes",
+    "pistes": "Résidences au pied des pistes.",
+    "soleil": "Beaucoup d'appartements orientés sud (à choisir selon la résidence).",
+    "cadre": "Larges espaces piétons et vue sur les montagnes ; parkings à quelques minutes à pied.",
+    "services": "Commerces, restaurants, école de ski et animations.",
+    "acces": "Navettes gratuites.",
+    "resa": "Valmeinier 1800"
    }
   ],
   "apropos": "Le domaine est relié à <a href=\"valloire.html\" style=\"color:var(--blue-mid);text-decoration:underline\">Valloire</a>. En hiver, on ne peut pas rejoindre Valloire à pied (risque d'avalanche).",
@@ -1594,8 +1637,12 @@
     "alt": "1 550 m",
     "texte": "Village plus nature et paisible, belles vues sur les Aiguilles d'Arves.",
     "pour": "Calme",
-    "pistes": "Distance aux remontées selon le logement choisi.",
-    "resa": "Saint-Jean-d'Arves"
+    "pistes": "La Chal regroupe les remontées et la plupart des commerces ; navette gratuite depuis les hameaux.",
+    "resa": "Saint-Jean-d'Arves",
+    "soleil": "Des résidences orientées plein sud.",
+    "cadre": "Station-village répartie en hameaux, face aux Aiguilles d'Arves.",
+    "services": "Commerces et restaurants à La Chal et aux Chambons.",
+    "acces": "Navette municipale gratuite en hiver (service pouvant être réduit le samedi)."
    },
    {
     "nom": "Les Bottières",
@@ -1665,8 +1712,12 @@
     "alt": "1 550 m",
     "texte": "Village plus nature et paisible, belles vues sur les Aiguilles d'Arves.",
     "pour": "Calme",
-    "pistes": "Distance aux remontées selon le logement choisi.",
-    "resa": "Saint-Jean-d'Arves"
+    "pistes": "La Chal regroupe les remontées et la plupart des commerces ; navette gratuite depuis les hameaux.",
+    "resa": "Saint-Jean-d'Arves",
+    "soleil": "Des résidences orientées plein sud.",
+    "cadre": "Station-village répartie en hameaux, face aux Aiguilles d'Arves.",
+    "services": "Commerces et restaurants à La Chal et aux Chambons.",
+    "acces": "Navette municipale gratuite en hiver (service pouvant être réduit le samedi)."
    },
    {
     "nom": "Les Bottières",
@@ -1740,8 +1791,12 @@
     "alt": "1 550 m",
     "texte": "Village plus nature et paisible, belles vues sur les Aiguilles d'Arves.",
     "pour": "Calme",
-    "pistes": "Distance aux remontées selon le logement choisi.",
-    "resa": "Saint-Jean-d'Arves"
+    "pistes": "La Chal regroupe les remontées et la plupart des commerces ; navette gratuite depuis les hameaux.",
+    "resa": "Saint-Jean-d'Arves",
+    "soleil": "Des résidences orientées plein sud.",
+    "cadre": "Station-village répartie en hameaux, face aux Aiguilles d'Arves.",
+    "services": "Commerces et restaurants à La Chal et aux Chambons.",
+    "acces": "Navette municipale gratuite en hiver (service pouvant être réduit le samedi)."
    },
    {
     "nom": "Les Bottières",
@@ -1788,34 +1843,76 @@
     "nom": "La Toussuire",
     "alt": "environ 1 750 à 1 800 m",
     "texte": "Plateau ensoleillé et ouvert, familial et animé.",
-    "pour": "Familles, soleil"
+    "pour": "Familles, soleil",
+    "pistes": "Beaucoup de résidences au pied des pistes.",
+    "soleil": "Plateau ensoleillé.",
+    "services": "Commerces et restaurants au centre.",
+    "acces": "Navettes gratuites en hiver ; chemins piétons.",
+    "resa": "La Toussuire"
    },
    {
     "nom": "Le Corbier",
     "alt": "1 550 m",
     "texte": "Station entièrement piétonne et fonctionnelle, au centre du domaine.",
-    "pour": "Tout skis aux pieds, sans voiture"
+    "pour": "Tout skis aux pieds, sans voiture",
+    "pistes": "Station annoncée 100 % skis aux pieds, autour d'un large front de neige.",
+    "soleil": "Terrasses ensoleillées sur le front de neige.",
+    "cadre": "Station entièrement piétonne, résidences regroupées.",
+    "services": "Galerie marchande couverte reliant le haut et le bas : commerces, services médicaux, garderie. Piscine extérieure chauffée.",
+    "acces": "Voitures sur les parkings ; navette gratuite dans la station et vers La Toussuire en hiver.",
+    "resa": "Le Corbier"
    },
    {
     "nom": "Saint-Sorlin-d'Arves",
     "alt": "environ 1 600 m",
     "texte": "Station-village traditionnelle face aux Aiguilles d'Arves.",
-    "pour": "Charme et bon ski"
+    "pour": "Charme et bon ski",
+    "pistes": "Des résidences skis aux pieds ; une navette gratuite dessert les hameaux.",
+    "cadre": "Village en plusieurs hameaux le long de la route, fermes anciennes et église baroque, face aux Aiguilles d'Arves.",
+    "services": "Commerces et restaurants au village.",
+    "acces": "Navette gratuite entre les hameaux, le centre et les pistes.",
+    "resa": "Saint-Sorlin-d'Arves"
    },
    {
     "nom": "Saint-Jean-d'Arves",
     "alt": "1 550 m",
     "texte": "Village plus nature et paisible, belles vues sur les Aiguilles d'Arves.",
-    "pour": "Calme"
+    "pour": "Calme",
+    "pistes": "La Chal regroupe les remontées et la plupart des commerces ; navette gratuite depuis les hameaux.",
+    "soleil": "Des résidences orientées plein sud.",
+    "cadre": "Station-village répartie en hameaux, face aux Aiguilles d'Arves.",
+    "services": "Commerces et restaurants à La Chal et aux Chambons.",
+    "acces": "Navette municipale gratuite en hiver (service pouvant être réduit le samedi).",
+    "resa": "Saint-Jean-d'Arves"
    },
    {
     "nom": "Les Bottières",
     "alt": "village du domaine",
     "texte": "Petit village, côté La Toussuire.",
-    "pour": "Tranquillité"
+    "pour": "Tranquillité",
+    "pistes": "Certaines résidences offrent départ et retour skis aux pieds.",
+    "resa": "Les Bottières"
    }
   ],
-  "apropos": ""
+  "apropos": "",
+  "balades": {
+   "resume": "De jolies balades entre hameaux, au soleil et face aux Aiguilles d'Arves.",
+   "paysage": "Aiguilles d'Arves, hameaux anciens et chapelles.",
+   "liste": [
+    {
+     "nom": "Espace nordique de La Chal",
+     "texte": "Piste partagée piétons, raquettes et ski de fond, sur un chemin ensoleillé et damé (selon l'enneigement)."
+    },
+    {
+     "nom": "Les Chambons - Plan Gaspard",
+     "texte": "Balade facile d'environ 1 h 15 aller-retour, au départ de l'arrêt de navette Les Chambons."
+    },
+    {
+     "nom": "Les Chambons - Le Poingt",
+     "texte": "Environ 1 h 15 aller-retour, facile, à la découverte de hameaux typiques."
+    }
+   ]
+  }
  },
  "Megève": {
   "titre": "Centre, Rochebrune, Mont d'Arbois ou Jaillet : où loger ?",
@@ -4164,13 +4261,21 @@
     "nom": "Montriond village",
     "alt": "Vallée",
     "texte": "Un village calme et familial de la vallée d'Aulps, près de Morzine.",
-    "pour": "La tranquillité à prix village"
+    "pour": "La tranquillité à prix village",
+    "cadre": "Village de la vallée d'Aulps, à deux pas du lac et de Morzine.",
+    "acces": "Navette gratuite en hiver vers le lac et la télécabine d'Ardent (environ une par heure, 8 h à 18 h).",
+    "pistes": "On rejoint le domaine par la télécabine d'Ardent.",
+    "resa": "Montriond"
    },
    {
     "nom": "Ardent",
     "alt": "Au-dessus du lac",
     "texte": "Le hameau d'où part la télécabine vers Les Lindarets et le domaine d'Avoriaz.",
-    "pour": "Les skieurs qui veulent monter vite"
+    "pour": "Les skieurs qui veulent monter vite",
+    "pistes": "Au départ de la télécabine d'Ardent, porte d'entrée vers Avoriaz.",
+    "cadre": "Hameau nature près du lac et de la cascade d'Ardent.",
+    "acces": "Desservi par la navette gratuite depuis Morzine et Montriond.",
+    "resa": "Montriond"
    }
   ],
   "balades": {
