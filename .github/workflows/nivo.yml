@@ -55,7 +55,9 @@ jobs:
         run: |
           git config user.name "SnowFinder Bot"
           git config user.email "bot@snowfinder.fr"
-          git add nivo.json _data/nivo-clim.json _scripts/station-massifs.json 2>/dev/null || true
+          for f in nivo.json _data/nivo-clim.json _scripts/station-massifs.json; do
+            if [ -e "$f" ]; then git add "$f"; fi
+          done
           if git diff --cached --quiet; then
             echo "✓ Rien à mettre à jour"
           else
