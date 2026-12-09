@@ -26266,5 +26266,255 @@
     }
    ]
   }
+ },
+ "L'Abbaye": {
+  "balades": {
+   "resume": "Les téléskis du Lac de Joux démarrent à L'Abbaye (1010 m), avec parking gratuit, buvette, salle de pique-nique « Le Tremplin » et École suisse de ski. On peut loger au bord du lac et profiter de toute la Vallée de Joux sans les skis.",
+   "paysage": "La Vallée de Joux est connue pour ses pentes douces et ses airs de Grand Nord ; depuis les hauteurs de L'Abbaye, les pistes plongent vers le lac de Joux.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Une quarantaine de kilomètres d'itinéraires balisés dans la vallée, notamment depuis Les Charbonnières, le Mollendruz, le Marchairuz et La Thomassette ; location chez OK Sports à L'Abbaye."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Plus de 200 km de pistes de fond (classique et skating) annoncés dans la vallée."
+    },
+    {
+     "nom": "Randonnée hivernale",
+     "texte": "Des chemins de randonnée hivernale balisés complètent l'offre."
+    },
+    {
+     "nom": "Dent de Vaulion",
+     "texte": "Le massif voisin, avec un panorama à 360° au sommet."
+    }
+   ]
+  }
+ },
+ "Habkern": {
+  "balades": {
+   "resume": "Habkern est un petit village de montagne au-dessus d'Interlaken, au pied de l'Augstmatthorn, avec des appartements de vacances. Le téléski et la piste pour enfants sont au village ; un bus alpin monte vers la Lombachalp.",
+   "paysage": "Entre le Harder et les Sieben Hengste, un village resté attaché à ses traditions et, au-dessus, la haute vallée sauvage de la Lombachalp avec son paysage de marais.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver de la Lombachalp",
+     "texte": "Des chemins de randonnée hivernale préparés, une quinzaine de kilomètres annoncés."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "La Lombachalp est le grand terrain des randonneurs à raquettes."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Une boucle d'une douzaine de kilomètres, classique et skating."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une piste de luge à la Lombachalp, avec location de luges."
+    },
+    {
+     "nom": "Accès",
+     "texte": "Bus alpin quotidien selon l'état de la route ; la voiture est possible contre une taxe."
+    }
+   ]
+  }
+ },
+ "Garessio 2000": {
+  "balades": {
+   "resume": "À savoir avant de réserver : les remontées sont restées fermées en 2025/26 et la reprise de la gestion était encore en préparation à l'automne 2026. Vérifiez l'ouverture avant de choisir le lieu pour skier.",
+   "paysage": "Au Colle di Casotto, dans le Val Tanaro, à la porte de la Ligurie, sous le Monte Berlino. Un projet de relance vise à en faire une destination de montagne toute l'année.",
+   "liste": [
+    {
+     "nom": "Raquettes vers le Monte Berlino",
+     "texte": "Le secteur est cité pour les sorties en raquettes ; un point de restauration au sommet est prévu au projet."
+    },
+    {
+     "nom": "Colla di Casotto",
+     "texte": "Les pentes douces autour du col, adaptées aux familles."
+    },
+    {
+     "nom": "Projet à venir",
+     "texte": "Le plan de relance prévoit un tapis avec jardin d'apprentissage et un espace de snowtubing."
+    }
+   ]
+  }
+ },
+ "Mariazell – Bürgeralpe": {
+  "balades": {
+   "resume": "On loge à Mariazell même : le téléphérique « Bürgeralpe Express » part du centre et monte à 1267 m. On peut donc profiter de la ville et de la montagne sans voiture, et venir par le train Mariazellerbahn.",
+   "paysage": "La grande ville de pèlerinage d'Autriche, dominée par sa basilique, avec la Bürgeralpe et son lac de montagne juste au-dessus.",
+   "liste": [
+    {
+     "nom": "Basilique de Mariazell",
+     "texte": "Au cœur du bourg, avec crèche baroque, trésors et tour."
+    },
+    {
+     "nom": "Avent de Mariazell",
+     "texte": "Du 19 novembre au 20 décembre 2026, du jeudi au dimanche (et les 7 et 8 décembre), avec une couronne de l'Avent géante au-dessus de la place."
+    },
+    {
+     "nom": "Féerie de lumières sur la Bürgeralpe",
+     "texte": "Chemins illuminés et spectacle d'eau sur le lac ; après l'Avent, les mercredis et samedis du 9 janvier au 6 février 2027."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une piste d'environ 1,7 km redescend de la station haute vers Mariazell, quand la neige le permet."
+    },
+    {
+     "nom": "Winterwandern et raquettes",
+     "texte": "Promenades d'hiver et sorties en raquettes sur la Bürgeralpe."
+    }
+   ]
+  }
+ },
+ "Tramelan": {
+  "balades": {
+   "resume": "Le départ du téléski est à l'ouest du village, avec parking, babylift gratuit et restaurant ; la gare CJ est à environ 1,5 km et Bienne à 25 minutes. Au-dessus, à Mont-Tramelan, le chalet Le Refuge accueille des groupes et permet de rejoindre le domaine à pied et à ski.",
+   "paysage": "Un paysage du Jura bernois fait de pâturages et de sapins, avec depuis les hauteurs la vue sur les Alpes bernoises.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Un terrain apprécié l'hiver ; location chez Geiser Sport au village."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Le vaste réseau du Jura bernois et des Franches-Montagnes ; vignettes en vente à la gare de Tramelan."
+    },
+    {
+     "nom": "Ski de randonnée",
+     "texte": "Une piste balisée d'environ 3 km sur place."
+    },
+    {
+     "nom": "Patinoire couverte",
+     "texte": "Une sortie abritée à Tramelan."
+    },
+    {
+     "nom": "Abbatiale de Bellelay",
+     "texte": "Une visite culturelle dans les environs."
+    }
+   ]
+  }
+ },
+ "Les Pléiades": {
+  "titre": "Là-haut près du train, ou en bas sur la Riviera",
+  "intro": "Le train à crémaillère relie Vevey et Blonay au sommet : on choisit entre la neige à la porte et la vie au bord du Léman.",
+  "villages": [
+   {
+    "nom": "Lally et Les Pléiades",
+    "alt": "",
+    "texte": "Sur la montagne, autour des deux arrêts du train. On chausse les skis à la descente du wagon.",
+    "pour": "Familles et amateurs de neige à la porte",
+    "pistes": "Au pied du domaine : certains chalets de Lally sont longés par une piste ou un sentier raquettes",
+    "soleil": "",
+    "cadre": "Chalets, prairies et lisières, vue sur le Léman et les Alpes",
+    "services": "Restaurant des Pléiades, École suisse de ski, piste de luge à Lally",
+    "acces": "Train depuis Vevey (environ 35 minutes) ; route depuis Blonay jusqu'au parking des Motalles"
+   },
+   {
+    "nom": "Blonay et Vevey",
+    "alt": "",
+    "texte": "En contrebas, sur la Riviera vaudoise : on monte skier ou se promener à la journée.",
+    "pour": "Ceux qui veulent allier lac, ville et neige",
+    "pistes": "Accès par le train à crémaillère",
+    "cadre": "Bord du Léman et coteaux",
+    "services": "Commerces et vie de ville à Vevey",
+    "acces": "Train toutes les heures, toute l'année"
+   }
+  ],
+  "balades": {
+   "resume": "Sans les skis, le train fait une grande partie du plaisir : on monte du lac jusqu'à la neige sans voiture. Saison annoncée du 19 décembre 2026 au 7 mars 2027, selon l'enneigement.",
+   "paysage": "Un balcon sur le Léman et les Alpes, des Dents du Midi au massif du Mont-Blanc, avec chalets d'alpage et ancienne tourbière.",
+   "liste": [
+    {
+     "nom": "Sentier raquettes Lally – Les Pléiades",
+     "texte": "Une balade balisée entre les deux arrêts du haut."
+    },
+    {
+     "nom": "Parcours des Tenasses",
+     "texte": "Un autre itinéraire raquettes."
+    },
+    {
+     "nom": "Télébob de Lally",
+     "texte": "Une piste de luge pour les enfants, avec remontée mécanique et 100 m de dénivelé."
+    },
+    {
+     "nom": "Montée à pied au sommet",
+     "texte": "Environ 25 minutes par le chemin des Pives."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Plusieurs pistes sur les Pléiades."
+    }
+   ]
+  }
+ },
+ "Neusell": {
+  "balades": {
+   "resume": "Le domaine est à Biberegg, près de Rothenthurm, à 7 minutes à pied de la halte de train Biberegg : pratique depuis Zurich, Zoug ou Lucerne. Parking gratuit et plusieurs restaurants.",
+   "paysage": "Les paysages de haut-marais de Rothenthurm et des pistes au relief naturel.",
+   "liste": [
+    {
+     "nom": "Finnenloipe de Rothenthurm",
+     "texte": "Ski de fond classique et skating, boucles de 7 à 20 km, départ près de la Tour rouge et de la gare."
+    },
+    {
+     "nom": "Boucle éclairée",
+     "texte": "Environ 3 km éclairés en soirée les jours ouvrables."
+    },
+    {
+     "nom": "Promenades et raquettes",
+     "texte": "Randonnée hivernale et raquettes sont possibles autour du domaine."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une piste de luge est annoncée au domaine."
+    }
+   ]
+  }
+ },
+ "Schia": {
+  "titre": "À Schia au pied des pistes, ou au bourg de Tizzano",
+  "intro": "Deux ambiances sur la même montagne parmesane.",
+  "villages": [
+   {
+    "nom": "Schia",
+    "alt": "",
+    "texte": "La station au pied du Monte Caio, point de départ des remontées et des sorties en raquettes.",
+    "pour": "Skieurs, familles, randonneurs",
+    "pistes": "Au pied du domaine",
+    "cadre": "Hêtraie, clairières et sapins",
+    "services": "Résidence Normena, camping, refuge de Schia, chalets-restaurants, location (Doriano Sport)"
+   },
+   {
+    "nom": "Tizzano Val Parma",
+    "alt": "814 m",
+    "texte": "Le chef-lieu, sur le versant nord du Monte Rotondo, autour d'une colline surmontée des ruines d'un château.",
+    "pour": "Ceux qui préfèrent un vrai village",
+    "cadre": "Moyenne vallée de la Parma",
+    "services": "Hébergements en B&B, auberges et agritourismes dans la commune"
+   }
+  ],
+  "balades": {
+   "resume": "Pour dormir près de la neige, visez Schia même. Pour 2026/27, l'enneigement du champ-école a démarré début décembre et les remontées ouvriront dès que la neige le permettra.",
+   "paysage": "L'Apennin parmesan autour du Monte Caio : hêtraie, pâturages, grands sapins et panoramas depuis la crête.",
+   "liste": [
+    {
+     "nom": "Raquettes jusqu'à la crête du Caio",
+     "texte": "Depuis la place de Schia, à travers la hêtraie et les clairières."
+    },
+    {
+     "nom": "Sorties guidées",
+     "texte": "Des randonnées en raquettes accompagnées sont organisées avec le Parco dei Cento Laghi, certaines en soirée."
+    },
+    {
+     "nom": "Sommet du Monte Caio",
+     "texte": "Une belle sortie panoramique, retour entre pâturages et sapins."
+    },
+    {
+     "nom": "Pause à table",
+     "texte": "Dîner ou déjeuner montagnard au refuge ou en chalet après la balade."
+    }
+   ]
+  }
  }
 }
