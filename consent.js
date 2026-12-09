@@ -95,3 +95,14 @@
     }
   }
 })();
+
+/* Typographie : pas de dernier mot (ou « cm) ») seul sur sa ligne, titres équilibrés — sur toutes les pages qui chargent ce fichier. */
+(function () {
+  try {
+    if (document.getElementById("sf-typo")) return;
+    var s = document.createElement("style");
+    s.id = "sf-typo";
+    s.textContent = "html{text-wrap:pretty}h1,h2,h3,h4,.section-title,.hero-content h1{text-wrap:balance}";
+    document.head.appendChild(s);
+  } catch (e) {}
+})();
