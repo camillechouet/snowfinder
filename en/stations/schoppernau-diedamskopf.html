@@ -974,7 +974,8 @@ function toggleReadMore(id, btn){
     var now=Math.round(v[0]), mean=Math.round(v[1]), q1=Math.round(v[2]), q3=Math.round(v[3]);
     var hn=Math.max(3,Math.round(now/maxAll*80)), hm=Math.max(3,Math.round(mean/maxAll*80));
     var verdict, color;
-    if(mean<10){ verdict='Little snow for this date at this altitude (average '+mean+' cm)'; color='#5a6b7b'; }
+    if(now<1&&mean>=3){ verdict='No natural snow at this altitude today (average '+mean+' cm for this date)'; color='#5a6b7b'; }
+    else if(mean<10){ verdict='Little snow for this date at this altitude (average '+mean+' cm)'; color='#5a6b7b'; }
     else{
       var pct=Math.round(now/mean*100);
       if(now>q3){ verdict='Above normal'; color='#2ea84e'; }
