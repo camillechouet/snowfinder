@@ -13,13 +13,29 @@
     },
     "Alpes du Nord_2026-W51": {
       "massif": "Alpes du Nord",
-      "target_date": "2026-12-15",
-      "top_station": "Val Thorens",
-      "snow_cm": 66,
+      "target_date": "2026-12-19",
+      "top_station": "Les Arcs",
+      "snow_cm": 81,
       "stages_sent": [
         "j10",
         "j7"
       ]
+    },
+    "Alpes du Sud_2026-W51": {
+      "massif": "Alpes du Sud",
+      "target_date": "2026-12-19",
+      "top_station": "Serre Chevalier",
+      "snow_cm": 28,
+      "stages_sent": [
+        "j10"
+      ]
+    },
+    "Jura_2026-W51": {
+      "massif": "Jura",
+      "target_date": "2026-12-20",
+      "top_station": "Les Rousses",
+      "snow_cm": 28,
+      "stages_sent": []
     }
   }
 }
