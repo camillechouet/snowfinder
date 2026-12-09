@@ -3859,8 +3859,8 @@ def render_page(s):
             </div>
             <div class="icon-stat-tile">
               <span class="icon-stat-ico">💶</span>
-              <div class="icon-stat-val">{fmt_eur(s['forfait'])}€</div>
-              <div class="icon-stat-lbl">Forfait / jour *</div>
+              <div class="icon-stat-val">{'Fermée' if s.get('ferme') else fmt_eur(s['forfait']) + '€'}</div>
+              <div class="icon-stat-lbl">{'Remontées à l’arrêt' if s.get('ferme') else 'Forfait / jour *'}</div>
             </div>
           </div>
 '''
@@ -3919,8 +3919,8 @@ def render_page(s):
             </div>
             <div class="icon-stat-tile">
               <span class="icon-stat-ico">💶</span>
-              <div class="icon-stat-val">{fmt_eur(s['forfait'])}€</div>
-              <div class="icon-stat-lbl">Forfait / jour *</div>
+              <div class="icon-stat-val">{'Fermée' if s.get('ferme') else fmt_eur(s['forfait']) + '€'}</div>
+              <div class="icon-stat-lbl">{'Remontées à l’arrêt' if s.get('ferme') else 'Forfait / jour *'}</div>
             </div>
           </div>
 '''
@@ -3941,13 +3941,13 @@ def render_page(s):
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
   <title>{s['name']}{'' if pays_code(s) == 'FR' else ' (' + PAYS_NOM.get(pays_code(s), '') + ')'} — Station de ski : pistes, enneigement, hébergements | SnowFinder</title>
-  <meta name="description" content="{s['name']} : {km_meta_txt}, altitude {display_alt_min}-{display_alt_max}m, forfait {fmt_eur(s['forfait'])}€/jour. {s.get('desc','')[:100]}">
+  <meta name="description" content="{(s['name'] + ' : ' + s.get('desc','')[:150]) if s.get('ferme') else (s['name'] + ' : ' + km_meta_txt + ', altitude ' + str(display_alt_min) + '-' + str(display_alt_max) + 'm, forfait ' + fmt_eur(s['forfait']) + '€/jour. ' + s.get('desc','')[:100])}">
   <link rel="canonical" href="{canonical}">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SnowFinder">
   <meta property="og:url" content="{canonical}">
   <meta property="og:title" content="{s['name']}{'' if pays_code(s) == 'FR' else ' (' + PAYS_NOM.get(pays_code(s), '') + ')'} — Station de ski | SnowFinder">
-  <meta property="og:description" content="{km_og_txt} · {display_alt_max}m · {fmt_eur(s['forfait'])}€/j · {s['massif']}">
+  <meta property="og:description" content="{(s.get('desc','')[:150]) if s.get('ferme') else (str(km_og_txt) + ' · ' + str(display_alt_max) + 'm · ' + fmt_eur(s['forfait']) + '€/j · ' + s['massif'])}">
   <meta property="og:image" content="{photo}">
   <meta property="og:locale" content="fr_FR">
   <meta name="twitter:card" content="summary_large_image">
@@ -4598,7 +4598,7 @@ def render_page(s):
   </div>
   <div class="hero-overlay"></div>
   <button class="hero-close" onclick="closeStation()" title="Retour" aria-label="Retour">✕</button>
-  <div class="hero-score">{s['score']:.1f} ⭐</div>
+  {'' if s.get('ferme') else '<div class="hero-score">' + format(s['score'], '.1f') + ' ⭐</div>'}
   <button class="fav-star" id="favBtn" onclick="toggleFav()" title="Ajouter aux favoris">☆</button>
   <button class="compare-star" id="compareBtn" onclick="toggleCompare()" title="Ajouter au comparateur">⚖️</button>
 {carousel_nav_html}
@@ -4954,7 +4954,7 @@ function closeStation(){{
         <div class="section">
           <div class="section-title">Informations pratiques</div>
           <p style="font-size:.83rem;line-height:1.65;color:var(--text-mid)">
-            {INFOS_INTRO_OVERRIDE.get(s['name']) or (f"<strong>{s['name']}</strong> est une station de ski du massif <strong>{s['massif']}</strong>, {_region_pre} <strong>{_region_nom}</strong>.")} {infos_domaine_txt} {FORFAIT_LABEL.get(s['name'],'Forfait journée')} <strong>{fmt_eur(s['forfait'])}€</strong> par adulte.{INFOS_PRATIQUES_EXTRA.get(s['name'], '')}
+            {INFOS_INTRO_OVERRIDE.get(s['name']) or (f"<strong>{s['name']}</strong> est une station de ski du massif <strong>{s['massif']}</strong>, {_region_pre} <strong>{_region_nom}</strong>.")} {infos_domaine_txt} {'' if s.get('ferme') else FORFAIT_LABEL.get(s['name'],'Forfait journée') + ' <strong>' + fmt_eur(s['forfait']) + '€</strong> par adulte.'}{INFOS_PRATIQUES_EXTRA.get(s['name'], '')}
           </p>
           <p style="font-size:.72rem;line-height:1.5;color:var(--text-soft);margin-top:.5rem">
             * Prix par adulte pour 1 journée, tarif public haute saison. Des tarifs réduits
