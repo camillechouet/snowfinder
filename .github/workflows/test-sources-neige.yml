@@ -1,0 +1,28 @@
+name: Test sources neige (temporaire)
+
+# Test ponctuel : vérifie quelles sources de « neige moyenne » sont utilisables.
+# Ne modifie rien sur le site. À supprimer une fois la source choisie.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Lancer le test
+        run: python3 -u _scripts/test_sources_neige.py
