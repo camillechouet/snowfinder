@@ -960,7 +960,7 @@ function toggleReadMore(id, btn){
   function esc(t){ return String(t).replace(/[&<>]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]; }); }
   function interp(b,alt){
     var ks=Object.keys(b).map(Number).sort(function(x,y){return x-y;});
-    if(!ks.length||alt<ks[0]-1) return null;
+    if(!ks.length||alt<ks[0]-1||alt>ks[ks.length-1]+300) return null;
     if(alt>=ks[ks.length-1]) return b[ks[ks.length-1]].slice();
     for(var i=0;i<ks.length-1;i++){
       if(alt>=ks[i]&&alt<=ks[i+1]){
@@ -1279,31 +1279,7 @@ function closeStation(){
 </div>
 </div></div>
 </div>
-<div class="section">
-<div class="section-title">Best time to ski</div>
-<div style="display:flex;gap:4px;margin-top:4px">
-<div style="text-align:center;flex:1">
-<div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">December</div>
-<div style="font-size:.7rem">⭐⭐⭐</div>
-</div>
-<div style="text-align:center;flex:1">
-<div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">January</div>
-<div style="font-size:.7rem">⭐⭐⭐⭐⭐</div>
-</div>
-<div style="text-align:center;flex:1">
-<div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">February</div>
-<div style="font-size:.7rem">⭐⭐⭐⭐⭐</div>
-</div>
-<div style="text-align:center;flex:1">
-<div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">March</div>
-<div style="font-size:.7rem">⭐⭐⭐⭐</div>
-</div>
-<div style="text-align:center;flex:1">
-<div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">April</div>
-<div style="font-size:.7rem">⭐⭐⭐</div>
-</div></div>
-<p style="font-size:.73rem;color:var(--text-light);margin-top:10px">Based on the resort's altitude and historical snow reliability</p>
-</div>
+<div class="section"><div class="section-title">Average natural snow, month by month</div><div style="display:flex;gap:4px;margin-top:6px"><div style="text-align:center;flex:1"><div style="font-size:.7rem;font-weight:600;color:#1a5a8a;margin-bottom:3px">44</div><div style="height:72px;display:flex;align-items:flex-end;justify-content:center"><div style="width:70%;max-width:34px;height:27px;background:#a9c3dc;border-radius:4px 4px 0 0"></div></div><div style="font-size:.64rem;font-weight:700;color:var(--text-light);margin-top:4px">Nov.</div></div><div style="text-align:center;flex:1"><div style="font-size:.7rem;font-weight:600;color:#1a5a8a;margin-bottom:3px">71</div><div style="height:72px;display:flex;align-items:flex-end;justify-content:center"><div style="width:70%;max-width:34px;height:43px;background:#a9c3dc;border-radius:4px 4px 0 0"></div></div><div style="font-size:.64rem;font-weight:700;color:var(--text-light);margin-top:4px">Dec.</div></div><div style="text-align:center;flex:1"><div style="font-size:.7rem;font-weight:600;color:#1a5a8a;margin-bottom:3px">91</div><div style="height:72px;display:flex;align-items:flex-end;justify-content:center"><div style="width:70%;max-width:34px;height:55px;background:#a9c3dc;border-radius:4px 4px 0 0"></div></div><div style="font-size:.64rem;font-weight:700;color:var(--text-light);margin-top:4px">Jan.</div></div><div style="text-align:center;flex:1"><div style="font-size:.7rem;font-weight:600;color:#1a5a8a;margin-bottom:3px">103</div><div style="height:72px;display:flex;align-items:flex-end;justify-content:center"><div style="width:70%;max-width:34px;height:63px;background:#a9c3dc;border-radius:4px 4px 0 0"></div></div><div style="font-size:.64rem;font-weight:700;color:var(--text-light);margin-top:4px">Feb.</div></div><div style="text-align:center;flex:1"><div style="font-size:.7rem;font-weight:600;color:#1a5a8a;margin-bottom:3px">114</div><div style="height:72px;display:flex;align-items:flex-end;justify-content:center"><div style="width:70%;max-width:34px;height:69px;background:#a9c3dc;border-radius:4px 4px 0 0"></div></div><div style="font-size:.64rem;font-weight:700;color:var(--text-light);margin-top:4px">Mar</div></div><div style="text-align:center;flex:1"><div style="font-size:.7rem;font-weight:800;color:#1a5a8a;margin-bottom:3px">115</div><div style="height:72px;display:flex;align-items:flex-end;justify-content:center"><div style="width:70%;max-width:34px;height:70px;background:#1a5a8a;border-radius:4px 4px 0 0"></div></div><div style="font-size:.64rem;font-weight:700;color:var(--text-light);margin-top:4px">Apr.</div></div><div style="text-align:center;flex:1"><div style="font-size:.7rem;font-weight:600;color:#1a5a8a;margin-bottom:3px">93</div><div style="height:72px;display:flex;align-items:flex-end;justify-content:center"><div style="width:70%;max-width:34px;height:57px;background:#a9c3dc;border-radius:4px 4px 0 0"></div></div><div style="font-size:.64rem;font-weight:700;color:var(--text-light);margin-top:4px">May</div></div></div><p style="font-size:.73rem;color:var(--text-light);margin-top:10px;line-height:1.5">Average snow depth (cm) at 2,830 m altitude, simulated by Météo-France for the Queyras massif, average 1991-2025. Natural snow on flat ground, excluding artificial snow and grooming: this is not a resort measurement.</p></div>
 <div class="section" style="margin-bottom:0;border-left:4px solid var(--blue-mid);background:linear-gradient(135deg,var(--white) 0%,var(--blue-light) 100%);--rm-bg:var(--blue-light)">
 <div class="section-title" style="color:var(--blue-dark)">📋 Saint-Véran at a glance</div>
 <div class="readmore-wrap" id="rm-avis">
@@ -1387,20 +1363,6 @@ function closeStation(){
 <div id="nivoReleve"></div>
 <p id="nivoNote" style="font-size:.66rem;color:var(--text-light);margin-top:10px;line-height:1.5"></p>
 </div>
-<!-- Village vs Sommet : informatif, pas de faux chiffres -->
-<div style="background:white;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px">
-<div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:12px">📍 Village (1,740 m) vs Summit (2,830 m)</div>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-<div style="padding:12px;background:#f8f9ff;border-radius:10px">
-<div style="font-size:.72rem;font-weight:700;color:var(--text);margin-bottom:6px">🏘 In the village</div>
-<div style="font-size:.8rem;color:var(--text-mid);line-height:1.5">Good snow cover from January to March on average.</div>
-</div>
-<div style="padding:12px;background:#e8f3fb;border-radius:10px">
-<div style="font-size:.72rem;font-weight:700;color:#1a5a8a;margin-bottom:6px">⛰ At the summit</div>
-<div style="font-size:.8rem;color:var(--text-mid);line-height:1.5">Good-quality snow from December to April.</div>
-</div>
-</div>
-</div>
 <!-- Chutes de neige prévues -->
 <div style="background:white;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px">
 <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">🌨 Snowfall forecast — next 5 days (indicative)</div>
@@ -1409,21 +1371,13 @@ function closeStation(){
 </div>
 <div id="snowForecastLabels" style="display:flex;gap:8px;margin-top:6px"></div>
 </div>
-<!-- Analyse fiabilité -->
+<!-- Altitudes (faits) + conseil général -->
 <div style="background:linear-gradient(135deg,#f8f5f0,#f0e8da);border:1px solid var(--wood-pale);border-radius:12px;padding:16px">
-<div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">📊 Snow reliability</div>
+<div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">📊 Altitude &amp; snow</div>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
 <div>
-<div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Best time to go</div>
-<div style="font-size:.85rem;font-weight:700;color:var(--text)">Jan → Mar ✓</div>
-</div>
-<div>
-<div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Overall reliability</div>
-<div style="font-size:.85rem;font-weight:700;color:#2ea84e">Excellent ●●●</div>
-</div>
-<div>
 <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Base altitude</div>
-<div style="font-size:.85rem;font-weight:700;color:var(--text)">1,740 m ✓</div>
+<div style="font-size:.85rem;font-weight:700;color:var(--text)">1,740 m</div>
 </div>
 <div>
 <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Summit altitude</div>

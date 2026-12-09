@@ -960,7 +960,7 @@ function toggleReadMore(id, btn){
   function esc(t){ return String(t).replace(/[&<>]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]; }); }
   function interp(b,alt){
     var ks=Object.keys(b).map(Number).sort(function(x,y){return x-y;});
-    if(!ks.length||alt<ks[0]-1) return null;
+    if(!ks.length||alt<ks[0]-1||alt>ks[ks.length-1]+300) return null;
     if(alt>=ks[ks.length-1]) return b[ks[ks.length-1]].slice();
     for(var i=0;i<ks.length-1;i++){
       if(alt>=ks[i]&&alt<=ks[i+1]){
@@ -1251,31 +1251,7 @@ function closeStation(){
 </div>
 </div></div>
 </div>
-<div class="section">
-<div class="section-title">Best time to ski</div>
-<div style="display:flex;gap:4px;margin-top:4px">
-<div style="text-align:center;flex:1">
-<div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">December</div>
-<div style="font-size:.7rem">⭐⭐</div>
-</div>
-<div style="text-align:center;flex:1">
-<div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">January</div>
-<div style="font-size:.7rem">⭐⭐⭐⭐⭐</div>
-</div>
-<div style="text-align:center;flex:1">
-<div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">February</div>
-<div style="font-size:.7rem">⭐⭐⭐⭐⭐</div>
-</div>
-<div style="text-align:center;flex:1">
-<div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">March</div>
-<div style="font-size:.7rem">⭐⭐⭐⭐</div>
-</div>
-<div style="text-align:center;flex:1">
-<div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">April</div>
-<div style="font-size:.7rem">⭐⭐</div>
-</div></div>
-<p style="font-size:.73rem;color:var(--text-light);margin-top:10px">Based on the resort's altitude and historical snow reliability</p>
-</div>
+<div class="section"><div class="section-title">When to ski?</div><p style="font-size:.85rem;line-height:1.6;color:var(--text-mid);margin-top:4px">As a general rule, the heart of winter (January to March) is the most reliable period for snow cover. We have no reliable snow source for this resort: check the official bulletin before you set off.</p></div>
 <div class="section" style="margin-bottom:0;border-left:4px solid var(--blue-mid);background:linear-gradient(135deg,var(--white) 0%,var(--blue-light) 100%);--rm-bg:var(--blue-light)">
 <div class="section-title" style="color:var(--blue-dark)">📋 Ax-3-Domaines at a glance</div>
 <div class="readmore-wrap" id="rm-avis">
@@ -1386,20 +1362,6 @@ function closeStation(){
 <div id="nivoReleve"></div>
 <p id="nivoNote" style="font-size:.66rem;color:var(--text-light);margin-top:10px;line-height:1.5"></p>
 </div>
-<!-- Village vs Sommet : informatif, pas de faux chiffres -->
-<div style="background:white;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px">
-<div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:12px">📍 Village (1,400 m) vs Summit (2,400 m)</div>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-<div style="padding:12px;background:#f8f9ff;border-radius:10px">
-<div style="font-size:.72rem;font-weight:700;color:var(--text);margin-bottom:6px">🏘 In the village</div>
-<div style="font-size:.8rem;color:var(--text-mid);line-height:1.5">Good snow cover from January to March on average.</div>
-</div>
-<div style="padding:12px;background:#e8f3fb;border-radius:10px">
-<div style="font-size:.72rem;font-weight:700;color:#1a5a8a;margin-bottom:6px">⛰ At the summit</div>
-<div style="font-size:.8rem;color:var(--text-mid);line-height:1.5">Good snow from January to March.</div>
-</div>
-</div>
-</div>
 <!-- Chutes de neige prévues -->
 <div style="background:white;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px">
 <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">🌨 Snowfall forecast — next 5 days (indicative)</div>
@@ -1408,21 +1370,13 @@ function closeStation(){
 </div>
 <div id="snowForecastLabels" style="display:flex;gap:8px;margin-top:6px"></div>
 </div>
-<!-- Analyse fiabilité -->
+<!-- Altitudes (faits) + conseil général -->
 <div style="background:linear-gradient(135deg,#f8f5f0,#f0e8da);border:1px solid var(--wood-pale);border-radius:12px;padding:16px">
-<div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">📊 Snow reliability</div>
+<div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">📊 Altitude &amp; snow</div>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
 <div>
-<div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Best time to go</div>
-<div style="font-size:.85rem;font-weight:700;color:var(--text)">Jan → Feb ✓</div>
-</div>
-<div>
-<div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Overall reliability</div>
-<div style="font-size:.85rem;font-weight:700;color:#f0a500">Good ●●○</div>
-</div>
-<div>
 <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Base altitude</div>
-<div style="font-size:.85rem;font-weight:700;color:var(--text)">1,400 m ⚠️</div>
+<div style="font-size:.85rem;font-weight:700;color:var(--text)">1,400 m</div>
 </div>
 <div>
 <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Summit altitude</div>
