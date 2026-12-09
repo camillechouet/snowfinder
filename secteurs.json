@@ -26808,5 +26808,244 @@
     }
    ]
   }
+ },
+ "L'Orient": {
+  "balades": {
+   "resume": "Le téléski est au village même (rue Centrale), avec parking gratuit et buvette. Loger sur place ou ailleurs dans la Vallée de Joux permet de profiter aussi des soirées de ski éclairées.",
+   "paysage": "La Vallée de Joux, ses forêts et ses pentes douces aux airs de Grand Nord.",
+   "liste": [
+    {
+     "nom": "Soirée ski et fondue",
+     "texte": "La piste et le railpark sont éclairés certains soirs d'hiver, quand la neige le permet ; fondue à la buvette en bas des pistes."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Plusieurs dizaines de kilomètres de sentiers balisés dans la vallée."
+    },
+    {
+     "nom": "Randonnée hivernale",
+     "texte": "Des chemins d'hiver balisés."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Plus de 200 km de pistes annoncés dans la vallée."
+    },
+    {
+     "nom": "Piscine du Sentier",
+     "texte": "Au centre sportif du Sentier ; entrée offerte le jour même avec un forfait de ski journée."
+    }
+   ]
+  }
+ },
+ "Schilt (Mollis)": {
+  "titre": "Dormir sur la piste ou en bas à Mollis",
+  "intro": "Le domaine est perché au-dessus de la vallée de Glaris, à environ une heure de Zurich.",
+  "villages": [
+   {
+    "nom": "Mullern – Fronalp",
+    "alt": "",
+    "texte": "Là-haut, des hébergements au bord de la piste : le Naturfreundehaus Fronalp et le chalet de groupe Kännelalp.",
+    "pour": "Familles, groupes, amateurs de calme",
+    "pistes": "Directement sur la piste",
+    "soleil": "Terrasse ensoleillée au Naturfreundehaus",
+    "cadre": "Alpages face aux montagnes glaronaises",
+    "services": "Restaurants Naturfreundehaus et Wettertannä",
+    "acces": "Route de montagne depuis Mollis, ou bus ski depuis la gare de Näfels-Mollis (sur réservation)"
+   },
+   {
+    "nom": "Mollis",
+    "alt": "",
+    "texte": "Le village de vallée, à l'entrée du pays de Glaris.",
+    "pour": "Ceux qui veulent un village et le train",
+    "cadre": "Fond de vallée",
+    "acces": "Gare de Näfels-Mollis, directe depuis Zurich"
+   }
+  ],
+  "balades": {
+   "resume": "Pour un séjour au calme, dormez à la Fronalp : on est dehors dès le réveil. Le domaine fonctionne à la neige naturelle ; vérifiez les jours d'ouverture avant de venir.",
+   "paysage": "Le massif du Schilt et du Fronalpstock, dans la région du patrimoine mondial Sardona, avec une large vue sur les Alpes glaronaises.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Mullern – Fronalp – Schilt est un secteur apprécié des randonneurs à raquettes."
+    },
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Des promenades d'hiver autour de la Fronalp."
+    },
+    {
+     "nom": "Terrasse de la Fronalp",
+     "texte": "Pour profiter du soleil et du panorama sans skier."
+    },
+    {
+     "nom": "Ski de randonnée",
+     "texte": "Un terrain réputé pour les peaux de phoque."
+    }
+   ]
+  }
+ },
+ "Wurmberg (Braunlage)": {
+  "balades": {
+   "resume": "On loge à Braunlage, station climatique avec commerces, restaurants et cafés ; certains hébergements sont face au téléphérique, et un appartement se trouve même dans la gare de départ.",
+   "paysage": "Le Wurmberg, plus haute montagne de Basse-Saxe, au milieu des forêts du Harz, avec vue sur Braunlage et le Brocken.",
+   "liste": [
+    {
+     "nom": "Téléphérique du Wurmberg",
+     "texte": "La montée panoramique, accessible aux piétons."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une longue piste d'environ 1,5 km depuis la station intermédiaire (Rodelhaus)."
+    },
+    {
+     "nom": "Winterwandern",
+     "texte": "Promenades dans les forêts enneigées autour de Braunlage."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Possible dans les environs."
+    },
+    {
+     "nom": "Dans la ville",
+     "texte": "Patinoire, parc thermal et marché d'hiver."
+    }
+   ]
+  }
+ },
+ "Rathvel": {
+  "balades": {
+   "resume": "Le domaine est à quelques minutes de Châtel-Saint-Denis, voisin des Paccots : on loge dans l'un ou l'autre. Location de ski, raquettes et luges chez Sport'Yves aux Paccots.",
+   "paysage": "Les Préalpes fribourgeoises, à environ un quart d'heure de Vevey.",
+   "liste": [
+    {
+     "nom": "Parcours raquettes de Rathvel",
+     "texte": "Un itinéraire balisé d'environ 8 km."
+    },
+    {
+     "nom": "Autres boucles raquettes",
+     "texte": "Mont-Chesau et Les Vuipays, dans le secteur des Paccots."
+    },
+    {
+     "nom": "Balade Les Rosalys – Les Joncs",
+     "texte": "Une petite randonnée d'hiver d'environ 2 km."
+    },
+    {
+     "nom": "Pistes de luge",
+     "texte": "Au Lac des Joncs et aux Vérollys."
+    }
+   ]
+  }
+ },
+ "Rossberg": {
+  "balades": {
+   "resume": "Un vrai bon plan pour dormir au pied des pistes : le Gasthaus Rossberg (chambres et dortoir) est près du téléski ; appartements de vacances et hébergements de groupe complètent l'offre. Oberwil est à environ 6 km.",
+   "paysage": "Un coin tranquille et lisible du Simmental, face au Niderhorn.",
+   "liste": [
+    {
+     "nom": "Chemin d'hiver",
+     "texte": "Une promenade facile d'environ 1,5 km."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Un trail depuis le parking ; location au Gasthaus Rossberg."
+    },
+    {
+     "nom": "Snowtubing et luge",
+     "texte": "Une piste de bouées gratuite pour les enfants et une piste de luge."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Une boucle d'environ 5 km, en partie éclairée."
+    },
+    {
+     "nom": "Terrasse du Niderhornblick",
+     "texte": "Pour garder un œil sur les enfants, au bord de la piste."
+    }
+   ]
+  }
+ },
+ "Atzmännig": {
+  "balades": {
+   "resume": "On peut dormir au pied du domaine, à Goldingen : hébergements sur place, dont des « PODhouses », des igloos en bois éclairés et chauffés. Facile depuis Zurich et Rapperswil.",
+   "paysage": "Un balcon de moyenne montagne au-dessus de Goldingen, avec des restaurants d'altitude à la vue lointaine.",
+   "liste": [
+    {
+     "nom": "Luge",
+     "texte": "Une piste de 1,9 km, montée en télésiège, location sur place, selon la neige."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Deux trails balisés, et des sorties au clair de lune certains soirs."
+    },
+    {
+     "nom": "Ski et fondue en nocturne",
+     "texte": "Certains soirs quand la neige est bonne."
+    },
+    {
+     "nom": "Parc de loisirs",
+     "texte": "Rodelbahn et parc aventure peuvent ouvrir quand la neige manque."
+    },
+    {
+     "nom": "Tables d'altitude",
+     "texte": "Altschwand, Chrüzegg et la cabane Brustenegg."
+    }
+   ]
+  }
+ },
+ "Jaunpass": {
+  "balades": {
+   "resume": "On dort sur le col même (environ 1500 m), notamment en maison de groupe, ou à Boltigen en contrebas. Un bus dessert le col.",
+   "paysage": "Entre Simmental et Gruyère, un col ensoleillé face aux Gastlosen.",
+   "liste": [
+    {
+     "nom": "Boucle Jaunpass – Oberenegg",
+     "texte": "Environ 5 km et 2 heures, chemin préparé et balisé, très panoramique."
+    },
+    {
+     "nom": "Chemin d'hiver éclairé",
+     "texte": "Une jolie promenade du soir sur le col."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Plusieurs trails balisés."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "La boucle du Jaunpass, classique et skating."
+    },
+    {
+     "nom": "Glisse ludique",
+     "texte": "Patinoire naturelle et luge Pistenbock."
+    }
+   ]
+  }
+ },
+ "Springenboden": {
+  "balades": {
+   "resume": "On peut loger au cœur du domaine : appartement Gsässweid, hôtel, hébergements de groupe et cabanes au bord de la piste. En hiver, prévoyez des chaînes ou un 4x4 ; un bus sur réservation monte depuis Horboden.",
+   "paysage": "La « terrasse ensoleillée » du parc naturel du Diemtigtal, au calme au-dessus de la vallée.",
+   "liste": [
+    {
+     "nom": "Chemins d'hiver",
+     "texte": "Trois itinéraires balisés."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Un trail balisé ; location au Gasthaus Gsässweid."
+    },
+    {
+     "nom": "Paradis des enfants",
+     "texte": "Un espace de jeux sur la neige très apprécié."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Location de luges sur place."
+    },
+    {
+     "nom": "Pause gourmande",
+     "texte": "Restaurant Springenboden et Gasthaus Gsässweid."
+    }
+   ]
+  }
  }
 }
