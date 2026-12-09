@@ -26516,5 +26516,297 @@
     }
    ]
   }
+ },
+ "Marbachegg": {
+  "titre": "Dormir à Marbach ou là-haut sur la terrasse",
+  "intro": "La télécabine relie le village à la Marbachegg en une dizaine de minutes.",
+  "villages": [
+   {
+    "nom": "Marbach",
+    "alt": "",
+    "texte": "Le village au départ de la télécabine, avec ses hôtels et sa fromagerie de montagne.",
+    "pour": "Familles et séjours avec un village",
+    "cadre": "Entlebuch, dans la réserve de biosphère UNESCO",
+    "services": "Hotel Sporting, Gasthof Kreuz, fromagerie ; location à la station de départ",
+    "acces": "Car postal depuis la gare d'Escholzmatt ; parking gratuit à la télécabine"
+   },
+   {
+    "nom": "Marbachegg",
+    "alt": "environ 1480 m",
+    "texte": "La terrasse ensoleillée à l'arrivée de la télécabine, avec l'auberge de montagne.",
+    "pour": "Ceux qui veulent le panorama au réveil",
+    "pistes": "Au départ des pistes et des sentiers d'hiver",
+    "soleil": "Terrasse réputée ensoleillée",
+    "cadre": "Vue sur la Schrattenfluh, le Hohgant et les Alpes bernoises",
+    "services": "Berggasthaus Marbachegg",
+    "acces": "Télécabine depuis Marbach"
+   }
+  ],
+  "balades": {
+   "resume": "Les piétons montent aussi en télécabine pendant la saison. Certaines offres des hôtels partenaires (Marbach, Schangnau, Entlebuch, Eggiwil) incluent la montée.",
+   "paysage": "La réserve de biosphère de l'Entlebuch, connue pour ses grands paysages de marais, face à la Schrattenfluh et au Hohgant.",
+   "liste": [
+    {
+     "nom": "Marbachegg – Bumbach",
+     "texte": "Environ 5,4 km presque tout en descente, 1 h 45, côté soleil."
+    },
+    {
+     "nom": "Petite boucle du sommet",
+     "texte": "Marbachegg – Grenzstein – Marbachegg, 2 km."
+    },
+    {
+     "nom": "Marbachegg – Marbach",
+     "texte": "Un chemin d'hiver d'environ 7 km jusqu'au village."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Plusieurs itinéraires balisés ; location à la station de départ."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Descente à luge vers Marbach ; luges et lampes frontales en location en bas (renseignez-vous sur les jours)."
+    }
+   ]
+  }
+ },
+ "Monte Catria": {
+  "titre": "En altitude à 1400 m, ou en bas à Frontone",
+  "intro": "La télécabine fermée part de Caprile di Frontone et monte à 1400 m.",
+  "villages": [
+   {
+    "nom": "Cotaline 1400",
+    "alt": "1400 m",
+    "texte": "Près de l'arrivée de la télécabine, un refuge avec bar, restaurant, chambres et solarium.",
+    "pour": "Ceux qui veulent se réveiller sur la neige",
+    "pistes": "Au cœur du domaine",
+    "soleil": "Grand solarium",
+    "cadre": "Montagne du Catria",
+    "services": "Baita del Catria 1400, location, Kinderland",
+    "acces": "Télécabine ; les routes d'altitude peuvent être fermées l'hiver"
+   },
+   {
+    "nom": "Frontone et Caprile",
+    "alt": "",
+    "texte": "En bas, au pied de la télécabine (Caprile est la plus proche).",
+    "pour": "Séjours au village et visites",
+    "cadre": "Arrière-pays des Marches",
+    "services": "B&B et restaurants à Frontone et dans les communes voisines",
+    "acces": "Caprile à environ 1 km du domaine, Frontone à environ 5 km"
+   }
+  ],
+  "balades": {
+   "resume": "La télécabine permet de monter profiter de la neige et du soleil sans skier. Les ouvertures dépendent de la neige : tous les jours quand il y en a, sinon surtout le week-end.",
+   "paysage": "La plus haute montagne de la province de Pesaro, entre Adriatique et Apennin.",
+   "liste": [
+    {
+     "nom": "Montée en télécabine",
+     "texte": "Une cabine fermée de 500 à 1400 m."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sorties sur la neige, avec location de raquettes."
+    },
+    {
+     "nom": "Kinderland",
+     "texte": "Un parc de jeux sur la neige pour les enfants à 1400 m."
+    },
+    {
+     "nom": "Pause en refuge",
+     "texte": "Plats typiques et boissons chaudes à la Baita."
+    }
+   ]
+  }
+ },
+ "Bumbach": {
+  "balades": {
+   "resume": "On loge à Schangnau, Bumbach ou Kemmeriboden : hôtel, appartements de vacances ou camping au bord de l'Emme. Le car postal vient de la gare d'Escholzmatt.",
+   "paysage": "Entre l'Emme et le Hohgant, la « couronne » de l'Emmental : alpages bordés de forêts.",
+   "liste": [
+    {
+     "nom": "Chemins de randonnée hivernale",
+     "texte": "Plusieurs itinéraires balisés."
+    },
+    {
+     "nom": "Bumbach – Kemmeriboden",
+     "texte": "Environ 4,2 km le long de la vallée."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Une boucle d'environ 10 km le long de l'Emme, classique et skating."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des trails balisés, avec sorties à la pleine lune certains soirs d'hiver."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Une piste de luge préparée près du téléski enfants."
+    },
+    {
+     "nom": "Meringues du Kemmeriboden",
+     "texte": "La halte gourmande réputée du bout de la vallée."
+    }
+   ]
+  }
+ },
+ "Monte Carpegna": {
+  "balades": {
+   "resume": "À savoir avant de réserver : le télésiège est à l'arrêt depuis 2022 et aucune date de remise en service n'est annoncée. La montagne se vit surtout en luge, raquettes et balades ; vérifiez ce qui sera ouvert.",
+   "paysage": "L'Eremo de la Madonna del Faggio, dans le parc du Sasso Simone et Simoncello, à une quarantaine de kilomètres de Rimini.",
+   "liste": [
+    {
+     "nom": "Raquettes",
+     "texte": "Des sorties sur la neige restent possibles même sans remontées."
+    },
+    {
+     "nom": "Eremo de la Madonna del Faggio",
+     "texte": "Le sanctuaire au bord du domaine."
+    },
+    {
+     "nom": "Luge et bob",
+     "texte": "Un tapis dessert une piste de bob et de luge ; ouverture selon la neige."
+    },
+    {
+     "nom": "Panorama",
+     "texte": "Large vue sur les montagnes du Montefeltro."
+    }
+   ]
+  }
+ },
+ "Les Breuleux": {
+  "balades": {
+   "resume": "Le téléski est juste au sud du village, qui a gare, commerces et appartements de vacances en bordure des pâturages : on peut tout faire à pied.",
+   "paysage": "Les pâturages boisés des Franches-Montagnes, avec des éoliennes à l'horizon ; La Chaux-de-Fonds est à une vingtaine de minutes.",
+   "liste": [
+    {
+     "nom": "Sentier raquettes",
+     "texte": "Au départ du village, à travers les pâturages boisés."
+    },
+    {
+     "nom": "Luge et télébob",
+     "texte": "Une remontée évite de tirer la luge."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Les Franches-Montagnes sont un terrain réputé."
+    },
+    {
+     "nom": "Buvette du téléski",
+     "texte": "Pour regarder les enfants skier et luger."
+    },
+    {
+     "nom": "Étang de la Gruère et Saignelégier",
+     "texte": "À découvrir dans les environs, avec piscine et patinoire au centre de loisirs de Saignelégier."
+    }
+   ]
+  }
+ },
+ "Kreuzberg (Rhön)": {
+  "balades": {
+   "resume": "Le domaine est au-dessus de Bischofsheim, avec parking au Gasthof Roth près du monastère et à Haselbach au pied du Dreitannenlift. Un bus dessert le Kreuzberg ; restaurants à Bischofsheim, au Gasthof Roth et au monastère.",
+   "paysage": "La « montagne sacrée » de la Rhön (928 m), dans la réserve de biosphère, avec son monastère et sa brasserie.",
+   "liste": [
+    {
+     "nom": "Monastère et brasserie du Kreuzberg",
+     "texte": "La halte incontournable, avec sa bière réputée."
+    },
+    {
+     "nom": "Winterwandern",
+     "texte": "Chemins d'hiver au départ du Kreuzberg vers Oberweißenbrunn, Haselbach et le Neustädter Haus."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Pente sur la prairie du monastère, sous le Gasthof Roth."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "La Kreuzbergloipe démarre au parking sous le monastère."
+    },
+    {
+     "nom": "Gemündener Hütte",
+     "texte": "Une cabane conviviale près des pistes."
+    }
+   ]
+  }
+ },
+ "Aeschiried": {
+  "titre": "Aeschi ou Aeschiried",
+  "intro": "Deux villages en balcon au-dessus du lac de Thoune.",
+  "villages": [
+   {
+    "nom": "Aeschiried",
+    "alt": "1015 m",
+    "texte": "Le hameau du haut, côté ski et ski de fond, terminus du car postal.",
+    "pour": "Skieurs et fondeurs",
+    "pistes": "Près du téléski ; départ des pistes de fond",
+    "cadre": "Porte du vallon sauvage de Suld",
+    "services": "Location de ski de fond, bar du téléski, restaurant Panorama, hôtel-restaurant Chemihütte",
+    "acces": "Car postal"
+   },
+   {
+    "nom": "Aeschi bei Spiez",
+    "alt": "862 m",
+    "texte": "Le village principal, plus animé.",
+    "pour": "Ceux qui ne skient pas et les familles",
+    "soleil": "Chemins d'hiver bien exposés",
+    "cadre": "Vue sur le lac et la pyramide du Niesen",
+    "services": "Office du tourisme, piscine couverte, restaurants",
+    "acces": "Arrêt de bus Aeschi Post"
+   }
+  ],
+  "balades": {
+   "resume": "Excellent choix pour un séjour sans skis : plus de 20 km de chemins d'hiver préparés et balisés autour d'Aeschi, avec des restaurants en route.",
+   "paysage": "Panorama sur le lac de Thoune, le Niesen et les sommets enneigés.",
+   "liste": [
+    {
+     "nom": "Aeschi – Aeschiried en boucle",
+     "texte": "Environ deux heures au départ d'Aeschi Post, vue sur le Niesen."
+    },
+    {
+     "nom": "Vallon de Suld",
+     "texte": "En hiver, on y entre à ski de fond, au calme."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Des itinéraires balisés."
+    },
+    {
+     "nom": "Fond de nuit",
+     "texte": "Une boucle éclairée à Aeschiried."
+    },
+    {
+     "nom": "Luge",
+     "texte": "La colline de luge d'Aeschi."
+    }
+   ]
+  }
+ },
+ "Pany": {
+  "balades": {
+   "resume": "Pany est un village ensoleillé au-dessus du Prättigau ; le restaurant Güggelstein, avec terrasse vitrée, touche le départ du téléski. Les hôtes de la commune reçoivent une carte d'hôte avec des avantages sur les remontées.",
+   "paysage": "Le « côté soleil » du Prättigau, avec la vue au-dessus de la mer de brouillard.",
+   "liste": [
+    {
+     "nom": "Panoramaweg Pany – St. Antönien",
+     "texte": "L'un des chemins d'hiver les plus réputés du Prättigau."
+    },
+    {
+     "nom": "Montée à Tratza",
+     "texte": "Un joli hameau d'alpage au-dessus de Pany, avec petite buvette."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Des pistes préparées et gratuites, dont Tratza – Geisswis (environ 2,2 km)."
+    },
+    {
+     "nom": "Ski de fond et raquettes",
+     "texte": "Piste de fond à Pany et trails raquettes."
+    },
+    {
+     "nom": "St. Antönien",
+     "texte": "Le village voisin, classé « village d'alpinistes »."
+    }
+   ]
+  }
  }
 }
