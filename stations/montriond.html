@@ -579,9 +579,9 @@
     .sf-bn-home-circle{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--blue-dark),var(--blue-mid));display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:0 6px 18px rgba(26,90,138,.4);border:3px solid var(--white)}
   </style>
 <!-- Google tag (gtag.js) -->
-<script src="/consent.js"></script>
-
-<!--sf-i18n--><link rel="alternate" hreflang="fr" href="https://snowfinder.fr/stations/montriond.html"><link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/stations/montriond.html"><link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/stations/montriond.html"><!--/sf-i18n--></head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S0C748Y0DX"></script>
+<script>try{if(localStorage.getItem("sf_cookie_consent")==="refused")window["ga-disable-G-S0C748Y0DX"]=true;}catch(e){}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-S0C748Y0DX");</script>
+</head>
 <body>
 <canvas id="snowCanvas"></canvas>
 <script>
@@ -1019,7 +1019,7 @@ function toggleReadMore(id, btn){
   function esc(t){ return String(t).replace(/[&<>]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]; }); }
   function interp(b,alt){
     var ks=Object.keys(b).map(Number).sort(function(x,y){return x-y;});
-    if(!ks.length||alt<ks[0]-1) return null;
+    if(!ks.length||alt<ks[0]-1||alt>ks[ks.length-1]+300) return null;
     if(alt>=ks[ks.length-1]) return b[ks[ks.length-1]].slice();
     for(var i=0;i<ks.length-1;i++){
       if(alt>=ks[i]&&alt<=ks[i+1]){
@@ -1343,31 +1343,7 @@ function closeStation(){
       </div></div>
         </div>
 
-        <div class="section">
-          <div class="section-title">Meilleure période pour skier</div>
-          <div style="display:flex;gap:4px;margin-top:4px">
-      <div style="text-align:center;flex:1">
-        <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Décembre</div>
-        <div style="font-size:.7rem">⭐⭐</div>
-      </div>
-      <div style="text-align:center;flex:1">
-        <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Janvier</div>
-        <div style="font-size:.7rem">⭐⭐⭐⭐⭐</div>
-      </div>
-      <div style="text-align:center;flex:1">
-        <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Février</div>
-        <div style="font-size:.7rem">⭐⭐⭐⭐⭐</div>
-      </div>
-      <div style="text-align:center;flex:1">
-        <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Mars</div>
-        <div style="font-size:.7rem">⭐⭐⭐⭐</div>
-      </div>
-      <div style="text-align:center;flex:1">
-        <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Avril</div>
-        <div style="font-size:.7rem">⭐⭐</div>
-      </div></div>
-          <p style="font-size:.73rem;color:var(--text-light);margin-top:10px">Basé sur l'altitude et l'enneigement historique de la station</p>
-        </div>
+        <div class="section"><div class="section-title">Neige naturelle moyenne, mois par mois</div><div style="display:flex;gap:4px;margin-top:6px"><div style="text-align:center;flex:1"><div style="font-size:.7rem;font-weight:600;color:#1a5a8a;margin-bottom:3px">39</div><div style="height:72px;display:flex;align-items:flex-end;justify-content:center"><div style="width:70%;max-width:34px;height:12px;background:#a9c3dc;border-radius:4px 4px 0 0"></div></div><div style="font-size:.64rem;font-weight:700;color:var(--text-light);margin-top:4px">nov.</div></div><div style="text-align:center;flex:1"><div style="font-size:.7rem;font-weight:600;color:#1a5a8a;margin-bottom:3px">99</div><div style="height:72px;display:flex;align-items:flex-end;justify-content:center"><div style="width:70%;max-width:34px;height:30px;background:#a9c3dc;border-radius:4px 4px 0 0"></div></div><div style="font-size:.64rem;font-weight:700;color:var(--text-light);margin-top:4px">déc.</div></div><div style="text-align:center;flex:1"><div style="font-size:.7rem;font-weight:600;color:#1a5a8a;margin-bottom:3px">154</div><div style="height:72px;display:flex;align-items:flex-end;justify-content:center"><div style="width:70%;max-width:34px;height:47px;background:#a9c3dc;border-radius:4px 4px 0 0"></div></div><div style="font-size:.64rem;font-weight:700;color:var(--text-light);margin-top:4px">janv.</div></div><div style="text-align:center;flex:1"><div style="font-size:.7rem;font-weight:600;color:#1a5a8a;margin-bottom:3px">192</div><div style="height:72px;display:flex;align-items:flex-end;justify-content:center"><div style="width:70%;max-width:34px;height:59px;background:#a9c3dc;border-radius:4px 4px 0 0"></div></div><div style="font-size:.64rem;font-weight:700;color:var(--text-light);margin-top:4px">févr.</div></div><div style="text-align:center;flex:1"><div style="font-size:.7rem;font-weight:600;color:#1a5a8a;margin-bottom:3px">219</div><div style="height:72px;display:flex;align-items:flex-end;justify-content:center"><div style="width:70%;max-width:34px;height:67px;background:#a9c3dc;border-radius:4px 4px 0 0"></div></div><div style="font-size:.64rem;font-weight:700;color:var(--text-light);margin-top:4px">mars</div></div><div style="text-align:center;flex:1"><div style="font-size:.7rem;font-weight:800;color:#1a5a8a;margin-bottom:3px">229</div><div style="height:72px;display:flex;align-items:flex-end;justify-content:center"><div style="width:70%;max-width:34px;height:70px;background:#1a5a8a;border-radius:4px 4px 0 0"></div></div><div style="font-size:.64rem;font-weight:700;color:var(--text-light);margin-top:4px">avr.</div></div><div style="text-align:center;flex:1"><div style="font-size:.7rem;font-weight:600;color:#1a5a8a;margin-bottom:3px">179</div><div style="height:72px;display:flex;align-items:flex-end;justify-content:center"><div style="width:70%;max-width:34px;height:55px;background:#a9c3dc;border-radius:4px 4px 0 0"></div></div><div style="font-size:.64rem;font-weight:700;color:var(--text-light);margin-top:4px">mai</div></div></div><p style="font-size:.73rem;color:var(--text-light);margin-top:10px;line-height:1.5">Hauteur moyenne (cm) à 2350 m d’altitude, simulée par Météo-France sur le massif Chablais, moyenne 1991-2025. Neige naturelle sur terrain plat, hors neige de culture et damage : ce n’est pas un relevé de la station.</p></div>
 
         <div class="section" style="margin-bottom:0;border-left:4px solid var(--blue-mid);background:linear-gradient(135deg,var(--white) 0%,var(--blue-light) 100%);--rm-bg:var(--blue-light)">
           <div class="section-title" style="color:var(--blue-dark)">📋 Montriond en bref</div>
@@ -1672,25 +1648,6 @@ function closeStation(){
           <p id="nivoNote" style="font-size:.66rem;color:var(--text-light);margin-top:10px;line-height:1.5"></p>
         </div>
 
-        <!-- Village vs Sommet : informatif, pas de faux chiffres -->
-        <div style="background:white;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px">
-          <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:12px">📍 Village (1049 m) vs Sommet (2350 m)</div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-            <div style="padding:12px;background:#f8f9ff;border-radius:10px">
-              <div style="font-size:.72rem;font-weight:700;color:var(--text);margin-bottom:6px">🏘 Au village</div>
-              <div style="font-size:.8rem;color:var(--text-mid);line-height:1.5">
-                Enneigement variable selon les années — vérifier avant de partir.
-              </div>
-            </div>
-            <div style="padding:12px;background:#e8f3fb;border-radius:10px">
-              <div style="font-size:.72rem;font-weight:700;color:#1a5a8a;margin-bottom:6px">⛰ Au sommet</div>
-              <div style="font-size:.8rem;color:var(--text-mid);line-height:1.5">
-                Bonne neige de janvier à mars.
-              </div>
-            </div>
-          </div>
-        </div>
-
         <!-- Chutes de neige prévues -->
         <div style="background:white;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px">
           <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">🌨 Chutes de neige prévues — 5 jours (indicatif)</div>
@@ -1700,21 +1657,13 @@ function closeStation(){
           <div id="snowForecastLabels" style="display:flex;gap:8px;margin-top:6px"></div>
         </div>
 
-        <!-- Analyse fiabilité -->
+        <!-- Altitudes (faits) + conseil général -->
         <div style="background:linear-gradient(135deg,#f8f5f0,#f0e8da);border:1px solid var(--wood-pale);border-radius:12px;padding:16px">
-          <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">📊 Fiabilité enneigement</div>
+          <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">📊 Altitude &amp; neige</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
             <div>
-              <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Meilleure période</div>
-              <div style="font-size:.85rem;font-weight:700;color:var(--text)">Jan → Fév ✓</div>
-            </div>
-            <div>
-              <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Fiabilité globale</div>
-              <div style="font-size:.85rem;font-weight:700;color:#f0a500">Bonne ●●○</div>
-            </div>
-            <div>
               <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Altitude de départ</div>
-              <div style="font-size:.85rem;font-weight:700;color:var(--text)">1049 m ⚠️</div>
+              <div style="font-size:.85rem;font-weight:700;color:var(--text)">1049 m</div>
             </div>
             <div>
               <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Altitude du sommet</div>
@@ -2014,14 +1963,12 @@ document.addEventListener('keydown', function(e){
 </script>
 
 <nav class="sf-bottomnav">
-  <a href="../actus-bons-plans.html" class="sf-bn-item" title="Actus &amp; bons plans">📰</a>
+  <a href="../recherche.html" class="sf-bn-item" title="Trouver ma station">🔍</a>
   <a href="../enneigement.html" class="sf-bn-item" title="Météo & enneigement">❄️</a>
-  <a href="../index.html" class="sf-bn-item sf-bn-home" title="Trouver ma station"><span class="sf-bn-home-circle">🔍</span></a>
+  <a href="../index.html" class="sf-bn-item sf-bn-home" title="Accueil"><span class="sf-bn-home-circle">🏡</span></a>
   <a href="../tinder.html" class="sf-bn-item" title="Tinder du ski">💕</a>
   <a href="../hebergement.html" class="sf-bn-item" title="Hébergement">🛏️</a>
 </nav>
 
-<script src="/offres.js" defer></script>
-<script src="/sf-nav-pc.js" defer></script>
-<!--sf-lang--><a class="sf-lang-switch" href="/en/stations/montriond.html" hreflang="en" lang="en" rel="alternate">🇬🇧 English</a><style>.sf-lang-switch{position:fixed;left:10px;bottom:76px;z-index:900;background:rgba(255,255,255,.94);color:#1d4f7a;border:1px solid #d6dde4;border-radius:20px;padding:6px 12px;font:600 .74rem/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.15)}.sf-lang-switch:hover{background:#fff}</style><!--/sf-lang--></body>
+</body>
 </html>
