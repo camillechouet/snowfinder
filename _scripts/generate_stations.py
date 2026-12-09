@@ -4104,6 +4104,14 @@ def render_page(s):
     }}
     .hero-dot.active{{background:white;transform:scale(1.3)}}
     .hero-dot:hover{{background:rgba(255,255,255,.75)}}
+    /* FLÈCHE PRÉCÉDENT (haut gauche) */
+    .hero-back{{
+      position:absolute;top:16px;left:16px;width:46px;height:46px;border-radius:50%;
+      background:rgba(0,0,0,.5);backdrop-filter:blur(8px);border:1.5px solid rgba(255,255,255,.4);
+      color:white;font-size:1.5rem;line-height:1;cursor:pointer;z-index:20;
+      display:flex;align-items:center;justify-content:center;transition:all .15s;box-shadow:0 4px 14px rgba(0,0,0,.25)
+    }}
+    .hero-back:hover{{background:rgba(0,0,0,.75);transform:scale(1.08)}}
     /* CROIX DE FERMETURE */
     .hero-close{{
       position:absolute;top:18px;right:18px;width:42px;height:42px;border-radius:50%;
@@ -4434,7 +4442,7 @@ def render_page(s):
 
     /* ÉTOILE FAVORIS */
     .fav-star{{
-      position:absolute;top:16px;left:16px;z-index:15;
+      position:absolute;top:16px;left:70px;z-index:15;
       background:rgba(255,255,255,.92);backdrop-filter:blur(8px);
       border:2px solid #ffd451;border-radius:50%;
       width:46px;height:46px;display:flex;align-items:center;justify-content:center;
@@ -4444,7 +4452,7 @@ def render_page(s):
     .fav-star:hover{{background:#fff7d6;border-color:#ffb900;transform:scale(1.08)}}
     .fav-star.active{{background:rgba(255,255,255,.95);border-color:#ffb900;box-shadow:0 4px 16px rgba(255,180,0,.5)}}
     .compare-star{{
-      position:absolute;top:16px;left:70px;z-index:15;
+      position:absolute;top:16px;left:124px;z-index:15;
       background:rgba(255,255,255,.92);backdrop-filter:blur(8px);
       border:2px solid #3a7db8;border-radius:50%;
       width:46px;height:46px;display:flex;align-items:center;justify-content:center;
@@ -4673,6 +4681,7 @@ def render_page(s):
 {carousel_slides_html}
   </div>
   <div class="hero-overlay"></div>
+  <button class="hero-back" onclick="closeStation()" title="Précédent" aria-label="Précédent">←</button>
   <button class="hero-close" onclick="closeStation()" title="Retour" aria-label="Retour">✕</button>
   {'' if s.get('ferme') else '<div class="hero-score">' + format(s['score'], '.1f') + ' ⭐</div>'}
   <button class="fav-star" id="favBtn" onclick="toggleFav()" title="Ajouter aux favoris">☆</button>
