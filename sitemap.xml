@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://snowfinder.fr/enneigement.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/enneigement.html"/>
@@ -2621,7 +2621,7 @@
   </url>
   <url>
     <loc>https://snowfinder.fr/en/stations/eriz.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/stations/eriz.html"/>
@@ -2927,7 +2927,7 @@
   </url>
   <url>
     <loc>https://snowfinder.fr/en/stations/gantrisch-gurnigel.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/stations/gantrisch-gurnigel.html"/>
@@ -4373,15 +4373,6 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/stations/les-arcs.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/stations/les-arcs.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/stations/les-arcs.html"/>
-  </url>
-  <url>
-    <loc>https://snowfinder.fr/en/stations/les-aretes.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/stations/les-aretes.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/stations/les-aretes.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/stations/les-aretes.html"/>
   </url>
   <url>
     <loc>https://snowfinder.fr/en/stations/les-bottieres.html</loc>
@@ -6635,7 +6626,7 @@
   </url>
   <url>
     <loc>https://snowfinder.fr/en/stations/sollegg.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/stations/sollegg.html"/>
@@ -10846,15 +10837,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/stations/les-arcs.html"/>
   </url>
   <url>
-    <loc>https://snowfinder.fr/stations/les-aretes.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/stations/les-aretes.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/stations/les-aretes.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/stations/les-aretes.html"/>
-  </url>
-  <url>
     <loc>https://snowfinder.fr/stations/les-bottieres.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -14699,7 +14681,7 @@
   </url>
   <url>
     <loc>https://snowfinder.fr/articles/meilleures-stations-ski-debutants-france.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/articles/meilleures-stations-ski-debutants-france.html"/>
@@ -14879,7 +14861,7 @@
   </url>
   <url>
     <loc>https://snowfinder.fr/articles/toutes-les-actus.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/articles/toutes-les-actus.html"/>
