@@ -737,8 +737,7 @@ function doCompare() {
   document.getElementById('sec-altitude').innerHTML =
     buildRow('Sommet', s=>s.alt_max, {higherWins:true, suffix:' m'}) +
     buildRow('Village', s=>s.alt_min, {higherWins:true, suffix:' m'}) +
-    buildRow('Dénivelé', s=>s.alt_max-s.alt_min, {higherWins:true, suffix:' m'}) +
-    buildRow('Enneigement', s=>s.snow||0, {higherWins:true, suffix:' cm'});
+    buildRow('Dénivelé', s=>s.alt_max-s.alt_min, {higherWins:true, suffix:' m'});
 
   document.getElementById('sec-prix').innerHTML =
     buildRow('Forfait/jour', s=>s.forfait, {higherWins:false, suffix:'€'}) +

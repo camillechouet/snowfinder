@@ -2179,6 +2179,43 @@ try:
 except Exception as e:
     print(f"⚠ station-massifs.json illisible ({e}) : pas de comparaison à la normale")
 
+# Normale de neige simulée (Météo-France, 1991-2025) : sert à la courbe « mois par mois » des fiches
+NIVO_CLIM, NIVO_PERIODE = {}, ''
+try:
+    with open(os.path.join(os.path.dirname(script_dir), '_data', 'nivo-clim.json'), encoding='utf-8') as _f:
+        _cc = json.load(_f)
+    NIVO_CLIM = _cc.get('m', {})
+    NIVO_PERIODE = _cc.get('periode', '')
+    print(f"✓ normale de neige chargée ({len(NIVO_CLIM)} massifs)")
+except Exception as e:
+    print(f"⚠ nivo-clim.json illisible ({e}) : pas de courbe mensuelle")
+
+_MOIS_J = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334, 365]
+
+def nivo_mensuel(code, alt):
+    """Hauteur de neige naturelle moyenne (cm) par mois (12 valeurs) à l'altitude alt, ou None."""
+    c = NIVO_CLIM.get(str(code))
+    if not c:
+        return None
+    ks = sorted(int(k) for k in c if c[k][0] and None not in c[k][0])
+    if not ks or alt < ks[0] - 1 or alt > ks[-1] + 300:
+        return None
+    if alt >= ks[-1]:
+        serie = c[str(ks[-1])][0]
+    else:
+        serie = None
+        for a, b in zip(ks, ks[1:]):
+            if a <= alt <= b:
+                w = (alt - a) / (b - a)
+                sa, sb = c[str(a)][0], c[str(b)][0]
+                serie = [x + (y - x) * w for x, y in zip(sa, sb)]
+                break
+    if not serie or len(serie) < 365:
+        return None
+    return [sum(serie[_MOIS_J[m]:_MOIS_J[m + 1]]) / (_MOIS_J[m + 1] - _MOIS_J[m]) for m in range(12)]
+
+NIVO_STATIONS_OUT = {}   # nom → [massif, altitude village, altitude sommet] : lu par la page « Enneigement »
+
 # Index par massif pour les liens internes (repli si pas de coordonnées GPS)
 by_massif = {}
 for s in DATA:
@@ -3740,12 +3777,34 @@ def render_page(s):
         </div>
       </div>''' for ico, label, desc in pour_qui)
 
-    # HTML période
-    periode_html = ''.join(f'''
-      <div style="text-align:center;flex:1">
-        <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">{mois}</div>
-        <div style="font-size:.7rem">{stars}</div>
-      </div>''' for mois, stars, col in periode)
+    # Quand skier ? Neige naturelle moyenne mois par mois (simulation Météo-France) ; sinon simple conseil général
+    _nm = STATION_MASSIFS.get(s['name'])
+    _mens = nivo_mensuel(_nm, s['alt_max']) if _nm is not None else None
+    if _mens:
+        _noms = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.']
+        _ordre = [10, 11, 0, 1, 2, 3, 4]
+        _vals = [round(_mens[m]) for m in _ordre]
+        _vmax = max(max(_vals), 1)
+        _best = _vals.index(max(_vals))
+        _cols = ''
+        for _i, _m in enumerate(_ordre):
+            _h = max(3, round(_vals[_i] / _vmax * 70))
+            _c = '#1a5a8a' if _i == _best else '#a9c3dc'
+            _w = '800' if _i == _best else '600'
+            _cols += (f'<div style="text-align:center;flex:1"><div style="font-size:.7rem;font-weight:{_w};color:#1a5a8a;margin-bottom:3px">{_vals[_i]}</div>'
+                      f'<div style="height:72px;display:flex;align-items:flex-end;justify-content:center"><div style="width:70%;max-width:34px;height:{_h}px;background:{_c};border-radius:4px 4px 0 0"></div></div>'
+                      f'<div style="font-size:.64rem;font-weight:700;color:var(--text-light);margin-top:4px">{_noms[_m]}</div></div>')
+        _mnom = MASSIF_NOMS.get(str(_nm), '')
+        periode_section = (
+            '<div class="section"><div class="section-title">Neige naturelle moyenne, mois par mois</div>'
+            f'<div style="display:flex;gap:4px;margin-top:6px">{_cols}</div>'
+            f'<p style="font-size:.73rem;color:var(--text-light);margin-top:10px;line-height:1.5">Hauteur moyenne (cm) à {s["alt_max"]} m d\u2019altitude, simulée par Météo-France sur le massif {_mnom}, moyenne {NIVO_PERIODE}. '
+            'Neige naturelle sur terrain plat, hors neige de culture et damage : ce n\u2019est pas un relevé de la station.</p></div>')
+    else:
+        periode_section = (
+            '<div class="section"><div class="section-title">Quand skier ?</div>'
+            '<p style="font-size:.85rem;line-height:1.6;color:var(--text-mid);margin-top:4px">En règle générale, le cœur de l\u2019hiver (janvier à mars) est la période la plus sûre pour l\u2019enneigement. '
+            'Nous n\u2019avons pas de source fiable de neige pour cette station : consulte le bulletin officiel avant de partir.</p></div>')
 
     # HTML profil ambiance (grandes tuiles)
     amb_tiles = ''.join(f'''
@@ -3785,6 +3844,8 @@ def render_page(s):
     nivo_massif_js = str(int(_nm)) if _nm is not None else 'null'
     nivo_nom_js = json.dumps(MASSIF_NOMS.get(str(_nm), '') if _nm is not None else '', ensure_ascii=False)
     nivo_name_js = json.dumps(s['name'], ensure_ascii=False).replace('</', '<\\/')
+    if _nm is not None:
+        NIVO_STATIONS_OUT[s['name']] = [int(_nm), int(display_alt_min), int(s['alt_max'])]
     station_name_esc = s['name'].replace("'", "\\'")
     desc_long = s.get('desc_long') or s.get('desc', '')
     schema_obj = {
@@ -4849,7 +4910,7 @@ function toggleReadMore(id, btn){{
   function esc(t){{ return String(t).replace(/[&<>]/g,function(c){{ return {{'&':'&amp;','<':'&lt;','>':'&gt;'}}[c]; }}); }}
   function interp(b,alt){{
     var ks=Object.keys(b).map(Number).sort(function(x,y){{return x-y;}});
-    if(!ks.length||alt<ks[0]-1) return null;
+    if(!ks.length||alt<ks[0]-1||alt>ks[ks.length-1]+300) return null;
     if(alt>=ks[ks.length-1]) return b[ks[ks.length-1]].slice();
     for(var i=0;i<ks.length-1;i++){{
       if(alt>=ks[i]&&alt<=ks[i+1]){{
@@ -5061,11 +5122,7 @@ function closeStation(){{
           <div style="padding-top:4px">{pour_qui_html}</div>
         </div>
 
-        <div class="section">
-          <div class="section-title">Meilleure période pour skier</div>
-          <div style="display:flex;gap:4px;margin-top:4px">{periode_html}</div>
-          <p style="font-size:.73rem;color:var(--text-light);margin-top:10px">Basé sur l'altitude et l'enneigement historique de la station</p>
-        </div>
+        {periode_section}
 
         <div class="section" style="margin-bottom:0;border-left:4px solid var(--blue-mid);background:linear-gradient(135deg,var(--white) 0%,var(--blue-light) 100%);--rm-bg:var(--blue-light)">
           <div class="section-title" style="color:var(--blue-dark)">📋 {s['name']} en bref</div>
@@ -5119,30 +5176,6 @@ function closeStation(){{
           <p id="nivoNote" style="font-size:.66rem;color:var(--text-light);margin-top:10px;line-height:1.5"></p>
         </div>
 
-        <!-- Village vs Sommet : informatif, pas de faux chiffres -->
-        <div style="background:white;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px">
-          <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:12px">📍 Village ({display_alt_min} m) vs Sommet ({s['alt_max']} m)</div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-            <div style="padding:12px;background:#f8f9ff;border-radius:10px">
-              <div style="font-size:.72rem;font-weight:700;color:var(--text);margin-bottom:6px">🏘 Au village</div>
-              <div style="font-size:.8rem;color:var(--text-mid);line-height:1.5">
-                {'Village en altitude : un atout pour la neige, sans garantie.' if display_alt_min >= 1800 else
-                 'Bonne couverture de janvier à mars en moyenne.' if display_alt_min >= 1200 else
-                 'Enneigement variable selon les années — vérifier avant de partir.'}
-              </div>
-            </div>
-            <div style="padding:12px;background:#e8f3fb;border-radius:10px">
-              <div style="font-size:.72rem;font-weight:700;color:#1a5a8a;margin-bottom:6px">⛰ Au sommet</div>
-              <div style="font-size:.8rem;color:var(--text-mid);line-height:1.5">
-                {"Glacier permanent — ouverture quasi toute l'année." if s['alt_max'] >= 3200 else
-                 'Neige de qualité de décembre à avril.' if s['alt_max'] >= 2500 else
-                 'Bonne neige de janvier à mars.' if s['alt_max'] >= 2000 else
-                 "Conditions variables selon l'hiver."}
-              </div>
-            </div>
-          </div>
-        </div>
-
         <!-- Chutes de neige prévues -->
         <div style="background:white;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px">
           <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">🌨 Chutes de neige prévues — 5 jours (indicatif)</div>
@@ -5152,21 +5185,13 @@ function closeStation(){{
           <div id="snowForecastLabels" style="display:flex;gap:8px;margin-top:6px"></div>
         </div>
 
-        <!-- Analyse fiabilité -->
+        <!-- Altitudes (faits) + conseil général -->
         <div style="background:linear-gradient(135deg,#f8f5f0,#f0e8da);border:1px solid var(--wood-pale);border-radius:12px;padding:16px">
-          <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">📊 Fiabilité enneigement</div>
+          <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">📊 Altitude &amp; neige</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
             <div>
-              <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Meilleure période</div>
-              <div style="font-size:.85rem;font-weight:700;color:var(--text)">{'Déc → Avr ✓' if s['alt_max'] >= 3000 else 'Jan → Mar ✓' if s['alt_max'] >= 2500 else 'Jan → Fév ✓' if s['alt_max'] >= 2000 else 'Jan uniquement'}</div>
-            </div>
-            <div>
-              <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Fiabilité globale</div>
-              <div style="font-size:.85rem;font-weight:700;color:{'#2ea84e' if s['alt_max'] >= 2500 else '#f0a500' if s['alt_max'] >= 2000 else '#cc2200'}">{'Excellente ●●●' if s['alt_max'] >= 2500 else 'Bonne ●●○' if s['alt_max'] >= 2000 else 'Moyenne ●○○'}</div>
-            </div>
-            <div>
               <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Altitude de départ</div>
-              <div style="font-size:.85rem;font-weight:700;color:var(--text)">{display_alt_min} m {'✓' if display_alt_min >= 1500 else '⚠️'}</div>
+              <div style="font-size:.85rem;font-weight:700;color:var(--text)">{display_alt_min} m</div>
             </div>
             <div>
               <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Altitude du sommet</div>
@@ -6995,6 +7020,15 @@ if errors:
     print("Erreurs:", errors)
 
 # Page « Nos stations partenaires » + données pour le bandeau d'accueil / la pastille de recherche
+
+# Stations couvertes par la neige simulée Météo-France, avec les altitudes affichées sur les fiches (lu par enneigement.html)
+try:
+    with open(os.path.join(root_dir, 'nivo-stations.json'), 'w', encoding='utf-8') as f:
+        json.dump({'_comment': 'Généré par generate_stations.py : nom → [massif Météo-France, altitude village, altitude sommet]', 'stations': NIVO_STATIONS_OUT}, f, ensure_ascii=False, separators=(',', ':'))
+    print(f"✓ nivo-stations.json ({len(NIVO_STATIONS_OUT)} stations)")
+except Exception as e:
+    print("Erreur nivo-stations.json :", e)
+
 try:
     with open(os.path.join(root_dir, 'partenaires.html'), 'w', encoding='utf-8') as f:
         f.write(harmonize_topbar(render_partenaires()))

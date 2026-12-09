@@ -426,6 +426,7 @@ function toggleCompareStation(id){
 <div id="favSection" style="display:none;max-width:760px;margin:0 auto 24px;padding:0 16px">
   <div style="font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">⭐ Mes stations favorites</div>
   <div id="favList" class="vignette-grid"></div>
+  <p id="favNivoNote" style="display:none;font-size:.68rem;color:var(--text-light);margin-top:10px;line-height:1.5">Neige naturelle simulée par Météo-France à l’altitude de la station et du sommet ; le pourcentage compare à la moyenne 1991-2025 à la même date. Ce n’est pas le relevé de la station.</p>
 </div>
 
 <!-- RESULT PANEL — miroir exact de l'onglet "Météo & enneigement" des fiches stations -->
@@ -454,111 +455,37 @@ function toggleCompareStation(id){
       </div>
       <p style="font-size:.75rem;color:var(--text-light);text-align:center;margin:-6px 0 14px">Source : Open-Meteo.com · Données actualisées en temps réel</p>
 
-      <!-- ENNEIGEMENT EN CE MOMENT -->
+      <!-- ENNEIGEMENT : neige naturelle simulée (Météo-France) vs normale 1991-2025 + relevé officiel de la station -->
       <div style="background:linear-gradient(135deg,#e8f3fb,#d0e7f5);border-radius:14px;padding:20px;margin-bottom:14px">
-        <div id="snowTitleVillage" style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:#3a7db8;margin-bottom:14px">❄️ Enneigement en ce moment (altitude station)</div>
-        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px">
-          <div style="background:white;border-radius:10px;padding:12px;text-align:center">
-            <div style="font-size:.62rem;font-weight:700;color:var(--text-light);text-transform:uppercase;margin-bottom:6px">Actuellement</div>
-            <div id="snowNowVal" style="font-family:'DM Serif Display',serif;font-size:2rem;color:#1a5a8a;line-height:1">—</div>
-            <div style="font-size:.68rem;color:#3a7db8;font-weight:600;margin-top:2px">cm</div>
-          </div>
-          <div style="background:white;border-radius:10px;padding:12px;text-align:center">
-            <div style="font-size:.62rem;font-weight:700;color:var(--text-light);text-transform:uppercase;margin-bottom:6px">Moy. ce mois</div>
-            <div id="snowMonthVal" style="font-family:'DM Serif Display',serif;font-size:2rem;color:#2a6090;line-height:1">—</div>
-            <div style="font-size:.68rem;color:#3a7db8;font-weight:600;margin-top:2px">cm</div>
-          </div>
-          <div style="background:white;border-radius:10px;padding:12px;text-align:center">
-            <div style="font-size:.62rem;font-weight:700;color:var(--text-light);text-transform:uppercase;margin-bottom:6px">Moy. annuelle</div>
-            <div id="snowAnnualVal" style="font-family:'DM Serif Display',serif;font-size:2rem;color:#3a7db8;line-height:1">—</div>
-            <div style="font-size:.68rem;color:#3a7db8;font-weight:600;margin-top:2px">cm</div>
-          </div>
-        </div>
-        <div id="snowCompareBar" style="display:none">
-          <div style="font-size:.65rem;color:#3a7db8;font-weight:700;margin-bottom:6px">Actuel vs moyenne du mois</div>
-          <div style="background:rgba(255,255,255,.6);border-radius:8px;height:12px;overflow:hidden;margin-bottom:4px">
-            <div id="snowBarFill" style="height:100%;background:#1a5a8a;border-radius:8px;transition:width .6s ease"></div>
-          </div>
-          <div id="snowCompareLabel" style="font-size:.68rem;color:#1a5a8a;font-weight:700"></div>
-        </div>
-        <div id="snowSrcVillage" style="font-size:.64rem;color:#3a7db8;margin-top:10px;font-style:italic"></div>
-      </div>
-
-      <!-- ENNEIGEMENT EN ALTITUDE (SOMMET) -->
-      <div style="background:linear-gradient(135deg,#dcecf9,#b9d6ee);border-radius:14px;padding:20px;margin-bottom:14px">
-        <div id="snowTitleTop" style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:#3a7db8;margin-bottom:14px">🏔 Enneigement en altitude (sommet)</div>
-        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px">
-          <div style="background:white;border-radius:10px;padding:12px;text-align:center">
-            <div style="font-size:.62rem;font-weight:700;color:var(--text-light);text-transform:uppercase;margin-bottom:6px">Actuellement</div>
-            <div id="snowNowValTop" style="font-family:'DM Serif Display',serif;font-size:2rem;color:#1a5a8a;line-height:1">—</div>
-            <div style="font-size:.68rem;color:#3a7db8;font-weight:600;margin-top:2px">cm</div>
-          </div>
-          <div style="background:white;border-radius:10px;padding:12px;text-align:center">
-            <div style="font-size:.62rem;font-weight:700;color:var(--text-light);text-transform:uppercase;margin-bottom:6px">Moy. ce mois</div>
-            <div id="snowMonthValTop" style="font-family:'DM Serif Display',serif;font-size:2rem;color:#2a6090;line-height:1">—</div>
-            <div style="font-size:.68rem;color:#3a7db8;font-weight:600;margin-top:2px">cm</div>
-          </div>
-          <div style="background:white;border-radius:10px;padding:12px;text-align:center">
-            <div style="font-size:.62rem;font-weight:700;color:var(--text-light);text-transform:uppercase;margin-bottom:6px">Moy. annuelle</div>
-            <div id="snowAnnualValTop" style="font-family:'DM Serif Display',serif;font-size:2rem;color:#3a7db8;line-height:1">—</div>
-            <div style="font-size:.68rem;color:#3a7db8;font-weight:600;margin-top:2px">cm</div>
-          </div>
-        </div>
-        <div id="snowCompareBarTop" style="display:none">
-          <div style="font-size:.65rem;color:#3a7db8;font-weight:700;margin-bottom:6px">Actuel vs moyenne du mois</div>
-          <div style="background:rgba(255,255,255,.6);border-radius:8px;height:12px;overflow:hidden;margin-bottom:4px">
-            <div id="snowBarFillTop" style="height:100%;background:#1a5a8a;border-radius:8px;transition:width .6s ease"></div>
-          </div>
-          <div id="snowCompareLabelTop" style="font-size:.68rem;color:#1a5a8a;font-weight:700"></div>
-        </div>
-        <div id="snowSrcTop" style="font-size:.64rem;color:#3a7db8;margin-top:10px;font-style:italic"></div>
-      </div>
-
-      <!-- VILLAGE VS SOMMET -->
-      <div style="background:white;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px">
-        <div id="villageVsSommetLbl" style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:12px">📍 Village vs Sommet</div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-          <div style="padding:12px;background:#f8f9ff;border-radius:10px">
-            <div style="font-size:.72rem;font-weight:700;color:var(--text);margin-bottom:6px">🏘 Au village</div>
-            <div id="villageTxt" style="font-size:.8rem;color:var(--text-mid);line-height:1.5">—</div>
-          </div>
-          <div style="padding:12px;background:#e8f3fb;border-radius:10px">
-            <div style="font-size:.72rem;font-weight:700;color:#1a5a8a;margin-bottom:6px">⛰ Au sommet</div>
-            <div id="sommetTxt" style="font-size:.8rem;color:var(--text-mid);line-height:1.5">—</div>
-          </div>
-        </div>
+        <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:#3a7db8;margin-bottom:14px">❄️ Enneigement en ce moment</div>
+        <div id="nivoBody" style="font-size:.8rem;color:var(--text-mid)">Chargement…</div>
+        <div id="nivoReleve"></div>
+        <p id="nivoNote" style="font-size:.66rem;color:var(--text-light);margin-top:10px;line-height:1.5"></p>
       </div>
 
       <!-- CHUTES DE NEIGE PRÉVUES -->
       <div style="background:white;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px">
-        <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">🌨 Chutes de neige prévues — 5 jours</div>
+        <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">🌨 Chutes de neige prévues — 5 jours (indicatif)</div>
         <div id="snowForecastBars" style="display:flex;gap:8px;align-items:flex-end;height:80px">
           <div style="color:var(--text-light);font-size:.75rem">Chargement…</div>
         </div>
         <div id="snowForecastLabels" style="display:flex;gap:8px;margin-top:6px"></div>
       </div>
 
-      <!-- FIABILITÉ ENNEIGEMENT -->
+      <!-- ALTITUDE & NEIGE -->
       <div style="background:linear-gradient(135deg,#f8f5f0,#f0e8da);border:1px solid var(--wood-light,#eddcbf);border-radius:12px;padding:16px;margin-bottom:16px">
-        <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">📊 Fiabilité enneigement</div>
+        <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">📊 Altitude &amp; neige</div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
-          <div>
-            <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Meilleure période</div>
-            <div id="fiabPeriode" style="font-size:.85rem;font-weight:700;color:var(--text)">—</div>
-          </div>
-          <div>
-            <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Fiabilité globale</div>
-            <div id="fiabGlobale" style="font-size:.85rem;font-weight:700">—</div>
-          </div>
           <div>
             <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Altitude de départ</div>
             <div id="fiabAltitude" style="font-size:.85rem;font-weight:700;color:var(--text)">—</div>
           </div>
           <div>
-            <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Enneigement pic saison</div>
-            <div id="fiabPic" style="font-size:.85rem;font-weight:700;color:var(--text)">—</div>
+            <div style="font-size:.68rem;font-weight:700;color:var(--text-light);margin-bottom:4px">Altitude du sommet</div>
+            <div id="fiabSommet" style="font-size:.85rem;font-weight:700;color:var(--text)">—</div>
           </div>
         </div>
+        <p style="font-size:.68rem;color:var(--text-light);margin-top:10px;line-height:1.5">En règle générale, plus l’altitude est élevée, plus la neige tient longtemps, sans jamais être garantie : consulte le bulletin officiel de la station avant de partir. Météo : Open-Meteo (les quantités de neige prévues restent indicatives). Neige au sol : simulation Météo-France et relevés officiels des stations.</p>
       </div>
 
       <!-- LIEN FICHE STATION + RÉSERVER -->
@@ -1348,13 +1275,6 @@ const WMO_DESC = {
   95:'Orage',96:'Orage + grêle',99:'Orage violent'
 };
 
-// ── Moyenne saisonnière estimée (cm) selon altitude + mois ──
-function getSeasonalAvg(altMax, month) {
-  var base = altMax > 3000 ? 210 : altMax > 2500 ? 165 : altMax > 2000 ? 120 : altMax > 1500 ? 75 : altMax > 1000 ? 35 : 15;
-  var mf = [1.05,1.15,1.0,0.72,0.18,0,0,0,0,0.08,0.45,0.78][month];
-  return Math.round(base * (mf || 0.3));
-}
-
 // ── Calcul risque avalanche depuis données météo ──
 function computeAvalRisk(recentSnow3d, maxWindKmh, altMax, tempMinC) {
   // Base selon altitude
@@ -1368,13 +1288,6 @@ function computeAvalRisk(recentSnow3d, maxWindKmh, altMax, tempMinC) {
   // Température proche de 0°C = instabilité du manteau neigeux
   if (tempMinC > -4 && tempMinC < 1) risk = Math.min(5, risk + 1);
   return Math.max(1, Math.min(5, Math.round(risk)));
-}
-
-// ── Aperçu enneigement dans le dropdown (estimation rapide) ──
-function getSimSnow(s) {
-  var m = new Date().getMonth();
-  var avg = getSeasonalAvg(s.alt_max, m);
-  return Math.max(10, avg + Math.round((s.id % 7 - 3) * 8));
 }
 
 // ── Vignettes météo/neige — mêmes données & même appel Open-Meteo que les fiches stations ──
@@ -1391,27 +1304,6 @@ function wmoIcoFiche(c) {
   if (c <= 86) return '🌨️';
   return '⛈️';
 }
-
-// ── Enneigement estimé au sommet ──
-// Open-Meteo ne renvoie la hauteur de neige qu'au point de grille (≈ altitude station).
-// On extrapole vers le sommet : gradient altitudinal + garde-fou saisonnier (getSeasonalAvg).
-function estimateSommetSnow(s, stationCm) {
-  var altMin = s.alt_min || 1500, altMax = s.alt_max || altMin;
-  var deltaKm = Math.max(0, (altMax - altMin)) / 1000;
-  var month = new Date().getMonth();
-  // Facteur mensuel strict (getSeasonalAvg retombe sur 0.3 l'été à cause du "|| 0.3")
-  var MF = [1.05,1.15,1.00,0.72,0.18,0,0,0,0,0.08,0.45,0.78];
-  var base = altMax > 3000 ? 210 : altMax > 2500 ? 165 : altMax > 2000 ? 120 : altMax > 1500 ? 75 : altMax > 1000 ? 35 : 15;
-  var modelSommet = Math.round(base * MF[month]);   // moyenne saisonnière au sommet
-  if (stationCm > 0) {
-    // +80 % de hauteur par 1000 m de dénivelé (ordre de grandeur alpin)
-    var ratio = 1 + deltaKm * 0.8;
-    return Math.max(stationCm, Math.round(stationCm * ratio));
-  }
-  // Rien au village selon le modèle : on n'invente pas de neige au sommet (0 tant qu'aucun relevé officiel ne dit le contraire)
-  return 0;
-}
-
 
 // ── Bulletins officiels (neige.json) : utilisés quand la station est couverte, sinon estimation ──
 var __neigePromise = null;
@@ -1446,95 +1338,110 @@ function findFermee(name) {
   }
   return null;
 }
-// Altitude à partir de laquelle un « 0 » du modèle au sommet n'est plus crédible (haute montagne, glaciers) : on affiche « — »
-var SOMMET_INCERTAIN = 2600;
-// ── Estimation du sommet (haute montagne sans relevé officiel) ──
-// Neige tombée sur 60 jours à l'altitude du sommet (Open-Meteo, avec altitude), compactée (×0,7) moins la fonte
-// (1 cm par °C moyen positif et par jour). Affichée seulement si la même méthode, testée sur les stations qui ont
-// un relevé officiel (neige.json), tombe dans le bon ordre de grandeur (médiane entre ×0,4 et ×2,5) ; sinon « — ».
-function fetchSnowAlt(lat, lon, elev) {
-  var url = 'https://api.open-meteo.com/v1/forecast?latitude=' + lat + '&longitude=' + lon + '&elevation=' + elev
-    + '&daily=snowfall_sum,temperature_2m_mean&past_days=60&forecast_days=1&timezone=Europe%2FParis';
-  return fetch(url).then(function(r){ return r.json(); }).then(function(d){
-    var sn = d && d.daily && d.daily.snowfall_sum, t = d && d.daily && d.daily.temperature_2m_mean;
-    if (!sn || !t) return null;
-    var depth = 0;
-    for (var i = 0; i < sn.length; i++) {
-      depth += (sn[i] || 0) * 0.7;
-      if (t[i] != null && t[i] > 0) depth -= t[i];
-      if (depth < 0) depth = 0;
-    }
-    return depth;
-  }).catch(function(){ return null; });
-}
-var __calibP = null, __estCache = {};
-function calibrationOK() {
-  if (__calibP) return __calibP;
-  __calibP = loadNeigeOfficiel().then(function(d) {
-    var refs = [];
-    if (d && d.stations) Object.keys(d.stations).forEach(function(k) {
-      var o = d.stations[k];
-      if (!(o.haut >= 10) || !o.alt_haut) return;
-      var names = [k].concat(o.couvre || []).map(function(x){ return String(x).toLowerCase(); });
-      var st = STATIONS.filter(function(x){ return names.indexOf(x.name.toLowerCase()) >= 0; })[0];
-      if (st) refs.push({st: st, o: o});
-    });
-    refs = refs.slice(0, 6);
-    if (refs.length < 3) return false;
-    return Promise.all(refs.map(function(r) {
-      return fetchSnowAlt(r.st.lat, r.st.lon, r.o.alt_haut).then(function(e){ return e == null ? null : e / r.o.haut; });
-    })).then(function(rs) {
-      rs = rs.filter(function(x){ return x != null; }).sort(function(a, b){ return a - b; });
-      if (rs.length < 3) return false;
-      var med = rs[Math.floor(rs.length / 2)];
-      window.__calibMed = med;
-      try { console.log('[SnowFinder] contrôle estimation sommet : médiane estimé/officiel =', med.toFixed(2), '(' + rs.length + ' stations)'); } catch(e) {}
-      return med >= 0.4 && med <= 2.5;
-    });
-  }).catch(function(){ return false; });
-  return __calibP;
-}
-function estimateSommetMeteo(s) {
-  if (!__estCache[s.id]) {
-    __estCache[s.id] = calibrationOK().then(function(ok) {
-      if (!ok) return null;
-      return fetchSnowAlt(s.lat, s.lon, s.alt_max).then(function(v){ return v == null ? null : Math.round(v / 5) * 5; });
-    });
-  }
-  return __estCache[s.id];
-}
 function ouvFutur(o) { return o && o.ouverture && o.ouverture >= new Date().toISOString().slice(0, 10) ? o.ouverture : ''; }
+
+// ── Neige naturelle simulée par Météo-France (nivo.json) vs normale 1991-2025 ──
+var __nivoP = null;
+function loadNivo() {
+  if (!__nivoP) {
+    var v = Math.floor(Date.now() / 600000);
+    var j = function(u) { return fetch(u + '?v=' + v).then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; }); };
+    __nivoP = Promise.all([j('/nivo.json'), j('/nivo-stations.json')]).then(function(a){ return {nivo: a[0], map: a[1]}; });
+  }
+  return __nivoP;
+}
+function nivoInterp(b, alt) {
+  var ks = Object.keys(b).map(Number).sort(function(x, y){ return x - y; });
+  if (!ks.length || alt < ks[0] - 1 || alt > ks[ks.length - 1] + 300) return null;
+  if (alt >= ks[ks.length - 1]) return b[ks[ks.length - 1]].slice();
+  for (var i = 0; i < ks.length - 1; i++) {
+    if (alt >= ks[i] && alt <= ks[i + 1]) {
+      var t = (alt - ks[i]) / (ks[i + 1] - ks[i]), a = b[ks[i]], c = b[ks[i + 1]];
+      return a.map(function(v, j){ return v + (c[j] - v) * t; });
+    }
+  }
+  return null;
+}
+// État de la neige simulée pour une station : none = pas de source fiable, indispo = données absentes/trop anciennes, ok
+function nivoFor(name, data) {
+  var e = data && data.map && data.map.stations && data.map.stations[name];
+  if (!e) return {etat: 'none'};
+  var n = data.nivo;
+  var m = n && n.massifs && n.massifs[String(e[0])];
+  var age = n ? (Date.now() - new Date(n.date + 'T12:00:00')) / 86400000 : 99;
+  if (!m || age > 6) return {etat: 'indispo'};
+  var vv = nivoInterp(m.b, e[1]), vs = nivoInterp(m.b, e[2]);
+  if (vv && vs && e[2] - e[1] < 300) vv = null;
+  return {etat: 'ok', nom: m.nom, date: n.date, periode: n.periode, altV: e[1], altS: e[2], vv: vv, vs: vs};
+}
+var MOIS_NIVO = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+function jourNivo(iso) { var dd = new Date(iso + 'T12:00:00'); return dd.getDate() + ' ' + MOIS_NIVO[dd.getMonth()]; }
+function escNivo(x) { return String(x).replace(/[&<>]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]; }); }
+function nivoCol(titre, alt, v, maxAll) {
+  var now = Math.round(v[0]), mean = Math.round(v[1]), q1 = Math.round(v[2]), q3 = Math.round(v[3]);
+  var hn = Math.max(3, Math.round(now / maxAll * 80)), hm = Math.max(3, Math.round(mean / maxAll * 80));
+  var verdict, color;
+  if (now < 1 && mean >= 3) { verdict = 'Pas de neige naturelle à cette altitude aujourd’hui (moyenne ' + mean + ' cm à cette date)'; color = '#5a6b7b'; }
+  else if (mean < 10) { verdict = 'Peu de neige à cette date à cette altitude (moyenne ' + mean + ' cm)'; color = '#5a6b7b'; }
+  else {
+    var pct = Math.round(now / mean * 100);
+    if (now > q3) { verdict = 'Au-dessus de la normale'; color = '#2ea84e'; }
+    else if (now < q1) { verdict = 'En dessous de la normale'; color = '#cc2200'; }
+    else { verdict = 'Dans la normale'; color = '#1a5a8a'; }
+    verdict = pct + ' % de la moyenne — ' + verdict + ' (habituellement ' + q1 + ' à ' + q3 + ' cm)';
+  }
+  function bar(val, h, c, tc, lbl) {
+    return '<div style="width:62px;text-align:center"><div style="font-size:.78rem;font-weight:800;color:' + tc + ';margin-bottom:2px">' + val + ' cm</div>'
+      + '<div style="width:34px;height:' + h + 'px;background:' + c + ';border-radius:5px 5px 0 0;margin:0 auto"></div>'
+      + '<div style="font-size:.62rem;color:var(--text-light);font-weight:600;margin-top:4px">' + lbl + '</div></div>';
+  }
+  return '<div style="background:white;border-radius:10px;padding:12px">'
+    + '<div style="font-size:.62rem;font-weight:700;color:var(--text-light);text-transform:uppercase;margin-bottom:8px">' + titre + ' · ' + Math.round(alt) + ' m</div>'
+    + '<div style="display:flex;gap:12px;align-items:flex-end;justify-content:center">' + bar(now, hn, '#1a5a8a', '#1a5a8a', 'Aujourd’hui') + bar(mean, hm, '#a9c3dc', '#6f8fae', 'Moyenne') + '</div>'
+    + '<div style="font-size:.72rem;font-weight:700;color:' + color + ';margin-top:10px;line-height:1.35">' + verdict + '</div></div>';
+}
 function frDate(iso) { var p = String(iso || '').split('-'); return p.length === 3 ? p[2] + '/' + p[1] : ''; }
 
-// ── Bloc « Enneigement en altitude (sommet) » : mêmes 3 cases que le village ──
-function updateSommetBlock(s, snowCm, snowAnnual, off) {
-  var altMin = s.alt_min || 0, altMax = s.alt_max || altMin;
-  var deltaKm = Math.max(0, altMax - altMin) / 1000;
-  var officiel = off && typeof off.haut === 'number';
-  var cur = officiel ? off.haut : estimateSommetSnow(s, snowCm);
-  var mf = [0,0.90,1.00,0.80,0.45,0.10,0,0,0,0,0.05,0.20,0.50][new Date().getMonth() + 1] || 0;
-  var bonus = altMax >= 3000 ? 1.8 : altMax >= 2500 ? 1.5 : altMax >= 2000 ? 1.2 : altMax >= 1500 ? 0.9 : 0.6;
-  var monthTyp = Math.round(snowAnnual * mf * bonus);
-  var annualTop = Math.round(snowAnnual * (1 + deltaKm * 0.8));
-  document.getElementById('snowNowValTop').textContent = (officiel || cur === 0 ? '' : '≈ ') + cur;
-  document.getElementById('snowMonthValTop').textContent = monthTyp;
-  document.getElementById('snowAnnualValTop').textContent = annualTop;
-  var wrap = document.getElementById('snowCompareBarTop'), fill = document.getElementById('snowBarFillTop'), lab = document.getElementById('snowCompareLabelTop');
-  wrap.style.display = 'block';
-  if (monthTyp > 0) {
-    var pct = Math.min(150, Math.round((cur / monthTyp) * 100));
-    fill.style.width = Math.min(100, pct) + '%';
-    fill.style.background = pct >= 90 ? '#2ea84e' : pct >= 60 ? '#f0a500' : '#cc2200';
-    lab.textContent = pct >= 110 ? 'Au-dessus de la normale (' + pct + '%)' : pct >= 80 ? 'Dans la normale (' + pct + '%)' : 'En dessous de la normale (' + pct + '%)';
-  } else { fill.style.width = '0%'; lab.textContent = 'Hors saison — enneigement non significatif'; }
-  document.getElementById('snowSrcTop').textContent = officiel
-    ? 'Bulletin officiel de la station' + (off.date ? ' du ' + frDate(off.date) : '') + '. Moyennes : estimations.'
-    : 'Valeurs estimées à partir du modèle météo (pas de relevé officiel au sommet pour cette station). Moyennes : estimations.';
+// Bloc « Enneigement en ce moment » d'une station : neige simulée vs normale + relevé officiel (affiché tel quel)
+async function renderNivoBlock(s) {
+  var body = document.getElementById('nivoBody'), rel = document.getElementById('nivoReleve'), note = document.getElementById('nivoNote');
+  body.textContent = 'Chargement…'; rel.innerHTML = ''; note.textContent = '';
+  var res = await Promise.all([loadNivo(), loadNeigeOfficiel()]);
+  if (!selectedStation || selectedStation.id !== s.id) return;
+  var nf = nivoFor(s.name, res[0]);
+  if (nf.etat === 'ok') {
+    document.getElementById('fiabAltitude').textContent = nf.altV + ' m';
+    document.getElementById('fiabSommet').textContent = nf.altS + ' m';
+  }
+  var e = findOfficiel(s.name);
+  var age = (e && e.date) ? (Date.now() - new Date(e.date + 'T12:00:00')) / 86400000 : null;
+  if (e && e.haut != null && e.bas != null && age !== null && age <= 4) {
+    rel.innerHTML = '<div style="background:white;border-radius:10px;padding:12px;margin-top:10px">'
+      + '<div style="font-size:.62rem;font-weight:700;color:var(--text-light);text-transform:uppercase;margin-bottom:6px">Relevé officiel de la station · ' + jourNivo(e.date) + '</div>'
+      + '<div style="display:flex;gap:18px;flex-wrap:wrap;font-size:.85rem;color:var(--text)"><span>En bas (' + e.alt_bas + ' m) : <b>' + e.bas + ' cm</b></span><span>En haut (' + e.alt_haut + ' m) : <b>' + e.haut + ' cm</b></span></div>'
+      + '<div style="font-size:.64rem;color:var(--text-light);margin-top:4px">Transmis par la station ; peut inclure neige de culture et damage.</div></div>';
+  } else if (findFermee(s.name)) {
+    rel.innerHTML = '<div style="background:white;border-radius:10px;padding:12px;margin-top:10px;font-size:.78rem;color:var(--text-mid)"><b>Relevé officiel de la station :</b> en attente de données</div>';
+  }
+  if (nf.etat === 'none') {
+    body.innerHTML = '<div style="background:white;border-radius:10px;padding:14px;font-size:.8rem;color:var(--text-mid);line-height:1.5">La hauteur de neige et sa comparaison à la normale ne sont pas disponibles pour cette station (aucune source fiable). Consulte le bulletin officiel de la station avant de partir.</div>';
+    return;
+  }
+  if (nf.etat === 'indispo') { body.textContent = 'Données de neige momentanément indisponibles.'; return; }
+  var maxAll = 3;
+  [nf.vv, nf.vs].forEach(function(v){ if (v) maxAll = Math.max(maxAll, v[0], v[1]); });
+  var cols = [];
+  if (nf.vv) cols.push(nivoCol('Village', nf.altV, nf.vv, maxAll));
+  if (nf.vs) cols.push(nivoCol(nf.vv ? 'Sommet' : 'Altitude', nf.altS, nf.vs, maxAll));
+  if (!cols.length) { body.textContent = 'Altitude hors de la plage couverte par la simulation.'; return; }
+  body.innerHTML = '<div style="display:grid;grid-template-columns:' + (cols.length > 1 ? '1fr 1fr' : '1fr') + ';gap:10px">' + cols.join('') + '</div>';
+  note.innerHTML = 'Neige naturelle simulée par Météo-France sur le massif ' + escNivo(nf.nom) + ' (terrain plat, hors neige de culture et damage), au ' + jourNivo(nf.date) + ', comparée à la moyenne ' + escNivo(nf.periode) + ' à la même date. Ce n’est pas le relevé de la station.';
 }
 
 async function renderWeatherVignettes(grid, stations) {
   if (!grid || !stations.length) return;
-  await loadNeigeOfficiel();
+  var res = await Promise.all([loadNivo(), loadNeigeOfficiel()]);
+  var nd = res[0];
 
   grid.innerHTML = stations.map(function(s){
     return '<div class="vignette-card vig-loading" data-vid="'+s.id+'" onclick="selectStation('+s.id+');checkStation()">'
@@ -1549,42 +1456,35 @@ async function renderWeatherVignettes(grid, stations) {
       + '</div>';
   }).join('');
 
-  // Un appel Open-Meteo par station — identique au widget des fiches stations (loadMeteo)
+  // Neige simulée (Météo-France) : seulement pour les stations couvertes, sinon rien n'est affiché
+  var fmt = function(v) {
+    var now = Math.round(v[0]), mean = Math.round(v[1]);
+    return now + ' cm' + (mean >= 10 ? ' <span style="font-weight:600;color:#6f8fae">· ' + Math.round(now / mean * 100) + ' %</span>' : '');
+  };
+  var affiche = false;
+  stations.forEach(function(s) {
+    var card = grid.querySelector('[data-vid="'+s.id+'"]');
+    var rows = card && card.querySelector('.vig-snow-rows');
+    var nf = nivoFor(s.name, nd);
+    if (!rows || nf.etat !== 'ok') return;
+    var elSt = rows.querySelector('[data-snow="station"]'), elSo = rows.querySelector('[data-snow="sommet"]');
+    if (nf.vv) { elSt.innerHTML = fmt(nf.vv); } else { elSt.parentNode.style.display = 'none'; }
+    if (nf.vs) { elSo.innerHTML = fmt(nf.vs); } else { elSo.parentNode.style.display = 'none'; }
+    rows.style.display = 'flex';
+    affiche = true;
+  });
+  var fn = document.getElementById('favNivoNote'); if (fn && affiche) fn.style.display = 'block';
+
+  // Météo : un appel Open-Meteo par station (température et icône)
   stations.forEach(function(s) {
     var url = 'https://api.open-meteo.com/v1/forecast?latitude=' + s.lat + '&longitude=' + s.lon
-      + '&current=temperature_2m,weathercode,snow_depth,wind_speed_10m&timezone=Europe%2FParis';
+      + '&current=temperature_2m,weathercode,wind_speed_10m&timezone=Europe%2FParis';
     fetch(url).then(function(r){ return r.json(); }).then(function(d){
       var card = grid.querySelector('[data-vid="'+s.id+'"]');
       if (!card || !d.current) return;
       card.classList.remove('vig-loading');
-      var temp = Math.round(d.current.temperature_2m);
       card.querySelector('.vig-icon').textContent = wmoIcoFiche(d.current.weathercode);
-      card.querySelector('.vig-temp').innerHTML = temp + '°';
-      var sd = d.current.snow_depth;
-      var snowCm = (sd != null && sd > 0) ? Math.round(sd * 100) : 0;
-      var offV = findOfficiel(s.name);
-      var basOff = offV && typeof offV.bas === 'number', hautOff = offV && typeof offV.haut === 'number';
-      if (basOff) snowCm = offV.bas;
-      var sommetCm = hautOff ? offV.haut : estimateSommetSnow(s, snowCm);
-
-      // Hors saison (rien au sol nulle part) → on n'affiche pas le bloc neige
-      var rows = card.querySelector('.vig-snow-rows');
-      if (rows) {
-        var elSt = rows.querySelector('[data-snow="station"]');
-        var elSo = rows.querySelector('[data-snow="sommet"]');
-        var inconnuSo = !hautOff && sommetCm === 0 && (s.alt_max || 0) >= SOMMET_INCERTAIN;
-        // Officiel = « N cm » ; modèle météo = « ≈ N cm » ; 0 du modèle = « 0 cm » (sauf haute montagne au sommet : « — » ou estimation)
-        elSt.textContent = (basOff || snowCm === 0 ? '' : '≈ ') + snowCm + ' cm';
-        elSt.className = 'vig-snow-val' + (snowCm > 0 ? '' : ' is-zero');
-        elSo.textContent = inconnuSo ? '—' : (hautOff || sommetCm === 0 ? '' : '≈ ') + sommetCm + ' cm';
-        elSo.className = 'vig-snow-val' + (sommetCm > 0 && !inconnuSo ? '' : ' is-zero');
-        if (inconnuSo) {
-          estimateSommetMeteo(s).then(function(v) {
-            if (v && v > 0) { elSo.textContent = '≈ ' + v + ' cm'; elSo.className = 'vig-snow-val'; }
-          });
-        }
-        rows.style.display = 'flex';
-      }
+      card.querySelector('.vig-temp').innerHTML = Math.round(d.current.temperature_2m) + '°';
     }).catch(function(){
       var card = grid.querySelector('[data-vid="'+s.id+'"]');
       if (!card) return;
@@ -1694,34 +1594,11 @@ async function checkStation() {
   document.getElementById('meteoLoading').style.display = 'block';
   document.getElementById('meteoLoading').textContent = 'Chargement…';
   document.getElementById('meteoGrid').style.display = 'none';
-  document.getElementById('snowNowVal').textContent = '—';
-  document.getElementById('snowMonthVal').textContent = '—';
-  document.getElementById('snowAnnualVal').textContent = s.snow || '—';
-  document.getElementById('snowCompareBar').style.display = 'none';
-  ['snowNowValTop','snowMonthValTop','snowAnnualValTop'].forEach(function(i){ var e=document.getElementById(i); if(e) e.textContent='—'; });
-  document.getElementById('snowCompareBarTop').style.display = 'none';
-  document.getElementById('snowSrcTop').textContent = '';
-  var _sv = document.getElementById('snowSrcVillage'); if (_sv) _sv.textContent = '';
-  document.getElementById('snowTitleVillage').textContent = '❄️ Enneigement en ce moment (village · ' + s.alt_min + ' m)';
-  document.getElementById('snowTitleTop').textContent = '🏔 Enneigement en altitude (sommet · ' + s.alt_max + ' m)';
-  document.getElementById('villageVsSommetLbl').textContent = '📍 Village (' + s.alt_min + ' m) vs Sommet (' + s.alt_max + ' m)';
-  document.getElementById('villageTxt').textContent =
-    s.alt_min >= 1800 ? 'Neige garantie dès novembre — village à haute altitude.' :
-    s.alt_min >= 1200 ? 'Bonne couverture de janvier à mars en moyenne.' :
-    'Enneigement variable selon les années — vérifier avant de partir.';
-  document.getElementById('sommetTxt').textContent =
-    s.alt_max >= 3200 ? "Glacier permanent — ouverture quasi toute l'année." :
-    s.alt_max >= 2500 ? 'Neige de qualité de décembre à avril.' :
-    s.alt_max >= 2000 ? 'Bonne neige de janvier à mars.' :
-    "Conditions variables selon l'hiver.";
   document.getElementById('snowForecastBars').innerHTML = '<div style="color:var(--text-light);font-size:.75rem">Chargement…</div>';
   document.getElementById('snowForecastLabels').innerHTML = '';
-  document.getElementById('fiabPeriode').textContent = s.alt_max >= 3000 ? 'Déc → Avr ✓' : s.alt_max >= 2500 ? 'Jan → Mar ✓' : s.alt_max >= 2000 ? 'Jan → Fév ✓' : 'Jan uniquement';
-  var fiabEl = document.getElementById('fiabGlobale');
-  fiabEl.textContent = s.alt_max >= 2500 ? 'Excellente ●●●' : s.alt_max >= 2000 ? 'Bonne ●●○' : 'Moyenne ●○○';
-  fiabEl.style.color = s.alt_max >= 2500 ? '#2ea84e' : s.alt_max >= 2000 ? '#f0a500' : '#cc2200';
-  document.getElementById('fiabAltitude').textContent = s.alt_min + ' m ' + (s.alt_min >= 1500 ? '✓' : '⚠️');
-  document.getElementById('fiabPic').textContent = (s.snow || '—') + ' cm moy.';
+  document.getElementById('fiabAltitude').textContent = s.alt_min + ' m';
+  document.getElementById('fiabSommet').textContent = s.alt_max + ' m';
+  renderNivoBlock(s);
 
   document.getElementById('resFicheLink').href = 'stations/' + slugify(s.name) + '.html';
   document.getElementById('resFicheLinkLabel').textContent = 'Voir la fiche complète ' + sfDe(s.name) + ' →';
@@ -1733,7 +1610,7 @@ async function checkStation() {
 
   // ── Même appel Open-Meteo, mêmes paramètres que le widget des fiches stations (loadMeteo) ──
   var url = 'https://api.open-meteo.com/v1/forecast?latitude=' + s.lat + '&longitude=' + s.lon
-    + '&current=temperature_2m,weathercode,snow_depth,wind_speed_10m&daily=weathercode,temperature_2m_max,temperature_2m_min,snowfall_sum&timezone=Europe%2FParis&forecast_days=5';
+    + '&current=temperature_2m,weathercode,wind_speed_10m&daily=weathercode,temperature_2m_max,temperature_2m_min,snowfall_sum&timezone=Europe%2FParis&forecast_days=5';
   var DAY_LBL = ['Dim','Lun','Mar','Mer','Jeu','Ven','Sam'];
 
   try {
@@ -1745,66 +1622,8 @@ async function checkStation() {
       var t = Math.round(d.current.temperature_2m);
       document.getElementById('meteoNowTemp').textContent = t + '°';
       document.getElementById('meteoNowIco').textContent = wmoIcoFiche(d.current.weathercode);
-      var sd = d.current.snow_depth;
-      var sub = '';
-      var offH = findOfficiel(s.name);
-      if (offH && typeof offH.bas === 'number') sub = 'Bulletin officiel : ' + offH.bas + ' cm (bas)' + (typeof offH.haut === 'number' ? ' · ' + offH.haut + ' cm (haut)' : '');
-      else if (sd != null && sd > 0) sub = 'Neige au sol (modèle) : ≈ ' + Math.round(sd * 100) + ' cm';
-      else if (d.current.wind_speed_10m != null) sub = 'Vent ' + Math.round(d.current.wind_speed_10m) + ' km/h';
-      document.getElementById('meteoNowSnow').textContent = sub;
+      document.getElementById('meteoNowSnow').textContent = d.current.wind_speed_10m != null ? 'Vent ' + Math.round(d.current.wind_speed_10m) + ' km/h' : '';
       document.getElementById('meteoNow').style.display = 'flex';
-
-      // Enneigement — valeurs comparatives (même calcul que les fiches stations)
-      var snowCm = (sd != null && sd > 0) ? Math.round(sd * 100) : 0;
-      var offData = findOfficiel(s.name);
-      if (offData && typeof offData.bas === 'number') snowCm = offData.bas;
-      document.getElementById('snowNowVal').textContent = snowCm;
-      if (offData && offData.alt_bas && offData.alt_haut) {
-        document.getElementById('snowTitleVillage').textContent = '❄️ Enneigement en ce moment (bas du domaine · ' + offData.alt_bas + ' m)';
-        document.getElementById('snowTitleTop').textContent = '🏔 Enneigement en altitude (haut du domaine · ' + offData.alt_haut + ' m)';
-      }
-      document.getElementById('snowSrcVillage').textContent = (offData && typeof offData.bas === 'number') ? 'Bulletin officiel de la station' + (offData.date ? ' du ' + frDate(offData.date) : '') + '.' : 'Valeur du modèle météo (≈, pas de relevé officiel). Peut différer du terrain.';
-
-      var monthFactors = [0,0.90,1.00,0.80,0.45,0.10,0,0,0,0,0.05,0.20,0.50];
-      var altMax = s.alt_min || s.alt_max; /* moyenne du village : bonus d'altitude du village */
-      var altBonus = altMax >= 3000 ? 1.8 : altMax >= 2500 ? 1.5 : altMax >= 2000 ? 1.2 : altMax >= 1500 ? 0.9 : 0.6;
-      var curMonth = new Date().getMonth() + 1;
-      var factor = (monthFactors[curMonth] || 0) * altBonus;
-      var snowAnnual = s.snow || 100;
-      var snowMonthTypical = Math.round(snowAnnual * factor);
-      document.getElementById('snowMonthVal').textContent = snowMonthTypical;
-      document.getElementById('snowAnnualVal').textContent = snowAnnual;
-      updateSommetBlock(s, snowCm, snowAnnual, offData);
-
-      // Haute montagne sans relevé officiel : le 0 du modèle au sommet n'est pas crédible
-      var attente = false;
-      if (!offData && (s.alt_max || 0) >= SOMMET_INCERTAIN && estimateSommetSnow(s, snowCm) === 0) {
-        document.getElementById('snowNowValTop').textContent = '—';
-        document.getElementById('snowSrcTop').textContent = 'Pas de relevé officiel en altitude pour cette station. Moyennes : estimations.';
-        document.getElementById('snowCompareBarTop').style.display = 'none';
-        estimateSommetMeteo(s).then(function(v) {
-          if (v && v > 0) {
-            document.getElementById('snowNowValTop').textContent = '≈ ' + v;
-            document.getElementById('snowSrcTop').textContent = 'Estimation (≈) : chutes de neige et températures à ' + s.alt_max + ' m sur 60 jours, vérifiée sur les stations qui ont un relevé officiel. Moyennes : estimations.';
-          }
-        });
-      }
-
-      var barWrap = document.getElementById('snowCompareBar');
-      var barFill = document.getElementById('snowBarFill');
-      var barLabel = document.getElementById('snowCompareLabel');
-      if (snowMonthTypical > 0) {
-        barWrap.style.display = 'block';
-        var pct = Math.min(150, Math.round((snowCm / snowMonthTypical) * 100));
-        barFill.style.width = Math.min(100, pct) + '%';
-        barFill.style.background = pct >= 90 ? '#2ea84e' : pct >= 60 ? '#f0a500' : '#cc2200';
-        barLabel.textContent = pct >= 110 ? 'Au-dessus de la normale (' + pct + '%)' : pct >= 80 ? 'Dans la normale (' + pct + '%)' : 'En dessous de la normale (' + pct + '%)';
-      } else {
-        barWrap.style.display = 'block';
-        barFill.style.width = '0%';
-        barLabel.textContent = 'Hors saison — enneigement non significatif';
-      }
-      if (attente) barWrap.style.display = 'none';
     }
 
     if (d.daily && d.daily.time) {
@@ -1820,7 +1639,7 @@ async function checkStation() {
           + '<div class="meteo-day-lbl">' + lbl + '</div>'
           + '<div class="meteo-day-ico">' + wmoIcoFiche(d.daily.weathercode[i]) + '</div>'
           + '<div class="meteo-day-t">' + tmax + '° / ' + tmin + '°</div>'
-          + (sf > 0 ? '<div class="meteo-day-snow">❄ ' + sf + 'cm</div>' : '')
+          + (sf > 0 ? '<div class="meteo-day-snow">❄ ≈' + sf + 'cm</div>' : '')
           + '</div>';
       }
       g.innerHTML = h;
@@ -1839,7 +1658,7 @@ async function checkStation() {
           var pctj = Math.round((sfArr[j] / sfMax) * 100);
           var colorj = sfArr[j] > 0 ? '#3a7db8' : '#e0eaf5';
           bH += '<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:3px">'
-            + '<div style="font-size:.68rem;font-weight:700;color:#1a5a8a">' + (sfArr[j] > 0 ? sfArr[j] + 'cm' : '') + '</div>'
+            + '<div style="font-size:.68rem;font-weight:700;color:#1a5a8a">' + (sfArr[j] > 0 ? '≈' + sfArr[j] + 'cm' : '') + '</div>'
             + '<div style="width:100%;background:' + colorj + ';border-radius:4px 4px 0 0;height:' + Math.max(4, pctj * 0.55) + 'px;transition:height .3s"></div>'
             + '</div>';
           bL += '<div style="flex:1;text-align:center;font-size:.65rem;color:var(--text-light);font-weight:600">' + lblj + '</div>';

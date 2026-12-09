@@ -8,6 +8,8 @@ on:
       - '_scripts/generate_stations.py'
       - 'ouvertures.json'
       - 'secteurs.json'
+      - '_data/nivo-clim.json'
+      - '_scripts/station-massifs.json'
   workflow_dispatch:   # permet de relancer manuellement
 
 jobs:
@@ -34,7 +36,7 @@ jobs:
         run: |
           git config user.name "SnowFinder Bot"
           git config user.email "bot@snowfinder.fr"
-          git add stations/ domaines/ domaines.html toutes-les-stations.html partenaires.html partenaires-data.js sitemap.xml
+          git add stations/ domaines/ domaines.html toutes-les-stations.html partenaires.html partenaires-data.js nivo-stations.json sitemap.xml
           git diff --staged --quiet || git commit -m "🤖 Régénération automatique des pages stations"
           # un autre robot peut avoir poussé entre-temps : on se replace dessus et on réessaie
           for i in 1 2 3 4 5; do
