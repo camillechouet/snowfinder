@@ -3132,7 +3132,7 @@ function renderGrid(stations){
           <span class="cstat">⛰ <span class="cstat-val">${s.alt_max}m</span></span>
           <span class="cstat">🎿 <span class="cstat-km">${localKm(s)} km</span></span>
           ${SORT==="route_time" ? routeBadgeHTML(s) : ''}
-          <span class="cstat-score">⭐ ${s.score.toFixed(1)}/5 — SnowFinder rating</span>
+          <span class="cstat-score">${s.ferme?"⛔ Station fermée":"⭐ "+s.score.toFixed(1)+"/5 — Note SnowFinder"}</span>
         </div>
         <div class="card-pistes-block">
           <div class="card-pistes">
@@ -3429,7 +3429,7 @@ function openModal(id){
   document.getElementById("modalName").textContent=s.name;
   // Score visible sur l'image (haut droite)
   const scoreTopEl=document.getElementById("modalScoreTop");
-  if(scoreTopEl) scoreTopEl.textContent=s.score.toFixed(1)+" ⭐";
+  if(scoreTopEl) scoreTopEl.textContent=s.ferme?"Closed":s.score.toFixed(1)+" ⭐";
   // Altitudes village → sommet sous le nom (dans l'image)
   const altLineEl=document.getElementById("modalAltLine");
   const vAlt2 = (typeof villageAlt === 'function') ? villageAlt(s) : (s.alt_min||0);
@@ -3441,7 +3441,7 @@ function openModal(id){
   document.getElementById("modalDesc").textContent=s.desc;
   const vAlt = (typeof villageAlt === 'function') ? villageAlt(s) : (s.alt_min||0);
   const lKm = (typeof localKm === 'function') ? localKm(s) : s.km;
-  document.getElementById("modalStats").innerHTML=`<div class="sc"><div class="sc-val">🏘 ${vAlt}m</div><div class="sc-lbl">Village</div></div><div class="sc"><div class="sc-val">⛰ ${s.alt_max}m</div><div class="sc-lbl">Summit</div></div><div class="sc"><div class="sc-val">🎿 ${lKm} km</div><div class="sc-lbl">Domaine</div></div><div class="sc"><div class="sc-val">${s.remontees}</div><div class="sc-lbl">Lifts</div></div><div class="sc"><div class="sc-val">${s.forfait}€</div><div class="sc-lbl">Forfait/j</div></div>${s.snow ? '<div class="sc" title="Hauteur de neige moyenne en pleine saison (janvier–février)"><div class="sc-val">❄️ ~'+s.snow+'cm</div><div class="sc-lbl">Neige moy.</div></div>' : ''}`;
+  document.getElementById("modalStats").innerHTML=`<div class="sc"><div class="sc-val">🏘 ${vAlt}m</div><div class="sc-lbl">Village</div></div><div class="sc"><div class="sc-val">⛰ ${s.alt_max}m</div><div class="sc-lbl">Summit</div></div><div class="sc"><div class="sc-val">🎿 ${lKm} km</div><div class="sc-lbl">Domaine</div></div><div class="sc"><div class="sc-val">${s.remontees}</div><div class="sc-lbl">Lifts</div></div><div class="sc"><div class="sc-val">${s.ferme?"Fermée":s.forfait+"€"}</div><div class="sc-lbl">${s.ferme?"Remontées":"Forfait/j"}</div></div>${s.snow ? '<div class="sc" title="Hauteur de neige moyenne en pleine saison (janvier–février)"><div class="sc-val">❄️ ~'+s.snow+'cm</div><div class="sc-lbl">Neige moy.</div></div>' : ''}`;
   const modalGd = GRAND_DOMAINS[s.name];
   const pisteHTML = (p, label, km, remontees, bgStyle) => `
     <div style="border-radius:10px;padding:11px 13px;margin-bottom:8px;${bgStyle}">
@@ -5313,7 +5313,7 @@ const IA_STATIONS = DATA;
               '<div class="ia-result-name">'+s.name+'</div>'+
               '<div class="ia-result-meta">'+(s.massif||'')+' · '+(s.region||'')+'</div>'+
               '<div class="ia-result-stats">'+
-                '<span>🎿 '+s.km+' km</span><span>🏔️ '+s.alt_min+'-'+s.alt_max+'m</span><span>🎫 '+s.forfait+'€</span><span>⭐ '+s.score+'</span>'+
+                '<span>🎿 '+s.km+' km</span><span>🏔️ '+s.alt_min+'-'+s.alt_max+'m</span>'+(s.ferme?'<span>⛔ Closed</span>':'<span>🎫 '+s.forfait+'€</span><span>⭐ '+s.score+'</span>')+
                 (nivStr?'<span>🎯 '+nivStr+'</span>':'')+
               '</div>'+
             '</div>'+
