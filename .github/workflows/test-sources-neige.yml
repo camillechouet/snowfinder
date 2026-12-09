@@ -25,4 +25,4 @@ jobs:
           python-version: "3.11"
 
       - name: Lancer le test
-        run: python3 -u _scripts/test_sources_neige.py
+        run: python3 -u _scripts/test_datagouv.py
