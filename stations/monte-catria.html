@@ -566,9 +566,9 @@
     .sf-bn-home-circle{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--blue-dark),var(--blue-mid));display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:0 6px 18px rgba(26,90,138,.4);border:3px solid var(--white)}
   </style>
 <!-- Google tag (gtag.js) -->
-<script src="/consent.js"></script>
-
-<!--sf-i18n--><link rel="alternate" hreflang="fr" href="https://snowfinder.fr/stations/monte-catria.html"><link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/stations/monte-catria.html"><link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/stations/monte-catria.html"><!--/sf-i18n--></head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S0C748Y0DX"></script>
+<script>try{if(localStorage.getItem("sf_cookie_consent")==="refused")window["ga-disable-G-S0C748Y0DX"]=true;}catch(e){}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-S0C748Y0DX");</script>
+</head>
 <body>
 <canvas id="snowCanvas"></canvas>
 <script>
@@ -772,7 +772,7 @@ function acceptSfNotif(){
 <div class="tab-nav-wrap" id="tabNavWrap">
   <div class="tab-nav" id="tabNav">
     <button class="tab-btn active" onclick="switchTab('infos',this)">📖 La station</button>
-    
+    <button class="tab-btn" id="btnSecteurs" onclick="switchTab('secteurs',this)">🏘️ Les secteurs</button>
     
     
     
@@ -1166,7 +1166,7 @@ function closeStation(){
         </div>
 
         <!-- SECTEURS / VILLAGES -->
-        
+        <div class="section"><div class="section-title">Où loger ? Les secteurs de la station</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">Ambiance, accès aux pistes et balades sans les skis : comparez les secteurs avant de réserver.</p><button type="button" onclick="switchTab('secteurs',document.getElementById('btnSecteurs'));window.scrollTo({top:document.getElementById('tabNavWrap').getBoundingClientRect().top+window.pageYOffset-80,behavior:'smooth'})" style="font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;background:#12365a;color:#fff;border:0;border-radius:8px;padding:10px 16px">Comparer les secteurs →</button></div>
 
         <!-- INFOS PRATIQUES -->
         <div class="section">
@@ -1365,7 +1365,33 @@ function closeStation(){
 
       </div>
 
-      
+      <div class="tab-content" id="tab-secteurs"><style>
+.sfs-intro{font-size:.84rem;line-height:1.6;color:#5c4a35;margin-bottom:12px}
+.sfs-grille{display:grid;gap:12px}
+.sfs-carte{background:#fff;border:1px solid #eddcbf;border-left:5px solid #1a5a8a;border-radius:14px;padding:13px 14px;box-shadow:0 3px 12px rgba(90,60,30,.07)}
+.sfs-tete{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;justify-content:space-between}
+.sfs-nom{font-family:"DM Serif Display",serif;font-size:1.08rem;line-height:1.25;color:#2a1f14}
+.sfs-alt{font-size:.68rem;font-weight:700;color:#1a5a8a;background:#e8f3fb;border-radius:20px;padding:3px 9px}
+.sfs-pour{margin-top:8px;font-size:.76rem;line-height:1.45;color:#6b4a24;background:#f7efe2;border-radius:9px;padding:6px 10px}
+.sfs-texte{font-size:.81rem;line-height:1.6;color:#5c4a35;margin-top:8px}
+.sfs-plus{margin-top:10px;border-top:1px solid #f1e6d3}
+.sfs-plus summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:10px 0 1px;font-size:.78rem;font-weight:700;color:#1a5a8a}
+.sfs-plus summary::-webkit-details-marker{display:none}
+.sfs-plus summary::after{content:"+";font-size:1.15rem;line-height:1}
+.sfs-plus[open] summary::after{content:"−"}
+.sfs-plus ul{list-style:none;padding:0;margin:8px 0 0}
+.sfs-plus li{display:flex;gap:10px;margin-top:9px;font-size:.78rem;line-height:1.5;color:#5c4a35}
+.sfs-ico{flex:0 0 30px;height:30px;border-radius:9px;background:#e8f3fb;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.sfs-lib{display:block;font-size:.64rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8a7060}
+.sfs-paysage{background:linear-gradient(135deg,#e8f3fb,#f4f9fd);border-radius:12px;padding:11px 13px;font-size:.8rem;line-height:1.55;color:#33506a}
+.sfs-balades{list-style:none;padding:0;margin:6px 0 0}
+.sfs-balades li{position:relative;padding:11px 0 11px 18px;border-bottom:1px solid #f1e6d3;font-size:.79rem;line-height:1.55;color:#5c4a35}
+.sfs-balades li:last-child{border-bottom:0}
+.sfs-balades li::before{content:"";position:absolute;left:1px;top:17px;width:8px;height:8px;border-radius:50%;background:#c49a6c}
+.sfs-balades strong{display:block;color:#2a1f14;font-size:.83rem}
+.sfs-balades span{display:block}
+.sfs-note{font-size:.72rem;line-height:1.5;color:#8a7060;margin-top:10px}
+</style><div class="section" data-secteurs><div class="section-title">En altitude à 1400 m, ou en bas à Frontone</div><p class="sfs-intro">La télécabine fermée part de Caprile di Frontone et monte à 1400 m.</p><div class="sfs-grille"><div class="sfs-carte" style="border-left-color:#1a5a8a"><div class="sfs-tete"><div class="sfs-nom">Cotaline 1400</div><span class="sfs-alt">1400 m</span></div><div class="sfs-pour"><strong>Pour qui :</strong> Ceux qui veulent se réveiller sur la neige</div><p class="sfs-texte">Près de l'arrivée de la télécabine, un refuge avec bar, restaurant, chambres et solarium.</p><details class="sfs-plus"><summary>Les infos pratiques</summary><ul><li><span class="sfs-ico">⛷️</span><div><span class="sfs-lib">Accès aux pistes</span><span>Au cœur du domaine</span></div></li><li><span class="sfs-ico">☀️</span><div><span class="sfs-lib">Soleil et orientation</span><span>Grand solarium</span></div></li><li><span class="sfs-ico">🌲</span><div><span class="sfs-lib">Cadre</span><span>Montagne du Catria</span></div></li><li><span class="sfs-ico">🛍️</span><div><span class="sfs-lib">Sur place</span><span>Baita del Catria 1400, location, Kinderland</span></div></li><li><span class="sfs-ico">🚌</span><div><span class="sfs-lib">Se déplacer</span><span>Télécabine ; les routes d'altitude peuvent être fermées l'hiver</span></div></li></ul></details></div><div class="sfs-carte" style="border-left-color:#c49a6c"><div class="sfs-tete"><div class="sfs-nom">Frontone et Caprile</div><span class="sfs-alt"></span></div><div class="sfs-pour"><strong>Pour qui :</strong> Séjours au village et visites</div><p class="sfs-texte">En bas, au pied de la télécabine (Caprile est la plus proche).</p><details class="sfs-plus"><summary>Les infos pratiques</summary><ul><li><span class="sfs-ico">🌲</span><div><span class="sfs-lib">Cadre</span><span>Arrière-pays des Marches</span></div></li><li><span class="sfs-ico">🛍️</span><div><span class="sfs-lib">Sur place</span><span>B&B et restaurants à Frontone et dans les communes voisines</span></div></li><li><span class="sfs-ico">🚌</span><div><span class="sfs-lib">Se déplacer</span><span>Caprile à environ 1 km du domaine, Frontone à environ 5 km</span></div></li></ul></details></div></div></div><div class="section"><div class="section-title">Sans les skis : paysages et balades</div><p class="sfs-intro">La télécabine permet de monter profiter de la neige et du soleil sans skier. Les ouvertures dépendent de la neige : tous les jours quand il y en a, sinon surtout le week-end.</p><div class="sfs-paysage"><span class="sfs-lib">🏔️ Paysages</span>La plus haute montagne de la province de Pesaro, entre Adriatique et Apennin.</div><ul class="sfs-balades"><li><strong>Montée en télécabine</strong><span>Une cabine fermée de 500 à 1400 m.</span></li><li><strong>Raquettes</strong><span>Sorties sur la neige, avec location de raquettes.</span></li><li><strong>Kinderland</strong><span>Un parc de jeux sur la neige pour les enfants à 1400 m.</span></li><li><strong>Pause en refuge</strong><span>Plats typiques et boissons chaudes à la Baita.</span></li></ul><p class="sfs-note">Les itinéraires d'hiver dépendent de la neige et de la météo : vérifiez leur ouverture auprès de l'office de tourisme.</p></div></div>
 
       
 
@@ -1704,14 +1730,12 @@ document.addEventListener('keydown', function(e){
 </script>
 
 <nav class="sf-bottomnav">
-  <a href="../actus-bons-plans.html" class="sf-bn-item" title="Actus &amp; bons plans">📰</a>
+  <a href="../recherche.html" class="sf-bn-item" title="Trouver ma station">🔍</a>
   <a href="../enneigement.html" class="sf-bn-item" title="Météo & enneigement">❄️</a>
-  <a href="../index.html" class="sf-bn-item sf-bn-home" title="Trouver ma station"><span class="sf-bn-home-circle">🔍</span></a>
+  <a href="../index.html" class="sf-bn-item sf-bn-home" title="Accueil"><span class="sf-bn-home-circle">🏡</span></a>
   <a href="../tinder.html" class="sf-bn-item" title="Tinder du ski">💕</a>
   <a href="../hebergement.html" class="sf-bn-item" title="Hébergement">🛏️</a>
 </nav>
 
-<script src="/offres.js" defer></script>
-<script src="/sf-nav-pc.js" defer></script>
-<!--sf-lang--><a class="sf-lang-switch" href="/en/stations/monte-catria.html" hreflang="en" lang="en" rel="alternate">🇬🇧 English</a><style>.sf-lang-switch{position:fixed;left:10px;bottom:76px;z-index:900;background:rgba(255,255,255,.94);color:#1d4f7a;border:1px solid #d6dde4;border-radius:20px;padding:6px 12px;font:600 .74rem/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.15)}.sf-lang-switch:hover{background:#fff}</style><!--/sf-lang--></body>
+</body>
 </html>
