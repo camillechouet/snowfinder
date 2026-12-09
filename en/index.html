@@ -2034,7 +2034,6 @@ function closeFilterPanel(){
 <option value="alt">⛰ Summit altitude (high)</option>
 <option value="alt_min">🏘 Village altitude (high)</option>
 <option value="remontees">🚡 Most lifts</option>
-<option value="snow">❄️ Best snow reliability</option>
 <option value="price_asc">💶 Lift pass: low to high</option>
 <option value="price_desc">💰 Lift pass: high to low</option>
 <option value="cv_asc">💶 Cost of living: € → €€€€€</option>
@@ -2125,15 +2124,6 @@ function closeFilterPanel(){
 <div class="fr" data-f="taille" data-v="s"><div class="dot"></div>📏 Medium (50–150 km)</div>
 <div class="fr" data-f="taille" data-v="l"><div class="dot"></div>📐 Large (150–300 km)</div>
 <div class="fr" data-f="taille" data-v="xl"><div class="dot"></div>🗺 XXL (over 300 km)</div>
-</div>
-</div>
-<div class="filter-box collapsed" id="filterSnow">
-<div class="filter-box-title">Average snow reliability<span class="filter-box-title-count">•</span></div>
-<div class="filter-box-body">
-<div class="fr active" data-f="snow" data-v=""><div class="dot"></div>All</div>
-<div class="fr" data-f="snow" data-v="low"><div class="dot"></div>Low (–100 cm)</div>
-<div class="fr" data-f="snow" data-v="mid"><div class="dot"></div>Medium (100–180 cm)</div>
-<div class="fr" data-f="snow" data-v="high"><div class="dot"></div>Excellent (180 cm+)</div>
 </div>
 </div>
 <div class="filter-box collapsed">
@@ -3774,7 +3764,7 @@ async function fetchMeteo(stationName) {
   if(!c) return null;
   LOADING.add(stationName);
   try {
-    const url = `https://api.open-meteo.com/v1/forecast?latitude=${c[0]}&longitude=${c[1]}&current=temperature_2m,weathercode,windspeed_10m,snowfall,snow_depth&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,weathercode&timezone=Europe%2FParis&forecast_days=4`;
+    const url = `https://api.open-meteo.com/v1/forecast?latitude=${c[0]}&longitude=${c[1]}&current=temperature_2m,weathercode,windspeed_10m,snowfall&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,weathercode&timezone=Europe%2FParis&forecast_days=4`;
     const res = await fetch(url);
     const data = await res.json();
     const cur = data.current;
@@ -3784,7 +3774,6 @@ async function fetchMeteo(stationName) {
       code: cur.weathercode,
       wind: Math.round(cur.windspeed_10m),
       snowfall: Math.round((cur.snowfall || 0) * 10) / 10,
-      snowDepth: Math.round((cur.snow_depth || 0) * 100), // en cm
       snow3days: (daily.snowfall_sum || []).slice(0,3).reduce((a,b)=>a+(b||0),0).toFixed(1),
       tempMax: Math.round(daily.temperature_2m_max[0]),
       tempMin: Math.round(daily.temperature_2m_min[0]),
@@ -3849,7 +3838,7 @@ async function loadMeteoCards() {
     badge.className = "meteo-badge";
     badge.style.cssText = "width:100%;padding:5px 0 2px;border-top:1px solid var(--wood-pale);display:flex;justify-content:space-between;align-items:center;font-size:.72rem;color:var(--text-mid)";
     const emoji = WMO_EMOJI[data.code] || "🌡";
-    const snowInfo = data.snowDepth > 0 ? `❄ ${data.snowDepth}cm` : (parseFloat(data.snow3days) > 0 ? `❄ ${data.snow3days}cm/3d` : "");
+    const snowInfo = parseFloat(data.snow3days) > 0 ? `❄ ≈${Math.round(parseFloat(data.snow3days))} cm forecast over 3 days` : "";
     badge.innerHTML = '<span>'+emoji+' '+data.temp+'°C · 💨'+data.wind+'km/h</span>'+(snowInfo ? '<span style="color:var(--blue-mid);font-weight:600">'+snowInfo+'</span>' : '');
     footer.appendChild(badge);
     await new Promise(r => setTimeout(r, 100));
@@ -4074,7 +4063,7 @@ function showPowderAlert(stations) {
   
   list.innerHTML = stations.slice(0, 8).map(s => 
     `<span class="powder-tag" onclick="openModal(${s.id})">
-      ❄ ${s.name} <strong>${s.snow}cm</strong>
+      ❄ ${s.name} <strong>≈${s.snow}cm</strong>
     </span>`
   ).join("");
   
@@ -4536,8 +4525,8 @@ function getAutoScore(s, meteo) {
   max += 10;
 
   // Météo neige (10%) si dispo
-  if(meteo && meteo.snowDepth > 0) {
-    score += Math.min(1, meteo.snowDepth / 150) * 10;
+  if(meteo && parseFloat(meteo.snow3days) > 0) {
+    score += Math.min(1, parseFloat(meteo.snow3days) / 30) * 10;
   }
   max += 10;
 
