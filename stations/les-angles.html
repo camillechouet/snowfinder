@@ -1015,7 +1015,8 @@ function toggleReadMore(id, btn){
     var now=Math.round(v[0]), mean=Math.round(v[1]), q1=Math.round(v[2]), q3=Math.round(v[3]);
     var hn=Math.max(3,Math.round(now/maxAll*80)), hm=Math.max(3,Math.round(mean/maxAll*80));
     var verdict, color;
-    if(mean<10){ verdict='Peu de neige à cette date à cette altitude (moyenne '+mean+' cm)'; color='#5a6b7b'; }
+    if(now<1&&mean>=3){ verdict='Pas de neige naturelle à cette altitude aujourd’hui (moyenne '+mean+' cm à cette date)'; color='#5a6b7b'; }
+    else if(mean<10){ verdict='Peu de neige à cette date à cette altitude (moyenne '+mean+' cm)'; color='#5a6b7b'; }
     else{
       var pct=Math.round(now/mean*100);
       if(now>q3){ verdict='Au-dessus de la normale'; color='#2ea84e'; }
