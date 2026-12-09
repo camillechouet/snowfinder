@@ -2,6 +2,15 @@
   "_aide": "Manifeste des contenus SnowFinder. Un nouvel article = une entrée dans 'articles' (date ISO, le plus récent est trié en premier). Un nouveau duel = une entrée EN TÊTE de 'duels' (le premier est le héros de l'accueil, les 2 suivants les bandeaux). Le script generate_contenus.py reconstruit l'accueil et toutes-les-actus.html. Les duels marqués \"manuel\": true ont une page faite à la main (pas générée par generate_comparatifs.py) : ils restent dans les listes mais ne sont pas régénérés.",
   "articles": [
     {
+      "slug": "avoriaz-chatel-et-les-sybelles-forfaits-reduits-pour-les-ouvertures-décembre-2026",
+      "title": "Avoriaz, Châtel et Les Sybelles : forfaits réduits pour les ouvertures du 11 au 13 décembre",
+      "category": "Forfaits & budget",
+      "excerpt": "Avoriaz propose la journée à 27,50 € pendant le Rock On Snow, Châtel accorde une réduction de 15 % pendant son ouverture partielle et Les Sybelles proposent la journée à 30 € pour leur premier week-end.",
+      "img": "/img/avoriaz1.jpg",
+      "date": "2026-12-09",
+      "read_min": 5
+    },
+    {
       "slug": "stations-ski-mieux-notees-france",
       "title": "Les 10 stations de ski les mieux notées en France",
       "category": "Classement",
