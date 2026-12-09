@@ -1775,7 +1775,7 @@ STATION_ANECDOTES = {
         "Les Estables est le plus haut village d'Auvergne (environ 1 350 m), au pied du Mont Mézenc (1 753 m), 3ᵉ sommet du Massif Central, connu pour son vent local caractéristique, la « burle ».",
     ],
     "Brameloup": [
-        "Petite station familiale de l'Aubrac, sous le Suc de Born (1 388 m) — avec Laguiole, l'un des deux berceaux historiques du ski aveyronnais depuis les années 1970.",
+        "Station de l'Aubrac (ski alpin arrêté depuis novembre 2026), sous le Suc de Born (1 388 m) — avec Laguiole, l'un des deux berceaux historiques du ski aveyronnais depuis les années 1970.",
     ],
     "Alti Aigoual": [
         "Unique station de sports d'hiver du département du Gard, sur les pentes du Mont Aigoual (1 567 m), point culminant du Gard. Le sommet abritait le dernier observatoire météorologique de montagne habité de France, automatisé fin décembre 2023.",
