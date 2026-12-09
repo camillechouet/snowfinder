@@ -566,9 +566,9 @@
     .sf-bn-home-circle{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--blue-dark),var(--blue-mid));display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:0 6px 18px rgba(26,90,138,.4);border:3px solid var(--white)}
   </style>
 <!-- Google tag (gtag.js) -->
-<script src="/consent.js"></script>
-
-<!--sf-i18n--><link rel="alternate" hreflang="fr" href="https://snowfinder.fr/stations/les-pleiades.html"><link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/stations/les-pleiades.html"><link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/stations/les-pleiades.html"><!--/sf-i18n--></head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S0C748Y0DX"></script>
+<script>try{if(localStorage.getItem("sf_cookie_consent")==="refused")window["ga-disable-G-S0C748Y0DX"]=true;}catch(e){}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-S0C748Y0DX");</script>
+</head>
 <body>
 <canvas id="snowCanvas"></canvas>
 <script>
@@ -772,7 +772,7 @@ function acceptSfNotif(){
 <div class="tab-nav-wrap" id="tabNavWrap">
   <div class="tab-nav" id="tabNav">
     <button class="tab-btn active" onclick="switchTab('infos',this)">📖 La station</button>
-    
+    <button class="tab-btn" id="btnSecteurs" onclick="switchTab('secteurs',this)">🏘️ Les secteurs</button>
     
     
     
@@ -1166,7 +1166,7 @@ function closeStation(){
         </div>
 
         <!-- SECTEURS / VILLAGES -->
-        
+        <div class="section"><div class="section-title">Où loger ? Les secteurs de la station</div><p style="font-size:.83rem;line-height:1.65;color:var(--text-mid);margin-bottom:10px">Ambiance, accès aux pistes et balades sans les skis : comparez les secteurs avant de réserver.</p><button type="button" onclick="switchTab('secteurs',document.getElementById('btnSecteurs'));window.scrollTo({top:document.getElementById('tabNavWrap').getBoundingClientRect().top+window.pageYOffset-80,behavior:'smooth'})" style="font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;background:#12365a;color:#fff;border:0;border-radius:8px;padding:10px 16px">Comparer les secteurs →</button></div>
 
         <!-- INFOS PRATIQUES -->
         <div class="section">
@@ -1370,7 +1370,33 @@ function closeStation(){
 
       </div>
 
-      
+      <div class="tab-content" id="tab-secteurs"><style>
+.sfs-intro{font-size:.84rem;line-height:1.6;color:#5c4a35;margin-bottom:12px}
+.sfs-grille{display:grid;gap:12px}
+.sfs-carte{background:#fff;border:1px solid #eddcbf;border-left:5px solid #1a5a8a;border-radius:14px;padding:13px 14px;box-shadow:0 3px 12px rgba(90,60,30,.07)}
+.sfs-tete{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;justify-content:space-between}
+.sfs-nom{font-family:"DM Serif Display",serif;font-size:1.08rem;line-height:1.25;color:#2a1f14}
+.sfs-alt{font-size:.68rem;font-weight:700;color:#1a5a8a;background:#e8f3fb;border-radius:20px;padding:3px 9px}
+.sfs-pour{margin-top:8px;font-size:.76rem;line-height:1.45;color:#6b4a24;background:#f7efe2;border-radius:9px;padding:6px 10px}
+.sfs-texte{font-size:.81rem;line-height:1.6;color:#5c4a35;margin-top:8px}
+.sfs-plus{margin-top:10px;border-top:1px solid #f1e6d3}
+.sfs-plus summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:10px 0 1px;font-size:.78rem;font-weight:700;color:#1a5a8a}
+.sfs-plus summary::-webkit-details-marker{display:none}
+.sfs-plus summary::after{content:"+";font-size:1.15rem;line-height:1}
+.sfs-plus[open] summary::after{content:"−"}
+.sfs-plus ul{list-style:none;padding:0;margin:8px 0 0}
+.sfs-plus li{display:flex;gap:10px;margin-top:9px;font-size:.78rem;line-height:1.5;color:#5c4a35}
+.sfs-ico{flex:0 0 30px;height:30px;border-radius:9px;background:#e8f3fb;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.sfs-lib{display:block;font-size:.64rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8a7060}
+.sfs-paysage{background:linear-gradient(135deg,#e8f3fb,#f4f9fd);border-radius:12px;padding:11px 13px;font-size:.8rem;line-height:1.55;color:#33506a}
+.sfs-balades{list-style:none;padding:0;margin:6px 0 0}
+.sfs-balades li{position:relative;padding:11px 0 11px 18px;border-bottom:1px solid #f1e6d3;font-size:.79rem;line-height:1.55;color:#5c4a35}
+.sfs-balades li:last-child{border-bottom:0}
+.sfs-balades li::before{content:"";position:absolute;left:1px;top:17px;width:8px;height:8px;border-radius:50%;background:#c49a6c}
+.sfs-balades strong{display:block;color:#2a1f14;font-size:.83rem}
+.sfs-balades span{display:block}
+.sfs-note{font-size:.72rem;line-height:1.5;color:#8a7060;margin-top:10px}
+</style><div class="section" data-secteurs><div class="section-title">Là-haut près du train, ou en bas sur la Riviera</div><p class="sfs-intro">Le train à crémaillère relie Vevey et Blonay au sommet : on choisit entre la neige à la porte et la vie au bord du Léman.</p><div class="sfs-grille"><div class="sfs-carte" style="border-left-color:#1a5a8a"><div class="sfs-tete"><div class="sfs-nom">Lally et Les Pléiades</div><span class="sfs-alt"></span></div><div class="sfs-pour"><strong>Pour qui :</strong> Familles et amateurs de neige à la porte</div><p class="sfs-texte">Sur la montagne, autour des deux arrêts du train. On chausse les skis à la descente du wagon.</p><details class="sfs-plus"><summary>Les infos pratiques</summary><ul><li><span class="sfs-ico">⛷️</span><div><span class="sfs-lib">Accès aux pistes</span><span>Au pied du domaine : certains chalets de Lally sont longés par une piste ou un sentier raquettes</span></div></li><li><span class="sfs-ico">🌲</span><div><span class="sfs-lib">Cadre</span><span>Chalets, prairies et lisières, vue sur le Léman et les Alpes</span></div></li><li><span class="sfs-ico">🛍️</span><div><span class="sfs-lib">Sur place</span><span>Restaurant des Pléiades, École suisse de ski, piste de luge à Lally</span></div></li><li><span class="sfs-ico">🚌</span><div><span class="sfs-lib">Se déplacer</span><span>Train depuis Vevey (environ 35 minutes) ; route depuis Blonay jusqu'au parking des Motalles</span></div></li></ul></details></div><div class="sfs-carte" style="border-left-color:#c49a6c"><div class="sfs-tete"><div class="sfs-nom">Blonay et Vevey</div><span class="sfs-alt"></span></div><div class="sfs-pour"><strong>Pour qui :</strong> Ceux qui veulent allier lac, ville et neige</div><p class="sfs-texte">En contrebas, sur la Riviera vaudoise : on monte skier ou se promener à la journée.</p><details class="sfs-plus"><summary>Les infos pratiques</summary><ul><li><span class="sfs-ico">⛷️</span><div><span class="sfs-lib">Accès aux pistes</span><span>Accès par le train à crémaillère</span></div></li><li><span class="sfs-ico">🌲</span><div><span class="sfs-lib">Cadre</span><span>Bord du Léman et coteaux</span></div></li><li><span class="sfs-ico">🛍️</span><div><span class="sfs-lib">Sur place</span><span>Commerces et vie de ville à Vevey</span></div></li><li><span class="sfs-ico">🚌</span><div><span class="sfs-lib">Se déplacer</span><span>Train toutes les heures, toute l'année</span></div></li></ul></details></div></div></div><div class="section"><div class="section-title">Sans les skis : paysages et balades</div><p class="sfs-intro">Sans les skis, le train fait une grande partie du plaisir : on monte du lac jusqu'à la neige sans voiture. Saison annoncée du 19 décembre 2026 au 7 mars 2027, selon l'enneigement.</p><div class="sfs-paysage"><span class="sfs-lib">🏔️ Paysages</span>Un balcon sur le Léman et les Alpes, des Dents du Midi au massif du Mont-Blanc, avec chalets d'alpage et ancienne tourbière.</div><ul class="sfs-balades"><li><strong>Sentier raquettes Lally – Les Pléiades</strong><span>Une balade balisée entre les deux arrêts du haut.</span></li><li><strong>Parcours des Tenasses</strong><span>Un autre itinéraire raquettes.</span></li><li><strong>Télébob de Lally</strong><span>Une piste de luge pour les enfants, avec remontée mécanique et 100 m de dénivelé.</span></li><li><strong>Montée à pied au sommet</strong><span>Environ 25 minutes par le chemin des Pives.</span></li><li><strong>Ski de fond</strong><span>Plusieurs pistes sur les Pléiades.</span></li></ul><p class="sfs-note">Les itinéraires d'hiver dépendent de la neige et de la météo : vérifiez leur ouverture auprès de l'office de tourisme.</p></div></div>
 
       
 
@@ -1709,14 +1735,12 @@ document.addEventListener('keydown', function(e){
 </script>
 
 <nav class="sf-bottomnav">
-  <a href="../actus-bons-plans.html" class="sf-bn-item" title="Actus &amp; bons plans">📰</a>
+  <a href="../recherche.html" class="sf-bn-item" title="Trouver ma station">🔍</a>
   <a href="../enneigement.html" class="sf-bn-item" title="Météo & enneigement">❄️</a>
-  <a href="../index.html" class="sf-bn-item sf-bn-home" title="Trouver ma station"><span class="sf-bn-home-circle">🔍</span></a>
+  <a href="../index.html" class="sf-bn-item sf-bn-home" title="Accueil"><span class="sf-bn-home-circle">🏡</span></a>
   <a href="../tinder.html" class="sf-bn-item" title="Tinder du ski">💕</a>
   <a href="../hebergement.html" class="sf-bn-item" title="Hébergement">🛏️</a>
 </nav>
 
-<script src="/offres.js" defer></script>
-<script src="/sf-nav-pc.js" defer></script>
-<!--sf-lang--><a class="sf-lang-switch" href="/en/stations/les-pleiades.html" hreflang="en" lang="en" rel="alternate">🇬🇧 English</a><style>.sf-lang-switch{position:fixed;left:10px;bottom:76px;z-index:900;background:rgba(255,255,255,.94);color:#1d4f7a;border:1px solid #d6dde4;border-radius:20px;padding:6px 12px;font:600 .74rem/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.15)}.sf-lang-switch:hover{background:#fff}</style><!--/sf-lang--></body>
+</body>
 </html>
