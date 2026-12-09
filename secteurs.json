@@ -27047,5 +27047,85 @@
     }
    ]
   }
+ },
+ "Gantrisch-Gurnigel": {
+  "balades": {
+   "resume": "Au col du Gurnigel, la Gantrisch Lodge – Gurnigel Berghaus (ouverte en août 2026) propose studios, lofts et appartements avec cuisine et salle de bain, beaucoup avec balcon, plus un restaurant pour le petit-déjeuner, un salon et deux saunas. Arrêt de bus « Gurnigel, Berghaus ».",
+   "paysage": "Le parc naturel du Gantrisch, face à la chaîne du Gantrisch, avec des vues jusqu'au lac de Thoune.",
+   "liste": [
+    {
+     "nom": "Boucle d'hiver en famille",
+     "texte": "Parcours préparé d'environ 3 km, raccourcissable en aller simple entre les arrêts « Gurnigel, Berghaus » et « Gurnigel, Wasserscheide »."
+    },
+    {
+     "nom": "Selibüel",
+     "texte": "Randonnée hivernale vers un sommet à 1750 m avec panorama à 360°, Jura compris. Dans le parc, chiens en laisse et on reste sur les chemins."
+    },
+    {
+     "nom": "Raquettes",
+     "texte": "Sentier Stierenhütte – Selibüel : 4,1 km, environ 1 h 50, facile."
+    },
+    {
+     "nom": "Wasserscheide",
+     "texte": "Un coin pour la luge, les raquettes et la marche d'hiver."
+    },
+    {
+     "nom": "Pauses gourmandes",
+     "texte": "Berggasthaus Selibühl, Skilift-Beizli, ou restaurant d'altitude avec terrasse au soleil."
+    }
+   ]
+  }
+ },
+ "Sollegg": {
+  "balades": {
+   "resume": "Les pistes sont à environ 5 minutes à pied de la gare d'Appenzell : on peut loger au village et venir sans voiture (le stationnement gratuit est limité). Ouverture l'après-midi en semaine, la journée les week-ends et vacances sportives.",
+   "paysage": "Les collines d'Appenzell, avec une vue jusqu'au lac de Constance par temps clair.",
+   "liste": [
+    {
+     "nom": "Musées d'Appenzell",
+     "texte": "Trois musées à découvrir au village et alentour."
+    },
+    {
+     "nom": "Marche et raquettes",
+     "texte": "La région propose des promenades d'hiver et des sorties à raquettes."
+    },
+    {
+     "nom": "Luge Ruhesitz – Brülisau",
+     "texte": "Descente depuis le Berggasthaus Ruhesitz, avec location de luges. La luge est interdite sur les pistes de ski de la Sollegg, même hors exploitation."
+    },
+    {
+     "nom": "Luge au clair de lune",
+     "texte": "Des soirées de pleine lune au Kronberg."
+    }
+   ]
+  }
+ },
+ "Eriz": {
+  "balades": {
+   "resume": "On loge à Innereriz et alentour : Gasthof Schneehas, appartement de vacances Moosschür près de la piste de fond, et d'autres adresses via eriztal-tourismus.ch. Restaurant Säge ; arrêt de bus « Eriz Säge ».",
+   "paysage": "Le haut-marais du Rotmoos, entouré du Hohgant et des Sieben Hengste.",
+   "liste": [
+    {
+     "nom": "Raquettes au Rotmoos",
+     "texte": "Boucle Innereriz – Obere Breitwang – Rotmoos de 6,8 km, un autre itinéraire de 6,5 km et des sorties guidées avec l'école de ski."
+    },
+    {
+     "nom": "Randonnée hivernale",
+     "texte": "Chemins et sentiers au départ du parking des remontées."
+    },
+    {
+     "nom": "Luge",
+     "texte": "Deux pistes de 300 m : depuis le parking Geissegg, et derrière le Gasthof Schneehas, éclairée les soirs du mercredi au dimanche."
+    },
+    {
+     "nom": "Ski de fond",
+     "texte": "Départ au parking Geissegg, classique et skating."
+    },
+    {
+     "nom": "Pour les petits",
+     "texte": "Espace neige « Schneeschutzli » et téléski Schwändli pour apprendre."
+    }
+   ]
+  }
  }
 }
