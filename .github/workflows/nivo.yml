@@ -1,0 +1,70 @@
+name: Simulation neige Météo-France
+
+# Neige naturelle simulée par Météo-France (par massif et par altitude) comparée à la normale 1991-2025.
+# Alimente le graphique « aujourd'hui / moyenne » de l'onglet Météo & enneigement des fiches stations.
+# Source : Données de Modèle de Simulation Nivologique, Météo-France (data.gouv.fr, Licence Ouverte 2.0).
+#
+# Se lance :
+#  - tout seul, chaque jour (mode daily : met à jour nivo.json, ~2 min) ;
+#  - à la main : « Run workflow » avec le mode
+#      · daily : met à jour nivo.json ;
+#      · map   : refait le rattachement stations → massifs (si des stations sont ajoutées) ;
+#      · clim  : recalcule la normale 1991-2025 (long, ~15 min, rarement utile).
+# Coût : 0 €.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "daily (mise à jour du jour) / map (stations → massifs) / clim (normale 1991-2025)"
+        type: choice
+        options: [daily, map, clim]
+        default: daily
+  schedule:
+    - cron: "37 9 * * *"     # 10 h 37 en hiver (heure de Paris)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snowfinder-nivo
+  cancel-in-progress: false
+
+jobs:
+  nivo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Lancer
+        env:
+          MODE: ${{ github.event.inputs.mode }}
+        run: python3 -u _scripts/generate_nivo.py --mode "${MODE:-daily}"
+
+      - name: Commit si changement
+        run: |
+          git config user.name "SnowFinder Bot"
+          git config user.email "bot@snowfinder.fr"
+          git add nivo.json _data/nivo-clim.json _scripts/station-massifs.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "✓ Rien à mettre à jour"
+          else
+            git commit -m "❄️ Simulation neige Météo-France (${MODE:-daily})"
+            for i in 1 2 3 4; do
+              git pull --rebase --autostash origin main && git push origin HEAD:main && exit 0
+              echo "Push refusé (tentative $i), nouvel essai dans 15 s…"; sleep 15
+            done
+            echo "Échec du push après 4 essais"; exit 1
+          fi
+        env:
+          MODE: ${{ github.event.inputs.mode }}
