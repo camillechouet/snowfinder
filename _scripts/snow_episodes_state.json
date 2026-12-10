@@ -35,6 +35,43 @@
       "target_date": "2026-12-20",
       "top_station": "Les Rousses",
       "snow_cm": 28,
+      "stages_sent": [
+        "j10"
+      ]
+    },
+    "Alpes du Nord_2026-W52": {
+      "massif": "Alpes du Nord",
+      "target_date": "2026-12-21",
+      "top_station": "Val d'Isère",
+      "snow_cm": 80,
+      "stages_sent": []
+    },
+    "Alpes du Sud_2026-W52": {
+      "massif": "Alpes du Sud",
+      "target_date": "2026-12-21",
+      "top_station": "Vars",
+      "snow_cm": 63,
+      "stages_sent": []
+    },
+    "Jura_2026-W52": {
+      "massif": "Jura",
+      "target_date": "2026-12-21",
+      "top_station": "Les Rousses",
+      "snow_cm": 32,
+      "stages_sent": []
+    },
+    "Massif Central_2026-W51": {
+      "massif": "Massif Central",
+      "target_date": "2026-12-20",
+      "top_station": "Super Besse",
+      "snow_cm": 52,
+      "stages_sent": []
+    },
+    "Pyrénées_2026-W52": {
+      "massif": "Pyrénées",
+      "target_date": "2026-12-24",
+      "top_station": "Cauterets",
+      "snow_cm": 53,
       "stages_sent": []
     }
   }
