@@ -5656,9 +5656,13 @@ const IA_STATIONS = DATA;
     addUserBubble(text);
     HISTORY.push({ role:"user", content: text });
     var typingRow = addTyping();
+    var tb = typingRow && typingRow.querySelector(".iac-bubble");
+    var tmsg = ["Je cherche dans les stations…","Je compare les secteurs…","Je vérifie les détails…"], ti = 0;
+    var tTimer = setInterval(function(){ if(tb && tb.parentNode && ti < tmsg.length){ var d = tb.querySelector(".iac-wait") || tb.appendChild(el('<div class="iac-wait" style="font-size:.72rem;color:var(--text-light,#7e93a8);margin-top:4px"></div>')); d.textContent = tmsg[ti++]; } }, 3500);
 
     try{
       var result = await callWorker("site");
+      clearInterval(tTimer);
       if(typingRow && typingRow.parentNode) typingRow.remove();
       iaBubble(renderReply(result.reply || "…"));
       HISTORY.push({ role:"assistant", content: result.reply || "" });
@@ -5684,6 +5688,7 @@ const IA_STATIONS = DATA;
         scrollBottom();
       }
     }catch(err){
+      clearInterval(tTimer);
       if(typingRow && typingRow.parentNode) typingRow.remove();
       iaBubble("Petit souci de connexion, tu peux réessayer ? 🙏", true);
       console.error("Conseiller IA:", err);
