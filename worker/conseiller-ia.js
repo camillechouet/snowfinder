@@ -466,7 +466,7 @@ async function advise(env, messages, paysBrut, phase, webQuery) {
 
 /* ───────────── v3 : chemin rapide (planificateur léger → recherche locale → UNE réponse en streaming) ───────────── */
 const PLANNER_MODEL = "claude-haiku-5-5";
-const PLANNER_SYSTEM = `Tu transformes la dernière demande d'un visiteur d'un site de stations de ski en requête de recherche structurée. Réponds UNIQUEMENT par un objet JSON, sans texte autour.
+const PLANNER_SYSTEM = `Tu transformes la dernière demande d'un visiteur d'un site de stations de ski en requête de recherche structurée. Réponds UNIQUEMENT par un objet JSON STRICT (guillemets doubles, aucun commentaire, aucune virgule finale), sans texte autour.
 Le visiteur écrit vite, avec des fautes, des mots manquants, des SMS : corrige et interprète (« graun bornan » = Grand-Bornand). Utilise l'historique pour les messages courts (« et moins cher ? », « celle-là aussi », « plus calme »).
 Format :
 {
@@ -480,15 +480,27 @@ Format :
 }
 Règles : une négation est une exclusion (« tout sauf les Pyrénées » → massif_exclu). Les préférences vagues ne deviennent pas des filtres durs. Ne mets dans « filtres » que ce qui est demandé ou clairement déduit (famille avec enfants → niveaux debutant + ambiances famille ; « pas cher » → tri forfait_croissant ; « neige garantie » → alt_sommet_min 2500). Si le visiteur n'a rien de précis, filtres = {}.`;
 
+function parsePlan(t) {
+  const m = t.replace(/```json|```/g, "").match(/\{[\s\S]*\}/);
+  if (!m) throw new Error("plan illisible");
+  let j = m[0];
+  try { return JSON.parse(j); } catch (e) {}
+  j = j.replace(/^\s*\/\/.*$/gm, "").replace(/([,\[{]\s*)\/\/[^\n]*/g, "$1").replace(/\s\/\/[^\n"]*$/gm, "").replace(/,\s*([}\]])/g, "$1");
+  try { return JSON.parse(j); } catch (e) {}
+  // dernier recours : on garde au moins les champs simples lisibles
+  const plan = { noms: [], filtres: {}, mots_secteurs: [], resume: "" };
+  const arr = k => { const mm = j.match(new RegExp('"' + k + '"\\s*:\\s*\\[([^\\]]*)\\]')); return mm ? (mm[1].match(/"([^"]+)"/g) || []).map(x => x.slice(1, -1)) : []; };
+  plan.noms = arr("noms"); plan.mots_secteurs = arr("mots_secteurs");
+  const f = j.match(/"forfait_max"\s*:\s*(\d+)/); if (f) plan.filtres.forfait_max = Number(f[1]);
+  return plan;
+}
 async function planQuery(env, msgs) {
   const hist = msgs.slice(-6).map(m => (m.role === "user" ? "VISITEUR : " : "CONSEILLER : ") + String(m.content).slice(0, 700)).join("\n");
   let res;
   try { res = await callClaude(env, { model: PLANNER_MODEL, max_tokens: 600, system: PLANNER_SYSTEM, messages: [{ role: "user", content: hist }] }); }
   catch (e) { res = await callClaude(env, { model: MODEL, max_tokens: 600, system: PLANNER_SYSTEM, messages: [{ role: "user", content: hist }] }); }
   const t = res.content.filter(b => b.type === "text").map(b => b.text).join("");
-  const m = t.match(/\{[\s\S]*\}/);
-  if (!m) throw new Error("plan illisible");
-  return JSON.parse(m[0]);
+  return parsePlan(t);
 }
 
 function slimDetail(s, D, allowed) {
@@ -499,6 +511,15 @@ function slimDetail(s, D, allowed) {
   return o;
 }
 
+function cleanFilters(raw) {
+  const f = {}; raw = raw && typeof raw === "object" ? raw : {};
+  ["pays", "pays_exclus", "niveaux", "ambiances", "equipements"].forEach(k => { if (raw[k] != null && raw[k] !== "") f[k] = [].concat(raw[k]).map(String).filter(Boolean); });
+  ["massif", "massif_exclu", "region", "region_exclue", "mots", "nom"].forEach(k => { if (typeof raw[k] === "string" && raw[k].trim()) f[k] = raw[k]; });
+  ["forfait_max", "km_min", "km_max", "alt_sommet_min", "alt_station_min", "alt_station_max", "note_min"].forEach(k => { const n = Number(raw[k]); if (raw[k] != null && raw[k] !== "" && isFinite(n)) f[k] = n; });
+  if (["note", "km", "forfait_croissant", "altitude", "neige"].includes(raw.tri)) f.tri = raw.tri;
+  return f;
+}
+
 function buildContext(plan, D, allowed) {
   const notes = [], named = [];
   (plan.noms || []).slice(0, 4).forEach(t => {
@@ -507,7 +528,7 @@ function buildContext(plan, D, allowed) {
     else if (r && r[0]) notes.push("« " + t + " » : correspondance incertaine (" + r.slice(0, 3).map(x => x.station).join(", ") + ") — demande une précision si c'est important.");
     else notes.push("« " + t + " » : aucune station du catalogue ne correspond.");
   });
-  const f = Object.assign({}, plan.filtres || {});
+  const f = cleanFilters(plan.filtres);
   const br = plan.budget_relatif;
   if (br && br.ref) {
     const r = toolFindStation({ texte: br.ref }, D, allowed).resultats[0], s0 = r && D.byId.get(r.id);
