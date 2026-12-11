@@ -4896,6 +4896,12 @@ document.addEventListener("DOMContentLoaded", () => {
 .iac-card-btn.active-compare{background:var(--navy,#0d3a6e);border-color:var(--navy,#0d3a6e);color:#fff}
 .iac-card-btn.booking{background:#003580;border-color:#003580;color:#fff}
 .iac-card-btn.fiche{background:var(--wood-pale)}
+.iac-stname{color:var(--blue-dark)}
+.iac-stfiche{white-space:nowrap;font-size:.82em;color:var(--text-mid)}
+.iac-stfiche a{font-weight:700;color:var(--blue-dark);text-decoration:underline}
+.iac-ic{border:0;background:transparent;padding:2px 3px;margin:0;font-size:1.05em;line-height:1;cursor:pointer;opacity:.45;filter:grayscale(1);border-radius:6px;transition:all .15s}
+.iac-ic:hover{opacity:.8}
+.iac-ic.on{opacity:1;filter:none;background:#fff;box-shadow:0 0 0 1.5px var(--blue-mid)}
 .iac-bubble-err{background:#fdeeee!important;color:#a33!important;border:1px solid #f0c8c8}
 .iac-compare-note{margin-left:37px;background:#fff;border:1.5px dashed var(--blue-mid);border-radius:12px;padding:10px 12px;font-size:.78rem;color:var(--text-mid);line-height:1.5}
 .iac-compare-note b{color:var(--blue-dark)}
@@ -5493,6 +5499,38 @@ const IA_STATIONS = DATA;
     scrollBottom();
   }
 
+  /* Texte de l'IA → HTML : **gras**, retours à la ligne, et {{id|Nom}} → Nom (fiche ici ⭐ ⚖️) */
+  function renderReply(text){
+    var h = escapeHtml(text||"")
+      .replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>")
+      .replace(/\n/g, "<br>");
+    return h.replace(/\{\{\s*(\d+)\s*\|\s*([^}]*?)\s*\}\}/g, function(all, id, name){
+      var fav = (typeof isFav==="function" && isFav(parseInt(id)));
+      var cmp = (typeof isInCompare==="function" && isInCompare(parseInt(id)));
+      return '<b class="iac-stname">'+name+'</b> <span class="iac-stfiche">(fiche <a href="'+ficheLink(id)+'">ici</a> '+
+        '<button type="button" class="iac-ic'+(fav?' on':'')+'" data-fav="'+id+'" title="Ajouter aux favoris" aria-label="Ajouter aux favoris">⭐</button> '+
+        '<button type="button" class="iac-ic'+(cmp?' on':'')+'" data-cmp="'+id+'" title="Ajouter au comparateur" aria-label="Ajouter au comparateur">⚖️</button>)</span>';
+    });
+  }
+  document.addEventListener("click", function(e){
+    var b = e.target.closest && e.target.closest(".iac-ic");
+    if(!b || !chatEl() || !chatEl().contains(b)) return;
+    e.preventDefault();
+    var id;
+    if(b.hasAttribute("data-fav")){
+      id = parseInt(b.getAttribute("data-fav"));
+      if(typeof toggleFav==="function") toggleFav(id);
+      var f = (typeof isFav==="function") && isFav(id);
+      chatEl().querySelectorAll('[data-fav="'+id+'"]').forEach(function(x){ x.classList.toggle("on", f); });
+      showToast(f ? "⭐ Ajouté aux favoris" : "Retiré des favoris");
+    } else {
+      id = parseInt(b.getAttribute("data-cmp"));
+      var inC = (typeof toggleCompareStation==="function") ? toggleCompareStation(id) : false;
+      chatEl().querySelectorAll('[data-cmp="'+id+'"]').forEach(function(x){ x.classList.toggle("on", inC); });
+      showToast(inC ? "⚖️ Ajouté au comparateur" : "Retiré du comparateur");
+    }
+  });
+
   function bookingLink(stationName){
     var base = "https://www.booking.com/searchresults.fr.html?ss="+encodeURIComponent(stationName+" ski")+"&lang=fr";
     return "https://www.tkqlhce.com/click-"+CJ_ID+"-15734710?sid=conseiller-ia&url="+encodeURIComponent(base);
@@ -5591,7 +5629,7 @@ const IA_STATIONS = DATA;
         SFPays.add(c);
         btn.disabled = true;
         btn.innerHTML = SFPays.flag(c) + SFPays.name(c) + " ajoutée ✓";
-        renderStationCards(list.filter(function(s){ return SFPays.countryOf(s)===c; }).map(function(s){ return s.id; }));
+        showToast("Pays ajouté : repose ta question pour le prendre en compte");
       });
       b.appendChild(btn);
     });
@@ -5602,7 +5640,7 @@ const IA_STATIONS = DATA;
     var res = await fetch(WORKER_URL, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ messages: withPaysContext(HISTORY) })
+      body: JSON.stringify({ messages: withPaysContext(HISTORY), pays: (window.SFPays && SFPays.get) ? SFPays.get() : [] })
     });
     var data = await res.json();
     if(!res.ok || data.error) throw new Error(data.error || ("HTTP "+res.status));
@@ -5622,16 +5660,14 @@ const IA_STATIONS = DATA;
     try{
       var result = await callWorker();
       if(typingRow && typingRow.parentNode) typingRow.remove();
-      iaBubble(result.reply || "…");
-      HISTORY.push({ role:"assistant", content: JSON.stringify(result) });
+      iaBubble(renderReply(result.reply || "…"));
+      HISTORY.push({ role:"assistant", content: result.reply || "" });
       var ids = result.station_ids || [], hiddenSt = [];
       if(window.SFPays && ids.length){
         var src = (typeof DATA!=="undefined") ? DATA : [];
         var sp = SFPays.split(ids.map(function(id){ return src.find(function(s){ return s.id===id; }); }).filter(Boolean));
-        ids = sp.ok.map(function(s){ return s.id; });
         hiddenSt = sp.hidden;
       }
-      if(ids.length) renderStationCards(ids);
       if(hiddenSt.length) paysHint(hiddenSt);
     }catch(err){
       if(typingRow && typingRow.parentNode) typingRow.remove();
@@ -5643,7 +5679,7 @@ const IA_STATIONS = DATA;
   function bootIntro(){
     var chat = chatEl();
     chat.innerHTML = "";
-    iaBubble("Salut ! Décris-moi ton séjour idéal, pose-moi n'importe quelle question sur les stations (orientation, enneigement, ambiance...) — je comprends le langage naturel et je vais chercher les infos vérifiées quand il le faut. 🏔️");
+    iaBubble("Salut ! Je suis le conseiller des stations de ski 🏔️ Décris-moi ton séjour idéal (qui, niveau, budget, ambiance, village…) ou pose-moi n'importe quelle question sur le ski : je cherche dans les 700+ stations et leurs secteurs, puis je te renvoie vers les fiches.");
     var chipsWrap = el('<div class="iac-chips"></div>');
     ["Famille, pas trop cher, neige garantie, village au soleil, tout sauf les Pyrénées","Quel est le meilleur rapport qualité-prix des Alpes ?","Le village de Val d'Isère est-il ensoleillé le soir ?"].forEach(function(c){
       var chip = el('<button type="button" class="iac-chip">'+c+'</button>');
