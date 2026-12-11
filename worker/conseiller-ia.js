@@ -521,7 +521,9 @@ function cleanFilters(raw) {
   return f;
 }
 
-function buildContext(plan, D, allowed) {
+function nrm0(t) { return String(t || "").toLowerCase(); }
+
+function buildContext(plan, D, allowed, lastUser) {
   const notes = [], named = [];
   (plan.noms || []).slice(0, 4).forEach(t => {
     const r = toolFindStation({ texte: t }, D, allowed).resultats;
@@ -530,6 +532,8 @@ function buildContext(plan, D, allowed) {
     else notes.push("« " + t + " » : aucune station du catalogue ne correspond.");
   });
   const f = cleanFilters(plan.filtres);
+  // budget serré dit par le visiteur : on trie toujours du moins cher au plus cher (le plan ne le fait pas à chaque fois)
+  if (/pas (trop |très |tres )?cher|petit budget|budget (serr|limit|mini)|[ée]conomi|moins cher|bon march|low ?cost|abordable|prix doux|pas ch[eè]re/i.test(nrm0(lastUser)) && (!f.tri || f.tri === "note")) f.tri = "forfait_croissant";
   const br = plan.budget_relatif;
   if (br && br.ref) {
     const r = toolFindStation({ texte: br.ref }, D, allowed).resultats[0], s0 = r && D.byId.get(r.id);
@@ -575,7 +579,7 @@ function sysDirect() {
   const a = SYSTEM_TEXT.indexOf("# 1. COMPRENDRE"), b = SYSTEM_TEXT.indexOf("# 2. CHERCHER"), c = SYSTEM_TEXT.indexOf("# 3. RÉPONDRE");
   return SYSTEM_TEXT.slice(0, a) + SYSTEM_TEXT.slice(a, b) + SYSTEM_TEXT.slice(c);
 }
-const MODE_DIRECT = `MODE DIRECT. Les données SnowFinder pertinentes (recherche déjà faite, orthographe et noms déjà corrigés) sont dans le bloc [Données SnowFinder] du dernier message du visiteur. Tu n'as PAS d'outils : ignore toute mention d'outils plus haut. Pour tout fait sur une station, utilise uniquement ce bloc. Ne recommande que des stations présentes dans « candidats » (écris-les {{id|Nom}} avec l'id fourni). Si le bloc ne contient rien d'adapté, dis-le et pose une question courte. Les « notes » du bloc te disent ce qui a été assoupli ou reste incertain : reste honnête. Pour une question générale sur le ski, réponds avec tes connaissances. Si un fait manque (conditions du moment, prix de location, horaires, événements…), termine par la ligne [[WEB: requête précise]] (voir mode rapide).`;
+const MODE_DIRECT = `MODE DIRECT. Les données SnowFinder pertinentes (recherche déjà faite, orthographe et noms déjà corrigés) sont dans le bloc [Données SnowFinder] du dernier message du visiteur. Tu n'as PAS d'outils : ignore toute mention d'outils plus haut. Pour tout fait sur une station, utilise uniquement ce bloc. Ne recommande que des stations présentes dans « candidats » (écris-les {{id|Nom}} avec l'id fourni). Si le bloc ne contient rien d'adapté, dis-le et pose une question courte. Les « notes » du bloc te disent ce qui a été assoupli ou reste incertain : reste honnête. Écris au TUTOIEMENT (tu, ton, te), jamais « vous / votre / pour vous » — sauf si le visiteur vouvoie lui-même ; ne mélange jamais les deux. Pour une question générale sur le ski, réponds avec tes connaissances. Si un fait manque (conditions du moment, prix de location, horaires, événements…), termine par la ligne [[WEB: requête précise]] (voir mode rapide).`;
 
 async function streamClaude(env, body, onDelta) {
   const r = await fetch("https://api.anthropic.com/v1/messages", {
@@ -610,7 +614,7 @@ async function adviseFast(env, messages, paysBrut, send) {
   const [D, msgs0] = await Promise.all([loadData(), Promise.resolve(cleanHistory(messages))]);
   if (!msgs0.length) throw new Error("aucun message");
   const plan = await planQuery(env, msgs0);
-  const { ctx, ids } = buildContext(plan, D, allowed);
+  const { ctx, ids } = buildContext(plan, D, allowed, (msgs0.filter(m => m.role === "user").pop() || {}).content);
   const msgs = msgs0.map(m => Object.assign({}, m));
   const last = msgs[msgs.length - 1];
   if (last.role !== "user") throw new Error("dernier message invalide");
