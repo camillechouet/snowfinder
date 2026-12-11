@@ -5636,11 +5636,11 @@ const IA_STATIONS = DATA;
     chatEl().appendChild(row); scrollBottom();
   }
 
-  async function callWorker(){
+  async function callWorker(phase, webQuery){
     var res = await fetch(WORKER_URL, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ messages: withPaysContext(HISTORY), pays: (window.SFPays && SFPays.get) ? SFPays.get() : [] })
+      body: JSON.stringify({ messages: withPaysContext(HISTORY), pays: (window.SFPays && SFPays.get) ? SFPays.get() : [], phase: phase || "site", web_query: webQuery || "" })
     });
     var data = await res.json();
     if(!res.ok || data.error) throw new Error(data.error || ("HTTP "+res.status));
@@ -5658,7 +5658,7 @@ const IA_STATIONS = DATA;
     var typingRow = addTyping();
 
     try{
-      var result = await callWorker();
+      var result = await callWorker("site");
       if(typingRow && typingRow.parentNode) typingRow.remove();
       iaBubble(renderReply(result.reply || "…"));
       HISTORY.push({ role:"assistant", content: result.reply || "" });
@@ -5669,6 +5669,20 @@ const IA_STATIONS = DATA;
         hiddenSt = sp.hidden;
       }
       if(hiddenSt.length) paysHint(hiddenSt);
+      if(result.web_query){
+        var waitRow = el('<div class="iac-row ia"><div class="iac-avatar ia">✨</div><div class="iac-bubble ia"><span class="iac-search">🔎 Je recherche encore pour te répondre précisément…</span> <div class="iac-typing" style="display:inline-flex"><span></span><span></span><span></span></div></div></div>');
+        chatEl().appendChild(waitRow); scrollBottom();
+        try{
+          var more = await callWorker("web", result.web_query);
+          var mb = waitRow.querySelector(".iac-bubble");
+          mb.innerHTML = renderReply(more.reply || "Je n'ai rien trouvé de fiable en ligne sur ce point.");
+          HISTORY.push({ role:"assistant", content: more.reply || "" });
+        }catch(e2){
+          waitRow.querySelector(".iac-bubble").textContent = "Je n'ai pas réussi à compléter par une recherche en ligne, mais tu as déjà l'essentiel ci-dessus.";
+          console.error("Conseiller IA (web):", e2);
+        }
+        scrollBottom();
+      }
     }catch(err){
       if(typingRow && typingRow.parentNode) typingRow.remove();
       iaBubble("Petit souci de connexion, tu peux réessayer ? 🙏", true);

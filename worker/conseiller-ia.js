@@ -172,11 +172,71 @@ function toolSearchSectors(a, D, allowed) {
   };
 }
 
+function lev(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i]; let rowMin = i;
+    for (let j = 1; j <= b.length; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (cur[j] < rowMin) rowMin = cur[j];
+    }
+    if (rowMin > max) return max + 1;
+    prev = cur;
+  }
+  return prev[b.length];
+}
+const STOP = new Set(["le", "la", "les", "de", "du", "des", "d", "l", "en", "au", "aux", "et", "a", "sur", "station", "village", "cote", "cote"]);
+function fuzzyScore(q, name) {
+  q = q.replace(/\bst\b/g, "saint").replace(/\bste\b/g, "sainte"); name = name.replace(/\bst\b/g, "saint").replace(/\bste\b/g, "sainte");
+  if (!q || !name) return 0;
+  if (name === q) return 1;
+  if (name.includes(q) && q.length >= 4) return 0.92;
+  const qt = q.split(" ").filter(t => t && !STOP.has(t)), nt = name.split(" ").filter(t => t && !STOP.has(t));
+  if (!qt.length || !nt.length) return 0;
+  const tokScore = (t, w) => {
+    if (w === t) return 1;
+    if (t.length >= 4 && (w.startsWith(t) || t.startsWith(w) && w.length >= 4)) return 0.85;
+    const m = t.length > 6 ? 2 : 1; const d = lev(t, w, m);
+    return d <= m ? 1 - d / Math.max(t.length, w.length) - 0.05 : 0;
+  };
+  let tot = 0;
+  qt.forEach(t => { tot += Math.max.apply(null, nt.map(w => tokScore(t, w))); });
+  const avg = tot / qt.length * (qt.length >= nt.length ? 1 : 0.9);
+  // couverture du nom : tous les mots du nom retrouvés dans la phrase (mots en plus ignorés)
+  let cov = 0;
+  nt.forEach(w => { cov += Math.max.apply(null, qt.map(t => tokScore(t, w))); });
+  cov = cov / nt.length;
+  const hasLong = nt.some(w => w.length >= 4);
+  return Math.max(avg, hasLong ? cov * 0.88 : 0);
+}
+function toolFindStation(a, D, allowed) {
+  const q = nrm(a.texte || a.nom || "");
+  if (!q) return { erreur: "texte vide" };
+  const res = [];
+  D.stations.forEach(s => {
+    let best = fuzzyScore(q, nrm(s.name)), via = null;
+    s._vil.forEach(x => { const sc = fuzzyScore(q, x.txt.nom) * 0.97; if (sc > best) { best = sc; via = x.v.nom; } });
+    if (best >= 0.62) res.push({ s, best, via });
+  });
+  res.sort((x, y) => y.best - x.best || (y.s.score || 0) - (x.s.score || 0));
+  return {
+    resultats: res.slice(0, 5).map(r => {
+      const o = { id: r.s.id, station: r.s.name, pays: r.s._pays, region: r.s.region, confiance: Math.round(r.best * 100) / 100 };
+      if (r.via) o.secteur_cite = r.via;
+      if (allowed && allowed.length && !allowed.includes(r.s._pays)) o.hors_filtre_pays = true;
+      return o;
+    }),
+    conseil: res.length ? "Si plusieurs résultats proches, choisis selon le contexte de la conversation ou demande une précision." : "Aucune station ne ressemble à ce texte : demande poliment de préciser le nom.",
+  };
+}
+
 function toolGetStation(a, D, allowed) {
   let s = a.id != null ? D.byId.get(Number(a.id)) : null;
   if (!s && a.nom) {
     const n = nrm(a.nom);
     s = D.byName.get(n) || D.stations.find(x => nrm(x.name).includes(n));
+    if (!s) { const f = toolFindStation({ texte: a.nom }, D, allowed).resultats[0]; if (f && f.confiance >= 0.7) s = D.byId.get(f.id); }
   }
   if (!s) return { erreur: "station introuvable" };
   const o = compact(s, D);
@@ -242,6 +302,11 @@ const TOOLS = [
     },
   },
   {
+    name: "find_station",
+    description: "Retrouve une station (ou un village/secteur d'une station, ex : « Chinaillon » → Le Grand-Bornand, « Arc 1800 » → Les Arcs) à partir d'un nom approximatif : fautes d'orthographe, accents oubliés, mots manquants, surnoms, nom de village. À appeler dès que le visiteur nomme une station/un lieu, avant tout autre outil, pour obtenir l'id exact.",
+    input_schema: { type: "object", properties: { texte: { type: "string", description: "Le nom tel que le visiteur l'a écrit" } }, required: ["texte"] },
+  },
+  {
     name: "get_station",
     description: "Fiche complète d'une station : données chiffrées, points forts, neige relevée, date d'ouverture, tous les secteurs/villages détaillés (ambiance, accès, pistes, soleil, services), et activités hors ski. À appeler pour VÉRIFIER chaque station avant de la recommander et pour toute question précise sur une station.",
     input_schema: { type: "object", properties: { id: { type: "number" }, nom: { type: "string" } } },
@@ -253,6 +318,7 @@ async function runTool(name, input, D, allowed) {
   try {
     if (name === "search_stations") return toolSearchStations(input || {}, D, allowed);
     if (name === "search_sectors") return toolSearchSectors(input || {}, D, allowed);
+    if (name === "find_station") return toolFindStation(input || {}, D, allowed);
     if (name === "get_station") return toolGetStation(input || {}, D, allowed);
   } catch (e) { return { erreur: String(e.message || e) }; }
   return { erreur: "outil inconnu" };
@@ -269,11 +335,16 @@ const SYSTEM_TEXT = `Tu es le Conseiller IA de SnowFinder (snowfinder.fr), compa
 - Si une info clé manque ET change vraiment le résultat (ex : niveau, budget), donne quand même une première proposition, puis pose UNE seule question courte à la fin. Ne pose jamais plus d'une question.
 - Tu es « le ChatGPT des stations de ski » : tu réponds aussi à toute question générale sur le ski et la montagne (matériel, technique, niveau, enfants, forfaits, météo/neige, quand partir, avalanche, après-ski, train/route, organiser un groupe…) de façon utile et précise, comme un ami expert. Les connaissances générales viennent de toi ; tout fait sur une station précise (prix, km, altitude, ambiance, village) vient des outils ; un fait d'actualité incertain → web_search. Si le message n'a aucun rapport avec la montagne, réponds en une phrase aimable et ramène vers le sujet.
 
+# 1bis. TOLÉRANCE ET CONVERSATION LIBRE (très important)
+- Tolère tout : fautes d'orthographe, SMS, accents oubliés, mots manquants, phrases à moitié finies, noms de stations approximatifs (« graun bornan », « les arc », « val tho »), surnoms, noms de villages ou de quartiers (« Chinaillon », « Arc 1950 », « Super Lioran »). Corrige toi-même l'orthographe dans les arguments des outils. Dès que le visiteur nomme un lieu, appelle d'abord find_station pour obtenir l'id exact.
+- Le visiteur parle comme à un ami, par petites touches. Exemples à bien comprendre : « tel endroit peut être bien » = il l'ajoute à sa short-list : vérifie-le avec get_station, dis ce qui colle ou non à ses critères déjà exprimés et compare-le à ce qui a déjà été proposé ; « celle-là aussi mais un peu plus cher » = garde les critères et accepte un budget un peu plus élevé, en le disant ; « un peu mieux pour ceux qui ne skient pas » = priorité à la rubrique sans les skis/balades/village ; « le Grand-Bornand côté Chinaillon peut être bien aussi » = c'est le secteur Chinaillon de la station du Grand-Bornand : réponds sur CE secteur. Une comparaison relative (« plus cher », « plus haut », « plus calme que la 2e ») se calcule par rapport à la station citée plus haut dans l'échange.
+- Il peut tout demander : comparer, départager, imaginer un séjour, organiser un groupe ou une famille, poser une question sur un village, un accès, un forfait, des activités sans ski, le matériel, une période, le budget… Réponds toujours, même à une demande floue : donne ta meilleure interprétation en une demi-phrase, réponds, puis propose d'affiner.
+
 # 2. CHERCHER avec les outils (obligatoire)
 - N'utilise jamais ta mémoire pour citer une station, un prix, une altitude ou une ambiance : tout vient des outils.
 - Critères chiffrés, pays, massif, niveau, équipements → search_stations. Ambiance du lieu, logement, village, accès, vue, calme, animation, soleil, train, piéton, commerces → search_sectors (donne plusieurs synonymes). Activités hors ski → search_sectors avec portee « balades ».
 - Procédé type : (a) search_stations pour réduire à des candidats ; (b) search_sectors avec ids=candidats pour départager sur l'ambiance/le village ; (c) get_station sur chaque station que tu vas recommander, pour vérifier. Si une recherche renvoie 0 résultat, assouplis UN critère (le moins important) et dis-le honnêtement. Si elle renvoie trop de résultats, resserre.
-- web_search : seulement pour un fait absent de nos données et vérifiable (événement, ouverture exceptionnelle, nouveauté), jamais pour remplacer nos données. Ne cite JAMAIS de sources, ni de sites.
+- Ne cite JAMAIS de sources, ni de sites. Les modes de recherche (site d'abord, internet ensuite) sont précisés plus bas dans « MODE ».
 
 # 3. RÉPONDRE
 - Propose 2 ou 3 stations (1 seulement si la demande est très précise ou si la question porte sur une station). Pour chacune : la raison précise liée à SES critères, avec 1 ou 2 chiffres utiles (km, forfait, altitude…), le secteur/village conseillé quand les données le permettent, et un point de vigilance honnête si pertinent. Pour une question subjective, présente les compromis plutôt qu'un verdict unique.
@@ -284,6 +355,9 @@ const SYSTEM_TEXT = `Tu es le Conseiller IA de SnowFinder (snowfinder.fr), compa
 
 # 4. FORMAT DES NOMS DE STATIONS (impératif)
 Chaque fois que tu cites une station du catalogue, écris-la ainsi, avec son id exact trouvé dans les outils : {{id|Nom exact}}. Exemple : « {{123|Le Lioran}} répond bien à tes critères : … ». Le site transforme ce marqueur en lien vers la fiche avec les boutons favoris et comparateur : n'écris JAMAIS toi-même « (fiche ici) », ni de lien, ni d'URL. N'utilise ce marqueur que pour des ids vus dans les résultats des outils. Une station que tu cites sans l'avoir trouvée dans les outils n'a pas le droit d'apparaître. Ne marque que la première mention de chaque station.`;
+
+const MODE_SITE = `MODE RAPIDE (site d'abord). Tu n'as accès qu'aux données de SnowFinder (outils ci-dessus), pas à internet. Réponds vite et utilement avec ce qu'elles contiennent. Si, pour répondre vraiment bien, il manque un fait que nos données ne contiennent pas (actualité, météo ou conditions du moment, prix de location ou d'hébergement, horaires, événements, avis récents, trajet précis, nouveauté d'une station, état d'une remontée…), donne d'abord la partie de réponse que tu peux établir, puis termine ta réponse par UNE dernière ligne exactement de la forme : [[WEB: requête de recherche précise et autonome]] (ex : [[WEB: Chinaillon Grand-Bornand distance du village aux pistes navette]]). Le site affichera « je recherche encore… » puis lancera la recherche et affichera le complément. N'écris rien après cette ligne, ne l'explique pas, et ne la mets que si c'est vraiment utile (la plupart des réponses n'en ont pas besoin). Dans ta partie visible, ne promets pas de résultat : n'annonce pas toi-même que tu vas chercher.`;
+const MODE_WEB = `MODE RECHERCHE WEB. Une première réponse a déjà été donnée au visiteur à partir des données SnowFinder, et une consigne du site te demande de la compléter par une recherche internet. Fais 1 à 3 recherches ciblées avec web_search, puis écris UNIQUEMENT le complément : 2 à 5 phrases, sans répéter ce qui a déjà été dit, en commençant directement par l'information. Reste prudent : si les résultats sont flous ou contradictoires, dis-le simplement et conseille de vérifier auprès de l'office de tourisme. Si tu ne trouves rien de fiable, dis-le en une phrase. Ne cite JAMAIS de source, de site ni le fait d'avoir cherché. Les règles de format des stations ({{id|Nom}}) restent valables. Pas de ligne [[WEB: ...]].`;
 
 /* ───────────── Appel Claude ───────────── */
 function cleanHistory(messages) {
@@ -336,18 +410,23 @@ function finalize(text, D, seen) {
   return { reply: out.trim(), station_ids: ids };
 }
 
-async function advise(env, messages, paysBrut) {
+async function advise(env, messages, paysBrut, phase, webQuery) {
   const allowed = Array.isArray(paysBrut) ? paysBrut.map(x => String(x).toUpperCase()).filter(x => /^[A-Z]{2}$/.test(x)) : [];
   const D = await loadData();
   const today = new Date().toLocaleDateString("fr-FR", { timeZone: "Europe/Paris", weekday: "long", day: "numeric", month: "long", year: "numeric" });
   const system = [
     { type: "text", text: SYSTEM_TEXT, cache_control: { type: "ephemeral" } },
+ { type: "text", text: (phase === "web" ? MODE_WEB : MODE_SITE) },
     { type: "text", text: "Date du jour : " + today + ". Données neige mises à jour : " + (D.neigeMaj || "n.c.") + "." + (allowed.length ? " Pays choisis par le visiteur (filtre du site, appliqué automatiquement par les outils) : " + allowed.join(", ") + ". Ne recommande que ces pays ; s'il demande explicitement un autre pays, réponds brièvement et dis-lui d'ajouter ce pays avec les drapeaux du site." : "") },
   ];
-  const tools = TOOLS.map((t, i) => i === TOOLS.length - 1 ? t : t);
-  tools[2] = Object.assign({}, tools[2], { cache_control: { type: "ephemeral" } });
+  const tools = TOOLS.filter(t => phase === "web" ? true : t.name !== "web_search");
+  const gi = tools.findIndex(t => t.name === "get_station");
+  tools[gi] = Object.assign({}, tools[gi], { cache_control: { type: "ephemeral" } });
   const msgs = cleanHistory(messages);
   if (!msgs.length) throw new Error("aucun message");
+  if (phase === "web") {
+    if (msgs[msgs.length - 1].role === "assistant") msgs.push({ role: "user", content: "[Consigne du site, pas du visiteur] Lance maintenant la recherche web sur : " + String(webQuery || "").slice(0, 300) + ". Complète ta réponse précédente." });
+  }
   const seen = new Set();
   let text = "";
   for (let round = 0; round < MAX_ROUNDS; round++) {
@@ -372,8 +451,16 @@ async function advise(env, messages, paysBrut) {
     text = res.content.filter(b => b.type === "text").map(b => b.text).join("").trim();
     break;
   }
+  let web_query = "";
+  if (phase !== "web") {
+    const m = text.match(/\[\[\s*WEB\s*:\s*([^\]]{3,300}?)\s*\]\]/i);
+    if (m) web_query = m[1];
+    text = text.replace(/\[\[\s*WEB\s*:[^\]]*\]\]/gi, "").trim();
+  }
   if (!text) text = "Je n'ai pas réussi à finaliser ma réponse, tu peux reformuler ou préciser ta demande ?";
-  return finalize(text, D, seen);
+  const out = finalize(text, D, seen);
+  if (web_query) out.web_query = web_query;
+  return out;
 }
 
 /* ───────────── Worker ───────────── */
@@ -393,7 +480,7 @@ export default {
     if (!okOrigin) return json({ error: "origine refusée" }, 403);
     try {
       const body = await request.json();
-      const result = await advise(env, body.messages, body.pays);
+      const result = await advise(env, body.messages, body.pays, body.phase === "web" ? "web" : "site", body.web_query);
       return json(result);
     } catch (e) {
       return json({ error: String((e && e.message) || e) }, 502);
