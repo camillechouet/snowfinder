@@ -5512,6 +5512,11 @@ const IA_STATIONS = DATA;
         '<button type="button" class="iac-ic'+(cmp?' on':'')+'" data-cmp="'+id+'" title="Ajouter au comparateur" aria-label="Ajouter au comparateur">⚖️</button>)</span>';
     });
   }
+  function renderPartial(text){
+    // masque une balise {{id|Nom}} ou [[WEB: …]] encore incomplète pendant l'écriture
+    var t = (text||"").replace(/\{\{[^}]*$/, "").replace(/\[\[[^\]]*$/, "").replace(/\[\[\s*WEB[^\]]*\]\]/gi, "");
+    return renderReply(t);
+  }
   document.addEventListener("click", function(e){
     var b = e.target.closest && e.target.closest(".iac-ic");
     if(!b || !chatEl() || !chatEl().contains(b)) return;
@@ -5636,6 +5641,39 @@ const IA_STATIONS = DATA;
     chatEl().appendChild(row); scrollBottom();
   }
 
+  // Streaming : le texte s'affiche au fur et à mesure (SSE : {t:"d",v:texte} … {t:"done",v:{reply,station_ids,web_query}})
+  async function callWorkerStream(onDelta){
+    var res = await fetch(WORKER_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ messages: withPaysContext(HISTORY), pays: (window.SFPays && SFPays.get) ? SFPays.get() : [], phase: "site" })
+    });
+    var ct = res.headers.get("content-type") || "";
+    if(!res.ok || ct.indexOf("text/event-stream") < 0){
+      var d0 = await res.json().catch(function(){ return {}; });
+      if(d0 && d0.reply) return d0;
+      throw new Error((d0 && d0.error) || ("HTTP "+res.status));
+    }
+    var reader = res.body.getReader(), dec = new TextDecoder(), buf = "", final = null;
+    for(;;){
+      var chunk = await reader.read();
+      if(chunk.done) break;
+      buf += dec.decode(chunk.value, {stream:true});
+      var i;
+      while((i = buf.indexOf("\n\n")) >= 0){
+        var block = buf.slice(0, i); buf = buf.slice(i+2);
+        var line = block.split("\n").filter(function(l){ return l.indexOf("data:")===0; })[0];
+        if(!line) continue;
+        var ev; try{ ev = JSON.parse(line.slice(5)); }catch(e){ continue; }
+        if(ev.t === "d") onDelta(ev.v);
+        else if(ev.t === "done") final = ev.v;
+        else if(ev.t === "err") throw new Error(ev.v);
+      }
+    }
+    if(!final) throw new Error("réponse incomplète");
+    return final;
+  }
+
   async function callWorker(phase, webQuery){
     var res = await fetch(WORKER_URL, {
       method: "POST",
@@ -5661,10 +5699,22 @@ const IA_STATIONS = DATA;
     var tTimer = setInterval(function(){ if(tb && tb.parentNode && ti < tmsg.length){ var d = tb.querySelector(".iac-wait") || tb.appendChild(el('<div class="iac-wait" style="font-size:.72rem;color:var(--text-light,#7e93a8);margin-top:4px"></div>')); d.textContent = tmsg[ti++]; } }, 3500);
 
     try{
-      var result = await callWorker("site");
+      var streamText = "", streamBubble = null;
+      var result = await callWorkerStream(function(d){
+        streamText += d;
+        if(!streamBubble){
+          clearInterval(tTimer);
+          if(typingRow && typingRow.parentNode) typingRow.remove();
+          var row = el('<div class="iac-row ia"><div class="iac-avatar ia">✨</div><div class="iac-bubble ia"></div></div>');
+          chatEl().appendChild(row); streamBubble = row.querySelector(".iac-bubble");
+        }
+        streamBubble.innerHTML = renderPartial(streamText);
+        scrollBottom();
+      });
       clearInterval(tTimer);
       if(typingRow && typingRow.parentNode) typingRow.remove();
-      iaBubble(renderReply(result.reply || "…"));
+      if(streamBubble) streamBubble.innerHTML = renderReply(result.reply || "…");
+      else iaBubble(renderReply(result.reply || "…"));
       HISTORY.push({ role:"assistant", content: result.reply || "" });
       var ids = result.station_ids || [], hiddenSt = [];
       if(window.SFPays && ids.length){

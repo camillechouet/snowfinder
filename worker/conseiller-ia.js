@@ -121,7 +121,7 @@ function toolSearchStations(a, D, allowed) {
   };
   list.sort(sorts[a.tri] || sorts.note);
   const lim = Math.min(Math.max(a.limite || 8, 1), 15);
-  return { total_correspondances: list.length, affichees: Math.min(list.length, lim), stations: list.slice(0, lim).map(s => compact(s, D)) };
+  return { total_correspondances: list.length, affichees: Math.min(list.length, lim), stations: list.slice(0, lim).map(s => compact(s, D)), _ids: list.map(s => s.id) };
 }
 
 function kwMatch(txt, kw) { return kw.length > 3 && kw.endsWith("s") ? txt.includes(kw.slice(0, -1)) : txt.includes(kw); }
@@ -443,7 +443,7 @@ async function advise(env, messages, paysBrut, phase, webQuery) {
         const out = await runTool(u.name, u.input, D, allowed);
         (out.stations || out.resultats || []).forEach(x => { if (x && x.id != null) seen.add(x.id); });
         if (out.id != null && u.name === "get_station") seen.add(out.id);
-        results.push({ type: "tool_result", tool_use_id: u.id, content: JSON.stringify(out).slice(0, 14000) });
+        results.push({ type: "tool_result", tool_use_id: u.id, content: JSON.stringify(out, (k, v) => k === "_ids" ? undefined : v).slice(0, 14000) });
       }
       msgs.push({ role: "user", content: results });
       continue;
@@ -464,6 +464,149 @@ async function advise(env, messages, paysBrut, phase, webQuery) {
   return out;
 }
 
+/* ───────────── v3 : chemin rapide (planificateur léger → recherche locale → UNE réponse en streaming) ───────────── */
+const PLANNER_MODEL = "claude-haiku-5-5";
+const PLANNER_SYSTEM = `Tu transformes la dernière demande d'un visiteur d'un site de stations de ski en requête de recherche structurée. Réponds UNIQUEMENT par un objet JSON, sans texte autour.
+Le visiteur écrit vite, avec des fautes, des mots manquants, des SMS : corrige et interprète (« graun bornan » = Grand-Bornand). Utilise l'historique pour les messages courts (« et moins cher ? », « celle-là aussi », « plus calme »).
+Format :
+{
+ "noms": ["noms de stations/villages/secteurs cités par le visiteur (dans ce message ou ceux à qui il fait allusion), écrits comme il les a écrits"],
+ "filtres": { critères chiffrés/structurés, uniquement ceux réellement demandés, clés possibles : pays (codes FR AT CH IT DE ES AD SI), pays_exclus, massif, massif_exclu, region, region_exclue, niveaux (debutant|intermediaire|avance|expert), ambiances (famille|nature|village|festif|luxe|avance|nordique|soleil), equipements (telesiege|restaurants|garderie|snowpark), forfait_max (€/jour adulte), km_min, km_max, alt_sommet_min, alt_station_min, alt_station_max, note_min, mots, tri (note|km|forfait_croissant|altitude|neige) },
+ "mots_secteurs": ["mots-clés simples sur le logement/village/ambiance du lieu : calme, animé, skis aux pieds, front de neige, vue, soleil, coucher de soleil, gare, train, navette, piéton, commerces, restaurants…, avec synonymes"],
+ "hors_ski": true si la demande porte sur ce qu'on fait sans skier (balades, raquettes, luge, thermes, paysage, non-skieurs),
+ "budget_relatif": { "ref": "nom de la station de référence", "sens": "plus" | "moins" } ou null (ex : « celle-là mais un peu plus cher » → ref = station citée, sens plus),
+ "question_generale": true si aucune donnée de station n'est nécessaire (matériel, technique, conseils généraux…),
+ "resume": "les critères du visiteur en une phrase"
+}
+Règles : une négation est une exclusion (« tout sauf les Pyrénées » → massif_exclu). Les préférences vagues ne deviennent pas des filtres durs. Ne mets dans « filtres » que ce qui est demandé ou clairement déduit (famille avec enfants → niveaux debutant + ambiances famille ; « pas cher » → tri forfait_croissant ; « neige garantie » → alt_sommet_min 2500). Si le visiteur n'a rien de précis, filtres = {}.`;
+
+async function planQuery(env, msgs) {
+  const hist = msgs.slice(-6).map(m => (m.role === "user" ? "VISITEUR : " : "CONSEILLER : ") + String(m.content).slice(0, 700)).join("\n");
+  const res = await callClaude(env, { model: PLANNER_MODEL, max_tokens: 600, temperature: 0, system: PLANNER_SYSTEM, messages: [{ role: "user", content: hist }] });
+  const t = res.content.filter(b => b.type === "text").map(b => b.text).join("");
+  const m = t.match(/\{[\s\S]*\}/);
+  if (!m) throw new Error("plan illisible");
+  return JSON.parse(m[0]);
+}
+
+function slimDetail(s, D, allowed) {
+  const o = toolGetStation({ id: s.id }, D, allowed);
+  if (o.secteurs_detail) o.secteurs_detail = o.secteurs_detail.slice(0, 6).map(v => { const c = Object.assign({}, v); delete c.texte; return c; });
+  if (o.sans_les_skis && o.sans_les_skis.sorties) o.sans_les_skis.sorties = o.sans_les_skis.sorties.slice(0, 4).map(x => String(x).slice(0, 110));
+  delete o.secteurs_intro; delete o.secteurs_titre; delete o.description;
+  return o;
+}
+
+function buildContext(plan, D, allowed) {
+  const notes = [], named = [];
+  (plan.noms || []).slice(0, 4).forEach(t => {
+    const r = toolFindStation({ texte: t }, D, allowed).resultats;
+    if (r && r[0] && r[0].confiance >= 0.7) { if (!named.find(n => n.id === r[0].id)) named.push({ id: r[0].id, secteur: r[0].secteur_cite || null }); }
+    else if (r && r[0]) notes.push("« " + t + " » : correspondance incertaine (" + r.slice(0, 3).map(x => x.station).join(", ") + ") — demande une précision si c'est important.");
+    else notes.push("« " + t + " » : aucune station du catalogue ne correspond.");
+  });
+  const f = Object.assign({}, plan.filtres || {});
+  const br = plan.budget_relatif;
+  if (br && br.ref) {
+    const r = toolFindStation({ texte: br.ref }, D, allowed).resultats[0], s0 = r && D.byId.get(r.id);
+    if (s0 && s0.forfait) { f.forfait_max = br.sens === "moins" ? s0.forfait - 1 : Math.round(s0.forfait * 1.3); notes.push("Station de référence du budget : " + s0.name + " (forfait " + s0.forfait + " €)."); }
+  }
+  const SOFT = ["forfait_max", "note_min", "alt_sommet_min", "km_min", "km_max", "alt_station_max", "alt_station_min", "equipements", "ambiances", "mots", "niveaux"];
+  const hasF = Object.keys(f).some(k => k !== "tri" && k !== "limite" && f[k] != null && !(Array.isArray(f[k]) && !f[k].length));
+  let sr = null, removed = [];
+  if (!plan.question_generale && (hasF || (!named.length))) {
+    sr = toolSearchStations(Object.assign({}, f, { limite: 10 }), D, allowed);
+    for (let i = 0; i < SOFT.length && sr.total_correspondances < 3 && hasF; i++) {
+      if (f[SOFT[i]] == null) continue;
+      delete f[SOFT[i]]; removed.push(SOFT[i]);
+      sr = toolSearchStations(Object.assign({}, f, { limite: 10 }), D, allowed);
+    }
+    if (removed.length) notes.push("Aucune station ne répondait à tous les critères : j'ai assoupli (" + removed.join(", ") + "). Dis-le honnêtement au visiteur.");
+  }
+  let ranked = [];
+  const kw = (plan.mots_secteurs || []).filter(Boolean);
+  if (!plan.question_generale && (kw.length || plan.hors_ski)) {
+    const ids = sr && sr._ids && sr._ids.length < 400 ? sr._ids : (named.length ? named.map(n => n.id) : []);
+    const q = { mots_cles: plan.hors_ski ? (kw.length ? kw : ["balade", "raquette", "luge"]) : kw, portee: plan.hors_ski ? "balades" : "villages", limite: 6 };
+    if (ids.length) q.ids = ids; else if (f.pays) q.pays = f.pays;
+    const ss = toolSearchSectors(q, D, allowed);
+    ranked = (ss.resultats || []).map(r => r.id);
+  }
+  const order = [];
+  named.slice(0, 3).forEach(n => order.push(n.id));
+  ranked.forEach(id => order.push(id));
+  if (sr) sr.stations.forEach(x => order.push(x.id));
+  const finalIds = [...new Set(order)].slice(0, 5);
+  const ctx = {
+    criteres_compris: plan.resume || "",
+    stations_citees_par_le_visiteur: named.map(n => ({ id: n.id, secteur_vise: n.secteur })),
+    notes: notes,
+    total_stations_correspondant_aux_filtres: sr ? sr.total_correspondances : undefined,
+    candidats: finalIds.map(id => slimDetail(D.byId.get(id), D, allowed)),
+  };
+  return { ctx, ids: finalIds };
+}
+
+function sysDirect() {
+  const a = SYSTEM_TEXT.indexOf("# 1. COMPRENDRE"), b = SYSTEM_TEXT.indexOf("# 2. CHERCHER"), c = SYSTEM_TEXT.indexOf("# 3. RÉPONDRE");
+  return SYSTEM_TEXT.slice(0, a) + SYSTEM_TEXT.slice(a, b) + SYSTEM_TEXT.slice(c);
+}
+const MODE_DIRECT = `MODE DIRECT. Les données SnowFinder pertinentes (recherche déjà faite, orthographe et noms déjà corrigés) sont dans le bloc [Données SnowFinder] du dernier message du visiteur. Tu n'as PAS d'outils : ignore toute mention d'outils plus haut. Pour tout fait sur une station, utilise uniquement ce bloc. Ne recommande que des stations présentes dans « candidats » (écris-les {{id|Nom}} avec l'id fourni). Si le bloc ne contient rien d'adapté, dis-le et pose une question courte. Les « notes » du bloc te disent ce qui a été assoupli ou reste incertain : reste honnête. Pour une question générale sur le ski, réponds avec tes connaissances. Si un fait manque (conditions du moment, prix de location, horaires, événements…), termine par la ligne [[WEB: requête précise]] (voir mode rapide).`;
+
+async function streamClaude(env, body, onDelta) {
+  const r = await fetch("https://api.anthropic.com/v1/messages", {
+    method: "POST",
+    headers: { "content-type": "application/json", "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
+    body: JSON.stringify(Object.assign({}, body, { stream: true })),
+  });
+  if (!r.ok) { let m = "HTTP " + r.status; try { const j = await r.json(); m = (j.error && j.error.message) || m; } catch (e) {} throw new Error(m); }
+  const reader = r.body.getReader(), dec = new TextDecoder();
+  let buf = "", full = "";
+  for (;;) {
+    const { value, done } = await reader.read();
+    if (done) break;
+    buf += dec.decode(value, { stream: true });
+    let i;
+    while ((i = buf.indexOf("\n\n")) >= 0) {
+      const chunk = buf.slice(0, i); buf = buf.slice(i + 2);
+      const line = chunk.split("\n").find(l => l.startsWith("data:"));
+      if (!line) continue;
+      try {
+        const ev = JSON.parse(line.slice(5));
+        if (ev.type === "content_block_delta" && ev.delta && ev.delta.type === "text_delta") { full += ev.delta.text; onDelta(ev.delta.text); }
+        else if (ev.type === "error") throw new Error((ev.error && ev.error.message) || "stream error");
+      } catch (e) { if (e.message && !/JSON/.test(e.message)) throw e; }
+    }
+  }
+  return full;
+}
+
+async function adviseFast(env, messages, paysBrut, send) {
+  const allowed = Array.isArray(paysBrut) ? paysBrut.map(x => String(x).toUpperCase()).filter(x => /^[A-Z]{2}$/.test(x)) : [];
+  const [D, msgs0] = await Promise.all([loadData(), Promise.resolve(cleanHistory(messages))]);
+  if (!msgs0.length) throw new Error("aucun message");
+  const plan = await planQuery(env, msgs0);
+  const { ctx, ids } = buildContext(plan, D, allowed);
+  const msgs = msgs0.map(m => Object.assign({}, m));
+  const last = msgs[msgs.length - 1];
+  if (last.role !== "user") throw new Error("dernier message invalide");
+  last.content = last.content + "\n\n[Données SnowFinder — recherche déjà faite pour cette demande]\n" + JSON.stringify(ctx).slice(0, 24000);
+  const today = new Date().toLocaleDateString("fr-FR", { timeZone: "Europe/Paris", weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  const system = [
+    { type: "text", text: sysDirect(), cache_control: { type: "ephemeral" } },
+    { type: "text", text: MODE_DIRECT },
+    { type: "text", text: "Date du jour : " + today + ". Données neige mises à jour : " + (D.neigeMaj || "n.c.") + "." + (allowed.length ? " Pays choisis par le visiteur : " + allowed.join(", ") + ". Ne recommande que ces pays ; s'il demande explicitement un autre pays, dis-lui brièvement d'ajouter ce pays avec les drapeaux du site." : "") },
+  ];
+  const text = await streamClaude(env, { model: MODEL, max_tokens: 1500, system, messages: msgs }, d => send({ t: "d", v: d }));
+  let web_query = "";
+  const m = text.match(/\[\[\s*WEB\s*:\s*([^\]]{3,300}?)\s*\]\]/i);
+  if (m) web_query = m[1];
+  const clean = text.replace(/\[\[\s*WEB\s*:[^\]]*\]\]/gi, "").trim();
+  const out = finalize(clean || "Je n'ai pas réussi à répondre, tu peux reformuler ?", D, new Set(ids));
+  if (web_query) out.web_query = web_query;
+  return out;
+}
+
 /* ───────────── Worker ───────────── */
 export default {
   async fetch(request, env) {
@@ -479,12 +622,28 @@ export default {
     const json = (o, status) => new Response(JSON.stringify(o), { status: status || 200, headers: Object.assign({ "Content-Type": "application/json" }, cors) });
     if (request.method !== "POST") return json({ error: "POST uniquement" }, 405);
     if (!okOrigin) return json({ error: "origine refusée" }, 403);
-    try {
-      const body = await request.json();
-      const result = await advise(env, body.messages, body.pays, body.phase === "web" ? "web" : "site", body.web_query);
-      return json(result);
-    } catch (e) {
-      return json({ error: String((e && e.message) || e) }, 502);
+    let body;
+    try { body = await request.json(); } catch (e) { return json({ error: "JSON invalide" }, 400); }
+    if (body.phase === "web" || body.stream === false) {
+      try { return json(await advise(env, body.messages, body.pays, body.phase === "web" ? "web" : "site", body.web_query)); }
+      catch (e) { return json({ error: String((e && e.message) || e) }, 502); }
     }
+    // Chemin rapide en streaming (SSE) ; repli sur l'ancienne méthode à outils si le chemin rapide échoue avant d'écrire.
+    const { readable, writable } = new TransformStream();
+    const w = writable.getWriter(), enc = new TextEncoder();
+    const send = o => w.write(enc.encode("data: " + JSON.stringify(o) + "\n\n"));
+    (async () => {
+      let started = false;
+      try {
+        const out = await adviseFast(env, body.messages, body.pays, o => { started = true; return send(o); });
+        await send({ t: "done", v: out });
+      } catch (e) {
+        try {
+          if (started) { await send({ t: "err", v: String((e && e.message) || e) }); }
+          else { const out = await advise(env, body.messages, body.pays, "site", ""); await send({ t: "done", v: out }); }
+        } catch (e2) { await send({ t: "err", v: String((e2 && e2.message) || e2) }); }
+      } finally { try { await w.close(); } catch (e3) {} }
+    })();
+    return new Response(readable, { status: 200, headers: Object.assign({ "Content-Type": "text/event-stream; charset=utf-8", "Cache-Control": "no-store", "X-Accel-Buffering": "no" }, cors) });
   },
 };
