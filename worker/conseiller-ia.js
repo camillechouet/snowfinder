@@ -482,7 +482,9 @@ Règles : une négation est une exclusion (« tout sauf les Pyrénées » → ma
 
 async function planQuery(env, msgs) {
   const hist = msgs.slice(-6).map(m => (m.role === "user" ? "VISITEUR : " : "CONSEILLER : ") + String(m.content).slice(0, 700)).join("\n");
-  const res = await callClaude(env, { model: PLANNER_MODEL, max_tokens: 600, temperature: 0, system: PLANNER_SYSTEM, messages: [{ role: "user", content: hist }] });
+  let res;
+  try { res = await callClaude(env, { model: PLANNER_MODEL, max_tokens: 600, system: PLANNER_SYSTEM, messages: [{ role: "user", content: hist }] }); }
+  catch (e) { res = await callClaude(env, { model: MODEL, max_tokens: 600, system: PLANNER_SYSTEM, messages: [{ role: "user", content: hist }] }); }
   const t = res.content.filter(b => b.type === "text").map(b => b.text).join("");
   const m = t.match(/\{[\s\S]*\}/);
   if (!m) throw new Error("plan illisible");
@@ -639,6 +641,7 @@ export default {
         await send({ t: "done", v: out });
       } catch (e) {
         try {
+          await send({ t: "dbg", v: String((e && e.message) || e).slice(0, 300) });
           if (started) { await send({ t: "err", v: String((e && e.message) || e) }); }
           else { const out = await advise(env, body.messages, body.pays, "site", ""); await send({ t: "done", v: out }); }
         } catch (e2) { await send({ t: "err", v: String((e2 && e2.message) || e2) }); }
