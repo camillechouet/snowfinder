@@ -23,11 +23,12 @@
     },
     "Alpes du Sud_2026-W51": {
       "massif": "Alpes du Sud",
-      "target_date": "2026-12-19",
-      "top_station": "Serre Chevalier",
-      "snow_cm": 28,
+      "target_date": "2026-12-17",
+      "top_station": "Isola 2000",
+      "snow_cm": 59,
       "stages_sent": [
-        "j10"
+        "j10",
+        "j7"
       ]
     },
     "Jura_2026-W51": {
@@ -41,9 +42,9 @@
     },
     "Alpes du Nord_2026-W52": {
       "massif": "Alpes du Nord",
-      "target_date": "2026-12-21",
-      "top_station": "Val d'Isère",
-      "snow_cm": 80,
+      "target_date": "2026-12-23",
+      "top_station": "Les Arcs",
+      "snow_cm": 47,
       "stages_sent": []
     },
     "Alpes du Sud_2026-W52": {
@@ -64,14 +65,14 @@
       "massif": "Massif Central",
       "target_date": "2026-12-20",
       "top_station": "Super Besse",
-      "snow_cm": 52,
+      "snow_cm": 34,
       "stages_sent": []
     },
     "Pyrénées_2026-W52": {
       "massif": "Pyrénées",
-      "target_date": "2026-12-24",
+      "target_date": "2026-12-21",
       "top_station": "Cauterets",
-      "snow_cm": 53,
+      "snow_cm": 32,
       "stages_sent": []
     }
   }
