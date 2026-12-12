@@ -8,14 +8,15 @@
       "stages_sent": [
         "j10",
         "j7",
-        "j4"
+        "j4",
+        "j1"
       ]
     },
     "Alpes du Nord_2026-W51": {
       "massif": "Alpes du Nord",
-      "target_date": "2026-12-19",
-      "top_station": "Les Arcs",
-      "snow_cm": 81,
+      "target_date": "2026-12-20",
+      "top_station": "Val Cenis",
+      "snow_cm": 25,
       "stages_sent": [
         "j10",
         "j7"
@@ -23,9 +24,9 @@
     },
     "Alpes du Sud_2026-W51": {
       "massif": "Alpes du Sud",
-      "target_date": "2026-12-17",
+      "target_date": "2026-12-19",
       "top_station": "Isola 2000",
-      "snow_cm": 59,
+      "snow_cm": 34,
       "stages_sent": [
         "j10",
         "j7"
