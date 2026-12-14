@@ -1,17 +1,5 @@
 {
   "episodes": {
-    "Alpes du Nord_2026-W50": {
-      "massif": "Alpes du Nord",
-      "target_date": "2026-12-13",
-      "top_station": "Les Arcs",
-      "snow_cm": 46,
-      "stages_sent": [
-        "j10",
-        "j7",
-        "j4",
-        "j1"
-      ]
-    },
     "Alpes du Nord_2026-W51": {
       "massif": "Alpes du Nord",
       "target_date": "2026-12-20",
@@ -24,12 +12,13 @@
     },
     "Alpes du Sud_2026-W51": {
       "massif": "Alpes du Sud",
-      "target_date": "2026-12-18",
+      "target_date": "2026-12-17",
       "top_station": "Isola 2000",
-      "snow_cm": 80,
+      "snow_cm": 34,
       "stages_sent": [
         "j10",
-        "j7"
+        "j7",
+        "j4"
       ]
     },
     "Jura_2026-W51": {
@@ -44,9 +33,9 @@
     },
     "Alpes du Nord_2026-W52": {
       "massif": "Alpes du Nord",
-      "target_date": "2026-12-23",
-      "top_station": "Les Arcs",
-      "snow_cm": 47,
+      "target_date": "2026-12-21",
+      "top_station": "La Clusaz",
+      "snow_cm": 54,
       "stages_sent": []
     },
     "Alpes du Sud_2026-W52": {
@@ -60,7 +49,7 @@
       "massif": "Jura",
       "target_date": "2026-12-21",
       "top_station": "Les Rousses",
-      "snow_cm": 32,
+      "snow_cm": 47,
       "stages_sent": []
     },
     "Massif Central_2026-W51": {
@@ -72,9 +61,9 @@
     },
     "Pyrénées_2026-W52": {
       "massif": "Pyrénées",
-      "target_date": "2026-12-21",
+      "target_date": "2026-12-22",
       "top_station": "Cauterets",
-      "snow_cm": 32,
+      "snow_cm": 55,
       "stages_sent": []
     },
     "Pyrénées_2026-W51": {
@@ -82,6 +71,20 @@
       "target_date": "2026-12-20",
       "top_station": "Cauterets",
       "snow_cm": 42,
+      "stages_sent": []
+    },
+    "Massif Central_2026-W52": {
+      "massif": "Massif Central",
+      "target_date": "2026-12-27",
+      "top_station": "Super Besse",
+      "snow_cm": 23,
+      "stages_sent": []
+    },
+    "Vosges_2026-W52": {
+      "massif": "Vosges",
+      "target_date": "2026-12-27",
+      "top_station": "Gérardmer",
+      "snow_cm": 20,
       "stages_sent": []
     }
   }
