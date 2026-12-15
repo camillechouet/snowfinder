@@ -400,6 +400,7 @@ DOMAINES = {
         "name": "Alpe d'Huez Grand Domaine Ski", "massif": "Alpes du Nord", "pays": ["France"],
         "stations": ["Alpe d'Huez","Auris-en-Oisans"],
         "km_propre": {"Alpe d'Huez":140,"Auris-en-Oisans":45},
+        "autres_secteurs": "Oz-en-Oisans, Vaujany et Villard-Reculas",
         "km_total": 250, "remontees_total": 67, "forfait_domaine": 68,
         "alt_min": 1130, "alt_max": 3330,
         "pistes": {"v":16,"b":68,"r":82,"n":22},
@@ -483,7 +484,7 @@ DOMAINES = {
     "grand-sancy": {
         "name": "Le Grand Sancy", "massif": "Massif Central", "pays": ["France"],
         "stations": ["Super Besse","Le Mont Dore"],
-        "km_propre": {"Super Besse": 40, "Le Mont Dore": 40},
+        "km_propre": {"Super Besse": 43, "Le Mont Dore": 41},
         "km_total": 84, "remontees_total": 35, "forfait_domaine": 43.5,
         "alt_min": 1050, "alt_max": 1850,
         "pistes": {"v":13,"b":22,"r":16,"n":4},
@@ -5725,11 +5726,32 @@ def render_domaine_page(slug, d):
   </div>
 </div>'''
 
+    # ── Réconciliation des km : domaine complet vs stations référencées ──
+    _kp = [d.get('km_propre', {}).get(st['name']) for st in membres]
+    _kp = [x for x in _kp if x]
+    _somme = sum(_kp)
+    km_mode = 'ok'
+    km_note_html = ''
+    if not d.get('unifie') and len(_kp) >= 2:
+        _tot = d['km_total']
+        if abs(_somme - _tot) <= 3:
+            km_mode = 'ok'
+        elif _somme < _tot and d.get('autres_secteurs'):
+            km_mode = 'reste'
+            km_note_html = (f'<div class="dm-km-note">ℹ️ Total du domaine : <b>{_tot:g} km</b> = '
+                            f'{_somme:g} km sur les {len(_kp)} stations référencées ci-dessus + '
+                            f'{_tot - _somme:g} km sur d\'autres secteurs ({d["autres_secteurs"]}), '
+                            f'pas encore référencés sur SnowFinder.</div>')
+        else:
+            km_mode = 'recoupe'
+            km_note_html = (f'<div class="dm-km-note">ℹ️ Les km affichés par station incluent des secteurs '
+                            f'communs à plusieurs stations : ils ne s\'additionnent pas. '
+                            f'Le domaine complet fait <b>{_tot:g} km</b>.</div>')
     # ── Cartes stations (visuel) — avec photo, et favoris/comparateur en un clic ──
     cards = []
     for st in membres:
         km_p = d.get('km_propre', {}).get(st['name'])
-        km_line = f"🎿 {km_p} km propres" if km_p else ("🚡 pas de pistes, accès par remontée" if is_sans_pistes(st) else "🎿 domaine partagé")
+        km_line = (f"🎿 {km_p} km propres" if km_mode in ('ok','reste') else f"🎿 {km_p} km de secteur (partagés)") if km_p else ("🚡 pas de pistes, accès par remontée" if is_sans_pistes(st) else "🎿 domaine partagé")
         av = d.get('alt_village', {}).get(st['name'], st['alt_min'])
         st_photos = get_station_photos(st['name'])
         st_photo = st_photos[0] if st_photos else pick_placeholder(st['name'], massif=st.get('massif'), w=700)
@@ -5827,6 +5849,7 @@ def render_domaine_page(slug, d):
   .hero-dot.active{{background:white;transform:scale(1.3)}}
   .dm-hero-massif{{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:22px;padding:4px 14px;font-size:.7rem;font-weight:700;color:rgba(255,255,255,.92);text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px;backdrop-filter:blur(8px)}}
   .dm-hero h1{{font-family:"DM Serif Display",serif;font-size:clamp(2rem,6vw,3.2rem);color:white;margin-bottom:6px;line-height:1.05;text-shadow:0 2px 12px rgba(0,0,0,.5)}}
+  .dm-km-note{{margin:-4px 0 20px;padding:10px 14px;background:#fff8e6;border:1px solid #f1dfa8;border-radius:12px;font-size:.84rem;line-height:1.45;color:#5b4a1e}}
   .dm-hero-meta{{color:rgba(255,255,255,.75);font-size:.85rem;display:flex;align-items:center;gap:5px;text-shadow:0 1px 8px rgba(0,0,0,.4)}}
   .hero-illu-note{{position:absolute;bottom:8px;right:14px;z-index:6;font-style:italic;font-size:.66rem;color:rgba(255,255,255,.55);text-shadow:0 1px 4px rgba(0,0,0,.6)}}
   .dm-rank{{display:inline-block;margin-top:12px;background:linear-gradient(135deg,#d4a017,#b8860b);color:white;font-weight:700;font-size:.78rem;padding:6px 14px;border-radius:20px;box-shadow:0 2px 8px rgba(0,0,0,.25)}}
@@ -6049,7 +6072,7 @@ def render_domaine_page(slug, d):
   <div class="dm-hero-content">
     <div class="dm-hero-massif">⛷ {d['massif']}</div>
     <h1>{d['name']}</h1>
-    <div class="dm-hero-meta">🎿 {d['km_total']} km · {len(d['stations'])} stations · {d['forfait_domaine']}€/jour</div>
+    <div class="dm-hero-meta">🎿 {d['km_total']:g} km au total · {len(d['stations'])} stations référencées · {d['forfait_domaine']:g}€/jour</div>
     <div class="dm-rank">{rang_txt}</div>
   </div>
   {dm_hero_illu_note}
@@ -6087,6 +6110,7 @@ def render_domaine_page(slug, d):
 {analyse_html}
 
 {tableau_html}
+{km_note_html}
 
 <div class="dm-section">
   <div class="dm-section-title">Explorer les stations</div>
