@@ -3,8 +3,8 @@
     "Alpes du Nord_2026-W51": {
       "massif": "Alpes du Nord",
       "target_date": "2026-12-20",
-      "top_station": "Avoriaz",
-      "snow_cm": 33,
+      "top_station": "Chamrousse",
+      "snow_cm": 35,
       "stages_sent": [
         "j10",
         "j7"
@@ -12,9 +12,9 @@
     },
     "Alpes du Sud_2026-W51": {
       "massif": "Alpes du Sud",
-      "target_date": "2026-12-17",
+      "target_date": "2026-12-18",
       "top_station": "Isola 2000",
-      "snow_cm": 34,
+      "snow_cm": 43,
       "stages_sent": [
         "j10",
         "j7",
@@ -57,13 +57,15 @@
       "target_date": "2026-12-20",
       "top_station": "Super Besse",
       "snow_cm": 34,
-      "stages_sent": []
+      "stages_sent": [
+        "j7"
+      ]
     },
     "Pyrénées_2026-W52": {
       "massif": "Pyrénées",
-      "target_date": "2026-12-22",
+      "target_date": "2026-12-23",
       "top_station": "Cauterets",
-      "snow_cm": 55,
+      "snow_cm": 33,
       "stages_sent": []
     },
     "Pyrénées_2026-W51": {
