@@ -282,8 +282,16 @@ def relecture(d: dict, a: dict, b: dict) -> list[str]:
     user = (f"FICHE A :\n{json.dumps(fa, ensure_ascii=False)}\n\nFICHE B :\n{json.dumps(fb, ensure_ascii=False)}\n\n"
             f"CALCULS :\n{json.dumps(calculs(a, b), ensure_ascii=False)}\n\n"
             f"TEXTE À RELIRE :\n{json.dumps({k: d[k] for k in ('teaser', 'profils', 'verdict', 'faq')}, ensure_ascii=False)}")
-    res = extract_json(MOCK_RELECTURE if MOCK else call_llm(SYSTEM_RELECTURE, user, 1500))
-    return [str(p) for p in res.get("problemes", [])]
+    if MOCK:
+        return [str(p) for p in extract_json(MOCK_RELECTURE).get("problemes", [])]
+    # La relecture peut répondre hors format : on réessaie, puis on refuse le texte (jamais de plantage).
+    for _ in range(3):
+        try:
+            res = extract_json(call_llm(SYSTEM_RELECTURE, user, 3000))
+            return [str(p) for p in res.get("problemes", [])]
+        except (ValueError, json.JSONDecodeError):
+            continue
+    return ["relecture illisible : texte non validé, nouvel essai"]
 
 
 # ── Mode test (sans clé API) ─────────────────────────────────────────────────
