@@ -41,6 +41,7 @@
   .hero-dot.active{background:white;transform:scale(1.3)}
   .dm-hero-massif{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:22px;padding:4px 14px;font-size:.7rem;font-weight:700;color:rgba(255,255,255,.92);text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px;backdrop-filter:blur(8px)}
   .dm-hero h1{font-family:"DM Serif Display",serif;font-size:clamp(2rem,6vw,3.2rem);color:white;margin-bottom:6px;line-height:1.05;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+  .dm-km-note{margin:-4px 0 20px;padding:10px 14px;background:#fff8e6;border:1px solid #f1dfa8;border-radius:12px;font-size:.84rem;line-height:1.45;color:#5b4a1e}
   .dm-hero-meta{color:rgba(255,255,255,.75);font-size:.85rem;display:flex;align-items:center;gap:5px;text-shadow:0 1px 8px rgba(0,0,0,.4)}
   .hero-illu-note{position:absolute;bottom:8px;right:14px;z-index:6;font-style:italic;font-size:.66rem;color:rgba(255,255,255,.55);text-shadow:0 1px 4px rgba(0,0,0,.6)}
   .dm-rank{display:inline-block;margin-top:12px;background:linear-gradient(135deg,#d4a017,#b8860b);color:white;font-weight:700;font-size:.78rem;padding:6px 14px;border-radius:20px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
@@ -359,7 +360,7 @@ function acceptSfNotif(){
 <div class="dm-hero-content">
 <div class="dm-hero-massif">⛷ Northern Alps</div>
 <h1>Évasion Mont-Blanc</h1>
-<div class="dm-hero-meta">🎿 400 km · 5 resorts · 65€/day</div>
+<div class="dm-hero-meta">🎿 400 km in total · 5 resorts listed · €65/day</div>
 <div class="dm-rank">5th largest ski area listed</div>
 </div>
 </div>
@@ -490,6 +491,7 @@ function acceptSfNotif(){
 </table>
 </div>
 </div>
+<div class="dm-km-note">ℹ️ The km shown for each resort include sectors shared by several resorts: they do not add up. The full ski area covers <b>400 km</b>.</div>
 <div class="dm-section">
 <div class="dm-section-title">Explore the resorts</div>
 <div class="dm-stations-grid">
@@ -502,7 +504,7 @@ function acceptSfNotif(){
 </div>
 <div class="dm-station-body">
 <div class="dm-station-meta">🏘 1,113m · ⛰ 2,350m · 💶 65€</div>
-<div class="dm-station-km">🎿 230 km of its own runs</div>
+<div class="dm-station-km">🎿 230 km of shared sector</div>
 <div class="dm-station-cta">See the full resort page →</div>
 </div>
 </a>
@@ -515,7 +517,7 @@ function acceptSfNotif(){
 </div>
 <div class="dm-station-body">
 <div class="dm-station-meta">🏘 1,164m · ⛰ 2,480m · 💶 56€</div>
-<div class="dm-station-km">🎿 120 km of own runs</div>
+<div class="dm-station-km">🎿 120 km of shared sector</div>
 <div class="dm-station-cta">See the full resort page →</div>
 </div>
 </a>
@@ -528,7 +530,7 @@ function acceptSfNotif(){
 </div>
 <div class="dm-station-body">
 <div class="dm-station-meta">🏘 1,000m · ⛰ 1,852m · 💶 52€</div>
-<div class="dm-station-km">🎿 60 km of own runs</div>
+<div class="dm-station-km">🎿 60 km of shared sector</div>
 <div class="dm-station-cta">See the full resort page →</div>
 </div>
 </a>
@@ -541,7 +543,7 @@ function acceptSfNotif(){
 </div>
 <div class="dm-station-body">
 <div class="dm-station-meta">🏘 850m · ⛰ 2,350m · 💶 59€</div>
-<div class="dm-station-km">🎿 45 km of own runs</div>
+<div class="dm-station-km">🎿 45 km of shared sector</div>
 <div class="dm-station-cta">See the full resort page →</div>
 </div>
 </a>
@@ -554,7 +556,7 @@ function acceptSfNotif(){
 </div>
 <div class="dm-station-body">
 <div class="dm-station-meta">🏘 1,123m · ⛰ 2,440m · 💶 52€</div>
-<div class="dm-station-km">🎿 20 km of own runs</div>
+<div class="dm-station-km">🎿 20 km of shared sector</div>
 <div class="dm-station-cta">See the full resort page →</div>
 </div>
 </a>
