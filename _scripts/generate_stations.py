@@ -344,7 +344,7 @@ DOMAINES = {
     "sybelles": {
         "name": "Les Sybelles", "massif": "Alpes du Nord", "pays": ["France"],
         "stations": ["La Toussuire","Le Corbier","Saint-Sorlin-d'Arves","Saint-Jean-d'Arves","Les Bottières","Saint-Colomban-des-Villards"],
-        "km_propre": {},
+        "km_propre": {"Le Corbier": 90, "Saint-Jean-d'Arves": 90, "La Toussuire": 55, "Les Bottières": 55, "Saint-Colomban-des-Villards": 45},
         "km_total": 310, "remontees_total": 61, "forfait_domaine": 59,
         "alt_min": 1100, "alt_max": 2620,
         "unifie": True,
@@ -355,7 +355,7 @@ DOMAINES = {
     "espace-diamant": {
         "name": "Espace Diamant", "massif": "Alpes du Nord", "pays": ["France"],
         "stations": ["Les Saisies","Crest-Voland","Notre-Dame-de-Bellecombe","Flumet","Praz-sur-Arly","Hauteluce"],
-        "km_propre": {},
+        "km_propre": {"Les Saisies": 77, "Crest-Voland": 34, "Notre-Dame-de-Bellecombe": 90, "Flumet": 90, "Praz-sur-Arly": 90},
         "km_total": 200, "remontees_total": 81, "forfait_domaine": 52,
         "alt_min": 910, "alt_max": 2069,
         "unifie": True,
