@@ -334,7 +334,7 @@ DOMAINES = {
     "grand-massif": {
         "name": "Le Grand Massif", "massif": "Alpes du Nord", "pays": ["France"],
         "stations": ["Flaine","Les Carroz","Morillon","Samoëns","Sixt-Fer-à-Cheval"],
-        "km_propre": {"Flaine":146,"Samoëns":40,"Les Carroz":45,"Morillon":35,"Sixt-Fer-à-Cheval":15},
+        "km_propre": {"Flaine":140,"Samoëns":40,"Les Carroz":45,"Morillon":35,"Sixt-Fer-à-Cheval":15},
         "km_total": 265, "remontees_total": 62, "forfait_domaine": 63,
         "alt_min": 700, "alt_max": 2500,
         "pistes": {"v":24,"b":67,"r":46,"n":14},
@@ -483,8 +483,8 @@ DOMAINES = {
     "grand-sancy": {
         "name": "Le Grand Sancy", "massif": "Massif Central", "pays": ["France"],
         "stations": ["Super Besse","Le Mont Dore"],
-        "km_propre": {"Super Besse": 43, "Le Mont Dore": 41},
-        "km_total": 84, "remontees_total": 35, "forfait_domaine": 43,
+        "km_propre": {"Super Besse": 40, "Le Mont Dore": 40},
+        "km_total": 84, "remontees_total": 35, "forfait_domaine": 43.5,
         "alt_min": 1050, "alt_max": 1850,
         "pistes": {"v":13,"b":22,"r":16,"n":4},
         "short": "Le Grand Sancy",
