@@ -323,11 +323,12 @@ DOMAINES = {
     "paradiski": {
         "name": "Paradiski", "massif": "Alpes du Nord", "pays": ["France"],
         "stations": ["La Plagne","Les Arcs","Peisey-Vallandry","Montchavin-Les Coches","Champagny-en-Vanoise"],
-        "km_propre": {"La Plagne":225,"Les Arcs":200,"Montchavin-Les Coches":225,"Champagny-en-Vanoise":225},
-        "remontees_propre": {"La Plagne":77,"Les Arcs":53,"Montchavin-Les Coches":77,"Champagny-en-Vanoise":77},
+        "km_propre": {"La Plagne":225,"Les Arcs":200,"Peisey-Vallandry":200,"Montchavin-Les Coches":225,"Champagny-en-Vanoise":225},
+        "remontees_propre": {"La Plagne":77,"Les Arcs":53,"Peisey-Vallandry":53,"Montchavin-Les Coches":77,"Champagny-en-Vanoise":77},
+        "km_note": "Paradiski réunit deux domaines reliés par le Vanoise Express : <b>La Plagne</b> (225 km, avec Montchavin-Les Coches et Champagny-en-Vanoise) et <b>Les Arcs / Peisey-Vallandry</b> (200 km), soit <b>425 km</b> au total.",
         "km_total": 425, "remontees_total": 130, "forfait_domaine": 78,
         "alt_min": 1200, "alt_max": 3250,
-        "pistes": {"v":31,"b":106,"r":62,"n":31},
+        "pistes": {"v":19,"b":133,"r":77,"n":37},
         "short": "Paradiski",
         "desc": "La Plagne et Les Arcs se regardaient depuis toujours de part et d'autre de la vallée sans pouvoir se rejoindre. En 2003, le Vanoise Express a réglé le problème : deux cabines de 200 places qui traversent 1,8 km de vide en quatre minutes, l'un des plus grands téléphériques du monde. D'un coup, 425 km de pistes reliées. Les deux stations gardent des identités très différentes — La Plagne éclatée en dix villages de 1250 à 2100 m, Les Arcs alignées sur un versant en balcon face au Mont-Blanc. Peisey-Vallandry, au pied du téléphérique, est le trait d'union discret et boisé entre les deux.",
     },
@@ -5734,7 +5735,10 @@ def render_domaine_page(slug, d):
     km_note_html = ''
     if not d.get('unifie') and len(_kp) >= 2:
         _tot = d['km_total']
-        if abs(_somme - _tot) <= 3:
+        if d.get('km_note'):
+            km_mode = 'recoupe'
+            km_note_html = f'<div class="dm-km-note">ℹ️ {d["km_note"]}</div>'
+        elif abs(_somme - _tot) <= 3:
             km_mode = 'ok'
         elif _somme < _tot and d.get('autres_secteurs'):
             km_mode = 'reste'
