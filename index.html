@@ -2524,19 +2524,17 @@ function restoreFiltersState(){
 // Échelle affinée sur 10 niveaux (plus de granularité avec 700+ stations),
 // affichée en 5 symboles € avec des demi-crans pour ne pas prendre plus de place.
 function calcCoutVie(s){
+  // Budget d'une semaine par personne (forfait 6 j + location matériel + logement + repas/courses/bars), voir s.budget
   const luxe = (s.amb||[]).includes("luxe");
-  const f = s.forfait||0;
   let t;
-  if(f >= 85) t = 10;
-  else if(f >= 78) t = 9;
-  else if(f >= 71) t = 8;
-  else if(f >= 64) t = 7;
-  else if(f >= 57) t = 6;
-  else if(f >= 50) t = 5;
-  else if(f >= 42) t = 4;
-  else if(f >= 34) t = 3;
-  else if(f >= 25) t = 2;
-  else t = 1;
+  if(Array.isArray(s.budget)){
+    const tot = s.budget.reduce((a,b)=>a+b,0);
+    const T=[650,800,950,1100,1250,1400,1600,1800,2100];
+    t=10; for(let i=0;i<T.length;i++){ if(tot<T[i]){ t=i+1; break; } }
+  } else {
+    const f = s.forfait||0;
+    t = f>=85?10:f>=78?9:f>=71?8:f>=64?7:f>=57?6:f>=50?5:f>=42?4:f>=34?3:f>=25?2:1;
+  }
   if(luxe) t = Math.max(t, 9);
   return t;
 }

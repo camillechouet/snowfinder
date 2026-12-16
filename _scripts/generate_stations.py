@@ -3229,17 +3229,18 @@ def cout_vie_groupe(n):
     return _math.ceil(n / 2)
 
 def calc_cout_vie(s):
-    f = s.get("forfait") or 0
-    if f >= 85: t = 10
-    elif f >= 78: t = 9
-    elif f >= 71: t = 8
-    elif f >= 64: t = 7
-    elif f >= 57: t = 6
-    elif f >= 50: t = 5
-    elif f >= 42: t = 4
-    elif f >= 34: t = 3
-    elif f >= 25: t = 2
-    else: t = 1
+    """Indice 1-10 d'après le budget d'une semaine par personne (s['budget'] = [forfait 6 j, location, logement, repas/courses/bars])."""
+    b = s.get("budget")
+    if b:
+        tot = sum(b)
+        t = 10
+        for i, seuil in enumerate([650, 800, 950, 1100, 1250, 1400, 1600, 1800, 2100]):
+            if tot < seuil:
+                t = i + 1
+                break
+    else:
+        f = s.get("forfait") or 0
+        t = 10 if f >= 85 else 9 if f >= 78 else 8 if f >= 71 else 7 if f >= 64 else 6 if f >= 57 else 5 if f >= 50 else 4 if f >= 42 else 3 if f >= 34 else 2 if f >= 25 else 1
     if "luxe" in (s.get("amb") or []):
         t = max(t, 9)
     return t
@@ -4004,10 +4005,20 @@ def render_page(s):
     cout_vie = calc_cout_vie(s)
     cout_vie_grp = cout_vie_groupe(cout_vie)
     cout_vie_hero_html = f'<div class="hero-cout" title="Coût de la vie sur place : {COUT_VIE_LABELS[cout_vie_grp]} ({cout_vie}/10)">Coût sur place {euro_scale_html(cout_vie)}</div>'
+    cv_detail_html = ''
+    _b = s.get("budget")
+    if _b and len(_b) == 4:
+        _lg = "relevé" if s.get("bsrc") == "rel" else "estimé"
+        cv_detail_html = (
+            f'<div class="cv-detail">Budget d’une semaine par personne : <b>≈ {sum(_b):,} €</b>'.replace(",", " ")
+            + f' — forfait 6 jours ≈ {_b[0]} € · location du matériel ≈ {_b[1]} € · logement ≈ {_b[2]} € ({_lg}) · repas, courses et bars ≈ {_b[3]} €. '
+            + 'Estimation SnowFinder à partir de relevés de prix 2026-27, hors transport.</div>'
+        )
     cout_vie_block_html = f'''<div class="cout-vie-row">
             <div>
               <div class="cv-title">🛒 Coût de la vie sur place</div>
               <div class="cv-sub">{COUT_VIE_LABELS[cout_vie_grp]} ({cout_vie}/10) · indice SnowFinder de € (le moins cher) à €€€€€ (le plus cher)</div>
+              {cv_detail_html}
             </div>
             <div class="cv-scale">{euro_scale_html(cout_vie)}</div>
           </div>'''
@@ -4153,6 +4164,7 @@ def render_page(s):
     .cout-vie-row{{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;background:#fdf6e3;border:1.5px solid #f1dfa8;border-radius:11px;padding:11px 14px}}
     .cv-title{{font-weight:700;font-size:.85rem;color:var(--text)}}
     .cv-sub{{font-size:.68rem;color:var(--text-mid);margin-top:2px;line-height:1.4}}
+    .cv-detail{{font-size:.66rem;color:var(--text-mid);margin-top:5px;line-height:1.45}}
     .cv-scale .euros{{font-size:1.35rem}}
     .partner-badge-hero{{position:absolute;top:76px;right:14px;z-index:11;display:block;pointer-events:auto;filter:drop-shadow(0 3px 8px rgba(0,0,0,.4));transition:transform .15s}}
     a.partner-badge-hero:hover{{transform:scale(1.06)}}
