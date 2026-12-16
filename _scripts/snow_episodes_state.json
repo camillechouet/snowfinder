@@ -13,9 +13,9 @@
     },
     "Alpes du Sud_2026-W51": {
       "massif": "Alpes du Sud",
-      "target_date": "2026-12-19",
+      "target_date": "2026-12-18",
       "top_station": "Isola 2000",
-      "snow_cm": 72,
+      "snow_cm": 30,
       "stages_sent": [
         "j10",
         "j7",
@@ -29,7 +29,8 @@
       "snow_cm": 31,
       "stages_sent": [
         "j10",
-        "j7"
+        "j7",
+        "j4"
       ]
     },
     "Alpes du Nord_2026-W52": {
@@ -66,7 +67,7 @@
       "massif": "Pyrénées",
       "target_date": "2026-12-21",
       "top_station": "Cauterets",
-      "snow_cm": 58,
+      "snow_cm": 57,
       "stages_sent": []
     },
     "Pyrénées_2026-W51": {
@@ -88,6 +89,13 @@
       "target_date": "2026-12-27",
       "top_station": "Gérardmer",
       "snow_cm": 20,
+      "stages_sent": []
+    },
+    "Alpes du Nord_2026-W53": {
+      "massif": "Alpes du Nord",
+      "target_date": "2026-12-29",
+      "top_station": "La Plagne",
+      "snow_cm": 46,
       "stages_sent": []
     }
   }
