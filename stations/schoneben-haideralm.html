@@ -130,12 +130,12 @@
     .euros{display:inline-flex;gap:1px;font-weight:800;line-height:1}
     .euros .eu{color:#fff;-webkit-text-stroke:.7px #bfc6ce;paint-order:stroke fill}
     .euros .eu.on{color:#f2a900;-webkit-text-stroke:.5px #9a6500;text-shadow:0 1px 2px rgba(160,110,0,.45)}
-    .euros .eu.half{background:linear-gradient(90deg,#f2a900 50%,#fff 50%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .euros .eu.half{position:relative;color:#fff}.euros .eu.half::before{content:"€";position:absolute;left:0;top:0;width:50%;overflow:hidden;color:#f2a900;-webkit-text-stroke:.5px #9a6500}
     .hero-cout{display:inline-flex;align-items:center;gap:7px;margin-top:8px;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);color:rgba(255,255,255,.9);font-size:.74rem;font-weight:600;padding:4px 11px;border-radius:20px}
     .hero-cout .euros{font-size:.95rem}
     .hero-cout .eu{color:rgba(255,255,255,.22);-webkit-text-stroke:0}
     .hero-cout .eu.on{color:#ffc400;-webkit-text-stroke:0;text-shadow:0 0 6px rgba(255,196,0,.6)}
-    .hero-cout .eu.half{background:linear-gradient(90deg,#ffc400 50%,rgba(255,255,255,.22) 50%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-cout .eu.half{position:relative;color:rgba(255,255,255,.22)}.hero-cout .eu.half::before{content:"€";position:absolute;left:0;top:0;width:50%;overflow:hidden;color:#ffc400;-webkit-text-stroke:0}
     .cout-vie-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;background:#fdf6e3;border:1.5px solid #f1dfa8;border-radius:11px;padding:11px 14px}
     .cv-title{font-weight:700;font-size:.85rem;color:var(--text)}
     .cv-sub{font-size:.68rem;color:var(--text-mid);margin-top:2px;line-height:1.4}
@@ -576,9 +576,9 @@
     .sf-bn-home-circle{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--blue-dark),var(--blue-mid));display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:0 6px 18px rgba(26,90,138,.4);border:3px solid var(--white)}
   </style>
 <!-- Google tag (gtag.js) -->
-<script src="/consent.js"></script>
-
-<!--sf-i18n--><link rel="alternate" hreflang="fr" href="https://snowfinder.fr/stations/schoneben-haideralm.html"><link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/stations/schoneben-haideralm.html"><link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/stations/schoneben-haideralm.html"><!--/sf-i18n--></head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S0C748Y0DX"></script>
+<script>try{if(localStorage.getItem("sf_cookie_consent")==="refused")window["ga-disable-G-S0C748Y0DX"]=true;}catch(e){}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-S0C748Y0DX");</script>
+</head>
 <body>
 <canvas id="snowCanvas"></canvas>
 <script>
@@ -1727,14 +1727,12 @@ document.addEventListener('keydown', function(e){
 </script>
 
 <nav class="sf-bottomnav">
-  <a href="../actus-bons-plans.html" class="sf-bn-item" title="Actus &amp; bons plans">📰</a>
+  <a href="../recherche.html" class="sf-bn-item" title="Trouver ma station">🔍</a>
   <a href="../enneigement.html" class="sf-bn-item" title="Météo & enneigement">❄️</a>
-  <a href="../index.html" class="sf-bn-item sf-bn-home" title="Trouver ma station"><span class="sf-bn-home-circle">🔍</span></a>
+  <a href="../index.html" class="sf-bn-item sf-bn-home" title="Accueil"><span class="sf-bn-home-circle">🏡</span></a>
   <a href="../tinder.html" class="sf-bn-item" title="Tinder du ski">💕</a>
   <a href="../hebergement.html" class="sf-bn-item" title="Hébergement">🛏️</a>
 </nav>
 
-<script src="/offres.js" defer></script>
-<script src="/sf-nav-pc.js" defer></script>
-<!--sf-lang--><a class="sf-lang-switch" href="/en/stations/schoneben-haideralm.html" hreflang="en" lang="en" rel="alternate">🇬🇧 English</a><style>.sf-lang-switch{position:fixed;left:10px;bottom:76px;z-index:900;background:rgba(255,255,255,.94);color:#1d4f7a;border:1px solid #d6dde4;border-radius:20px;padding:6px 12px;font:600 .74rem/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.15)}.sf-lang-switch:hover{background:#fff}</style><!--/sf-lang--></body>
+</body>
 </html>
