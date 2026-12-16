@@ -4155,12 +4155,12 @@ def render_page(s):
     .euros{{display:inline-flex;gap:1px;font-weight:800;line-height:1}}
     .euros .eu{{color:#fff;-webkit-text-stroke:.7px #bfc6ce;paint-order:stroke fill}}
     .euros .eu.on{{color:#f2a900;-webkit-text-stroke:.5px #9a6500;text-shadow:0 1px 2px rgba(160,110,0,.45)}}
-    .euros .eu.half{{background:linear-gradient(90deg,#f2a900 50%,#fff 50%);-webkit-background-clip:text;background-clip:text;color:transparent}}
+    .euros .eu.half{{position:relative;color:#fff}}.euros .eu.half::before{{content:"€";position:absolute;left:0;top:0;width:50%;overflow:hidden;color:#f2a900;-webkit-text-stroke:.5px #9a6500}}
     .hero-cout{{display:inline-flex;align-items:center;gap:7px;margin-top:8px;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);color:rgba(255,255,255,.9);font-size:.74rem;font-weight:600;padding:4px 11px;border-radius:20px}}
     .hero-cout .euros{{font-size:.95rem}}
     .hero-cout .eu{{color:rgba(255,255,255,.22);-webkit-text-stroke:0}}
     .hero-cout .eu.on{{color:#ffc400;-webkit-text-stroke:0;text-shadow:0 0 6px rgba(255,196,0,.6)}}
-    .hero-cout .eu.half{{background:linear-gradient(90deg,#ffc400 50%,rgba(255,255,255,.22) 50%);-webkit-background-clip:text;background-clip:text;color:transparent}}
+    .hero-cout .eu.half{{position:relative;color:rgba(255,255,255,.22)}}.hero-cout .eu.half::before{{content:"€";position:absolute;left:0;top:0;width:50%;overflow:hidden;color:#ffc400;-webkit-text-stroke:0}}
     .cout-vie-row{{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;background:#fdf6e3;border:1.5px solid #f1dfa8;border-radius:11px;padding:11px 14px}}
     .cv-title{{font-weight:700;font-size:.85rem;color:var(--text)}}
     .cv-sub{{font-size:.68rem;color:var(--text-mid);margin-top:2px;line-height:1.4}}

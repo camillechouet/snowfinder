@@ -704,7 +704,7 @@ function toggleCompareStation(id){
 .euros{display:inline-flex;gap:1px;font-weight:800;line-height:1}
 .euros .eu{color:#fff;-webkit-text-stroke:.7px #bfc6ce;paint-order:stroke fill}
 .euros .eu.on{color:#f2a900;-webkit-text-stroke:.5px #9a6500;text-shadow:0 1px 2px rgba(160,110,0,.45)}
-.euros .eu.half{background:linear-gradient(90deg,#f2a900 50%,#fff 50%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.euros .eu.half{position:relative;color:#fff}.euros .eu.half::before{content:"€";position:absolute;left:0;top:0;width:50%;overflow:hidden;color:#f2a900;-webkit-text-stroke:.5px #9a6500}
 .tag-cout{background:#fdf6e3;border:1px solid #f1dfa8;display:inline-flex;align-items:center}
 /* Bandeau grand domaine (swipe) */
 .tc-domain{display:flex;align-items:center;gap:10px;border-radius:12px;padding:9px 12px}
