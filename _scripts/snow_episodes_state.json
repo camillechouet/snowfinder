@@ -1,17 +1,5 @@
 {
   "episodes": {
-    "Alpes du Nord_2026-W51": {
-      "massif": "Alpes du Nord",
-      "target_date": "2026-12-19",
-      "top_station": "Alpe d'Huez",
-      "snow_cm": 30,
-      "stages_sent": [
-        "j10",
-        "j7",
-        "j4",
-        "j1"
-      ]
-    },
     "Jura_2026-W51": {
       "massif": "Jura",
       "target_date": "2026-12-20",
@@ -20,7 +8,8 @@
       "stages_sent": [
         "j10",
         "j7",
-        "j4"
+        "j4",
+        "j1"
       ]
     },
     "Alpes du Nord_2026-W52": {
@@ -44,21 +33,11 @@
       "snow_cm": 47,
       "stages_sent": []
     },
-    "Massif Central_2026-W51": {
-      "massif": "Massif Central",
-      "target_date": "2026-12-19",
-      "top_station": "Super Besse",
-      "snow_cm": 21,
-      "stages_sent": [
-        "j7",
-        "j1"
-      ]
-    },
     "Pyrénées_2026-W52": {
       "massif": "Pyrénées",
       "target_date": "2026-12-21",
       "top_station": "Cauterets",
-      "snow_cm": 38,
+      "snow_cm": 25,
       "stages_sent": []
     },
     "Pyrénées_2026-W51": {
@@ -84,16 +63,23 @@
     },
     "Alpes du Nord_2026-W53": {
       "massif": "Alpes du Nord",
-      "target_date": "2026-12-29",
-      "top_station": "La Plagne",
-      "snow_cm": 46,
+      "target_date": "2026-12-30",
+      "top_station": "Les Arcs",
+      "snow_cm": 44,
       "stages_sent": []
     },
     "Alpes du Sud_2026-W53": {
       "massif": "Alpes du Sud",
       "target_date": "2026-12-30",
-      "top_station": "Isola 2000",
-      "snow_cm": 62,
+      "top_station": "Vars",
+      "snow_cm": 23,
+      "stages_sent": []
+    },
+    "Jura_2026-W53": {
+      "massif": "Jura",
+      "target_date": "2026-12-30",
+      "top_station": "Les Rousses",
+      "snow_cm": 22,
       "stages_sent": []
     }
   }
