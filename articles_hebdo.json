@@ -38,5 +38,13 @@
     "slug": "stations-ski-mieux-notees-france",
     "title": "Les 10 stations de ski les mieux notées en France",
     "date": "2026-12-07"
+  },
+  {
+    "key": "debutants:alpes-du-nord",
+    "format": "debutants",
+    "scope": "alpes-du-nord",
+    "slug": "meilleures-stations-ski-debutants-alpes-du-nord",
+    "title": "Les 10 stations de ski les plus adaptées aux débutants dans les Alpes du Nord françaises",
+    "date": "2026-12-21"
   }
 ]

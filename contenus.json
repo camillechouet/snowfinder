@@ -2,6 +2,15 @@
   "_aide": "Manifeste des contenus SnowFinder. Un nouvel article = une entrée dans 'articles' (date ISO, le plus récent est trié en premier). Un nouveau duel = une entrée EN TÊTE de 'duels' (le premier est le héros de l'accueil, les 2 suivants les bandeaux). Le script generate_contenus.py reconstruit l'accueil et toutes-les-actus.html. Les duels marqués \"manuel\": true ont une page faite à la main (pas générée par generate_comparatifs.py) : ils restent dans les listes mais ne sont pas régénérés.",
   "articles": [
     {
+      "slug": "meilleures-stations-ski-debutants-alpes-du-nord",
+      "title": "Les 10 stations de ski les plus adaptées aux débutants dans les Alpes du Nord françaises",
+      "category": "Classement",
+      "excerpt": "Les Aillons-Margeriaz arrive en tête (79 % de pistes vertes et bleues) : le classement chiffré des 10 stations dans les Alpes du Nord françaises, à partir des données SnowFinder.",
+      "img": "/img/lesaillonsmargeriaz1.jpg",
+      "date": "2026-12-21",
+      "read_min": 8
+    },
+    {
       "slug": "skier-pas-cher-en-2026-2027-periodes-stations-abordables-forfaits",
       "title": "Skier pas cher en 2026-2027 : périodes, stations abordables, forfaits, logement et transport",
       "category": "Conseils budget",
