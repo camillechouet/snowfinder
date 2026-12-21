@@ -320,6 +320,12 @@
   ],
   "duels": [
     {
+      "a": "Les Saisies",
+      "b": "Notre-Dame-de-Bellecombe",
+      "img": "/img/lessaisies1.jpg",
+      "img_b": "https://images.unsplash.com/photo-1562826542-449090f38c70?w=800&q=80"
+    },
+    {
       "a": "Tignes",
       "b": "Les Arcs",
       "img": "/img/tignes1.jpg",

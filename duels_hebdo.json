@@ -538,5 +538,65 @@
     ],
     "date": "2026-12-07",
     "modele": "claude-opus-5-5"
+  },
+  {
+    "a": "Les Saisies",
+    "b": "Notre-Dame-de-Bellecombe",
+    "img_a": "lessaisies1",
+    "img_b": "",
+    "teaser": "Les Saisies et Notre-Dame-de-Bellecombe font toutes deux partie de l'Espace Diamant, culminent à la même altitude de 2070 m et affichent un forfait à 1 € d'écart. L'une est pourtant une station de plateau à 1650 m, berceau du ski de fond olympique, et l'autre un village savoyard à 1150 m dans le Val d'Arly. Voici comment choisir selon votre façon de skier.",
+    "profils": [
+      [
+        "👨‍👩‍👧 Familles avec jeunes enfants",
+        "Les Saisies",
+        "Les deux stations disposent d'une garderie, mais Les Saisies détient le label Famille Plus et compte 15 pistes vertes, contre 5 à Notre-Dame-de-Bellecombe."
+      ],
+      [
+        "🎿 Adeptes de ski de fond et de nordique",
+        "Les Saisies",
+        "La station possède un très grand domaine nordique et a accueilli les épreuves de ski de fond et de biathlon des JO d'Albertville 1992."
+      ],
+      [
+        "🏡 Amateurs de villages authentiques",
+        "Notre-Dame-de-Bellecombe",
+        "Ce village-station du Val d'Arly mise sur une architecture savoyarde authentique et une ambiance familiale, dans un cadre naturel préservé au pied du massif des Aravis."
+      ],
+      [
+        "⛷️ Skieurs qui veulent enchaîner les kilomètres",
+        "Notre-Dame-de-Bellecombe",
+        "Avec 90 km de pistes et 36 remontées, la station propose 13 km de plus que Les Saisies, qui affiche 77 km et 31 remontées."
+      ],
+      [
+        "🏔️ Séjour au pied des pistes en altitude",
+        "Les Saisies",
+        "Le village est situé à 1650 m, au pied d'un domaine qui monte jusqu'à 2070 m et offre une vue sur le Mont-Blanc depuis les pistes. Notre-Dame-de-Bellecombe se trouve à 1150 m."
+      ],
+      [
+        "💶 Budget forfait serré",
+        "Égalité",
+        "Le forfait coûte 45 € à Notre-Dame-de-Bellecombe et 46 € aux Saisies : l'écart de 1 €, soit 2 %, ne devrait pas peser dans votre choix."
+      ]
+    ],
+    "verdict": "<strong>Les Saisies</strong> conviennent aux familles et aux amateurs de nordique : label Famille Plus, 15 pistes vertes, village à 1650 m et héritage olympique du ski de fond. <strong>Notre-Dame-de-Bellecombe</strong> attire davantage ceux qui recherchent un vrai village savoyard et un domaine plus étendu, avec 90 km et 36 remontées. Les deux stations visent les skieurs débutants et intermédiaires, culminent à 2070 m et proposent un forfait quasiment au même prix. Choisissez donc d'abord selon l'ambiance recherchée : plateau nordique ou village de vallée.",
+    "faq": [
+      [
+        "Quelle station a le forfait le moins cher ?",
+        "Notre-Dame-de-Bellecombe, avec un forfait à 45 € contre 46 € aux Saisies. L'écart n'est que de 1 €, soit 2 %."
+      ],
+      [
+        "Quelle station offre le plus de kilomètres de pistes ?",
+        "Notre-Dame-de-Bellecombe annonce 90 km contre 77 km pour Les Saisies, soit 13 km de plus. Elle compte aussi davantage de remontées : 36 contre 31."
+      ],
+      [
+        "Les Saisies et Notre-Dame-de-Bellecombe font-elles partie du même domaine ?",
+        "Oui. Notre-Dame-de-Bellecombe partage l'Espace Diamant avec Crest-Voland et Les Saisies."
+      ],
+      [
+        "Laquelle choisir pour un skieur plus expérimenté ?",
+        "Les deux stations ciblent surtout les niveaux débutant et intermédiaire et culminent à 2070 m. Les Saisies comptent toutefois 12 pistes rouges et 3 noires, contre 5 rouges et 1 noire à Notre-Dame-de-Bellecombe."
+      ]
+    ],
+    "date": "2026-12-21",
+    "modele": "claude-opus-5-5"
   }
 ]
