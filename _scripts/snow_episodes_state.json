@@ -1,23 +1,13 @@
 {
   "episodes": {
-    "Jura_2026-W51": {
-      "massif": "Jura",
-      "target_date": "2026-12-20",
-      "top_station": "Les Rousses",
-      "snow_cm": 31,
-      "stages_sent": [
-        "j10",
-        "j7",
-        "j4",
-        "j1"
-      ]
-    },
     "Alpes du Nord_2026-W52": {
       "massif": "Alpes du Nord",
       "target_date": "2026-12-21",
       "top_station": "Chamrousse",
       "snow_cm": 37,
-      "stages_sent": []
+      "stages_sent": [
+        "j1"
+      ]
     },
     "Alpes du Sud_2026-W52": {
       "massif": "Alpes du Sud",
@@ -40,13 +30,6 @@
       "snow_cm": 25,
       "stages_sent": []
     },
-    "Pyrénées_2026-W51": {
-      "massif": "Pyrénées",
-      "target_date": "2026-12-20",
-      "top_station": "Cauterets",
-      "snow_cm": 42,
-      "stages_sent": []
-    },
     "Massif Central_2026-W52": {
       "massif": "Massif Central",
       "target_date": "2026-12-27",
@@ -64,15 +47,15 @@
     "Alpes du Nord_2026-W53": {
       "massif": "Alpes du Nord",
       "target_date": "2026-12-30",
-      "top_station": "Les Arcs",
-      "snow_cm": 44,
+      "top_station": "Chamrousse",
+      "snow_cm": 21,
       "stages_sent": []
     },
     "Alpes du Sud_2026-W53": {
       "massif": "Alpes du Sud",
       "target_date": "2026-12-30",
-      "top_station": "Vars",
-      "snow_cm": 23,
+      "top_station": "Pra-Loup",
+      "snow_cm": 28,
       "stages_sent": []
     },
     "Jura_2026-W53": {
@@ -80,6 +63,13 @@
       "target_date": "2026-12-30",
       "top_station": "Les Rousses",
       "snow_cm": 22,
+      "stages_sent": []
+    },
+    "Pyrénées_2026-W53": {
+      "massif": "Pyrénées",
+      "target_date": "2026-12-28",
+      "top_station": "Cauterets",
+      "snow_cm": 24,
       "stages_sent": []
     }
   }
