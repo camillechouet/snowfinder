@@ -358,6 +358,7 @@ footer a{color:rgba(255,255,255,.6);text-decoration:none}
 .card .card-domain-band.cdb-solo .cdb-row2{border-top-color:rgba(13,58,110,.14)}
 .card-body .card-domain-band .cdb-km-val{font-size:1.08rem;color:#fff;font-weight:800}
 .card-domain-band .cdb-km-val small{font-size:.72rem;font-weight:700;opacity:.75}
+.card .card-name[data-alt]::after{content:" " attr(data-alt);font-size:.95rem;opacity:.9;white-space:nowrap}
 .card .cdb-titre{display:flex;flex-direction:column;min-width:0}
 .card .cdb-titre .cdb-sub{font-size:.66rem;line-height:1.3;font-style:italic}
 .card .cdb-row3{margin-top:5px;padding-top:5px;border-top:1px solid rgba(255,255,255,.18);font-size:.72rem;font-weight:600}
@@ -3299,15 +3300,14 @@ function renderGrid(stations){
         <button onclick="event.stopPropagation();this.style.opacity=toggleCompareStation(${s.id})?'1':'.55'" id="cmpBtnTop${s.id}" title="Comparer" style="position:absolute;top:10px;right:46px;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);border:none;font-size:1.1rem;cursor:pointer;padding:4px 8px;border-radius:20px;line-height:1;z-index:3;transition:transform .2s;opacity:${typeof isInCompare==='function'&&isInCompare(s.id)?'1':'.55'}" onmouseover="this.style.transform='scale(1.25)'" onmouseout="this.style.transform='scale(1)'">⚖️</button>
         ${PARTNER_STATIONS.has(s.name) ? '<img class="card-partner-badge" src="img/badge-partenaire-pastille.svg" alt="Partenaire officiel SnowFinder" title="Partenaire officiel SnowFinder" loading="lazy">' : ''}
         <div style="position:relative;z-index:2;width:100%">
-          <div class="card-name">${s.name}</div>
+          <div class="card-name" data-alt="- ${villageAlt(s)} m">${s.name}</div>
           <div class="card-region-inline" style="opacity:.85;margin-top:2px">${s.region}</div>
         </div>
       </div>
       <div class="card-body">
           ${bandHTML(s,gd)}
         <div class="card-stats" style="margin-bottom:8px">
-          <span class="cstat">🏘 <span class="cstat-val">${villageAlt(s)}m</span></span>
-          ${gd&&localKm(s) ? `<span class="cstat cstat-local">· ${localKm(s)} km à la station</span>` : ''}
+          ${gd&&localKm(s) ? `<span class="cstat cstat-local">🎿 ${localKm(s)} km à la station</span>` : ''}
           ${SORT==="route_time" ? routeBadgeHTML(s) : ''}
         </div>
         <div class="card-tags" style="margin-top:7px">
