@@ -2031,6 +2031,7 @@ PLAN_CREDIT_NOM = {"Les Rousses": "Station des Rousses",
                    "Le Grand-Bornand": "Le Grand-Bornand Tourisme",
                    "Le Champ du Feu": "Mont Champ du Feu",
                    "Ascou-Pailhères": "Station d'Ascou-Pailhères",
+                   "Sainte-Foy-Tarentaise": "Sainte-Foy Tourisme",
                    "Le Bleymard-Mont Lozère": "Station Le Bleymard – Les Monts Lozère",
                    "Avoriaz": "Avoriaz Domaine de montagne (plan transmis par Vallée d'Aulps Tourisme)"}
 
