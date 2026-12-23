@@ -1098,6 +1098,7 @@ LANG_CSS = ('<style>.sf-lang-switch{position:fixed;left:10px;bottom:76px;z-index
 # Textes fabriqués par le JavaScript des pages (météo, boutons, alertes…) : remplacés tels quels
 # dans les scripts en ligne des pages anglaises. Remplacement exact, sans appel à l'API.
 JS_FIXES = [
+    ('s.lieu==="ville"?"Ville"', 's.lieu==="ville"?"Town"'),
     # photos du hero de l'accueil : chemin relatif -> absolu (sinon /en/img/heroN.jpg, introuvable)
     ("'❄ Snow reliability'", "'❄ Snow depth'"),
     ("'img/hero' + n + '.jpg'", "'/img/hero' + n + '.jpg'"),
