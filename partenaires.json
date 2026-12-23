@@ -100,8 +100,8 @@
    "type": "hebergement",
    "label": "Bon plan",
    "partenaire": "Expedia",
-   "titre": "Expedia : -25 % en ce moment",
-   "texte": "Séjours et hôtels à prix réduit pour la saison de ski.",
+   "titre": "Expedia : des hôtels à -25 % ou plus",
+   "texte": "Sur une sélection d'hôtels, parfois réservé aux membres.",
    "cta": "Voir l'offre",
    "lien": "https://www.tkqlhce.com/click-101709262-15606970",
    "image": "/img/courchevel1.jpg",
@@ -111,8 +111,8 @@
    "fin": "",
    "priorite": 3,
    "en": {
-    "titre": "Expedia: 25% off right now",
-    "texte": "Discounted stays and hotels for the ski season.",
+    "titre": "Expedia: hotels at 25% off or more",
+    "texte": "On selected hotels, some deals for members only.",
     "cta": "See the offer"
    }
   },
@@ -144,7 +144,7 @@
   "actif": true,
   "emoji": "🎿",
   "titre": "Réductions ski en ce moment",
-  "texte": "Séjour + forfait de ski inclus chez SnowTrex, hôtels à -25 % sur Expedia.",
+  "texte": "Séjour + forfait de ski inclus chez SnowTrex, sélection d'hôtels à -25 % ou plus sur Expedia.",
   "cta": "🎿 Séjour + forfait SnowTrex",
   "lien": "https://www.awin1.com/cread.php?awinmid=127965&awinaffid=3158316&ued=https%3A%2F%2Fwww.snowtrex.fr",
   "debut": "",
@@ -154,9 +154,9 @@
   "en": {
    "tag": "Ski deals right now",
    "gros": "-25%",
-   "gros_legende": "on Expedia",
+   "gros_legende": "or more, on Expedia hotels",
    "titre": "Ski discounts right now",
-   "texte": "Stay + lift pass included with SnowTrex, hotels 25% off on Expedia.",
+   "texte": "Stay + lift pass included with SnowTrex, selected hotels 25% off or more on Expedia.",
    "puces": [
     "🎟️ Lift pass included",
     "🏨 2,500+ stays",
@@ -168,7 +168,7 @@
   },
   "tag": "Bons plans ski en ce moment",
   "gros": "-25 %",
-  "gros_legende": "sur Expedia",
+  "gros_legende": "ou plus, sur des hôtels Expedia",
   "puces": [
    "🎟️ Forfait de ski inclus",
    "🏨 +2 500 hébergements",
@@ -181,12 +181,12 @@
  "bandeau": {
   "actif": true,
   "titre": "Bons plans ski du moment",
-  "resume": "-25 % sur Expedia · Séjour + forfait de ski inclus chez SnowTrex",
+  "resume": "Hôtels à -25 % ou plus sur Expedia (sélection) · Séjour + forfait de ski inclus chez SnowTrex",
   "debut": "",
   "fin": "",
   "en": {
    "titre": "Ski deals right now",
-   "resume": "25% off on Expedia · Stay + lift pass included with SnowTrex"
+   "resume": "Selected Expedia hotels 25% off or more · Stay + lift pass included with SnowTrex"
   }
  },
  "colonnes": [
@@ -216,8 +216,8 @@
    "cote": "gauche",
    "label": "Bon plan",
    "partenaire": "",
-   "titre": "Expedia : -25 % en ce moment",
-   "texte": "Séjours et hôtels à prix réduit.",
+   "titre": "Expedia : des hôtels à -25 % ou plus",
+   "texte": "Sur une sélection d'hôtels, parfois réservé aux membres.",
    "cta": "Voir l'offre",
    "lien": "https://www.tkqlhce.com/click-101709262-15606970",
    "image": "/img/valthorens1.jpg",
@@ -226,8 +226,8 @@
    "fin": "",
    "priorite": 3,
    "en": {
-    "titre": "Expedia: 25% off right now",
-    "texte": "Discounted stays and hotels.",
+    "titre": "Expedia: hotels at 25% off or more",
+    "texte": "On selected hotels, some deals for members only.",
     "cta": "See the offer"
    }
   },
