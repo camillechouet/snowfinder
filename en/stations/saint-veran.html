@@ -401,7 +401,7 @@
     .meteo-now-temp{font-family:"DM Serif Display",serif;font-size:1.7rem;line-height:1;color:white}
     .meteo-now-ico{font-size:2.3rem;line-height:1;filter:drop-shadow(0 3px 5px rgba(0,0,0,.3))}
     .meteo-now-snow{white-space:nowrap;font-size:.72rem;color:rgba(255,255,255,.78);margin-top:2px}
-    .meteo-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+    .meteo-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
     .meteo-day{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:9px 4px;text-align:center;transition:background .15s}
     .meteo-day:hover{background:rgba(255,255,255,.18)}
     .meteo-day-lbl{font-size:.68rem;font-weight:700;color:rgba(255,255,255,.82);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
@@ -412,7 +412,7 @@
     .meteo-loading{text-align:center;padding:14px 0;font-size:.85rem;color:rgba(255,255,255,.7)}
     .meteo-error{text-align:center;padding:14px 0;font-size:.82rem;color:rgba(255,255,255,.7)}
     @media(max-width:520px){
-      .meteo-grid{grid-template-columns:repeat(5,1fr);gap:4px}
+      .meteo-grid{grid-template-columns:repeat(4,1fr);gap:4px}
       .meteo-day{padding:7px 2px}
       .meteo-day-lbl{font-size:.6rem}
       .meteo-day-t{font-size:.72rem}
@@ -824,7 +824,7 @@ updateCompareBtn();
 function checkSnowForNewFav(){
   var coords={lat:44.7136,lon:6.8836};
   if(!coords.lat) return;
-  fetch('https://api.open-meteo.com/v1/forecast?latitude='+coords.lat+'&longitude='+coords.lon+'&daily=snowfall_sum&forecast_days=5&timezone=Europe%2FParis')
+  fetch('https://api.open-meteo.com/v1/forecast?latitude='+coords.lat+'&longitude='+coords.lon+'&daily=snowfall_sum&forecast_days=7&timezone=Europe%2FParis')
     .then(function(r){return r.json();})
     .then(function(data){
       var maxSnow=Math.round(Math.max.apply(null,data.daily.snowfall_sum.map(function(v){return v||0;})));
@@ -883,7 +883,7 @@ function toggleReadMore(id, btn){
     if(ld) ld.textContent='Weather unavailable for this resort';
     return;
   }
-  var url='https://api.open-meteo.com/v1/forecast?latitude='+lat+'&longitude='+lon+'&current=temperature_2m,weathercode,wind_speed_10m&daily=weathercode,temperature_2m_max,temperature_2m_min,snowfall_sum&timezone=Europe%2FParis&forecast_days=5';
+  var url='https://api.open-meteo.com/v1/forecast?latitude='+lat+'&longitude='+lon+'&current=temperature_2m,weathercode,wind_speed_10m&daily=weathercode,temperature_2m_max,temperature_2m_min,snowfall_sum&timezone=Europe%2FParis&forecast_days=7';
   function wmo(c){
     if(c==null) return ['☁️','Couvert'];
     if(c===0) return ['☀️','Sunny'];
@@ -1365,7 +1365,7 @@ function closeStation(){
 <div class="meteo-head">
 <div>
 <div class="meteo-title">❄️ Weather in Saint-Véran</div>
-<div class="meteo-sub">Current conditions &amp; 5-day forecast</div>
+<div class="meteo-sub">Current conditions &amp; 7-day forecast</div>
 </div>
 <div class="meteo-now" id="meteoNow" style="display:none">
 <span class="meteo-now-ico" id="meteoNowIco">☁️</span>
@@ -1387,7 +1387,7 @@ function closeStation(){
 </div>
 <!-- Chutes de neige prévues -->
 <div style="background:white;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px">
-<div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">🌨 Snowfall forecast – 5 days</div>
+<div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">🌨 Snowfall forecast — 7 days</div>
 <div id="snowForecastBars" style="display:flex;gap:8px;align-items:flex-end;height:80px">
 <div style="color:var(--text-light);font-size:.75rem">Loading…</div>
 </div>
