@@ -327,6 +327,9 @@ footer a{color:rgba(255,255,255,.5);text-decoration:none}
 .card-pistes-block{margin-bottom:10px}
 .card-domain-band{display:block;margin:9px 0 0;padding:9px 12px;border-radius:11px;background:linear-gradient(135deg,#0d3a6e 0%,#1a5a8a 100%);color:#fff;box-shadow:0 2px 8px rgba(13,58,110,.22)}
 .cdb-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.card-body .card-domain-band{margin:0 0 10px;border:2px solid #f0c75e}
+.card-body .card-domain-band .cdb-km-val{font-size:1.45rem;color:#ffd86b}
+.cstat-local{font-size:.76rem;color:var(--text-light);font-weight:600}
 .cdb-row2{margin-top:5px;padding-top:5px;border-top:1px solid rgba(255,255,255,.18)}
 .cdb-name{font-size:.82rem;font-weight:800;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .cdb-sub{font-weight:600;opacity:.75;font-size:.74rem}
@@ -927,20 +930,6 @@ function renderGrid(stations){
       </div>
       <div class="card-body">
         <div class="card-hook">${hook}</div>
-        <div class="card-stats" style="margin-bottom:8px">
-          <span class="cstat">🏘 <span class="cstat-val">${villageAlt(s)}m</span></span>
-          <span class="cstat">⛰ <span class="cstat-val">${s.alt_max}m</span></span>
-          <span class="cstat">🎿 <span class="cstat-km">${localKm(s)} km</span></span>
-          ${SORT==="route_time" ? routeBadgeHTML(s) : ''}
-          <span class="cstat-score">⭐ ${s.score.toFixed(1)}/5 — SnowFinder rating</span>
-        </div>
-        <div class="card-pistes-block">
-          <div class="card-pistes">
-            <div class="pd pd-v"><div class="pd-dot"></div>${pistesLocal.v}${pistesLocal.pct?'%':''}</div>
-            <div class="pd pd-b"><div class="pd-dot"></div>${pistesLocal.b}${pistesLocal.pct?'%':''}</div>
-            <div class="pd pd-r"><div class="pd-dot"></div>${pistesLocal.r}${pistesLocal.pct?'%':''}</div>
-            <div class="pd pd-n"><div class="pd-dot"></div>${pistesLocal.n}${pistesLocal.pct?'%':''}</div>
-          </div>
           ${gd
             ? `<div class="card-domain-band">
                  <div class="cdb-row">
@@ -959,6 +948,20 @@ function renderGrid(stations){
                </div>`
             : ``
           }
+        <div class="card-stats" style="margin-bottom:8px">
+          <span class="cstat">🏘 <span class="cstat-val">${villageAlt(s)}m</span></span>
+          <span class="cstat">⛰ <span class="cstat-val">${s.alt_max}m</span></span>
+          ${gd ? (localKm(s) ? `<span class="cstat cstat-local">🎿 ${localKm(s)} km at the resort</span>` : '') : `<span class="cstat">🎿 <span class="cstat-km">${localKm(s)} km</span></span>`}
+          ${SORT==="route_time" ? routeBadgeHTML(s) : ''}
+          <span class="cstat-score">⭐ ${s.score.toFixed(1)}/5 — SnowFinder rating</span>
+        </div>
+        <div class="card-pistes-block">
+          <div class="card-pistes">
+            <div class="pd pd-v"><div class="pd-dot"></div>${pistesLocal.v}${pistesLocal.pct?'%':''}</div>
+            <div class="pd pd-b"><div class="pd-dot"></div>${pistesLocal.b}${pistesLocal.pct?'%':''}</div>
+            <div class="pd pd-r"><div class="pd-dot"></div>${pistesLocal.r}${pistesLocal.pct?'%':''}</div>
+            <div class="pd pd-n"><div class="pd-dot"></div>${pistesLocal.n}${pistesLocal.pct?'%':''}</div>
+          </div>
         </div>
         <div class="card-tags" style="margin-top:7px">
           ${(function(){const order=["debutant","intermediaire","avance","expert"];const sorted=s.niv.slice().sort(function(a,b){return order.indexOf(a)-order.indexOf(b);});const n=sorted.length;const idx=n===1?0:n===2?1:n===3?1:2;const pick=sorted[idx]||sorted[0];return pick?'<span class="tag tag-niv">'+(NIV[pick]||pick)+'</span>':"";})()}
