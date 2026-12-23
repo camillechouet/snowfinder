@@ -632,14 +632,14 @@ function bandHTML(s,gd){
   const pi=gd?gd.pistes:s.pistes, pc=pi.pct?'%':'';
   const alt=i?i[0]:s.alt_max;
   const prix=i?i[1]:s.forfait;
-  const prixTxt=(!gd&&s.ferme)||!prix?'—':Number(prix).toLocaleString("en-GB",{minimumFractionDigits:prix%1?2:0})+' €';
+  const prixTxt=(!gd&&s.ferme)||!prix?'—':Number(prix).toLocaleString("fr-FR",{minimumFractionDigits:prix%1?2:0})+' €';
   const dots=['v','b','r','n'].map(c=>'<i class="cdbp cdbp-'+c+'"></i>'+pi[c]+pc).join('');
   return '<div class="card-domain-band'+(gd?'':' cdb-solo')+'">'
-    +'<div class="cdb-row"><span class="cdb-titre"><span class="cdb-name">'+(gd?(gd.short||gd.name):"Resort ski area")+'</span>'
-    +'<span class="cdb-sub">'+(gd?gd.nstations+" resorts · in total":"not linked")+'</span></span>'
+    +'<div class="cdb-row"><span class="cdb-titre"><span class="cdb-name">'+(gd?(gd.short||gd.name):"Ski area of the resort")+'</span>'
+    +'<span class="cdb-sub">'+(gd?gd.nstations+" resorts · in total":"unlinked ski area")+'</span></span>'
     +'<span class="cdb-km-val">'+(gd?gd.km:s.km)+'<small> km</small></span></div>'
     +'<div class="cdb-row cdb-row2"><span class="cdb-pistes">'+dots+'</span></div>'
-    +'<div class="cdb-row cdb-row3"><span>Top <b>'+alt+' m</b></span><span>Day pass <b>'+prixTxt+'</b></span></div>'
+    +'<div class="cdb-row cdb-row3"><span>Summit <b>'+alt+' m</b></span><span>Day lift pass <b>'+prixTxt+'</b></span></div>'
     +'</div>';
 }
 const GRAND_DOMAINS = {
