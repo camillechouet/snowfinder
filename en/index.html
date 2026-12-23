@@ -2354,7 +2354,7 @@ function niveauAmbHTML(s){
   // 3 mots clés qui définissent la station, du plus distinctif au plus général
   var d=GRAND_DOMAINS[s.name], km=(d?d.km:s.km)||0, am=s.amb||[], a=function(k){return am.indexOf(k)>-1;};
   var txtD=((s.desc||"")+" "+(s.desc_long||"")).toLowerCase();
-  var pills=[["village","Car-free",STATIONS_PIETONNES.indexOf(s.id)>-1],["luxe","Luxe",a("luxe")],["festif","Après-ski",a("festif")],["family","Family",a("family")],
+  var pills=[["village","Pedestrian",STATIONS_PIETONNES.indexOf(s.id)>-1],["luxe","Luxe",a("luxe")],["festif","Après-ski",a("festif")],["family","Family",a("family")],
     ["village","Village",a("village")],["price","Good value",!a("luxe")&&s.forfait>0&&s.forfait<=32],["avance","Sportif",a("avance")],
     ["paysage","Paysages",/panoram|paysage|vue sur|vues sur|face au|scenery|landscape|views? (of|over)/.test(txtD)],
     ["soleil","Soleil",a("soleil")||/ensoleill|sunny|sunshine/.test(txtD)],
