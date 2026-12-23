@@ -1603,8 +1603,8 @@ function createCard(s, isTop){
   var gd = GRAND_DOMAINS_TINDER[s.name];
   var domainName = gd ? (gd.short||gd.name) : null;
   var domainKm = gd ? gd.km : s.km;
-  var ambLabels = {famille:'👨‍👩‍👧 Famille',festif:'🎉 Festif',luxe:'💎 Luxe',nature:'🌿 Nature',village:'🏡 Village',avance:'⚡ Expert',rider:'🏂 Rider'};
-  var nivLabels = {debutant:'🟢 Débutant',intermediaire:'🔵 Intermédiaire',avance:'🔴 Avancé',expert:'⚫ Expert'};
+  var ambLabels = {famille:'👨‍👩‍👧 Famille',festif:'🎉 Après-ski',luxe:'💎 Luxe',nature:'🌿 Nature',village:'🏡 Village',avance:'⚡ Expert',rider:'🏂 Rider'};
+  var nivLabels = {debutant:'🟢 Débutant',intermediaire:'🔵 Intermédiaire',avance:'🔴 Confirmé',expert:'⚫ Expert'};
   var tags = (s.amb||[]).map(a => `<span style="display:inline-block;background:var(--green-light);color:#1a7a38;font-size:.78rem;font-weight:700;padding:5px 12px;border-radius:20px">${ambLabels[a]||a}</span>`).join(' ');
   var nivTags = (s.niv||[]).map(n => `<span style="display:inline-block;background:var(--blue-light);color:var(--blue-dark);font-size:.78rem;font-weight:700;padding:5px 12px;border-radius:20px">${nivLabels[n]||n}</span>`).join(' ');
 
