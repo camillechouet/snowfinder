@@ -698,7 +698,7 @@ var SECTEUR_VIGNETTE={
 function lieuVignette(r){ return SECTEUR_VIGNETTE[r]||r||""; }
 // Bas de vignette : pour quels skieurs (couleurs des pistes), puis l'ambiance
 function niveauAmbHTML(s){
-  var ordre=["debutant","intermediaire","avance","expert"], mots={debutant:"beginners",intermediaire:"intermediates",avance:"advanced skiers",expert:"experts"}, amb={famille:"Family",festif:"Après-ski",luxe:"Upscale",nature:"Nature",village:"Village",avance:"Sportif",soleil:"Sunny"};
+  var ordre=["debutant","intermediaire","avance","expert"], mots={debutant:"beginners",intermediaire:"intermediates",avance:"advanced skiers",expert:"experts"}, amb={famille:"Family",festif:"Après-ski",luxe:"Upscale",nature:"Nature",village:"Village",avance:"Sportif",soleil:"Soleil"};
   var n=ordre.filter(function(k){return (s.niv||[]).indexOf(k)>-1;}), txt="", dots="";
   if(n.length){
     var i=ordre.indexOf(n[0]), j=ordre.indexOf(n[n.length-1]);
@@ -711,9 +711,9 @@ function niveauAmbHTML(s){
     .map(function(a){return [a,amb[a]];});
   // Toujours 3 mots clés : on complète avec des faits de la station
   var d=GRAND_DOMAINS[s.name], km=(d?d.km:s.km)||0, eq=s.equip||[];
-  [[km>=150,"Big ski area"],[s.alt_max>=2800,"High altitude"],[eq.indexOf("snowpark")>-1,"Snowpark"],[s.forfait>0&&s.forfait<=32,"Budget"],
-   [km>0&&km<=40,"Small ski area"],[eq.indexOf("garderie")>-1,"Childcare"],[km>40&&km<150,"Mid-size area"],[eq.indexOf("restaurants")>-1,"Restaurants"],
-   [(s.amb||[]).indexOf("nordique")>-1,"Nordic"]].forEach(function(f){ if(f[0]&&pills.length<3) pills.push(["fait",f[1]]); });
+  [[km>=150,"Large ski area"],[s.alt_max>=2800,"High altitude"],[eq.indexOf("snowpark")>-1,"Snowpark"],[s.forfait>0&&s.forfait<=32,"Good value"],
+   [km>0&&km<=40,"Small ski area"],[eq.indexOf("garderie")>-1,"Garderie"],[km>40&&km<150,"Mid-sized ski area"],[eq.indexOf("restaurants")>-1,"Restaurants"],
+   [(s.amb||[]).indexOf("nordique")>-1,"Nordique"]].forEach(function(f){ if(f[0]&&pills.length<3) pills.push(["fait",f[1]]); });
   pills=pills.map(function(x){return '<span class="amb-pill amb-'+x[0]+'">'+x[1]+'</span>';}).join("");
   return (txt?'<div class="lv-line"><b>Ski</b>'+dots+'<span>'+txt+'</span></div>':"")+'<div class="amb-line">'+pills+'</div>';
 }
