@@ -368,6 +368,7 @@ footer a{color:rgba(255,255,255,.5);text-decoration:none}
 .card .amb-pill{font-size:.8rem;font-weight:700;padding:5px 11px;border-radius:14px;background:#eef1f5;color:#3d4a5a}
 .card .amb-famille{background:#fdebd8;color:#8a4b0f}.card .amb-festif{background:#f3e5fb;color:#6d2a8c}.card .amb-luxe{background:#f7efcf;color:#715a00}
 .card .amb-fait{background:#e9edf3;color:#34465c}
+.card .amb-paysage{background:#dff1f5;color:#10606f}.card .amb-prix{background:#e3f6e8;color:#14703a}
 .card .amb-nature{background:#e0f4e4;color:#1d6b34}.card .amb-village{background:#f1e6dc;color:#75482a}.card .amb-avance{background:#dfeefc;color:#175a9c}.card .amb-soleil{background:#fff3c4;color:#7a5b00}
 .grid{grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
 .card .card-top{height:170px}
@@ -726,15 +727,19 @@ function niveauAmbHTML(s){
     txt = txt.charAt(0).toUpperCase()+txt.slice(1);
     for(var k=i;k<=j;k++) dots+='<i class="lv-dot lv-'+ordre[k]+'"></i>';
   }
-  var rang=Object.keys(amb);
-  var pills=(s.amb||[]).filter(function(a){return amb[a];}).sort(function(a,b){return rang.indexOf(a)-rang.indexOf(b);}).slice(0,3)
-    .map(function(a){return [a,amb[a]];});
-  // Toujours 3 mots clés : on complète avec des faits de la station
-  var d=GRAND_DOMAINS[s.name], km=(d?d.km:s.km)||0, eq=s.equip||[];
-  [[km>=150,"Grand domaine"],[s.alt_max>=2800,"Haute altitude"],[eq.indexOf("snowpark")>-1,"Snowpark"],[s.forfait>0&&s.forfait<=32,"Petit prix"],
-   [km>0&&km<=40,"Petit domaine"],[eq.indexOf("garderie")>-1,"Garderie"],[km>40&&km<150,"Domaine moyen"],[eq.indexOf("restaurants")>-1,"Restaurants"],
-   [(s.amb||[]).indexOf("nordique")>-1,"Nordique"]].forEach(function(f){ if(f[0]&&pills.length<3) pills.push(["fait",f[1]]); });
-  pills=pills.map(function(x){return '<span class="amb-pill amb-'+x[0]+'">'+x[1]+'</span>';}).join("");
+  // 3 mots clés qui définissent la station, du plus distinctif au plus général
+  var d=GRAND_DOMAINS[s.name], km=(d?d.km:s.km)||0, am=s.amb||[], a=function(k){return am.indexOf(k)>-1;};
+  var txtD=((s.desc||"")+" "+(s.desc_long||"")).toLowerCase();
+  var pills=[["luxe","Luxe",a("luxe")],["festif","Après-ski",a("festif")],["famille","Famille",a("famille")],
+    ["village","Village",a("village")],["prix","Petit prix",!a("luxe")&&s.forfait>0&&s.forfait<=32],["avance","Sportif",a("avance")],
+    ["paysage","Paysages",/panoram|paysage|vue sur|vues sur|face au|scenery|landscape|views? (of|over)/.test(txtD)],
+    ["soleil","Soleil",a("soleil")||/ensoleill|sunny|sunshine/.test(txtD)],
+    ["village","Authentique",/authenti|traditionnel|traditional/.test(txtD)],
+    ["fait","Altitude",s.alt_max>=2800||villageAlt(s)>=1600],["fait","Grands espaces",km>=150],
+    ["nature","Nature",a("nature")],["fait","Nordique",a("nordique")],
+    ["fait","Calme",km>0&&km<=40&&!a("festif")],["nature","Nature",!a("nature")],["fait","Convivial",true],["fait","Montagne",true]]
+    .filter(function(x){return x[2];}).slice(0,3)
+    .map(function(x){return '<span class="amb-pill amb-'+x[0]+'">'+x[1]+'</span>';}).join("");
   return (txt?'<div class="lv-line"><b>Ski</b>'+dots+'<span>'+txt+'</span></div>':"")+'<div class="amb-line">'+pills+'</div>';
 }
 function villageAlt(s){return s.alt_village||s.alt_min;}
