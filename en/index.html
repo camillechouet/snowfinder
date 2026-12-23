@@ -477,6 +477,9 @@ footer a{color:rgba(255,255,255,.6);text-decoration:none}
 .drawer-actions{display:flex;gap:8px;padding:0 16px 12px;flex-shrink:0;border-bottom:1.5px solid var(--wood-light,#cfe3f2)}
 .drawer-apply-btn{flex:1;padding:11px;background:var(--blue-mid,#3a7db8);color:#fff;border:none;border-radius:8px;font-family:"DM Sans",sans-serif;font-size:.85rem;font-weight:700;cursor:pointer}
 .drawer-apply-btn:active{transform:scale(.97)}
+.drawer-foot{display:flex;flex-shrink:0;padding:10px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1.5px solid var(--wood-light,#cfe3f2);background:#fff}
+.drawer-foot[hidden]{display:none}
+body:has(.drawer.open) .ia-fab,body:has(.drawer.open) .sf-filtres-float{display:none!important}
 .drawer-reset-btn{padding:11px 14px;background:#fff0ed;color:#c0432a;border:1.5px solid #f3b8ab;border-radius:8px;font-family:"DM Sans",sans-serif;font-size:.8rem;font-weight:700;cursor:pointer;white-space:nowrap}
 .drawer-scroll{flex:1;overflow-y:auto;padding:14px 16px 28px;scrollbar-width:auto;scrollbar-color:var(--blue-mid,#3a7db8) var(--wood-pale,#eef6fc)}
 .drawer-scroll::-webkit-scrollbar{width:10px}
@@ -2192,8 +2195,9 @@ function closeFilterPanel(){
 <div class="drawer-overlay" id="drawerOverlay"></div>
 <div class="drawer" id="drawer">
 <div class="drawer-header"><span class="drawer-title">Filters</span> <button class="drawer-close" id="drawerClose">✕</button></div>
-<div class="drawer-actions"><button class="drawer-apply-btn" id="drawerApplyBtn">✓ Apply</button> <button class="drawer-reset-btn" id="drawerResetBtn">✕ Reset</button></div>
+<div class="drawer-actions"> <button class="drawer-reset-btn" id="drawerResetBtn">✕ Reset</button></div>
 <div class="drawer-scroll" id="drawerContent"></div>
+  <div class="drawer-foot" id="drawerFoot" hidden><button class="drawer-apply-btn" id="drawerApplyBtn">✓ Apply</button></div>
 </div>
 <div class="overlay" id="overlay">
 <div class="modal">
@@ -3540,7 +3544,7 @@ window.heroSearch = function(scroll) {
   }
 };
 
-function bindRadios(container){
+function bindRadios(container, onChange){
   container.querySelectorAll(".fr").forEach(el=>{
     el.addEventListener("click",()=>{
       const t=el.dataset.f,v=el.dataset.v;
@@ -3564,7 +3568,7 @@ function bindRadios(container){
         if(F[t].length===0&&allBtn){allBtn.classList.add("active");}
         else if(allBtn){allBtn.classList.remove("active");}
       }
-      applyFilters();
+      (onChange||applyFilters)();
     });
   });
 }
@@ -3598,7 +3602,20 @@ function resetAllFilters(){
 }
 document.getElementById("clearFilters").onclick=resetAllFilters;
 
+// Tiroir mobile : rien n'est appliqué avant « Valider » ; fermer sans valider annule
+let drawerBefore = null;
+function drawerPending(){ document.getElementById("drawerFoot").hidden = false; }
+function cancelDrawer(){
+  if(drawerBefore && !document.getElementById("drawerFoot").hidden){
+    F = JSON.parse(drawerBefore.F); SORT = drawerBefore.SORT;
+    document.getElementById("sortSelect").value = SORT;
+    applyFilters();
+  }
+  closeDrawer();
+}
 function openDrawer(){
+  drawerBefore = {F: JSON.stringify(F), SORT: SORT};
+  document.getElementById("drawerFoot").hidden = true;
   const dc = document.getElementById("drawerContent");
   dc.innerHTML = document.getElementById("filterSidebar").innerHTML;
 
@@ -3616,7 +3633,7 @@ function openDrawer(){
   dc.querySelectorAll("[id]").forEach(el => el.removeAttribute("id"));
 
   // Restaurer les filtres actifs
-  bindRadios(dc);
+  bindRadios(dc, drawerPending);
   Object.entries(F).forEach(([t,vals])=>{
     dc.querySelectorAll(`.fr[data-f="${t}"]`).forEach(el=>{
       if(el.dataset.v==="") el.classList.toggle("active", vals.length===0);
@@ -3637,9 +3654,8 @@ function openDrawer(){
     dSel.value = SORT;
     dSel.addEventListener("change", function(){
       SORT = this.value;
-      document.getElementById("sortSelect").value = SORT;
       syncDrawerRouteBox();
-      applyFilters();
+      drawerPending();
     });
   }
 
@@ -3656,7 +3672,7 @@ function openDrawer(){
       dRouteInput.value = geo.label;
       const si = document.getElementById('routeOriginInput'); if(si) si.value = geo.label;
       resetRouteState();
-      applyFilters();
+      drawerPending();
     });
   }
   if(dRouteResetBtn){
@@ -3665,7 +3681,7 @@ function openDrawer(){
       if(dRouteInput) dRouteInput.value = '';
       const si = document.getElementById('routeOriginInput'); if(si) si.value = '';
       resetRouteState();
-      applyFilters();
+      drawerPending();
     });
   }
 
@@ -3675,13 +3691,13 @@ function openDrawer(){
 }
 function closeDrawer(){document.getElementById("drawer").classList.remove("open");document.getElementById("drawerOverlay").classList.remove("open");document.body.style.overflow="";}
 document.getElementById("btnFilters").onclick=openDrawer;
-document.getElementById("drawerClose").onclick=closeDrawer;
-document.getElementById("drawerOverlay").onclick=closeDrawer;
-document.getElementById("drawerApplyBtn").onclick=()=>{ applyFilters(); closeDrawer(); };
+document.getElementById("drawerClose").onclick=cancelDrawer;
+document.getElementById("drawerOverlay").onclick=cancelDrawer;
+document.getElementById("drawerApplyBtn").onclick=()=>{ document.getElementById("sortSelect").value = SORT; drawerBefore = null; applyFilters(); closeDrawer(); };
 document.getElementById("drawerResetBtn").onclick=()=>{ resetAllFilters(); closeDrawer(); };
 
 // applyFilters appelé en fin de page
-window.addEventListener("sfpays:change", function(){ applyFilters(); });
+window.addEventListener("sfpays:change", function(){ applyFilters(); if(document.getElementById("drawer").classList.contains("open")){ drawerPending(); } });
 </script>
 <script>
 // ============================================================
