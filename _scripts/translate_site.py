@@ -1355,6 +1355,7 @@ def write_en_data(tr):
         return en
 
     for i, o in rows.items():
+        o["massif_fr"] = o.get("massif")  # clé française, utilisée par le filtre massif
         for k in DATA_FIELDS:
             if isinstance(o.get(k), str):
                 o[k] = t(o[k])

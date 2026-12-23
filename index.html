@@ -2801,10 +2801,24 @@ function deacc(str){
   return (str||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 }
 
+// Massifs proposés : seulement ceux qui ont des stations dans les pays cochés
+function sfSyncMassifs(){
+  if(!window.SFPays || !DATA || !DATA.length) return;
+  var ok = {};
+  DATA.forEach(function(s){ if(SFPays.ok(s)) ok[s.massif_fr||s.massif] = 1; });
+  F.massif = F.massif.filter(function(m){ return ok[m]; });
+  document.querySelectorAll('.fr[data-f="massif"]').forEach(function(el){
+    var v = el.dataset.v;
+    el.style.display = (!v || ok[v]) ? '' : 'none';
+    if(v && !ok[v]) el.classList.remove('active');
+    if(!v && !F.massif.length) el.classList.add('active');
+  });
+}
 function applyFilters(){
+  sfSyncMassifs();
   if(typeof DATA === 'undefined') return;
   let r=DATA.filter(s=>{
-    if(F.massif.length&&!F.massif.includes(s.massif))return false;
+    if(F.massif.length&&!F.massif.includes(s.massif_fr||s.massif))return false;
     if(F.niv.length&&!F.niv.some(n=>s.niv.includes(n)))return false;
     if(F.amb.length&&!F.amb.some(a=>s.amb.includes(a)))return false;
     if(F.snow){const sn=s.snow||0;if(F.snow==="low"&&sn>=100)return false;if(F.snow==="mid"&&(sn<100||sn>=180))return false;if(F.snow==="high"&&sn<180)return false;}
