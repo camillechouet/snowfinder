@@ -697,18 +697,18 @@ var SECTEUR_VIGNETTE={
 function lieuVignette(r){ return SECTEUR_VIGNETTE[r]||r||""; }
 // Bas de vignette : pour quels skieurs (couleurs des pistes), puis l'ambiance
 function niveauAmbHTML(s){
-  var ordre=["debutant","intermediaire","avance","expert"], mots={debutant:"beginners",intermediaire:"intermediate",avance:"advanced",expert:"experts"}, amb={famille:"Family",festif:"Après-ski",luxe:"High-end",nature:"Nature",village:"Village",avance:"Sporty",soleil:"Sunny"};
+  var ordre=["debutant","intermediaire","avance","expert"], mots={debutant:"beginners",intermediaire:"intermediates",avance:"advanced skiers",expert:"experts"}, amb={famille:"Family",festif:"Après-ski",luxe:"Upscale",nature:"Nature",village:"Village",avance:"Sportif",soleil:"Soleil"};
   var n=ordre.filter(function(k){return (s.niv||[]).indexOf(k)>-1;}), txt="", dots="";
   if(n.length){
     var i=ordre.indexOf(n[0]), j=ordre.indexOf(n[n.length-1]);
-    txt = i===j ? mots[n[0]] : mots[n[0]]+(j-i===1?" and ":" to ")+mots[n[n.length-1]];
+    txt = i===j ? mots[n[0]] : mots[n[0]]+(j-i===1?" and ":" at ")+mots[n[n.length-1]];
     txt = txt.charAt(0).toUpperCase()+txt.slice(1);
     for(var k=i;k<=j;k++) dots+='<i class="lv-dot lv-'+ordre[k]+'"></i>';
   }
   var rang=Object.keys(amb);
   var pills=(s.amb||[]).filter(function(a){return amb[a];}).sort(function(a,b){return rang.indexOf(a)-rang.indexOf(b);}).slice(0,3)
     .map(function(a){return '<span class="amb-pill amb-'+a+'">'+amb[a]+'</span>';}).join("");
-  return (txt?'<div class="lv-line"><b>Skiing</b>'+dots+'<span>'+txt+'</span></div>':"")+'<div class="amb-line">'+pills+'</div>';
+  return (txt?'<div class="lv-line"><b>Ski</b>'+dots+'<span>'+txt+'</span></div>':"")+'<div class="amb-line">'+pills+'</div>';
 }
 function villageAlt(s){return s.alt_village||s.alt_min;}
 // Sommet (m) et forfait jour (€) de chaque grand domaine — source : DOMAINES dans generate_stations.py
