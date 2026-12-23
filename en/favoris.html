@@ -650,7 +650,7 @@ const FALLBACK_PHOTOS = [
 function fallbackPhotoFor(s){ return FALLBACK_PHOTOS[s.id % FALLBACK_PHOTOS.length]; }
 const MASSIF_COLORS={"Northern Alps":"linear-gradient(135deg,#1a5a8a 0%,#3a9fd4 100%)","Southern Alps":"linear-gradient(135deg,#8b5e3c 0%,#c49a6c 100%)","Pyrenees":"linear-gradient(135deg,#2a6a3a 0%,#4aaa5a 100%)","Vosges":"linear-gradient(135deg,#3a6830 0%,#5a9848 100%)", "Mid-mountain":"linear-gradient(135deg,#3a6830 0%,#5a9848 100%)", "Apennins":"linear-gradient(135deg,#3a6830 0%,#5a9848 100%)","Jura":"linear-gradient(135deg,#3a5878 0%,#6888a8 100%)","Massif Central":"linear-gradient(135deg,#784820 0%,#a87840 100%)","Corsica":"linear-gradient(135deg,#1a7848 0%,#3aa868 100%)"};
 const MASSIF_EMOJI={"Northern Alps":"🏔","Southern Alps":"☀️","Pyrenees":"🌊","Vosges":"🌲", "Mid-mountain":"🌲", "Apennins":"🌲","Jura":"🧀","Massif Central":"🌋","Corsica":"🏝"};
-const NIV={"debutant":"🟢 Beginner","intermediaire":"🔵 Intermediate","avance":"🔴 Advanced","expert":"⚫ Expert"};
+const NIV={"debutant":"🟢 Beginner","intermediaire":"🔵 Intermediate","avance":"🔴 Confirmed","expert":"⚫ Expert"};
 const AMB={"family":"👨‍👩‍👧 Family","festif":"🎉 Après-ski","luxe":"💎 Luxury","nature":"🌿 Nature","village":"🏡 Village","avance":"⚡ Sporty","soleil":"☀️ Sunshine"};
 function localKm(s){return s.km;}
 function calcCoutVie(s){
@@ -710,14 +710,14 @@ function niveauAmbHTML(s){
   // 3 mots clés qui définissent la station, du plus distinctif au plus général
   var d=GRAND_DOMAINS[s.name], km=(d?d.km:s.km)||0, am=s.amb||[], a=function(k){return am.indexOf(k)>-1;};
   var txtD=((s.desc||"")+" "+(s.desc_long||"")).toLowerCase();
-  var pills=[["luxe","Luxury",a("luxe")],["festif","Après-ski",a("festif")],["famille","Family",a("famille")],
-    ["village","Village",a("village")],["prix","Budget",!a("luxe")&&s.forfait>0&&s.forfait<=32],["avance","Sporty",a("avance")],
-    ["paysage","Scenery",/panoram|paysage|vue sur|vues sur|face au|scenery|landscape|views? (of|over)/.test(txtD)],
-    ["soleil","Sunny",a("soleil")||/ensoleill|sunny|sunshine/.test(txtD)],
-    ["village","Authentic",/authenti|traditionnel|traditional/.test(txtD)],
-    ["fait","High altitude",s.alt_max>=2800||villageAlt(s)>=1600],["fait","Wide open spaces",km>=150],
-    ["nature","Nature",a("nature")],["fait","Nordic",a("nordique")],
-    ["fait","Quiet",km>0&&km<=40&&!a("festif")],["nature","Nature",!a("nature")],["fait","Friendly",true],["fait","Mountain",true]]
+  var pills=[["luxe","Luxe",a("luxe")],["festif","Après-ski",a("festif")],["family","Family",a("family")],
+    ["village","Village",a("village")],["price","Good value",!a("luxe")&&s.forfait>0&&s.forfait<=32],["avance","Sportif",a("avance")],
+    ["paysage","Paysages",/panoram|paysage|vue sur|vues sur|face au|scenery|landscape|views? (of|over)/.test(txtD)],
+    ["soleil","Soleil",a("soleil")||/ensoleill|sunny|sunshine/.test(txtD)],
+    ["village","Authentique",/authenti|traditionnel|traditional/.test(txtD)],
+    ["fait","Altitude",s.alt_max>=2800||villageAlt(s)>=1600],["fait","Wide-open spaces",km>=150],
+    ["nature","Nature",a("nature")],["fait","Nordique",a("nordique")],
+    ["fait","Calme",km>0&&km<=40&&!a("festif")],["nature","Nature",!a("nature")],["fait","Convivial",true],["fait","Montagne",true]]
     .filter(function(x){return x[2];}).slice(0,3)
     .map(function(x){return '<span class="amb-pill amb-'+x[0]+'">'+x[1]+'</span>';}).join("");
   return (txt?'<div class="lv-line"><b>Ski</b>'+dots+'<span>'+txt+'</span></div>':"")+'<div class="amb-line">'+pills+'</div>';
