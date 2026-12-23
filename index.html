@@ -368,6 +368,7 @@ footer a{color:rgba(255,255,255,.6);text-decoration:none}
 .card .card-tags:not(.card-tags-ete) .tag{background:none;padding:0;border-radius:0;font-size:.86rem;font-weight:600;color:#3d4a5a}
 .card .card-tags:not(.card-tags-ete) .tag+.tag::before{content:"·";margin:0 .5em;color:#9aa4b0}
 .card .station-badges{position:absolute;top:40px;left:84px;z-index:2;height:auto;margin:0;padding:0}
+.card .card-region-inline{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card .cdb-titre{display:flex;flex-direction:column;min-width:0}
 .card .cdb-titre .cdb-sub{font-size:.66rem;line-height:1.3;font-style:italic}
 .card .cdb-row3{margin-top:5px;padding-top:5px;border-top:1px solid rgba(255,255,255,.18);font-size:.72rem;font-weight:600}
@@ -2457,12 +2458,20 @@ function localKm(s){return s.km;}
 // Km du domaine entier (grand domaine relié), sinon km de la station : sert au tri et au filtre.
 function totalKm(s){const d=GRAND_DOMAINS[s.name];return (d?d.km:s.km)||0;}
 
-// Sous le nom : le département en France, la région et le pays ailleurs
-function lieuVignette(r){
-  var p=(r||"").split(",").map(function(x){return x.trim();});
-  var etranger=/[\uD83C][\uDDE6-\uDDFF]/.test(p[p.length-1]);
-  return p.slice(etranger?-2:-1).join(", ");
-}
+// Sous le nom : secteur + département (ou région + pays). Un nom de domaine est remplacé par le secteur.
+var SECTEUR_VIGNETTE={
+  "Les 3 Vallées, Savoie":"Tarentaise, Savoie",
+  "Espace San Bernardo, Savoie":"Tarentaise, Savoie",
+  "Les Sybelles, Savoie":"Maurienne, Savoie",
+  "Galibier-Thabor, Savoie":"Maurienne, Savoie",
+  "Espace Diamant, Savoie":"Beaufortain, Savoie",
+  "Évasion Mont-Blanc, Savoie":"Val d'Arly, Savoie",
+  "Évasion Mont-Blanc, Haute-Savoie":"Pays du Mont-Blanc, Haute-Savoie",
+  "Portes du Soleil, Haute-Savoie":"Chablais, Haute-Savoie",
+  "Grand Massif, Haute-Savoie":"Haut-Giffre, Haute-Savoie",
+  "La Voie Lactée, Hautes-Alpes":"Briançonnais, Hautes-Alpes"
+};
+function lieuVignette(r){ return SECTEUR_VIGNETTE[r]||r||""; }
 function villageAlt(s){return s.alt_village||s.alt_min;}
 
 let F={massif:[],niv:[],amb:[],budget:[],snow:"",alt_village:[],alt_sommet:[],taille:[],coutvie:[],equip:[],denivele:[]}, Q="", SORT="score";
