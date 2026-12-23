@@ -951,7 +951,7 @@ function renderGrid(stations){
         <div class="card-stats" style="margin-bottom:8px">
           <span class="cstat">🏘 <span class="cstat-val">${villageAlt(s)}m</span></span>
           <span class="cstat">⛰ <span class="cstat-val">${s.alt_max}m</span></span>
-          ${gd ? (localKm(s) ? `<span class="cstat cstat-local">🎿 ${localKm(s)} km at the resort</span>` : '') : `<span class="cstat">🎿 <span class="cstat-km">${localKm(s)} km</span></span>`}
+          ${gd ? (localKm(s) ? `<span class="cstat cstat-local">🎿 ${localKm(s)} km à la station</span>` : '') : `<span class="cstat">🎿 <span class="cstat-km">${localKm(s)} km</span></span>`}
           ${SORT==="route_time" ? routeBadgeHTML(s) : ''}
           <span class="cstat-score">⭐ ${s.score.toFixed(1)}/5 — SnowFinder rating</span>
         </div>
