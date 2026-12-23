@@ -356,8 +356,15 @@ footer a{color:rgba(255,255,255,.6);text-decoration:none}
 .card .card-domain-band.cdb-solo{background:linear-gradient(135deg,#eef5fc,#e2eefb);color:#1a3a5c;border-color:#cfe0f2;box-shadow:none}
 .card .card-domain-band.cdb-solo .cdb-km-val{color:#0d3a6e}
 .card .card-domain-band.cdb-solo .cdb-row2{border-top-color:rgba(13,58,110,.14)}
-.card .cstat-break{flex-basis:100%;height:0}
-.card-body .card-domain-band .cdb-km-val{font-size:1.45rem;color:#ffd86b}
+.card-body .card-domain-band .cdb-km-val{font-size:1.08rem;color:#fff;font-weight:800}
+.card-domain-band .cdb-km-val small{font-size:.72rem;font-weight:700;opacity:.75}
+.card .cdb-titre{display:flex;flex-direction:column;min-width:0}
+.card .cdb-titre .cdb-sub{font-size:.66rem;line-height:1.3}
+.card .cdb-row3{margin-top:5px;padding-top:5px;border-top:1px solid rgba(255,255,255,.18);font-size:.72rem;font-weight:600}
+.card .card-domain-band.cdb-solo .cdb-km-val{color:#0d3a6e}
+.card .card-domain-band.cdb-solo .cdb-row3{border-top-color:rgba(13,58,110,.14)}
+.card .cstat-score.card-score{position:absolute;top:40px;left:10px;z-index:2;font-size:.74rem;padding:3px 9px;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.card-body .card-domain-band .cdb-km-val{font-size:1.08rem;color:#fff}
 .cstat-local{font-size:.76rem;color:var(--text-light);font-weight:600}
 .cdb-row2{margin-top:5px;padding-top:5px;border-top:1px solid rgba(255,255,255,.18)}
 .cdb-name{font-size:.82rem;font-weight:800;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -2795,6 +2802,24 @@ document.addEventListener("click",function(e){
 });
 
 // ── Grand domaines : stations faisant partie d'un domaine interconnecté ──
+// Sommet (m) et forfait jour (€) de chaque grand domaine — source : DOMAINES dans generate_stations.py
+const GD_INFO={"portes-du-soleil":[2466,73],"3-vallees":[3230,84.2],"espace-killy":[3456,78],"paradiski":[3250,78],"grand-massif":[2500,63],"sybelles":[2620,60.5],"espace-diamant":[2069,52],"evasion-mont-blanc":[2353,65],"espace-san-bernardo":[2800,59],"galibier-thabor":[2750,54.9],"alpe-dhuez-grand-domaine":[3330,68],"serre-chevalier-vallee":[2830,68],"voie-lactee":[2823,66],"foret-blanche":[2750,58],"grand-tourmalet":[2500,55],"grand-domaine-valmorel":[2550,60],"le-devoluy":[2500,46],"espace-lumiere":[2600,51],"grand-sancy":[1850,43.5],"alp-2500":[2537,60],"grandvalira":[2640,69],"pal-arinsal":[2560,52],"4-vallees":[3330,102],"villars-gryon-diablerets":[2120,82],"grindelwald-wengen":[2400,90],"adelboden-lenk":[2200,76],"arosa-lenzerheide":[2865,97],"flims-laax-falera":[3018,92],"parsenn-davos-klosters":[2844,95],"andermatt-sedrun":[2600,100],"matterhorn-ski-paradise":[3899,133],"monterosa-ski":[3275,71],"mondole-ski":[2085,60],"pontedilegno-tonale":[3000,66],"skiarea-campiglio":[2504,89],"val-di-fassa":[2485,79],"val-gardena":[2518,83],"alta-badia":[2778,83],"kronplatz":[2275,83],"latemar":[2388,74],"ski-arlberg":[2811,85],"skiwelt":[1869,79.5],"silvretta-arena":[2872,83],"kitzski":[2000,83],"serfaus-fiss-ladis":[2828,78],"zillertal-arena":[2500,82],"mayrhofen":[2500,82],"ski-juwel":[2030,71.5],"hochzillertal-hochfuegen":[2378,83],"steinplatte-winklmoosalm":[1860,66],"schladming-4-berge":[2015,81.5],"silvretta-montafon":[2430,77],"damuels-mellau":[2050,75.5],"skicircus":[2096,82],"snow-space-salzburg":[1980,81],"hochkoenig":[1900,81],"gastein":[2300,81.5],"dorfgastein-grossarl":[2033,81.5]};
+// Bloc « domaine » des vignettes : même structure pour toutes les stations.
+function bandHTML(s,gd){
+  const i=gd?GD_INFO[gd.slug]:null;
+  const pi=gd?gd.pistes:s.pistes, pc=pi.pct?'%':'';
+  const alt=i?i[0]:s.alt_max;
+  const prix=i?i[1]:s.forfait;
+  const prixTxt=(!gd&&s.ferme)||!prix?'—':Number(prix).toLocaleString("en-GB",{minimumFractionDigits:prix%1?2:0})+' €';
+  const dots=['v','b','r','n'].map(c=>'<i class="cdbp cdbp-'+c+'"></i>'+pi[c]+pc).join('');
+  return '<div class="card-domain-band'+(gd?'':' cdb-solo')+'">'
+    +'<div class="cdb-row"><span class="cdb-titre"><span class="cdb-name">'+(gd?(gd.short||gd.name):"Resort ski area")+'</span>'
+    +'<span class="cdb-sub">'+(gd?gd.nstations+" resorts · in total":"not linked")+'</span></span>'
+    +'<span class="cdb-km-val">'+(gd?gd.km:s.km)+'<small> km</small></span></div>'
+    +'<div class="cdb-row cdb-row2"><span class="cdb-pistes">'+dots+'</span></div>'
+    +'<div class="cdb-row cdb-row3"><span>Top <b>'+alt+' m</b></span><span>Day pass <b>'+prixTxt+'</b></span></div>'
+    +'</div>';
+}
 const GRAND_DOMAINS = {
   // ⚠️ BLOC GÉNÉRÉ AUTOMATIQUEMENT — ne pas éditer à la main.
   // Source de vérité : DOMAINES dans generate_stations.py + const DATA ci-dessus.
@@ -3119,6 +3144,7 @@ function renderGrid(stations){
         <img class="card-photo" alt="${s.name}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0;opacity:0;transition:opacity .6s">
         <div class="card-top-overlay" style="z-index:1"></div>
         <div class="card-massif-tag" style="z-index:2">${s.massif}</div>
+        <span class="cstat-score card-score">${s.ferme?"⛔ Station fermée":"⭐ "+s.score.toFixed(1)}</span>
         <button onclick="event.stopPropagation();toggleFav(${s.id})" id="favBtnTop${s.id}" title="Favoris" style="position:absolute;top:10px;right:10px;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);border:none;font-size:1.1rem;cursor:pointer;padding:4px 8px;border-radius:20px;line-height:1;z-index:3;transition:transform .2s" onmouseover="this.style.transform='scale(1.25)'" onmouseout="this.style.transform='scale(1)'">${isFav(s.id)?"⭐":"☆"}</button>
         <button onclick="event.stopPropagation();this.style.opacity=toggleCompareStation(${s.id})?'1':'.55'" id="cmpBtnTop${s.id}" title="Comparer" style="position:absolute;top:10px;right:46px;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);border:none;font-size:1.1rem;cursor:pointer;padding:4px 8px;border-radius:20px;line-height:1;z-index:3;transition:transform .2s;opacity:${typeof isInCompare==='function'&&isInCompare(s.id)?'1':'.55'}" onmouseover="this.style.transform='scale(1.25)'" onmouseout="this.style.transform='scale(1)'">⚖️</button>
         ${PARTNER_STATIONS.has(s.name) ? '<img class="card-partner-badge" src="img/badge-partenaire-pastille.svg" alt="Partenaire officiel SnowFinder" title="Partenaire officiel SnowFinder" loading="lazy">' : ''}
@@ -3129,31 +3155,12 @@ function renderGrid(stations){
       </div>
       <div class="card-body">
         <div class="card-hook"><span>${hook}</span></div>
-          ${gd
-            ? `<div class="card-domain-band">
-                 <div class="cdb-row">
-                   <span class="cdb-name">🏔️ ${gd.short || gd.name}</span>
-                   <span class="cdb-km-val">${gd.km} km</span>
-                 </div>
-                 <div class="cdb-row cdb-row2">
-                   <span class="cdb-pistes">
-                     <i class="cdbp cdbp-v"></i>${pistesTot.v}${pistesTot.pct?'%':''}
-                     <i class="cdbp cdbp-b"></i>${pistesTot.b}${pistesTot.pct?'%':''}
-                     <i class="cdbp cdbp-r"></i>${pistesTot.r}${pistesTot.pct?'%':''}
-                     <i class="cdbp cdbp-n"></i>${pistesTot.n}${pistesTot.pct?'%':''}
-                   </span>
-                   <span class="cdb-km-lbl">${gd.nstations} stations · au total</span>
-                 </div>
-               </div>`
-            : `<div class="card-domain-band cdb-solo"><div class="cdb-row"><span class="cdb-name">🎿 Domaine de la station</span><span class="cdb-km-val">${s.km} km</span></div><div class="cdb-row cdb-row2"><span class="cdb-pistes"><i class="cdbp cdbp-v"></i>${pistesLocal.v}${pistesLocal.pct?'%':''}<i class="cdbp cdbp-b"></i>${pistesLocal.b}${pistesLocal.pct?'%':''}<i class="cdbp cdbp-r"></i>${pistesLocal.r}${pistesLocal.pct?'%':''}<i class="cdbp cdbp-n"></i>${pistesLocal.n}${pistesLocal.pct?'%':''}</span></div></div>`
-          }
+          ${bandHTML(s,gd)}
         <div class="card-stats" style="margin-bottom:8px">
           <span class="cstat">🏘 <span class="cstat-val">${villageAlt(s)}m</span></span>
           <span class="cstat">⛰ <span class="cstat-val">${s.alt_max}m</span></span>
           <span class="cstat cstat-local">🎿 ${gd ? (localKm(s) ? localKm(s)+' km à la station' : '—') : 'non relié'}</span>
           ${SORT==="route_time" ? routeBadgeHTML(s) : ''}
-          <span class="cstat-break"></span>
-          <span class="cstat-score">${s.ferme?"⛔ Station fermée":"⭐ "+s.score.toFixed(1)+"/5 — Note SnowFinder"}</span>
         </div>
         <div class="card-pistes-block">
           <div class="card-pistes" style="${gd&&s.km?'':'visibility:hidden'}">
