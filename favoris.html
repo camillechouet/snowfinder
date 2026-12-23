@@ -347,6 +347,10 @@ footer a{color:rgba(255,255,255,.5);text-decoration:none}
 .card-body .card-domain-band .cdb-km-val{font-size:1.08rem;color:#fff;font-weight:800}
 .card-domain-band .cdb-km-val small{font-size:.72rem;font-weight:700;opacity:.75}
 .card .card-name[data-alt]::after{content:attr(data-alt);margin-left:.7em;font-size:.95rem;opacity:.9;white-space:nowrap}
+.card .card-tags{flex-wrap:wrap;gap:6px;overflow:visible}
+.card .card-tags .tag{flex:0 0 auto;font-size:.82rem;padding:5px 10px;overflow:visible;text-overflow:clip}
+.card .card-tags .tag-cout .euros{font-size:1.1rem;gap:2px}
+.card .card-tags .euros .eu:not(.on){-webkit-text-stroke:.8px #8f99a5}
 .card .cdb-titre{display:flex;flex-direction:column;min-width:0}
 .card .cdb-titre .cdb-sub{font-size:.66rem;line-height:1.3;font-style:italic}
 .card .cdb-row3{margin-top:5px;padding-top:5px;border-top:1px solid rgba(255,255,255,.18);font-size:.72rem;font-weight:600}
@@ -2414,7 +2418,6 @@ function getStationBadges(s, meteo) {
   if(s.score >= 4.7) badges.push({cls:"badge-top", label:"⭐ Top station"});
   if(meteo && parseFloat(meteo.snow3) >= 15) badges.push({cls:"badge-powder", label:"❄ Poudreuse"});
   if(s.forfait <= 25) badges.push({cls:"badge-cheap", label:"💚 Budget"});
-  if(s.niv.includes("debutant") && s.equip.includes("garderie")) badges.push({cls:"badge-family", label:"👨‍👩‍👧 Famille+"});
   return badges;
 }
 
