@@ -687,6 +687,12 @@ function euroScaleHTML(n){
 }
 
 
+// Sous le nom : le département en France, la région et le pays ailleurs
+function lieuVignette(r){
+  var p=(r||"").split(",").map(function(x){return x.trim();});
+  var etranger=/[\uD83C][\uDDE6-\uDDFF]/.test(p[p.length-1]);
+  return p.slice(etranger?-2:-1).join(", ");
+}
 function villageAlt(s){return s.alt_village||s.alt_min;}
 // Sommet (m) et forfait jour (€) de chaque grand domaine — source : DOMAINES dans generate_stations.py
 const GD_INFO={"portes-du-soleil":[2466,73],"3-vallees":[3230,84.2],"espace-killy":[3456,78],"paradiski":[3250,78],"grand-massif":[2500,63],"sybelles":[2620,60.5],"espace-diamant":[2069,52],"evasion-mont-blanc":[2353,65],"espace-san-bernardo":[2800,59],"galibier-thabor":[2750,54.9],"alpe-dhuez-grand-domaine":[3330,68],"serre-chevalier-vallee":[2830,68],"voie-lactee":[2823,66],"foret-blanche":[2750,58],"grand-tourmalet":[2500,55],"grand-domaine-valmorel":[2550,60],"le-devoluy":[2500,46],"espace-lumiere":[2600,51],"grand-sancy":[1850,43.5],"alp-2500":[2537,60],"grandvalira":[2640,69],"pal-arinsal":[2560,52],"4-vallees":[3330,102],"villars-gryon-diablerets":[2120,82],"grindelwald-wengen":[2400,90],"adelboden-lenk":[2200,76],"arosa-lenzerheide":[2865,97],"flims-laax-falera":[3018,92],"parsenn-davos-klosters":[2844,95],"andermatt-sedrun":[2600,100],"matterhorn-ski-paradise":[3899,133],"monterosa-ski":[3275,71],"mondole-ski":[2085,60],"pontedilegno-tonale":[3000,66],"skiarea-campiglio":[2504,89],"val-di-fassa":[2485,79],"val-gardena":[2518,83],"alta-badia":[2778,83],"kronplatz":[2275,83],"latemar":[2388,74],"ski-arlberg":[2811,85],"skiwelt":[1869,79.5],"silvretta-arena":[2872,83],"kitzski":[2000,83],"serfaus-fiss-ladis":[2828,78],"zillertal-arena":[2500,82],"mayrhofen":[2500,82],"ski-juwel":[2030,71.5],"hochzillertal-hochfuegen":[2378,83],"steinplatte-winklmoosalm":[1860,66],"schladming-4-berge":[2015,81.5],"silvretta-montafon":[2430,77],"damuels-mellau":[2050,75.5],"skicircus":[2096,82],"snow-space-salzburg":[1980,81],"hochkoenig":[1900,81],"gastein":[2300,81.5],"dorfgastein-grossarl":[2033,81.5]};
@@ -1032,7 +1038,7 @@ function renderGrid(stations){
         <button onclick="event.stopPropagation();toggleFav(${s.id})" id="favBtnTop${s.id}" title="Favoris" style="position:absolute;top:10px;right:10px;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);border:none;font-size:1.1rem;cursor:pointer;padding:4px 8px;border-radius:20px;line-height:1;z-index:3;transition:transform .2s" onmouseover="this.style.transform='scale(1.25)'" onmouseout="this.style.transform='scale(1)'">${isFav(s.id)?"⭐":"☆"}</button>
         <div style="position:relative;z-index:2;width:100%">
           <div class="card-name">${s.name}</div>
-          <div class="card-region-inline" style="opacity:.85;margin-top:2px">${s.region}</div>
+          <div class="card-region-inline" style="opacity:.85;margin-top:2px">${lieuVignette(s.region)}</div>
         </div>
       </div>
       <div class="card-body">
@@ -2747,7 +2753,7 @@ function render(){
       +'<button onclick="event.stopPropagation();this.style.opacity=toggleCompareStation('+s.id+')?\'1\':\'.55\'" title="Comparer" style="position:absolute;top:10px;right:46px;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);border:none;font-size:1.1rem;cursor:pointer;padding:4px 8px;border-radius:20px;line-height:1;z-index:3;opacity:'+(isInCompare(s.id)?"1":".55")+'">⚖️</button>'
       +'<div style="position:relative;z-index:2;width:100%">'
       +'<div class="card-name" data-alt="- '+villageAlt(s)+' m">'+s.name+'</div>'
-      +'<div class="card-region-inline" style="opacity:.85;margin-top:2px">'+s.region+'</div>'
+      +'<div class="card-region-inline" style="opacity:.85;margin-top:2px">'+lieuVignette(s.region)+'</div>'
       +'</div></div>'
       +'<div class="card-body">'
       +bandHTML(s,gd)

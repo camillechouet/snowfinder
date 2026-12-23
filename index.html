@@ -2457,6 +2457,12 @@ function localKm(s){return s.km;}
 // Km du domaine entier (grand domaine relié), sinon km de la station : sert au tri et au filtre.
 function totalKm(s){const d=GRAND_DOMAINS[s.name];return (d?d.km:s.km)||0;}
 
+// Sous le nom : le département en France, la région et le pays ailleurs
+function lieuVignette(r){
+  var p=(r||"").split(",").map(function(x){return x.trim();});
+  var etranger=/[\uD83C][\uDDE6-\uDDFF]/.test(p[p.length-1]);
+  return p.slice(etranger?-2:-1).join(", ");
+}
 function villageAlt(s){return s.alt_village||s.alt_min;}
 
 let F={massif:[],niv:[],amb:[],budget:[],snow:"",alt_village:[],alt_sommet:[],taille:[],coutvie:[],equip:[],denivele:[]}, Q="", SORT="score";
@@ -3327,7 +3333,7 @@ function renderGrid(stations){
         ${PARTNER_STATIONS.has(s.name) ? '<img class="card-partner-badge" src="img/badge-partenaire-pastille.svg" alt="Partenaire officiel SnowFinder" title="Partenaire officiel SnowFinder" loading="lazy">' : ''}
         <div style="position:relative;z-index:2;width:100%">
           <div class="card-name" data-alt="- ${villageAlt(s)} m">${s.name}</div>
-          <div class="card-region-inline" style="opacity:.85;margin-top:2px">${s.region}</div>
+          <div class="card-region-inline" style="opacity:.85;margin-top:2px">${lieuVignette(s.region)}</div>
         </div>
       </div>
       <div class="card-body">
