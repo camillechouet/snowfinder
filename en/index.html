@@ -2724,7 +2724,7 @@ function applyFilters(){
   } else {
     r.sort((a,b)=>{
       if(SORT==="score")return b.score-a.score;
-      if(SORT==="km")return b.km-a.km;
+      if(SORT==="km"){const ta=(GRAND_DOMAINS[a.name]||a).km, tb=(GRAND_DOMAINS[b.name]||b).km; return (tb-ta)||(b.km-a.km)||(b.score-a.score);}
       if(SORT==="price_asc")return a.forfait-b.forfait;
       if(SORT==="price_desc")return b.forfait-a.forfait;
       if(SORT==="alt")return b.alt_max-a.alt_max;
