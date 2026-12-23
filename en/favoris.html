@@ -1689,7 +1689,7 @@ async function fetchMeteo(stationName) {
   if(!c) return null;
   LOADING.add(stationName);
   try {
-    const url = `https://api.open-meteo.com/v1/forecast?latitude=${c[0]}&longitude=${c[1]}&current=temperature_2m,weathercode,windspeed_10m,snowfall&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,weathercode&timezone=Europe%2FParis&forecast_days=4`;
+    const url = `https://api.open-meteo.com/v1/forecast?latitude=${c[0]}&longitude=${c[1]}&current=temperature_2m,weathercode,windspeed_10m,snowfall&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,weathercode&timezone=Europe%2FParis&forecast_days=7`;
     const res = await fetch(url);
     const data = await res.json();
     const cur = data.current;
@@ -1699,10 +1699,10 @@ async function fetchMeteo(stationName) {
       code: cur.weathercode,
       wind: Math.round(cur.windspeed_10m),
       snowfall: Math.round((cur.snowfall || 0) * 10) / 10,
-      snow3days: (daily.snowfall_sum || []).slice(0,3).reduce((a,b)=>a+(b||0),0).toFixed(1),
+      snow7days: (daily.snowfall_sum || []).slice(0,7).reduce((a,b)=>a+(b||0),0).toFixed(1),
       tempMax: Math.round(daily.temperature_2m_max[0]),
       tempMin: Math.round(daily.temperature_2m_min[0]),
-      forecast: (daily.weathercode || []).slice(1,4).map((code,i) => ({
+      forecast: (daily.weathercode || []).slice(1,7).map((code,i) => ({
         code,
         emoji: WMO_EMOJI[code] || "🌡",
         max: Math.round((daily.temperature_2m_max[i+1]||0)),
@@ -1763,7 +1763,7 @@ async function loadMeteoCards() {
     badge.className = "meteo-badge";
     badge.style.cssText = "width:100%;padding:5px 0 2px;border-top:1px solid var(--wood-pale);display:flex;justify-content:space-between;align-items:center;font-size:.72rem;color:var(--text-mid)";
     const emoji = WMO_EMOJI[data.code] || "🌡";
-    const snowInfo = parseFloat(data.snow3days) > 0 ? `❄ ≈${Math.round(parseFloat(data.snow3days))} cm forecast over 3 days` : "";
+    const snowInfo = parseFloat(data.snow7days) > 0 ? `❄ ≈${Math.round(parseFloat(data.snow7days))} cm forecast over 3 days` : "";
     badge.innerHTML = '<span>'+emoji+' '+data.temp+'°C · 💨'+data.wind+'km/h</span>'+(snowInfo ? '<span style="color:var(--blue-mid);font-weight:600">'+snowInfo+'</span>' : '');
     footer.appendChild(badge);
     await new Promise(r => setTimeout(r, 100));
@@ -2906,7 +2906,7 @@ async function checkSnowAlerts(){
     if(!coords) return;
     try {
       var s = typeof STATIONS_DATA !== 'undefined' ? STATIONS_DATA.find(function(x){return x.id===id;}) : null;
-      var url = 'https://api.open-meteo.com/v1/forecast?latitude='+coords.lat+'&longitude='+coords.lon+'&daily=snowfall_sum&forecast_days=5&timezone=Europe%2FParis';
+      var url = 'https://api.open-meteo.com/v1/forecast?latitude='+coords.lat+'&longitude='+coords.lon+'&daily=snowfall_sum&forecast_days=7&timezone=Europe%2FParis';
       var resp = await fetch(url);
       var data = await resp.json();
       var maxSnow = Math.round(Math.max.apply(null, data.daily.snowfall_sum.map(function(v){return v||0;})));

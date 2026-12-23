@@ -160,7 +160,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min
 .meteo-now-temp{font-family:"DM Serif Display",serif;font-size:1.7rem;line-height:1;color:white}
 .meteo-now-ico{font-size:2.3rem;line-height:1;filter:drop-shadow(0 3px 5px rgba(0,0,0,.3))}
 .meteo-now-snow{white-space:nowrap;font-size:.72rem;color:rgba(255,255,255,.78);margin-top:2px}
-.meteo-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.meteo-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
 .meteo-day{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:9px 4px;text-align:center}
 .meteo-day-lbl{font-size:.68rem;font-weight:700;color:rgba(255,255,255,.82);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
 .meteo-day-ico{font-size:2.1rem;line-height:1.1;margin-bottom:2px;filter:drop-shadow(0 2px 4px rgba(0,0,0,.28))}
@@ -169,7 +169,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min
 .meteo-day-t{font-size:.78rem;font-weight:700;color:white}
 .meteo-day-snow{font-size:.65rem;color:#a8d8ff;margin-top:3px;font-weight:600}
 .meteo-loading{text-align:center;padding:14px 0;font-size:.85rem;color:rgba(255,255,255,.7)}
-@media(max-width:520px){.meteo-grid{grid-template-columns:repeat(5,1fr);gap:4px}.meteo-day{padding:7px 2px}.meteo-day-lbl{font-size:.6rem}.meteo-day-t{font-size:.72rem}}
+@media(max-width:520px){.meteo-grid{grid-template-columns:repeat(4,1fr);gap:4px}.meteo-day{padding:7px 2px}.meteo-day-lbl{font-size:.6rem}.meteo-day-t{font-size:.72rem}}
 
 /* PLACEHOLDER STATE */
 .placeholder-state{text-align:center;padding:40px 20px;color:var(--text-light)}
@@ -440,7 +440,7 @@ function toggleCompareStation(id){
         <div class="meteo-head">
           <div>
             <div class="meteo-title" id="meteoTitle">❄️ Météo à —</div>
-            <div class="meteo-sub">Conditions actuelles &amp; prévisions 5 jours</div>
+            <div class="meteo-sub">Conditions actuelles &amp; prévisions 7 jours</div>
             <button type="button" id="meteoFavBtn" class="meteo-fav" style="display:none" onclick="toggleFavStation(selectedStation && selectedStation.id, event)">☆ Ajouter aux favoris</button>
           </div>
           <div class="meteo-now" id="meteoNow" style="display:none">
@@ -465,7 +465,7 @@ function toggleCompareStation(id){
 
       <!-- CHUTES DE NEIGE PRÉVUES -->
       <div style="background:white;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px">
-        <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">🌨 Chutes de neige prévues — 5 jours </div>
+        <div style="font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--text-light);margin-bottom:10px">🌨 Chutes de neige prévues — 7 jours </div>
         <div id="snowForecastBars" style="display:flex;gap:8px;align-items:flex-end;height:80px">
           <div style="color:var(--text-light);font-size:.75rem">Chargement…</div>
         </div>
@@ -506,7 +506,7 @@ function toggleCompareStation(id){
   <div class="sfi-inner">
     <div class="sfi-kicker">❄️ Enneigement &amp; météo en direct</div>
     <h2 class="sfi-title">+ de 700 stations à portée de recherche</h2>
-    <p class="sfi-text">Tapez les premières lettres d'une station : enneigement actuel vs moyenne historique, village et sommet, météo 5 jours.</p>
+    <p class="sfi-text">Tapez les premières lettres d'une station : enneigement actuel vs moyenne historique, village et sommet, météo 7 jours.</p>
     <div class="sfi-chips">
     <button onclick="quickSearch('Avoriaz')" style="padding:7px 14px;background:var(--blue-light);color:var(--blue-dark);border:1px solid var(--blue-mid);border-radius:20px;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:.82rem;font-weight:600">Avoriaz</button>
     <button onclick="quickSearch('Val Thorens')" style="padding:7px 14px;background:var(--blue-light);color:var(--blue-dark);border:1px solid var(--blue-mid);border-radius:20px;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:.82rem;font-weight:600">Val Thorens</button>
@@ -1620,7 +1620,7 @@ async function checkStation() {
 
   // ── Même appel Open-Meteo, mêmes paramètres que le widget des fiches stations (loadMeteo) ──
   var url = 'https://api.open-meteo.com/v1/forecast?latitude=' + s.lat + '&longitude=' + s.lon
-    + '&current=temperature_2m,weathercode,wind_speed_10m&daily=weathercode,temperature_2m_max,temperature_2m_min,snowfall_sum&timezone=Europe%2FParis&forecast_days=5';
+    + '&current=temperature_2m,weathercode,wind_speed_10m&daily=weathercode,temperature_2m_max,temperature_2m_min,snowfall_sum&timezone=Europe%2FParis&forecast_days=7';
   var DAY_LBL = ['Dim','Lun','Mar','Mer','Jeu','Ven','Sam'];
 
   try {
@@ -1656,7 +1656,7 @@ async function checkStation() {
       g.innerHTML = h;
       g.style.display = 'grid';
 
-      // Barres de chutes prévues — 5 jours
+      // Barres de chutes prévues — 7 jours
       var barsEl = document.getElementById('snowForecastBars');
       var lblsEl = document.getElementById('snowForecastLabels');
       if (barsEl && lblsEl && d.daily.snowfall_sum) {
