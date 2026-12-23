@@ -349,6 +349,14 @@ footer a{color:rgba(255,255,255,.6);text-decoration:none}
   box-shadow:0 2px 8px rgba(13,58,110,.22)}
 .cdb-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .card-body .card-domain-band{margin:0 0 10px;border:2px solid #f0c75e}
+.card .station-badges{height:28px;box-sizing:border-box;flex-wrap:nowrap;overflow:hidden;padding:2px 12px 4px;align-items:center}
+.card .card-top + .card-body{padding-top:40px}
+.card .card-hook{height:calc(3 * 1.4em + 14px);overflow:hidden;display:flex;align-items:center}
+.card .cdb-name{white-space:nowrap}
+.card .card-domain-band.cdb-solo{background:linear-gradient(135deg,#eef5fc,#e2eefb);color:#1a3a5c;border-color:#cfe0f2;box-shadow:none}
+.card .card-domain-band.cdb-solo .cdb-km-val{color:#0d3a6e}
+.card .card-domain-band.cdb-solo .cdb-row2{border-top-color:rgba(13,58,110,.14)}
+.card .cstat-break{flex-basis:100%;height:0}
 .card-body .card-domain-band .cdb-km-val{font-size:1.45rem;color:#ffd86b}
 .cstat-local{font-size:.76rem;color:var(--text-light);font-weight:600}
 .cdb-row2{margin-top:5px;padding-top:5px;border-top:1px solid rgba(255,255,255,.18)}
@@ -3120,11 +3128,11 @@ function renderGrid(stations){
         </div>
       </div>
       <div class="card-body">
-        <div class="card-hook">${hook}</div>
+        <div class="card-hook"><span>${hook}</span></div>
           ${gd
             ? `<div class="card-domain-band">
                  <div class="cdb-row">
-                   <span class="cdb-name">🏔️ ${gd.short || gd.name}<span class="cdb-sub"> · ${gd.nstations} stations</span></span>
+                   <span class="cdb-name">🏔️ ${gd.short || gd.name}</span>
                    <span class="cdb-km-val">${gd.km} km</span>
                  </div>
                  <div class="cdb-row cdb-row2">
@@ -3134,20 +3142,21 @@ function renderGrid(stations){
                      <i class="cdbp cdbp-r"></i>${pistesTot.r}${pistesTot.pct?'%':''}
                      <i class="cdbp cdbp-n"></i>${pistesTot.n}${pistesTot.pct?'%':''}
                    </span>
-                   <span class="cdb-km-lbl">in total</span>
+                   <span class="cdb-km-lbl">${gd.nstations} resorts · in total</span>
                  </div>
                </div>`
-            : ``
+            : `<div class="card-domain-band cdb-solo"><div class="cdb-row"><span class="cdb-name">🎿 Resort ski area</span><span class="cdb-km-val">${s.km} km</span></div><div class="cdb-row cdb-row2"><span class="cdb-pistes"><i class="cdbp cdbp-v"></i>${pistesLocal.v}${pistesLocal.pct?'%':''}<i class="cdbp cdbp-b"></i>${pistesLocal.b}${pistesLocal.pct?'%':''}<i class="cdbp cdbp-r"></i>${pistesLocal.r}${pistesLocal.pct?'%':''}<i class="cdbp cdbp-n"></i>${pistesLocal.n}${pistesLocal.pct?'%':''}</span></div></div>`
           }
         <div class="card-stats" style="margin-bottom:8px">
           <span class="cstat">🏘 <span class="cstat-val">${villageAlt(s)}m</span></span>
           <span class="cstat">⛰ <span class="cstat-val">${s.alt_max}m</span></span>
-          ${gd ? (localKm(s) ? `<span class="cstat cstat-local">🎿 ${localKm(s)} km à la station</span>` : '') : `<span class="cstat">🎿 <span class="cstat-km">${localKm(s)} km</span></span>`}
+          <span class="cstat cstat-local">🎿 ${gd ? (localKm(s) ? localKm(s)+' km at the resort' : '—') : 'not linked'}</span>
           ${SORT==="route_time" ? routeBadgeHTML(s) : ''}
+          <span class="cstat-break"></span>
           <span class="cstat-score">${s.ferme?"⛔ Station fermée":"⭐ "+s.score.toFixed(1)+"/5 — Note SnowFinder"}</span>
         </div>
         <div class="card-pistes-block">
-          <div class="card-pistes">
+          <div class="card-pistes" style="${gd&&s.km?'':'visibility:hidden'}">
             <div class="pd pd-v"><div class="pd-dot"></div>${pistesLocal.v}${pistesLocal.pct?'%':''}</div>
             <div class="pd pd-b"><div class="pd-dot"></div>${pistesLocal.b}${pistesLocal.pct?'%':''}</div>
             <div class="pd pd-r"><div class="pd-dot"></div>${pistesLocal.r}${pistesLocal.pct?'%':''}</div>
