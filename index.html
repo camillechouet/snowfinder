@@ -359,7 +359,7 @@ footer a{color:rgba(255,255,255,.6);text-decoration:none}
 .card-body .card-domain-band .cdb-km-val{font-size:1.08rem;color:#fff;font-weight:800}
 .card-domain-band .cdb-km-val small{font-size:.72rem;font-weight:700;opacity:.75}
 .card .cdb-titre{display:flex;flex-direction:column;min-width:0}
-.card .cdb-titre .cdb-sub{font-size:.66rem;line-height:1.3}
+.card .cdb-titre .cdb-sub{font-size:.66rem;line-height:1.3;font-style:italic}
 .card .cdb-row3{margin-top:5px;padding-top:5px;border-top:1px solid rgba(255,255,255,.18);font-size:.72rem;font-weight:600}
 .card .card-domain-band.cdb-solo .cdb-km-val{color:#0d3a6e}
 .card .card-domain-band.cdb-solo .cdb-row3{border-top-color:rgba(13,58,110,.14)}
@@ -2964,7 +2964,7 @@ function bandHTML(s,gd){
   const dots=['v','b','r','n'].map(c=>'<i class="cdbp cdbp-'+c+'"></i>'+pi[c]+pc).join('');
   return '<div class="card-domain-band'+(gd?'':' cdb-solo')+'">'
     +'<div class="cdb-row"><span class="cdb-titre"><span class="cdb-name">'+(gd?(gd.short||gd.name):"Domaine de la station")+'</span>'
-    +'<span class="cdb-sub">'+(gd?gd.nstations+" stations · au total":"domaine non relié")+'</span></span>'
+    +'<span class="cdb-sub">'+(gd?gd.nstations+(gd.nstations>1?" stations · au total":" station · au total"):"domaine non relié")+'</span></span>'
     +'<span class="cdb-km-val">'+(gd?gd.km:s.km)+'<small> km</small></span></div>'
     +'<div class="cdb-row cdb-row2"><span class="cdb-pistes">'+dots+'</span></div>'
     +'<div class="cdb-row cdb-row3"><span>Sommet <b>'+alt+' m</b></span><span>Forfait jour <b>'+prixTxt+'</b></span></div>'
@@ -3304,21 +3304,11 @@ function renderGrid(stations){
         </div>
       </div>
       <div class="card-body">
-        <div class="card-hook"><span>${hook}</span></div>
           ${bandHTML(s,gd)}
         <div class="card-stats" style="margin-bottom:8px">
           <span class="cstat">🏘 <span class="cstat-val">${villageAlt(s)}m</span></span>
-          <span class="cstat">⛰ <span class="cstat-val">${s.alt_max}m</span></span>
-          <span class="cstat cstat-local">🎿 ${gd ? (localKm(s) ? localKm(s)+' km à la station' : '—') : 'non relié'}</span>
+          ${gd&&localKm(s) ? `<span class="cstat cstat-local">· ${localKm(s)} km à la station</span>` : ''}
           ${SORT==="route_time" ? routeBadgeHTML(s) : ''}
-        </div>
-        <div class="card-pistes-block">
-          <div class="card-pistes" style="${gd&&s.km?'':'visibility:hidden'}">
-            <div class="pd pd-v"><div class="pd-dot"></div>${pistesLocal.v}${pistesLocal.pct?'%':''}</div>
-            <div class="pd pd-b"><div class="pd-dot"></div>${pistesLocal.b}${pistesLocal.pct?'%':''}</div>
-            <div class="pd pd-r"><div class="pd-dot"></div>${pistesLocal.r}${pistesLocal.pct?'%':''}</div>
-            <div class="pd pd-n"><div class="pd-dot"></div>${pistesLocal.n}${pistesLocal.pct?'%':''}</div>
-          </div>
         </div>
         <div class="card-tags" style="margin-top:7px">
           ${(function(){const order=["debutant","intermediaire","avance","expert"];const sorted=s.niv.slice().sort(function(a,b){return order.indexOf(a)-order.indexOf(b);});const n=sorted.length;const idx=n===1?0:n===2?1:n===3?1:2;const pick=sorted[idx]||sorted[0];return pick?'<span class="tag tag-niv">'+(NIV[pick]||pick)+'</span>':"";})()}
