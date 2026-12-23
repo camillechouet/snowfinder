@@ -357,11 +357,24 @@ footer a{color:rgba(255,255,255,.5);text-decoration:none}
 .card .card-euros{margin-left:auto;flex:none}
 .card .card-line .euros{font-size:1.1rem;gap:2px}
 .card .card-line .euros .eu:not(.on){-webkit-text-stroke:.8px #8f99a5}
-.card .card-tags:not(.card-tags-ete){margin-top:8px;gap:0;flex-wrap:wrap}
-.card .card-tags:not(.card-tags-ete) .tag{background:none;padding:0;border-radius:0;font-size:.86rem;font-weight:600;color:#3d4a5a}
-.card .card-tags:not(.card-tags-ete) .tag+.tag::before{content:"·";margin:0 .5em;color:#9aa4b0}
 .card .station-badges{position:absolute;top:40px;left:84px;z-index:2;height:auto;margin:0;padding:0}
 .card .card-region-inline{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .card-tags:not(.card-tags-ete){display:block;margin-top:10px;overflow:visible}
+.card .lv-line{display:flex;align-items:center;gap:4px;font-size:.86rem;font-weight:600;color:#1a3a5c;white-space:nowrap}
+.card .lv-line b{margin-right:4px;color:#6b7a8c;font-weight:700}
+.card .lv-line span{margin-left:5px;overflow:hidden;text-overflow:ellipsis}
+.card .lv-dot{width:11px;height:11px;border-radius:50%;flex:none;background:#2fbf6c}
+.card .lv-intermediaire{background:#2f80ed}.card .lv-avance{background:#e5484d}.card .lv-expert{background:#16181d}
+.card .amb-line{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;min-height:27px}
+.card .amb-pill{font-size:.8rem;font-weight:700;padding:5px 11px;border-radius:14px;background:#eef1f5;color:#3d4a5a}
+.card .amb-famille{background:#fdebd8;color:#8a4b0f}.card .amb-festif{background:#f3e5fb;color:#6d2a8c}.card .amb-luxe{background:#f7efcf;color:#715a00}
+.card .amb-nature{background:#e0f4e4;color:#1d6b34}.card .amb-village{background:#f1e6dc;color:#75482a}.card .amb-avance{background:#dfeefc;color:#175a9c}.card .amb-soleil{background:#fff3c4;color:#7a5b00}
+.grid{grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:24px}
+.card .card-top{height:220px}
+.card .card-body{padding:16px 18px}
+.card .card-top + .card-body{padding-top:18px}
+.card .card-line{padding:4px 0 11px}
+@media (max-width:760px){.grid{grid-template-columns:1fr;gap:18px}}
 .card .cdb-titre{display:flex;flex-direction:column;min-width:0}
 .card .cdb-titre .cdb-sub{font-size:.66rem;line-height:1.3;font-style:italic}
 .card .cdb-row3{margin-top:5px;padding-top:5px;border-top:1px solid rgba(255,255,255,.18);font-size:.72rem;font-weight:600}
@@ -682,6 +695,21 @@ var SECTEUR_VIGNETTE={
   "La Voie Lactée, Hautes-Alpes":"Briançonnais, Hautes-Alpes"
 };
 function lieuVignette(r){ return SECTEUR_VIGNETTE[r]||r||""; }
+// Bas de vignette : pour quels skieurs (couleurs des pistes), puis l'ambiance
+function niveauAmbHTML(s){
+  var ordre=["debutant","intermediaire","avance","expert"], mots={debutant:"beginners",intermediaire:"intermediate",avance:"advanced",expert:"experts"}, amb={famille:"Family",festif:"Après-ski",luxe:"High-end",nature:"Nature",village:"Village",avance:"Sporty",soleil:"Sunny"};
+  var n=ordre.filter(function(k){return (s.niv||[]).indexOf(k)>-1;}), txt="", dots="";
+  if(n.length){
+    var i=ordre.indexOf(n[0]), j=ordre.indexOf(n[n.length-1]);
+    txt = i===j ? mots[n[0]] : mots[n[0]]+(j-i===1?" and ":" to ")+mots[n[n.length-1]];
+    txt = txt.charAt(0).toUpperCase()+txt.slice(1);
+    for(var k=i;k<=j;k++) dots+='<i class="lv-dot lv-'+ordre[k]+'"></i>';
+  }
+  var rang=Object.keys(amb);
+  var pills=(s.amb||[]).filter(function(a){return amb[a];}).sort(function(a,b){return rang.indexOf(a)-rang.indexOf(b);}).slice(0,3)
+    .map(function(a){return '<span class="amb-pill amb-'+a+'">'+amb[a]+'</span>';}).join("");
+  return (txt?'<div class="lv-line"><b>Skiing</b>'+dots+'<span>'+txt+'</span></div>':"")+'<div class="amb-line">'+pills+'</div>';
+}
 function villageAlt(s){return s.alt_village||s.alt_min;}
 // Sommet (m) et forfait jour (€) de chaque grand domaine — source : DOMAINES dans generate_stations.py
 const GD_INFO={"portes-du-soleil":[2466,73],"3-vallees":[3230,84.2],"espace-killy":[3456,78],"paradiski":[3250,78],"grand-massif":[2500,63],"sybelles":[2620,60.5],"espace-diamant":[2069,52],"evasion-mont-blanc":[2353,65],"espace-san-bernardo":[2800,59],"galibier-thabor":[2750,54.9],"alpe-dhuez-grand-domaine":[3330,68],"serre-chevalier-vallee":[2830,68],"voie-lactee":[2823,66],"foret-blanche":[2750,58],"grand-tourmalet":[2500,55],"grand-domaine-valmorel":[2550,60],"le-devoluy":[2500,46],"espace-lumiere":[2600,51],"grand-sancy":[1850,43.5],"alp-2500":[2537,60],"grandvalira":[2640,69],"pal-arinsal":[2560,52],"4-vallees":[3330,102],"villars-gryon-diablerets":[2120,82],"grindelwald-wengen":[2400,90],"adelboden-lenk":[2200,76],"arosa-lenzerheide":[2865,97],"flims-laax-falera":[3018,92],"parsenn-davos-klosters":[2844,95],"andermatt-sedrun":[2600,100],"matterhorn-ski-paradise":[3899,133],"monterosa-ski":[3275,71],"mondole-ski":[2085,60],"pontedilegno-tonale":[3000,66],"skiarea-campiglio":[2504,89],"val-di-fassa":[2485,79],"val-gardena":[2518,83],"alta-badia":[2778,83],"kronplatz":[2275,83],"latemar":[2388,74],"ski-arlberg":[2811,85],"skiwelt":[1869,79.5],"silvretta-arena":[2872,83],"kitzski":[2000,83],"serfaus-fiss-ladis":[2828,78],"zillertal-arena":[2500,82],"mayrhofen":[2500,82],"ski-juwel":[2030,71.5],"hochzillertal-hochfuegen":[2378,83],"steinplatte-winklmoosalm":[1860,66],"schladming-4-berge":[2015,81.5],"silvretta-montafon":[2430,77],"damuels-mellau":[2050,75.5],"skicircus":[2096,82],"snow-space-salzburg":[1980,81],"hochkoenig":[1900,81],"gastein":[2300,81.5],"dorfgastein-grossarl":[2033,81.5]};
@@ -2711,7 +2739,7 @@ function render(){
       +(gd&&localKm(s)?'<span class="cstat cstat-local">🎿 '+localKm(s)+' km at the resort</span>':'')
       +'<span class="card-euros">'+euroScaleHTML(calcCoutVie(s))+'</span>'
       +'</div>'
-      +'<div class="card-tags">'+nivTag+ambTags+'</div>'
+      +'<div class="card-tags">'+niveauAmbHTML(s)+'</div>'
       +'</div></div>';
   }).join("")+'</div>';
   renderDomFavs();
