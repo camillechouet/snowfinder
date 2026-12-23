@@ -3359,6 +3359,27 @@ SECTEURS_CSS = """<style>
 </style>"""
 
 
+LIEUX = {'charme': '🏘️ Village de charme', 'village': '🏡 Village', 'ville': '🏙️ Ville', 'station': "🏔️ Station d'altitude ou intégrée"}
+ACTIVITES = {'piscine': '🏊 Piscine', 'thermes': '♨️ Spa / thermes', 'lugerail': '🎢 Luge sur rail', 'bobsleigh': '🛷 Bobsleigh',
+             'luge': '🛷 Luge', 'chiens': '🐕 Chiens de traîneau', 'motoneige': '🏍️ Motoneige', 'patinoire': '⛸️ Patinoire'}
+
+
+def render_activites_html(s):
+    """Type de lieu et activités hors ski (champs lieu / act de stations-data.js)."""
+    lieu, act = LIEUX.get(s.get('lieu')), [ACTIVITES[a] for a in s.get('act') or [] if a in ACTIVITES]
+    if not lieu and not act:
+        return ''
+    puce = 'display:inline-block;font-size:.82rem;font-weight:700;background:#f7efe2;border-radius:20px;padding:6px 12px;margin:0 6px 7px 0'
+    html = '<div class="section">'
+    if lieu:
+        html += f'<div class="section-title">Type de lieu</div><div><span style="{puce};background:#e6f0fa;color:#12365a">{lieu}</span></div>'
+    if act:
+        html += ('<div class="section-title" style="margin-top:10px">Activités hors ski</div><div>'
+                 + ''.join(f'<span style="{puce}">{a}</span>' for a in act) + '</div>'
+                 '<p style="font-size:.72rem;color:var(--text-light);margin-top:2px">Selon la saison et l\'enneigement : à confirmer auprès de l\'office de tourisme.</p>')
+    return html + '</div>'
+
+
 def render_secteurs_html(s):
     """Bloc « Quel village choisir ? » et « Sans les skis » (paysages, balades) (secteurs.json)."""
     try:
@@ -5105,6 +5126,7 @@ function closeStation(){{
         </div>
 
         <!-- SECTEURS / VILLAGES -->
+        {render_activites_html(s)}
         {secteurs_infos_html}
 
         <!-- INFOS PRATIQUES -->

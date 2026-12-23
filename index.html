@@ -2282,6 +2282,31 @@ function closeFilterPanel(){
       </div>
     </div>
     <div class="filter-box collapsed">
+      <div class="filter-box-title">Type de lieu<span class="filter-box-title-count">•</span></div>
+      <div class="filter-box-body">
+        <div style="font-size:.7rem;color:var(--text-light);padding:4px 8px 8px;line-height:1.45">Stations françaises.</div>
+        <div class="fr active" data-f="lieu" data-v=""><div class="dot"></div>Tous les types</div>
+        <div class="fr" data-f="lieu" data-v="charme"><div class="dot"></div>🏘 Village de charme</div>
+        <div class="fr" data-f="lieu" data-v="village"><div class="dot"></div>🏡 Village</div>
+        <div class="fr" data-f="lieu" data-v="ville"><div class="dot"></div>🏙 Ville</div>
+        <div class="fr" data-f="lieu" data-v="station"><div class="dot"></div>🏔 Station d'altitude ou intégrée</div>
+      </div>
+    </div>
+    <div class="filter-box collapsed">
+      <div class="filter-box-title">Activités hors ski<span class="filter-box-title-count">•</span></div>
+      <div class="filter-box-body">
+        <div style="font-size:.7rem;color:var(--text-light);padding:4px 8px 8px;line-height:1.45">Coche plusieurs activités : la station doit toutes les proposer. Stations françaises.</div>
+        <div class="fr active" data-f="act" data-v=""><div class="dot"></div>Peu importe</div>
+        <div class="fr" data-f="act" data-v="piscine"><div class="dot"></div>🏊 Piscine</div>
+        <div class="fr" data-f="act" data-v="thermes"><div class="dot"></div>♨️ Spa / thermes</div>
+        <div class="fr" data-f="act" data-v="lugerail"><div class="dot"></div>🎢 Luge sur rail</div>
+        <div class="fr" data-f="act" data-v="luge"><div class="dot"></div>🛷 Luge</div>
+        <div class="fr" data-f="act" data-v="chiens"><div class="dot"></div>🐕 Chiens de traîneau</div>
+        <div class="fr" data-f="act" data-v="motoneige"><div class="dot"></div>🏍 Motoneige</div>
+        <div class="fr" data-f="act" data-v="patinoire"><div class="dot"></div>⛸ Patinoire</div>
+      </div>
+    </div>
+    <div class="filter-box collapsed">
       <div class="filter-box-title">Altitude du village<span class="filter-box-title-count">•</span></div>
       <div class="filter-box-body">
         <div class="fr active" data-f="alt_village" data-v=""><div class="dot"></div>Toutes altitudes</div>
@@ -2504,7 +2529,7 @@ function niveauAmbHTML(s){
   var d=GRAND_DOMAINS[s.name], km=(d?d.km:s.km)||0, am=s.amb||[], a=function(k){return am.indexOf(k)>-1;};
   var txtD=((s.desc||"")+" "+(s.desc_long||"")).toLowerCase();
   var pills=[["village","Piéton",STATIONS_PIETONNES.indexOf(s.id)>-1],["luxe","Luxe",a("luxe")],["festif","Après-ski",a("festif")],["famille","Famille",a("famille")],
-    ["village","Village",a("village")],["prix","Petit prix",!a("luxe")&&s.forfait>0&&s.forfait<=32],["avance","Sportif",a("avance")],
+    ["village",s.lieu==="charme"?"Village de charme":s.lieu==="ville"?"Ville":"Village",["village","charme","ville"].indexOf(s.lieu)>-1],["village","Village",!s.lieu&&a("village")],["prix","Petit prix",!a("luxe")&&s.forfait>0&&s.forfait<=32],["avance","Sportif",a("avance")],
     ["paysage","Paysages",/panoram|paysage|vue sur|vues sur|face au|scenery|landscape|views? (of|over)/.test(txtD)],
     ["soleil","Soleil",a("soleil")||/ensoleill|sunny|sunshine/.test(txtD)],
     ["village","Authentique",/authenti|traditionnel|traditional/.test(txtD)],
@@ -2517,7 +2542,7 @@ function niveauAmbHTML(s){
 }
 function villageAlt(s){return s.alt_village||s.alt_min;}
 
-let F={massif:[],niv:[],amb:[],budget:[],snow:"",alt_village:[],alt_sommet:[],taille:[],coutvie:[],equip:[],denivele:[]}, Q="", SORT="score";
+let F={massif:[],niv:[],amb:[],budget:[],snow:"",alt_village:[],alt_sommet:[],taille:[],coutvie:[],equip:[],denivele:[],lieu:[],act:[]}, Q="", SORT="score";
 
 // ── Lecture des paramètres URL (depuis les raccourcis de l'index) ──
 // Exemple : ?niv=avance,expert  ?amb=famille  ?budget=eco
@@ -2586,7 +2611,7 @@ function restoreFiltersState(){
     const raw = sessionStorage.getItem(FILTERS_STORAGE_KEY);
     if(!raw) return false;
     const st = JSON.parse(raw);
-    if(st.F) F = Object.assign({massif:[],niv:[],amb:[],budget:[],snow:"",alt_village:[],alt_sommet:[],taille:[],coutvie:[]}, st.F);
+    if(st.F) F = Object.assign({massif:[],niv:[],amb:[],budget:[],snow:"",alt_village:[],alt_sommet:[],taille:[],coutvie:[],lieu:[],act:[]}, st.F);
     if(typeof st.Q === 'string') Q = st.Q;
     if(typeof st.SORT === 'string') SORT = st.SORT;
     // Synchroniser l'UI
@@ -2933,6 +2958,8 @@ function applyFilters(){
       const eq=s.equip||[];
       if(!F.equip.every(e=>eq.includes(e)))return false;
     }
+    if(F.lieu && F.lieu.length && !F.lieu.includes(s.lieu))return false;
+    if(F.act && F.act.length && !F.act.every(a=>(s.act||[]).includes(a)))return false;
     if(F.denivele && F.denivele.length){
       const dv=(s.alt_max||0)-(s.alt_min||0);
       const ok=F.denivele.some(v=>{
@@ -3019,7 +3046,7 @@ function sfUpdateDomainCount(){
 }
 // Affiche un petit point bleu sur le titre des filter-box qui ont au moins un filtre actif
 function updateFilterBoxBadges(){
-  const map={massif:F.massif.length,niv:F.niv.length,amb:F.amb.length,budget:F.budget.length,alt_village:F.alt_village.length,alt_sommet:F.alt_sommet.length,taille:F.taille.length,coutvie:F.coutvie.length,snow:F.snow?1:0};
+  const map={massif:F.massif.length,niv:F.niv.length,amb:F.amb.length,budget:F.budget.length,alt_village:F.alt_village.length,alt_sommet:F.alt_sommet.length,taille:F.taille.length,coutvie:F.coutvie.length,snow:F.snow?1:0,lieu:(F.lieu||[]).length,act:(F.act||[]).length};
   document.querySelectorAll(".filter-box").forEach(box=>{
     const frs=box.querySelectorAll(".fr[data-f]");
     if(!frs.length)return;
@@ -3797,7 +3824,7 @@ if(document.readyState!=="loading"){ if(typeof applyFilters==="function") setTim
 })();
 
 function resetAllFilters(){
-  F={massif:[],niv:[],amb:[],budget:[],snow:"",alt_village:[],alt_sommet:[],taille:[],coutvie:[],equip:[],denivele:[]};
+  F={massif:[],niv:[],amb:[],budget:[],snow:"",alt_village:[],alt_sommet:[],taille:[],coutvie:[],equip:[],denivele:[],lieu:[],act:[]};
   Q="";
   document.getElementById("searchInput").value="";
   var hsi=document.getElementById("heroSearchInput"); if(hsi) hsi.value="";

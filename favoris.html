@@ -737,7 +737,7 @@ function niveauAmbHTML(s){
   var d=GRAND_DOMAINS[s.name], km=(d?d.km:s.km)||0, am=s.amb||[], a=function(k){return am.indexOf(k)>-1;};
   var txtD=((s.desc||"")+" "+(s.desc_long||"")).toLowerCase();
   var pills=[["village","Piéton",STATIONS_PIETONNES.indexOf(s.id)>-1],["luxe","Luxe",a("luxe")],["festif","Après-ski",a("festif")],["famille","Famille",a("famille")],
-    ["village","Village",a("village")],["prix","Petit prix",!a("luxe")&&s.forfait>0&&s.forfait<=32],["avance","Sportif",a("avance")],
+    ["village",s.lieu==="charme"?"Village de charme":s.lieu==="ville"?"Ville":"Village",["village","charme","ville"].indexOf(s.lieu)>-1],["village","Village",!s.lieu&&a("village")],["prix","Petit prix",!a("luxe")&&s.forfait>0&&s.forfait<=32],["avance","Sportif",a("avance")],
     ["paysage","Paysages",/panoram|paysage|vue sur|vues sur|face au|scenery|landscape|views? (of|over)/.test(txtD)],
     ["soleil","Soleil",a("soleil")||/ensoleill|sunny|sunshine/.test(txtD)],
     ["village","Authentique",/authenti|traditionnel|traditional/.test(txtD)],
