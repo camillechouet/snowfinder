@@ -961,15 +961,15 @@ function renderGrid(stations){
                      <i class="cdbp cdbp-r"></i>${pistesTot.r}${pistesTot.pct?'%':''}
                      <i class="cdbp cdbp-n"></i>${pistesTot.n}${pistesTot.pct?'%':''}
                    </span>
-                   <span class="cdb-km-lbl">${gd.nstations} resorts · in total</span>
+                   <span class="cdb-km-lbl">${gd.nstations} stations · au total</span>
                  </div>
                </div>`
-            : `<div class="card-domain-band cdb-solo"><div class="cdb-row"><span class="cdb-name">🎿 Resort ski area</span><span class="cdb-km-val">${s.km} km</span></div><div class="cdb-row cdb-row2"><span class="cdb-pistes"><i class="cdbp cdbp-v"></i>${pistesLocal.v}${pistesLocal.pct?'%':''}<i class="cdbp cdbp-b"></i>${pistesLocal.b}${pistesLocal.pct?'%':''}<i class="cdbp cdbp-r"></i>${pistesLocal.r}${pistesLocal.pct?'%':''}<i class="cdbp cdbp-n"></i>${pistesLocal.n}${pistesLocal.pct?'%':''}</span></div></div>`
+            : `<div class="card-domain-band cdb-solo"><div class="cdb-row"><span class="cdb-name">🎿 Domaine de la station</span><span class="cdb-km-val">${s.km} km</span></div><div class="cdb-row cdb-row2"><span class="cdb-pistes"><i class="cdbp cdbp-v"></i>${pistesLocal.v}${pistesLocal.pct?'%':''}<i class="cdbp cdbp-b"></i>${pistesLocal.b}${pistesLocal.pct?'%':''}<i class="cdbp cdbp-r"></i>${pistesLocal.r}${pistesLocal.pct?'%':''}<i class="cdbp cdbp-n"></i>${pistesLocal.n}${pistesLocal.pct?'%':''}</span></div></div>`
           }
         <div class="card-stats" style="margin-bottom:8px">
           <span class="cstat">🏘 <span class="cstat-val">${villageAlt(s)}m</span></span>
           <span class="cstat">⛰ <span class="cstat-val">${s.alt_max}m</span></span>
-          <span class="cstat cstat-local">🎿 ${gd ? (localKm(s) ? localKm(s)+' km at the resort' : '—') : 'not linked'}</span>
+          <span class="cstat cstat-local">🎿 ${gd ? (localKm(s) ? localKm(s)+' km à la station' : '—') : 'non relié'}</span>
           ${SORT==="route_time" ? routeBadgeHTML(s) : ''}
           <span class="cstat-break"></span>
           <span class="cstat-score">⭐ ${s.score.toFixed(1)}/5 — SnowFinder rating</span>
@@ -2640,11 +2640,11 @@ function render(){
         +'</span>'
         +'<span class="cdb-km-lbl">'+gd.nstations+' resorts · in total</span>'
         +'</div></div>'
-      ):'<div class="card-domain-band cdb-solo"><div class="cdb-row"><span class="cdb-name">🎿 Resort ski area</span><span class="cdb-km-val">'+s.km+' km</span></div><div class="cdb-row cdb-row2"><span class="cdb-pistes">'+'<i class="cdbp cdbp-v"></i>'+pistesLocal.v+(pistesLocal.pct?'%':'')+'<i class="cdbp cdbp-b"></i>'+pistesLocal.b+(pistesLocal.pct?'%':'')+'<i class="cdbp cdbp-r"></i>'+pistesLocal.r+(pistesLocal.pct?'%':'')+'<i class="cdbp cdbp-n"></i>'+pistesLocal.n+(pistesLocal.pct?'%':'')+'</span></div></div>')
+      ):'<div class="card-domain-band cdb-solo"><div class="cdb-row"><span class="cdb-name">🎿 Domaine de la station</span><span class="cdb-km-val">'+s.km+' km</span></div><div class="cdb-row cdb-row2"><span class="cdb-pistes">'+'<i class="cdbp cdbp-v"></i>'+pistesLocal.v+(pistesLocal.pct?'%':'')+'<i class="cdbp cdbp-b"></i>'+pistesLocal.b+(pistesLocal.pct?'%':'')+'<i class="cdbp cdbp-r"></i>'+pistesLocal.r+(pistesLocal.pct?'%':'')+'<i class="cdbp cdbp-n"></i>'+pistesLocal.n+(pistesLocal.pct?'%':'')+'</span></div></div>')
       +'<div class="card-stats" style="margin-bottom:8px">'
       +'<span class="cstat">🏘 <span class="cstat-val">'+villageAlt(s)+'m</span></span>'
       +'<span class="cstat">⛰ <span class="cstat-val">'+s.alt_max+'m</span></span>'
-      +'<span class="cstat cstat-local">🎿 '+(gd?(localKm(s)?localKm(s)+' km at the resort':'—'):'not linked')+'</span>'
+      +'<span class="cstat cstat-local">🎿 '+(gd?(localKm(s)?localKm(s)+' km to the resort':'—'):'not linked')+'</span>'
       +'<span class="cstat-break"></span>'
       +'<span class="cstat-score">⭐ '+s.score.toFixed(1)+'/5 — SnowFinder rating</span>'
       +'</div>'
