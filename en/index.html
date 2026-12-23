@@ -359,10 +359,15 @@ footer a{color:rgba(255,255,255,.6);text-decoration:none}
 .card-body .card-domain-band .cdb-km-val{font-size:1.08rem;color:#fff;font-weight:800}
 .card-domain-band .cdb-km-val small{font-size:.72rem;font-weight:700;opacity:.75}
 .card .card-name[data-alt]::after{content:attr(data-alt);margin-left:.7em;font-size:.95rem;opacity:.9;white-space:nowrap}
-.card .card-tags{flex-wrap:wrap;gap:6px;overflow:visible}
-.card .card-tags .tag{flex:0 0 auto;font-size:.82rem;padding:5px 10px;overflow:visible;text-overflow:clip}
-.card .card-tags .tag-cout .euros{font-size:1.1rem;gap:2px}
-.card .card-tags .euros .eu:not(.on){-webkit-text-stroke:.8px #8f99a5}
+.card .card-line{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;padding:0 0 8px;border-bottom:1px solid #e6e9ee;flex-wrap:nowrap}
+.card .card-line .cstat-local{font-size:.9rem;color:#1a3a5c;font-weight:700}
+.card .card-euros{margin-left:auto;flex:none}
+.card .card-line .euros{font-size:1.1rem;gap:2px}
+.card .card-line .euros .eu:not(.on){-webkit-text-stroke:.8px #8f99a5}
+.card .card-tags:not(.card-tags-ete){margin-top:8px;gap:0;flex-wrap:wrap}
+.card .card-tags:not(.card-tags-ete) .tag{background:none;padding:0;border-radius:0;font-size:.86rem;font-weight:600;color:#3d4a5a}
+.card .card-tags:not(.card-tags-ete) .tag+.tag::before{content:"·";margin:0 .5em;color:#9aa4b0}
+.card .station-badges{position:absolute;top:40px;left:84px;z-index:2;height:auto;margin:0;padding:0}
 .card .cdb-titre{display:flex;flex-direction:column;min-width:0}
 .card .cdb-titre .cdb-sub{font-size:.66rem;line-height:1.3;font-style:italic}
 .card .cdb-row3{margin-top:5px;padding-top:5px;border-top:1px solid rgba(255,255,255,.18);font-size:.72rem;font-weight:600}
@@ -3160,14 +3165,14 @@ function renderGrid(stations){
       </div>
       <div class="card-body">
           ${bandHTML(s,gd)}
-        <div class="card-stats" style="margin-bottom:8px">
+        <div class="card-stats card-line">
           ${gd&&localKm(s) ? `<span class="cstat cstat-local">🎿 ${localKm(s)} km à la station</span>` : ''}
           ${SORT==="route_time" ? routeBadgeHTML(s) : ''}
+          <span class="card-euros">${euroScaleHTML(calcCoutVie(s))}</span>
         </div>
-        <div class="card-tags" style="margin-top:7px">
-          ${(function(){const order=["debutant","intermediaire","avance","expert"];const sorted=s.niv.slice().sort(function(a,b){return order.indexOf(a)-order.indexOf(b);});const n=sorted.length;const idx=n===1?0:n===2?1:n===3?1:2;const pick=sorted[idx]||sorted[0];return pick?'<span class="tag tag-niv">'+(NIV[pick]||pick)+'</span>':"";})()}
-        ${s.amb.slice(0,2).map(function(a){return '<span class="tag tag-amb">'+(AMB[a]||a)+'</span>';}).join("")}
-        <span class="tag tag-cout">${euroScaleHTML(calcCoutVie(s))}</span>
+        <div class="card-tags">
+          ${(function(){const order=["debutant","intermediaire","avance","expert"];const sorted=s.niv.slice().sort(function(a,b){return order.indexOf(a)-order.indexOf(b);});const n=sorted.length;const idx=n===1?0:n===2?1:n===3?1:2;const pick=sorted[idx]||sorted[0];return pick?'<span class="tag tag-niv">'+(NIV[pick]||pick).replace(/^\S+ /,"")+'</span>':"";})()}
+        ${s.amb.slice().sort(function(a,b){return Object.keys(AMB).indexOf(a)-Object.keys(AMB).indexOf(b);}).slice(0,2).map(function(a){return '<span class="tag tag-amb">'+(AMB[a]||a).replace(/^\S+ /,"")+'</span>';}).join("")}
         </div>
       </div>
     </div>`;
@@ -4556,9 +4561,7 @@ function getScoreLabel(pct) {
 
 function getStationBadges(s, meteo) {
   const badges = [];
-  if(s.score >= 4.7) badges.push({cls:"badge-top", label:"⭐ Top resort"});
   if(meteo && parseFloat(meteo.snow3) >= 15) badges.push({cls:"badge-powder", label:"❄ Powder"});
-  if(s.forfait <= 25) badges.push({cls:"badge-cheap", label:"💚 Budget"});
   return badges;
 }
 
@@ -4608,8 +4611,8 @@ function enhanceCards(stations) {
       if(!badgeEl) {
         badgeEl = document.createElement("div");
         badgeEl.className = "station-badges";
-        const band = card.querySelector(".card-domain-band");
-        if(band) band.parentNode.insertBefore(badgeEl, band.nextSibling);
+        const top = card.querySelector(".card-top");
+        if(top) top.appendChild(badgeEl);
       }
       badgeEl.innerHTML = badges.map(b => `<span class="st-badge ${b.cls}">${b.label}</span>`).join("");
     }

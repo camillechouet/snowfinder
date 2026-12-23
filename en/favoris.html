@@ -348,10 +348,19 @@ footer a{color:rgba(255,255,255,.5);text-decoration:none}
 .card-body .card-domain-band .cdb-km-val{font-size:1.08rem;color:#fff;font-weight:800}
 .card-domain-band .cdb-km-val small{font-size:.72rem;font-weight:700;opacity:.75}
 .card .card-name[data-alt]::after{content:attr(data-alt);margin-left:.7em;font-size:.95rem;opacity:.9;white-space:nowrap}
-.card .card-tags{flex-wrap:wrap;gap:6px;overflow:visible}
-.card .card-tags .tag{flex:0 0 auto;font-size:.82rem;padding:5px 10px;overflow:visible;text-overflow:clip}
-.card .card-tags .tag-cout .euros{font-size:1.1rem;gap:2px}
-.card .card-tags .euros .eu:not(.on){-webkit-text-stroke:.8px #8f99a5}
+.euros{display:inline-flex;gap:1px;font-weight:800;line-height:1;letter-spacing:.01em}
+.euros .eu{color:#fff;-webkit-text-stroke:.7px #bfc6ce;paint-order:stroke fill}
+.euros .eu.on{color:#f2a900;-webkit-text-stroke:.5px #9a6500;text-shadow:0 1px 2px rgba(160,110,0,.45)}
+.euros .eu.half{position:relative;color:#fff}.euros .eu.half::before{content:"€";position:absolute;left:0;top:0;width:50%;overflow:hidden;color:#f2a900;-webkit-text-stroke:.5px #9a6500}
+.card .card-line{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;padding:0 0 8px;border-bottom:1px solid #e6e9ee;flex-wrap:nowrap}
+.card .card-line .cstat-local{font-size:.9rem;color:#1a3a5c;font-weight:700}
+.card .card-euros{margin-left:auto;flex:none}
+.card .card-line .euros{font-size:1.1rem;gap:2px}
+.card .card-line .euros .eu:not(.on){-webkit-text-stroke:.8px #8f99a5}
+.card .card-tags:not(.card-tags-ete){margin-top:8px;gap:0;flex-wrap:wrap}
+.card .card-tags:not(.card-tags-ete) .tag{background:none;padding:0;border-radius:0;font-size:.86rem;font-weight:600;color:#3d4a5a}
+.card .card-tags:not(.card-tags-ete) .tag+.tag::before{content:"·";margin:0 .5em;color:#9aa4b0}
+.card .station-badges{position:absolute;top:40px;left:84px;z-index:2;height:auto;margin:0;padding:0}
 .card .cdb-titre{display:flex;flex-direction:column;min-width:0}
 .card .cdb-titre .cdb-sub{font-size:.66rem;line-height:1.3;font-style:italic}
 .card .cdb-row3{margin-top:5px;padding-top:5px;border-top:1px solid rgba(255,255,255,.18);font-size:.72rem;font-weight:600}
@@ -628,6 +637,36 @@ const MASSIF_EMOJI={"Northern Alps":"🏔","Southern Alps":"☀️","Pyrenees":"
 const NIV={"debutant":"🟢 Beginner","intermediaire":"🔵 Intermediate","avance":"🔴 Advanced","expert":"⚫ Expert"};
 const AMB={"family":"👨‍👩‍👧 Family","festif":"🎉 Festive","luxe":"💎 Luxury","nature":"🌿 Nature","village":"🏡 Village","avance":"⚡ Rider","soleil":"☀️ Sunshine"};
 function localKm(s){return s.km;}
+function calcCoutVie(s){
+  // Budget d'une semaine par personne (forfait 6 j + location matériel + logement + repas/courses/bars), voir s.budget
+  const luxe = (s.amb||[]).includes("luxe");
+  let t;
+  if(Array.isArray(s.budget)){
+    const tot = s.budget.reduce((a,b)=>a+b,0);
+    const T=[650,800,950,1100,1250,1400,1600,1800,2100];
+    t=10; for(let i=0;i<T.length;i++){ if(tot<T[i]){ t=i+1; break; } }
+  } else {
+    const f = s.forfait||0;
+    t = f>=85?10:f>=78?9:f>=71?8:f>=64?7:f>=57?6:f>=50?5:f>=42?4:f>=34?3:f>=25?2:1;
+  }
+  if(luxe) t = Math.max(t, 9);
+  return t;
+}
+const COUT_VIE_LABELS=["","Very affordable","Abordable","Moyen","High","Premium"];
+// Regroupe l'indice 1-10 en 5 familles pour le libellé et le filtre (1-2, 3-4, 5-6, 7-8, 9-10)
+function coutVieGroupe(n){ return Math.ceil(n/2); }
+function euroScaleHTML(n){
+  const grp = coutVieGroupe(n);
+  const full = Math.floor(n/2), half = n%2===1;
+  let h='<span class="euros" role="img" aria-label="Coût de la vie '+n+' sur 10" title="Coût de la vie sur place : '+COUT_VIE_LABELS[grp]+' ('+n+'/10)">';
+  for(let i=1;i<=5;i++){
+    let cls = i<=full ? ' on' : (half && i===full+1 ? ' half' : '');
+    h+='<span class="eu'+cls+'">€</span>';
+  }
+  return h+'</span>';
+}
+
+
 function villageAlt(s){return s.alt_village||s.alt_min;}
 // Sommet (m) et forfait jour (€) de chaque grand domaine — source : DOMAINES dans generate_stations.py
 const GD_INFO={"portes-du-soleil":[2466,73],"3-vallees":[3230,84.2],"espace-killy":[3456,78],"paradiski":[3250,78],"grand-massif":[2500,63],"sybelles":[2620,60.5],"espace-diamant":[2069,52],"evasion-mont-blanc":[2353,65],"espace-san-bernardo":[2800,59],"galibier-thabor":[2750,54.9],"alpe-dhuez-grand-domaine":[3330,68],"serre-chevalier-vallee":[2830,68],"voie-lactee":[2823,66],"foret-blanche":[2750,58],"grand-tourmalet":[2500,55],"grand-domaine-valmorel":[2550,60],"le-devoluy":[2500,46],"espace-lumiere":[2600,51],"grand-sancy":[1850,43.5],"alp-2500":[2537,60],"grandvalira":[2640,69],"pal-arinsal":[2560,52],"4-vallees":[3330,102],"villars-gryon-diablerets":[2120,82],"grindelwald-wengen":[2400,90],"adelboden-lenk":[2200,76],"arosa-lenzerheide":[2865,97],"flims-laax-falera":[3018,92],"parsenn-davos-klosters":[2844,95],"andermatt-sedrun":[2600,100],"matterhorn-ski-paradise":[3899,133],"monterosa-ski":[3275,71],"mondole-ski":[2085,60],"pontedilegno-tonale":[3000,66],"skiarea-campiglio":[2504,89],"val-di-fassa":[2485,79],"val-gardena":[2518,83],"alta-badia":[2778,83],"kronplatz":[2275,83],"latemar":[2388,74],"ski-arlberg":[2811,85],"skiwelt":[1869,79.5],"silvretta-arena":[2872,83],"kitzski":[2000,83],"serfaus-fiss-ladis":[2828,78],"zillertal-arena":[2500,82],"mayrhofen":[2500,82],"ski-juwel":[2030,71.5],"hochzillertal-hochfuegen":[2378,83],"steinplatte-winklmoosalm":[1860,66],"schladming-4-berge":[2015,81.5],"silvretta-montafon":[2430,77],"damuels-mellau":[2050,75.5],"skicircus":[2096,82],"snow-space-salzburg":[1980,81],"hochkoenig":[1900,81],"gastein":[2300,81.5],"dorfgastein-grossarl":[2033,81.5]};
@@ -1013,8 +1052,8 @@ function renderGrid(stations){
           </div>
         </div>
         <div class="card-tags" style="margin-top:7px">
-          ${(function(){const order=["debutant","intermediaire","avance","expert"];const sorted=s.niv.slice().sort(function(a,b){return order.indexOf(a)-order.indexOf(b);});const n=sorted.length;const idx=n===1?0:n===2?1:n===3?1:2;const pick=sorted[idx]||sorted[0];return pick?'<span class="tag tag-niv">'+(NIV[pick]||pick)+'</span>':"";})()}
-        ${s.amb.slice(0,2).map(function(a){return '<span class="tag tag-amb">'+(AMB[a]||a)+'</span>';}).join("")}
+          ${(function(){const order=["debutant","intermediaire","avance","expert"];const sorted=s.niv.slice().sort(function(a,b){return order.indexOf(a)-order.indexOf(b);});const n=sorted.length;const idx=n===1?0:n===2?1:n===3?1:2;const pick=sorted[idx]||sorted[0];return pick?'<span class="tag tag-niv">'+(NIV[pick]||pick).replace(/^\S+ /,"")+'</span>':"";})()}
+        ${s.amb.slice(0,2).map(function(a){return '<span class="tag tag-amb">'+(AMB[a]||a).replace(/^\S+ /,"")+'</span>';}).join("")}
         </div>
       </div>
     </div>`;
@@ -2374,9 +2413,7 @@ function getScoreLabel(pct) {
 
 function getStationBadges(s, meteo) {
   const badges = [];
-  if(s.score >= 4.7) badges.push({cls:"badge-top", label:"⭐ Top resort"});
   if(meteo && parseFloat(meteo.snow3) >= 15) badges.push({cls:"badge-powder", label:"❄ Powder"});
-  if(s.forfait <= 25) badges.push({cls:"badge-cheap", label:"💚 Budget"});
   return badges;
 }
 
@@ -2426,8 +2463,8 @@ function enhanceCards(stations) {
       if(!badgeEl) {
         badgeEl = document.createElement("div");
         badgeEl.className = "station-badges";
-        const band = card.querySelector(".card-domain-band");
-        if(band) band.parentNode.insertBefore(badgeEl, band.nextSibling);
+        const top = card.querySelector(".card-top");
+        if(top) top.appendChild(badgeEl);
       }
       badgeEl.innerHTML = badges.map(b => `<span class="st-badge ${b.cls}">${b.label}</span>`).join("");
     }
@@ -2639,8 +2676,8 @@ function render(){
     var nNiv=sortedNiv.length;
     var idxNiv=nNiv===1?0:nNiv===2?1:nNiv===3?1:2;
     var pickNiv=sortedNiv[idxNiv]||sortedNiv[0];
-    var nivTag=pickNiv?'<span class="tag tag-niv">'+(NIV[pickNiv]||pickNiv)+'</span>':"";
-    var ambTags=(s.amb||[]).slice(0,2).map(function(a){return '<span class="tag tag-amb">'+(AMB[a]||a)+'</span>';}).join("");
+    var nivTag=pickNiv?'<span class="tag tag-niv">'+(NIV[pickNiv]||pickNiv).replace(/^\S+ /,"")+'</span>':"";
+    var ambTags=(s.amb||[]).slice().sort(function(a,b){return Object.keys(AMB).indexOf(a)-Object.keys(AMB).indexOf(b);}).slice(0,2).map(function(a){return '<span class="tag tag-amb">'+(AMB[a]||a).replace(/^\S+ /,"")+'</span>';}).join("");
     return '<div class="card" data-sid="'+s.id+'" onclick="window.location.href=\'/en/stations/'+slugifyStation(s.name)+'.html\'" style="cursor:pointer">'
       +'<div class="card-top" style="'+cardTopStyle+'">'
       +'<img class="card-photo" alt="'+s.name+'" src="'+(s.photo&&s.photo.startsWith("/img/")?sfThumb(s.photo):fallbackPhotoFor(s))+'" onerror="'+(s.photo&&s.photo.startsWith("/img/")&&sfThumb(s.photo)!==s.photo?'if(!this.dataset.o){this.dataset.o=1;this.src=\''+s.photo+'\';return;}':'')+'this.onerror=null;this.src=\''+fallbackPhotoFor(s)+'\';" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0">'
@@ -2655,10 +2692,11 @@ function render(){
       +'</div></div>'
       +'<div class="card-body">'
       +bandHTML(s,gd)
-      +'<div class="card-stats" style="margin-bottom:8px">'
+      +'<div class="card-stats card-line">'
       +(gd&&localKm(s)?'<span class="cstat cstat-local">🎿 '+localKm(s)+' km at the resort</span>':'')
+      +'<span class="card-euros">'+euroScaleHTML(calcCoutVie(s))+'</span>'
       +'</div>'
-      +'<div class="card-tags" style="margin-top:7px">'+nivTag+ambTags+'</div>'
+      +'<div class="card-tags">'+nivTag+ambTags+'</div>'
       +'</div></div>';
   }).join("")+'</div>';
   renderDomFavs();
