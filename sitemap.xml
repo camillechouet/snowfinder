@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://snowfinder.fr/en/index.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/index.html"/>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://snowfinder.fr/index.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/index.html"/>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://snowfinder.fr/actus-bons-plans.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/actus-bons-plans.html"/>
@@ -14725,6 +14725,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/articles/meilleures-stations-ski-debutants-france.html"/>
   </url>
   <url>
+    <loc>https://snowfinder.fr/articles/neige-a-noel-alpes-bien-enneigees-vosges-et-massif-central-encore-en-décembre-2026.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://snowfinder.fr/articles/premier-sejour-au-ski-cours-materiel-forfait-debutant-et-erreurs-a-novembre-2026.html</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -14906,7 +14912,7 @@
   </url>
   <url>
     <loc>https://snowfinder.fr/articles/toutes-les-actus.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/articles/toutes-les-actus.html"/>
