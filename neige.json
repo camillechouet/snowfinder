@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T15:00Z",
+ "maj": "2026-12-24T14:58Z",
  "source": "bulletins des stations (ANMSM) via Skipass",
  "stations": {
   "Les 2 Alpes": {
@@ -17,7 +17,7 @@
    "bas": 0,
    "alt_haut": 3550,
    "alt_bas": 1400,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "couvre": [
     "La Grave - La Meije"
    ]
@@ -27,7 +27,7 @@
    "bas": 65,
    "alt_haut": 3500,
    "alt_bas": 1850,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "couvre": [
     "Val d'Isère"
    ]
@@ -47,7 +47,7 @@
    "bas": 81,
    "alt_haut": 3330,
    "alt_bas": 1120,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "couvre": [
     "Alpe d'Huez"
    ]
@@ -69,7 +69,7 @@
    "bas": 100,
    "alt_haut": 3230,
    "alt_bas": 1800,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "couvre": [
     "Val Thorens",
     "Orelle"
@@ -87,11 +87,11 @@
    ]
   },
   "Méribel": {
-   "haut": 121,
-   "bas": 59,
+   "haut": 115,
+   "bas": 56,
    "alt_haut": 2952,
    "alt_bas": 1100,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "couvre": [
     "Méribel",
     "Brides-les-Bains"
@@ -112,7 +112,7 @@
    "bas": 90,
    "alt_haut": 2700,
    "alt_bas": 1860,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "couvre": [
     "Montgenèvre"
    ]
@@ -122,7 +122,7 @@
    "bas": 91,
    "alt_haut": 2800,
    "alt_bas": 1190,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "couvre": [
     "La Rosière"
    ]
@@ -132,7 +132,7 @@
    "bas": 20,
    "alt_haut": 2800,
    "alt_bas": 1300,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "couvre": [
     "Val Cenis"
    ]
@@ -142,7 +142,7 @@
    "bas": 35,
    "alt_haut": 2800,
    "alt_bas": 1200,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "couvre": [
     "Serre Chevalier"
    ]
@@ -162,7 +162,7 @@
    "bas": 20,
    "alt_haut": 2750,
    "alt_bas": 1350,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "couvre": [
     "La Norma"
    ]
@@ -172,7 +172,7 @@
    "bas": 120,
    "alt_haut": 2277,
    "alt_bas": 1100,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "couvre": [
     "Avoriaz"
    ]
