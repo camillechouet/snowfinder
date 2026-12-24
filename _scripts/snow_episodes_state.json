@@ -14,7 +14,9 @@
       "target_date": "2026-12-27",
       "top_station": "Gérardmer",
       "snow_cm": 20,
-      "stages_sent": []
+      "stages_sent": [
+        "j4"
+      ]
     },
     "Alpes du Nord_2026-W53": {
       "massif": "Alpes du Nord",
