@@ -30,7 +30,9 @@
       "target_date": "2026-12-30",
       "top_station": "Serre Chevalier",
       "snow_cm": 21,
-      "stages_sent": []
+      "stages_sent": [
+        "j7"
+      ]
     },
     "Jura_2026-W53": {
       "massif": "Jura",
