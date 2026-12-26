@@ -6,7 +6,8 @@
       "top_station": "Super Besse",
       "snow_cm": 23,
       "stages_sent": [
-        "j4"
+        "j4",
+        "j1"
       ]
     },
     "Vosges_2026-W52": {
@@ -20,25 +21,25 @@
     },
     "Alpes du Nord_2026-W53": {
       "massif": "Alpes du Nord",
-      "target_date": "2027-01-03",
-      "top_station": "Les Arcs",
-      "snow_cm": 39,
+      "target_date": "2027-01-01",
+      "top_station": "Val Thorens",
+      "snow_cm": 59,
       "stages_sent": []
     },
     "Alpes du Sud_2026-W53": {
       "massif": "Alpes du Sud",
-      "target_date": "2026-12-30",
+      "target_date": "2026-12-31",
       "top_station": "Serre Chevalier",
-      "snow_cm": 21,
+      "snow_cm": 26,
       "stages_sent": [
         "j7"
       ]
     },
     "Jura_2026-W53": {
       "massif": "Jura",
-      "target_date": "2027-01-02",
+      "target_date": "2026-12-31",
       "top_station": "Les Rousses",
-      "snow_cm": 27,
+      "snow_cm": 23,
       "stages_sent": []
     },
     "Pyrénées_2026-W53": {
