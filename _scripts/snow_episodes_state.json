@@ -16,7 +16,8 @@
       "top_station": "Gérardmer",
       "snow_cm": 20,
       "stages_sent": [
-        "j4"
+        "j4",
+        "j1"
       ]
     },
     "Alpes du Nord_2026-W53": {
@@ -51,9 +52,9 @@
     },
     "Alpes du Nord_2027-W01": {
       "massif": "Alpes du Nord",
-      "target_date": "2027-01-04",
-      "top_station": "Flaine",
-      "snow_cm": 31,
+      "target_date": "2027-01-06",
+      "top_station": "Val Cenis",
+      "snow_cm": 95,
       "stages_sent": []
     },
     "Massif Central_2026-W53": {
@@ -61,6 +62,13 @@
       "target_date": "2027-01-01",
       "top_station": "Super Besse",
       "snow_cm": 23,
+      "stages_sent": []
+    },
+    "Alpes du Sud_2027-W01": {
+      "massif": "Alpes du Sud",
+      "target_date": "2027-01-06",
+      "top_station": "Serre Chevalier",
+      "snow_cm": 55,
       "stages_sent": []
     }
   }
