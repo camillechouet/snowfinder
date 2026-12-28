@@ -347,6 +347,12 @@
   ],
   "duels": [
     {
+      "a": "La Toussuire",
+      "b": "Saint-François-Longchamp",
+      "img": "/img/latoussuire1.jpg",
+      "img_b": "/img/saintfrancoislongchamp1.jpg"
+    },
+    {
       "a": "Les Saisies",
       "b": "Notre-Dame-de-Bellecombe",
       "img": "/img/lessaisies1.jpg",

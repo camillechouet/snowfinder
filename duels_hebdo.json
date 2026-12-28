@@ -598,5 +598,65 @@
     ],
     "date": "2026-12-21",
     "modele": "claude-opus-5-5"
+  },
+  {
+    "a": "La Toussuire",
+    "b": "Saint-François-Longchamp",
+    "img_a": "latoussuire1",
+    "img_b": "saintfrancoislongchamp1",
+    "teaser": "Deux stations familiales de Maurienne s'affrontent. La Toussuire, village à 1750 m, ouvre sur les 310 km des Sybelles. Saint-François-Longchamp, à 1450 m, propose 70 km en propre et 165 km avec Valmorel, pour un forfait affiché à 36 € contre 49,2 €. Le bon choix dépend surtout de votre budget, de votre niveau et de l'étendue de domaine que vous recherchez.",
+    "profils": [
+      [
+        "👶 Famille avec enfants débutants",
+        "Saint-François-Longchamp",
+        "Le domaine compte 12 pistes vertes et 18 bleues, contre 4 vertes et 14 bleues à La Toussuire. Les deux stations disposent d'une garderie."
+      ],
+      [
+        "💶 Skieur au budget serré",
+        "Saint-François-Longchamp",
+        "Le forfait coûte 36 € contre 49,2 € à La Toussuire, soit 13,2 € d'écart (27 %)."
+      ],
+      [
+        "🗺️ Skieur qui veut enchaîner les kilomètres",
+        "La Toussuire",
+        "Elle donne accès aux Sybelles, 310 km répartis sur 6 stations. Saint-François-Longchamp atteint 165 km avec la liaison vers Valmorel."
+      ],
+      [
+        "🔴 Amateur de pistes rouges",
+        "La Toussuire",
+        "La station aligne 15 pistes rouges, contre 9 à Saint-François-Longchamp. Elle dispose aussi de 61 remontées."
+      ],
+      [
+        "⛷️ Skieur avancé",
+        "Égalité",
+        "Les sommets sont proches (2620 m contre 2650 m, soit 30 m d'écart) et l'offre en pistes noires est comparable : 2 d'un côté, 3 de l'autre."
+      ],
+      [
+        "🏔️ Vacancier qui veut loger en altitude",
+        "La Toussuire",
+        "Le village se situe à 1750 m, contre 1450 m à Saint-François-Longchamp."
+      ]
+    ],
+    "verdict": "<strong>Saint-François-Longchamp</strong> l'emporte sur le prix, avec un forfait inférieur de 13,2 €, et sur la part de pistes faciles, avec 12 vertes. Son domaine propre de 70 km dépasse de 15 km celui de sa rivale, et la liaison avec Valmorel porte l'ensemble à 165 km. <strong>La Toussuire</strong> attirera plutôt les skieurs qui veulent un village plus haut et l'accès aux 310 km des Sybelles. Les deux stations partagent une ambiance familiale et nature, ainsi qu'un niveau d'équipement similaire.",
+    "faq": [
+      [
+        "Quelle station a le forfait le moins cher ?",
+        "Saint-François-Longchamp, avec un forfait à 36 € contre 49,2 € à La Toussuire. L'écart est de 13,2 €, soit 27 %."
+      ],
+      [
+        "Quelle station offre le plus grand domaine skiable ?",
+        "En domaine propre, c'est Saint-François-Longchamp : 70 km contre 55 km, soit 15 km d'écart. En comptant les liaisons, La Toussuire accède aux 310 km des Sybelles, contre 165 km avec Valmorel pour Saint-François-Longchamp."
+      ],
+      [
+        "Laquelle choisir pour apprendre à skier ?",
+        "Saint-François-Longchamp propose 12 pistes vertes et 18 bleues, contre 4 vertes et 14 bleues à La Toussuire. Les deux stations conviennent aux débutants et disposent d'une garderie."
+      ],
+      [
+        "Quelle est la différence d'altitude entre les deux stations ?",
+        "Les sommets sont presque identiques : 2650 m à Saint-François-Longchamp et 2620 m à La Toussuire, soit 30 m d'écart. Le village de La Toussuire est plus haut, à 1750 m contre 1450 m."
+      ]
+    ],
+    "date": "2026-12-28",
+    "modele": "claude-opus-5-5"
   }
 ]
