@@ -2,6 +2,15 @@
   "_aide": "Manifeste des contenus SnowFinder. Un nouvel article = une entrée dans 'articles' (date ISO, le plus récent est trié en premier). Un nouveau duel = une entrée EN TÊTE de 'duels' (le premier est le héros de l'accueil, les 2 suivants les bandeaux). Le script generate_contenus.py reconstruit l'accueil et toutes-les-actus.html. Les duels marqués \"manuel\": true ont une page faite à la main (pas générée par generate_comparatifs.py) : ils restent dans les listes mais ne sont pas régénérés.",
   "articles": [
     {
+      "slug": "initier-ses-enfants-au-ski-a-partir-de-quel-age-quels-cours-quelles-décembre-2026",
+      "title": "Initier ses enfants au ski : à partir de quel âge, quels cours, quelles garderies ?",
+      "category": "Famille",
+      "excerpt": "Âge du premier cours, cours collectifs ou particuliers, crèches au pied des pistes et label Famille Plus : les repères à connaître avant d'emmener ses enfants skier.",
+      "img": "/img/risoul1.jpg",
+      "date": "2026-12-28",
+      "read_min": 7
+    },
+    {
       "slug": "neige-a-noel-alpes-bien-enneigees-vosges-et-massif-central-encore-en-décembre-2026",
       "title": "Neige à Noël : Alpes bien enneigées, Vosges et Massif central encore en ouverture partielle",
       "category": "Enneigement",
