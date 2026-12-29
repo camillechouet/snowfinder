@@ -1,5 +1,17 @@
 {
-  "banniere": { "prises": 0, "total": 3 },
-  "ecran": { "prises": 0, "total": 3 },
-  "stationDuMoment": { "statut": "Disponible immédiatement" }
+  "banniere": {
+    "prises": 0,
+    "total": 3
+  },
+  "ecran": {
+    "prises": 0,
+    "total": 3
+  },
+  "stationDuMoment": {
+    "statut": "Disponible immédiatement"
+  },
+  "lateraux": {
+    "prises": 0,
+    "total": 2
+  }
 }

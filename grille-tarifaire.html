@@ -453,7 +453,7 @@ function acceptSfNotif(){
             <td><a class="btn-small" href="index.html#contact">Choisir</a></td>
           </tr>
 
-          <tr class="grp-row grp-row-rare"><td colspan="4" class="grp grp-rare">Packs à places limitées <span>3 max/saison</span></td></tr>
+          <tr class="grp-row grp-row-rare"><td colspan="4" class="grp grp-rare">Packs à places limitées <span>3 max/saison (2 pour les encarts latéraux)</span></td></tr>
           <tr class="offer-row row-rare">
             <td class="fmt-name">Bannière horizontale<ul class="fmt-inc"><li>Accueil et résultats de recherche</li><li>En rotation entre partenaires</li></ul></td>
             <td class="price-cell"><b>19 €</b><span>/mois</span><br><b>49 €</b><span>/3 mois</span><br><span class="price-old">119 €</span><b>79 €</b><span>/saison</span></td>
@@ -464,6 +464,12 @@ function acceptSfNotif(){
             <td class="fmt-name">Écran d'ouverture<ul class="fmt-inc"><li>Premier visuel du site</li><li>Premier visuel de l'application</li></ul></td>
             <td class="price-cell"><b>29 €</b><span>/mois</span><br><b>79 €</b><span>/3 mois</span><br><span class="price-old">179 €</span><b>119 €</b><span>/saison</span></td>
             <td class="slots" id="slots-ecran">0 / 3 places prises</td>
+            <td><a class="btn-small btn-small-rare" href="index.html#contact">Réserver</a></td>
+          </tr>
+          <tr class="offer-row row-rare">
+            <td class="fmt-name">Encarts latéraux<ul class="fmt-inc"><li>Colonne gauche ou droite des pages principales</li><li>Visuel, texte et lien vers votre offre</li><li>Une station par colonne, pas de rotation</li></ul></td>
+            <td class="price-cell"><b>25 €</b><span>/mois</span><br><b>65 €</b><span>/3 mois</span><br><span class="price-old">159 €</span><b>99 €</b><span>/saison</span></td>
+            <td class="slots" id="slots-lateraux">0 / 2 places prises</td>
             <td><a class="btn-small btn-small-rare" href="index.html#contact">Réserver</a></td>
           </tr>
 
@@ -477,7 +483,7 @@ function acceptSfNotif(){
         </tbody>
       </table>
     </div>
-    <p class="offers-note">Les 3 formules cumulables s'additionnent librement entre elles et avec les emplacements à places limitées. Bannière et écran d'ouverture se vendent indépendamment l'un de l'autre (pas besoin de prendre les deux).</p>
+    <p class="offers-note">Les 3 formules cumulables s'additionnent librement entre elles et avec les emplacements à places limitées. Bannière, écran d'ouverture et encarts latéraux se vendent indépendamment les uns des autres (pas besoin de tout prendre).</p>
     <p class="offers-note"><b>Sur la Station du moment</b> : si personne n'a réservé la suite au moment où votre créneau se termine, vous restez en place — vous ne perdez jamais votre visibilité tant qu'aucune autre station n'a pris le relais.</p>
   </div>
 </section>
@@ -520,6 +526,8 @@ function acceptSfNotif(){
       var elE = document.getElementById('slots-ecran');
       if (b && elB) elB.textContent = b.prises + ' / ' + b.total + ' places prises';
       if (e && elE) elE.textContent = e.prises + ' / ' + e.total + ' places prises';
+      var l = data.lateraux, elL = document.getElementById('slots-lateraux');
+      if (l && elL) elL.textContent = l.prises + ' / ' + l.total + ' places prises';
       var sdm = data.stationDuMoment;
       var elAvail = document.getElementById('spotlight-avail');
       if (sdm && elAvail) elAvail.textContent = sdm.statut;
