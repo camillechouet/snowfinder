@@ -232,7 +232,8 @@
     "texte": "Your position on the piste map, webcams, weather and shuttle times.",
     "cta": "Download the app"
    },
-   "logoCarre": true
+   "logoCarre": true,
+   "lienIos": "https://apps.apple.com/us/app/id586656062"
   },
   {
    "id": "exemple-morillon",

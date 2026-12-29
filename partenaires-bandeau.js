@@ -163,7 +163,7 @@
       var label = o.label || (EN ? 'Partner' : 'Partenaire');
       if (EN) label = ({ 'Partenaire': 'Partner', 'Bon plan': 'Deal', 'Publicité': 'Ad' })[label] || label;
       var img = imgUrl(o.image);
-      return '<div class="sfc-card"><a class="sfc-link" href="' + esc(safeUrl(o.lien)) + '" target="_blank" rel="sponsored nofollow noopener" data-sfc="' + esc(o.id || o.partenaire || titre) + '">' +
+      return '<div class="sfc-card"><a class="sfc-link" href="' + esc(safeUrl((o.lienIos && /iPhone|iPad|iPod/i.test(navigator.userAgent)) ? o.lienIos : o.lien)) + '" target="_blank" rel="sponsored nofollow noopener" data-sfc="' + esc(o.id || o.partenaire || titre) + '">' +
         (img ? '<img class="sfc-img" src="' + esc(img) + '" alt="" loading="lazy">' : '') +
         '<span class="sfc-shade"></span>' +
         '<span class="sfc-badge"><img src="/img/badge-partenaire-mini.svg" alt="">' + esc(label) + '</span>' +
