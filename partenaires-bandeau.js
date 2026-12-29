@@ -167,6 +167,7 @@
         (img ? '<img class="sfc-img" src="' + esc(img) + '" alt="" loading="lazy">' : '') +
         '<span class="sfc-shade"></span>' +
         '<span class="sfc-badge"><img src="/img/badge-partenaire-mini.svg" alt="">' + esc(label) + '</span>' +
+        (o.logo ? '<span class="sfc-logo' + (o.logoCarre ? ' sfc-app' : '') + '"><img src="' + esc(imgUrl(o.logo)) + '" alt=""></span>' : '') +
         '<span class="sfc-body">' +
         '<span class="sfc-h">' + esc(titre) + '</span>' +
         (texte ? '<span class="sfc-p">' + esc(texte) + '</span>' : '') +
@@ -190,6 +191,11 @@
         '.sfc-shade{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(11,41,66,.55) 0%,rgba(11,41,66,0) 22%,rgba(11,41,66,.12) 45%,rgba(11,41,66,.88) 78%,rgba(11,41,66,.96) 100%)}' +
         '.sfc-badge{position:absolute;top:14px;left:14px;display:inline-flex;align-items:center;gap:6px;font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0B2942;background:linear-gradient(135deg,#F0D78C,#C9982F);border-radius:20px;padding:5px 11px 5px 7px;box-shadow:0 3px 10px rgba(0,0,0,.3)}' +
         '.sfc-badge img{width:18px;height:18px}' +
+        '.sfc-logo{position:absolute;top:52px;left:14px;width:128px;height:58px;border-radius:16px;background:linear-gradient(160deg,#16408a,#0B2942);border:1px solid rgba(255,255,255,.35);box-shadow:0 6px 18px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;padding:11px 12px}' +
+        '.sfc-logo img{width:100%;height:auto;display:block}' +
+        '.sfc-logo.sfc-app{width:64px;height:64px;padding:0;background:none;border:0;border-radius:15px;overflow:hidden}' +
+        '.sfc-s .sfc-logo.sfc-app{width:54px;height:54px;top:42px}' +
+        '.sfc-s .sfc-logo{top:42px;left:11px;width:112px;height:50px;border-radius:14px;padding:9px 10px}' +
         '.sfc-body{position:absolute;left:0;right:0;bottom:0;padding:0 18px 20px;display:block}' +
         '.sfc-h{display:block;font-family:"DM Serif Display",serif;font-size:1.3rem;line-height:1.15;margin:0 0 9px;text-shadow:0 2px 10px rgba(0,0,0,.45)}' +
         '.sfc-p{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;font-size:.84rem;line-height:1.45;margin:0 0 10px;color:rgba(255,255,255,.92)}' +

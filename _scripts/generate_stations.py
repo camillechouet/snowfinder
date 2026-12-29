@@ -17,7 +17,7 @@ import re, json, unicodedata, os, sys, hashlib, math
 # recherche.html, et dans les stations du moment / articles / duels qui la
 # concernent (voir badge_html() plus bas).
 PARTNER_STATIONS = set([
-    # "Le Lioran",
+    "Le Lioran",
     # "Valmorel",
     "Morillon",
 ])

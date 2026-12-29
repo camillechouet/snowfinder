@@ -191,6 +191,50 @@
  },
  "colonnes": [
   {
+   "actif": true,
+   "label": "Partenaire",
+   "partenaire": "Station du Lioran",
+   "lien": "https://www.lelioran.com/",
+   "pages": [],
+   "debut": "2027-01-01",
+   "fin": "2027-04-30",
+   "priorite": 9,
+   "id": "col-lioran-gauche",
+   "cote": "gauche",
+   "titre": "Le Lioran, au cœur du Massif cantalien",
+   "texte": "Pistes, forfaits en ligne et infos de la station : tout pour préparer votre séjour.",
+   "cta": "Voir les forfaits",
+   "image": "/img/lelioran-encart1.jpg",
+   "en": {
+    "titre": "Le Lioran, in the heart of the Cantal mountains",
+    "texte": "Slopes, online ski passes and resort info: everything to plan your stay.",
+    "cta": "See ski passes"
+   }
+  },
+  {
+   "actif": true,
+   "label": "Appli officielle",
+   "partenaire": "Station du Lioran",
+   "lien": "https://play.google.com/store/apps/details?id=fr.kalkin.lelioran",
+   "pages": [],
+   "debut": "2027-01-01",
+   "fin": "2027-04-30",
+   "priorite": 9,
+   "id": "col-lioran-droite",
+   "cote": "droite",
+   "titre": "L'application Le Lioran",
+   "texte": "Votre position sur le plan des pistes, webcams, météo et horaires des navettes.",
+   "cta": "Télécharger l'appli",
+   "image": "/img/lelioran-encart2.jpg",
+   "logo": "/img/lelioran-app-icon.png",
+   "en": {
+    "titre": "The Le Lioran app",
+    "texte": "Your position on the piste map, webcams, weather and shuttle times.",
+    "cta": "Download the app"
+   },
+   "logoCarre": true
+  },
+  {
    "id": "exemple-morillon",
    "actif": false,
    "cote": "les-deux",
