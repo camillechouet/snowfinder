@@ -15319,15 +15319,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/le-lioran-tour-de-france-2026.html"/>
   </url>
   <url>
-    <loc>https://snowfinder.fr/en/partenaires.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/partenaires.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/partenaires.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/partenaires.html"/>
-  </url>
-  <url>
     <loc>https://snowfinder.fr/en/recherche.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -15404,9 +15395,6 @@
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://snowfinder.fr/partenaires.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://snowfinder.fr/en/partenaires.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://snowfinder.fr/partenaires.html"/>
   </url>
   <url>
     <loc>https://snowfinder.fr/recherche.html</loc>
