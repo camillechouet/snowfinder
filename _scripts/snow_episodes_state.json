@@ -1,46 +1,26 @@
 {
   "episodes": {
-    "Massif Central_2026-W52": {
-      "massif": "Massif Central",
-      "target_date": "2026-12-27",
-      "top_station": "Super Besse",
-      "snow_cm": 23,
-      "stages_sent": [
-        "j4",
-        "j1"
-      ]
-    },
-    "Vosges_2026-W52": {
-      "massif": "Vosges",
-      "target_date": "2026-12-27",
-      "top_station": "Gérardmer",
-      "snow_cm": 20,
-      "stages_sent": [
-        "j4",
-        "j1"
-      ]
-    },
     "Alpes du Nord_2026-W53": {
       "massif": "Alpes du Nord",
-      "target_date": "2027-01-01",
-      "top_station": "Val Thorens",
-      "snow_cm": 59,
+      "target_date": "2027-01-02",
+      "top_station": "Les Arcs",
+      "snow_cm": 67,
       "stages_sent": []
     },
     "Alpes du Sud_2026-W53": {
       "massif": "Alpes du Sud",
-      "target_date": "2026-12-31",
+      "target_date": "2027-01-01",
       "top_station": "Serre Chevalier",
-      "snow_cm": 26,
+      "snow_cm": 51,
       "stages_sent": [
         "j7"
       ]
     },
     "Jura_2026-W53": {
       "massif": "Jura",
-      "target_date": "2026-12-31",
+      "target_date": "2027-01-02",
       "top_station": "Les Rousses",
-      "snow_cm": 23,
+      "snow_cm": 25,
       "stages_sent": []
     },
     "Pyrénées_2026-W53": {
@@ -48,7 +28,9 @@
       "target_date": "2026-12-31",
       "top_station": "Cauterets",
       "snow_cm": 40,
-      "stages_sent": []
+      "stages_sent": [
+        "j4"
+      ]
     },
     "Alpes du Nord_2027-W01": {
       "massif": "Alpes du Nord",
@@ -59,9 +41,9 @@
     },
     "Massif Central_2026-W53": {
       "massif": "Massif Central",
-      "target_date": "2027-01-01",
+      "target_date": "2026-12-31",
       "top_station": "Super Besse",
-      "snow_cm": 23,
+      "snow_cm": 37,
       "stages_sent": []
     },
     "Alpes du Sud_2027-W01": {
@@ -69,6 +51,13 @@
       "target_date": "2027-01-06",
       "top_station": "Serre Chevalier",
       "snow_cm": 55,
+      "stages_sent": []
+    },
+    "Pyrénées_2027-W01": {
+      "massif": "Pyrénées",
+      "target_date": "2027-01-05",
+      "top_station": "Cauterets",
+      "snow_cm": 48,
       "stages_sent": []
     }
   }
