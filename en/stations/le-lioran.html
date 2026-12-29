@@ -204,6 +204,19 @@
     .tab-content{display:none;background:white;border:1px solid var(--border);border-radius:14px;padding:18px 14px;min-height:200px}
     .tab-content.active{display:block}
     
+    .plan-fig{margin:0}
+    .plan-open{position:relative;display:block;width:100%;padding:0;border:1px solid var(--border,#e3e3e3);border-radius:12px;overflow:hidden;background:#eaf3fb;cursor:zoom-in}
+    .plan-open img{display:block;width:100%;height:auto}
+    .plan-hint{position:absolute;right:8px;bottom:8px;background:rgba(20,40,70,.82);color:#fff;font-size:.72rem;font-weight:700;padding:6px 11px;border-radius:20px}
+    .plan-credit{margin-top:8px;font-size:.72rem;color:#7a7a7a;font-style:italic;line-height:1.4}
+    .plan-viewer{position:fixed;inset:0;z-index:10000;background:rgba(8,16,28,.96);display:none;flex-direction:column}
+    .plan-viewer.open{display:flex}
+    .plan-viewer-bar{display:flex;align-items:center;gap:8px;padding:10px 12px;color:#fff;flex:0 0 auto}
+    .plan-viewer-title{flex:1;font-size:.85rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .plan-viewer-bar button{width:40px;height:40px;border:none;border-radius:10px;background:rgba(255,255,255,.16);color:#fff;font-size:1.15rem;cursor:pointer}
+    .plan-viewer-stage{position:relative;flex:1;overflow:hidden;touch-action:none;cursor:grab}
+    .plan-viewer-stage img{position:absolute;left:0;top:0;max-width:none;transform-origin:0 0;user-select:none;-webkit-user-drag:none;will-change:transform}
+
     /* LIRE PLUS / VOIR MOINS — textes longs (avis, description) */
     .readmore-wrap{position:relative;max-height:var(--rm-max,118px);overflow:hidden;transition:max-height .35s ease}
     .readmore-wrap.expanded{max-height:3000px}
@@ -747,6 +760,9 @@ function acceptSfNotif(){
 <img alt="Le Lioran photo 1" class="hero-slide active" data-idx="0" loading="eager" onclick="heroLightbox(0)" src="/img/lelioran1.jpg"/>
 <img alt="Le Lioran photo 2" class="hero-slide" data-idx="1" loading="lazy" onclick="heroLightbox(1)" src="/img/lelioran2.jpg"/>
 <img alt="Le Lioran photo 3" class="hero-slide" data-idx="2" loading="lazy" onclick="heroLightbox(2)" src="/img/lelioran3.jpg"/>
+<img alt="Le Lioran photo 4" class="hero-slide" data-idx="3" loading="lazy" onclick="heroLightbox(3)" src="/img/lelioran4.jpg"/>
+<img alt="Le Lioran photo 5" class="hero-slide" data-idx="4" loading="lazy" onclick="heroLightbox(4)" src="/img/lelioran5.jpg"/>
+<img alt="Le Lioran photo 6" class="hero-slide" data-idx="5" loading="lazy" onclick="heroLightbox(5)" src="/img/lelioran6.jpg"/>
 </div>
 <div class="hero-overlay"></div>
 <button aria-label="Previous" class="hero-back" onclick="closeStation()" title="Previous">←</button>
@@ -760,7 +776,11 @@ function acceptSfNotif(){
 <button aria-label="Photo 1" class="hero-dot active" data-idx="0" onclick="heroGoTo(0)"></button>
 <button aria-label="Photo 2" class="hero-dot" data-idx="1" onclick="heroGoTo(1)"></button>
 <button aria-label="Photo 3" class="hero-dot" data-idx="2" onclick="heroGoTo(2)"></button>
+<button aria-label="Photo 4" class="hero-dot" data-idx="3" onclick="heroGoTo(3)"></button>
+<button aria-label="Photo 5" class="hero-dot" data-idx="4" onclick="heroGoTo(4)"></button>
+<button aria-label="Photo 6" class="hero-dot" data-idx="5" onclick="heroGoTo(5)"></button>
 </div>
+<div class="hero-photo-credit">📷 © Station du Lioran – Vincent Tiphine</div>
 <div class="hero-content">
 <div class="hero-massif">⛷ Massif Central</div>
 <h1>Le Lioran</h1>
@@ -770,7 +790,7 @@ function acceptSfNotif(){
 </div>
 <!-- NAVIGATION ONGLETS — coulissante horizontalement, avec indice de scroll visible -->
 <div class="tab-nav-wrap" id="tabNavWrap">
-<div class="tab-nav" id="tabNav"><button class="tab-btn active" onclick="switchTab('infos',this)">📖 The resort</button> <button class="tab-btn" id="btnSecteurs" onclick="switchTab('secteurs',this)">🏘️ The sectors</button> <button class="tab-btn" onclick="switchTab('pourqui',this)">👥 Who's it for?</button> <button class="tab-btn" onclick="switchTab('meteo',this)">🌤 Weather &amp; snow</button></div>
+<div class="tab-nav" id="tabNav"><button class="tab-btn active" onclick="switchTab('infos',this)">📖 The resort</button> <button class="tab-btn" id="btnSecteurs" onclick="switchTab('secteurs',this)">🏘️ The sectors</button> <button class="tab-btn" onclick="switchTab('plan',this)">🗺️ Piste map</button> <button class="tab-btn" onclick="switchTab('pourqui',this)">👥 Who's it for?</button> <button class="tab-btn" onclick="switchTab('meteo',this)">🌤 Weather &amp; snow</button></div>
 <div class="tab-scroll-hint" id="tabScrollHint"><span>▶</span></div>
 </div>
 <script>
@@ -1066,7 +1086,7 @@ function toggleReadMore(id, btn){
 })();
 
 // ── CARROUSEL HERO ──
-var HERO_URLS = ["/img/lelioran1.jpg","/img/lelioran2.jpg","/img/lelioran3.jpg"];
+var HERO_URLS = ["/img/lelioran1.jpg","/img/lelioran2.jpg","/img/lelioran3.jpg","/img/lelioran4.jpg","/img/lelioran5.jpg","/img/lelioran6.jpg"];
 var heroIdx = 0;
 var heroAuto = null;
 function heroShow(i){
@@ -1379,6 +1399,10 @@ function closeStation(){
 .sfs-balades span{display:block}
 .sfs-note{font-size:.72rem;line-height:1.5;color:#8a7060;margin-top:10px}
 </style><div class="section" data-secteurs=""><div class="section-title">Resort centre, Rocher du Cerf, Font d'Alagnon or the station: which to choose?</div><p class="sfs-intro">At Le Lioran, the sector you pick really changes the stay: lively atmosphere in the centre, evenings facing the sunset, nature at Font d'Alagnon or arrival by train.</p><div class="sfs-grille"><div class="sfs-carte" style="border-left-color:#1a5a8a"><div class="sfs-tete"><div class="sfs-nom">Resort centre · Prairie des Sagnes</div><span class="sfs-alt">resort centre</span></div><div class="sfs-pour"><strong>Best for:</strong> Doing everything on foot, families</div><p class="sfs-texte">The heart of the resort, around the Prairie des Sagnes: snow front, ski school, equipment hire and the departure point of the Plomb du Cantal cable car.</p><details class="sfs-plus"><summary>Practical information</summary><ul><li><span class="sfs-ico">⛷️</span><div><span class="sfs-lib">Access to the slopes</span><span>At the foot of the slopes, with many lodgings close to the snow front.</span></div></li><li><span class="sfs-ico">🛍️</span><div><span class="sfs-lib">On site</span><span>Shops and services, ski school, rental, skating rink.</span></div></li><li><span class="sfs-ico">🚌</span><div><span class="sfs-lib">Getting around</span><span>Free winter shuttles to Font d'Alagnon.</span></div></li></ul></details></div><div class="sfs-carte" style="border-left-color:#c49a6c"><div class="sfs-tete"><div class="sfs-nom">Rocher du Cerf</div><span class="sfs-alt">on the heights above the centre</span></div><div class="sfs-pour"><strong>Best for:</strong> Quiet close to the centre, sunsets</div><p class="sfs-texte">A quiet residential area overlooking the resort, a few minutes from the centre and linked by the Rocher du Cerf blue run. Accommodation facing west enjoys the sunsets (the orientation varies from one apartment to another: check it when you book).</p><details class="sfs-plus"><summary>Practical information</summary><ul><li><span class="sfs-ico">⛷️</span><div><span class="sfs-lib">Access to the slopes</span><span>Linked by the Rocher du Cerf blue run (depending on snow cover).</span></div></li><li><span class="sfs-ico">☀️</span><div><span class="sfs-lib">Sun and orientation</span><span>Sunsets from west-facing accommodation.</span></div></li><li><span class="sfs-ico">🌲</span><div><span class="sfs-lib">Setting</span><span>Residential and quiet, overlooking the resort.</span></div></li></ul></details></div><div class="sfs-carte" style="border-left-color:#2f7d6d"><div class="sfs-tete"><div class="sfs-nom">Masseboeuf</div><span class="sfs-alt">near the centre</span></div><div class="sfs-pour"><strong>Best for:</strong> Skiing straight from the door in peace</div><p class="sfs-texte">A quiet residential sector, around Masseboeuf and Rombière, with accommodation at the foot of the runs and close to the walking trails.</p><details class="sfs-plus"><summary>Practical information</summary><ul><li><span class="sfs-ico">⛷️</span><div><span class="sfs-lib">Access to the slopes</span><span>Accommodation at the foot of the slopes.</span></div></li><li><span class="sfs-ico">🌲</span><div><span class="sfs-lib">Setting</span><span>Quiet residences, near the trails.</span></div></li></ul></details></div><div class="sfs-carte" style="border-left-color:#7a5c99"><div class="sfs-tete"><div class="sfs-nom">Font d'Alagnon</div><span class="sfs-alt">about 1,200 m</span></div><div class="sfs-pour"><strong>Best for:</strong> Nature lovers, walks in the woods</div><p class="sfs-texte">A hamlet at the foot of a glacial cirque, with its car park, a chairlift departure and a ski hire shop. This is the most natural side: forest, a voie blanche and access to the ridges.</p><details class="sfs-plus"><summary>Practical information</summary><ul><li><span class="sfs-ico">⛷️</span><div><span class="sfs-lib">Access to the slopes</span><span>Accommodation near the chairlift; some with direct access to the slopes, to be checked.</span></div></li><li><span class="sfs-ico">🌲</span><div><span class="sfs-lib">Setting</span><span>Glacial cirque and forest, the nature side of the resort.</span></div></li><li><span class="sfs-ico">🛍️</span><div><span class="sfs-lib">On site</span><span>Ski and snowshoe hire.</span></div></li><li><span class="sfs-ico">🚌</span><div><span class="sfs-lib">Getting around</span><span>About 800 m below the centre; free shuttle buses in winter.</span></div></li></ul></details></div><div class="sfs-carte" style="border-left-color:#b5654a"><div class="sfs-tete"><div class="sfs-nom">Station area</div><span class="sfs-alt">below, about 1.5 km from the centre</span></div><div class="sfs-pour"><strong>Best for:</strong> Arriving by train and staying quiet</div><p class="sfs-texte">Well below the centre, near the Le Lioran railway station. A drag lift leaves from the station, then a green run takes you straight to the resort: you can reach the ski area on skis (depending on snow conditions).</p><details class="sfs-plus"><summary>Practical information</summary><ul><li><span class="sfs-ico">🌲</span><div><span class="sfs-lib">Setting</span><span>Peaceful, in the valley bottom.</span></div></li><li><span class="sfs-ico">🚌</span><div><span class="sfs-lib">Getting around</span><span>Lioran SNCF station on site: a real plus for getting here without a car.</span></div></li></ul></details></div></div><p class="sfs-note">Le Lioran station is one of the resort's rare assets: you can arrive by train and reach the runs. Before booking, check the exact distance from the accommodation to the runs and the shuttle timetables.</p></div><div class="section"><div class="section-title">Without skis: landscapes and walks</div><p class="sfs-intro">A very good choice for non-skiers: fir forests, the voie blanche at Font d'Alagnon, a cable car open to walkers and snowshoe trails.</p><div class="sfs-paysage"><span class="sfs-lib">🏔️ Landscapes</span>The Cantal volcanoes: Plomb du Cantal (1,855 m), the Font d'Alagnon glacial cirque, forests and long ridges.</div><ul class="sfs-balades"><li><strong>Font d'Alagnon white trail</strong><span>An easy 3.5 km loop with little elevation gain (110 m of ascent), for walkers, snowshoers and cross-country skiers.</span></li><li><strong>Plomb du Cantal cable car</strong><span>Open to walkers, with a wide panorama over the volcanoes. Allow about twenty minutes' walk to the summit, in suitable footwear and only if conditions allow.</span></li><li><strong>Col de Prat de Bouc</strong><span>On the other side of the Plomb du Cantal: around 20 km of snowshoe trails and a groomed walking track.</span></li><li><strong>The ridges: Bec de l'Aigle, Téton de Vénus</strong><span>Starting from Font d'Alagnon, first through forest then along the ridge line. Superb in the warm season. In winter it is no gentle stroll: snow, ice and steep sections make it suitable only for experienced, well-equipped hikers, or those with a guide.</span></li><li><strong>Sledging and ice rink</strong><span>Sledging runs (Prairie des Sagnes, Font d'Alagnon, Font de Cère) and an outdoor ice rink.</span></li></ul><p class="sfs-note">Winter routes depend on snow and weather conditions: check whether they are open with the tourist office.</p></div></div>
+<div class="tab-content" id="tab-plan"><figure class="plan-fig">
+<button aria-label="Enlarge the piste map" class="plan-open" onclick="openPlan('/plan-des-pistes/plan-lelioran.webp','Plan des pistes du Lioran')" type="button"><img alt="Piste map of Le Lioran" loading="lazy" src="/plan-des-pistes/plan-lelioran.webp"/> <span class="plan-hint">🔍 Tap to enlarge and zoom</span></button>
+<figcaption class="plan-credit">Piste map © Le Lioran — reproduced with the resort's permission.</figcaption>
+</figure></div>
 <!-- ONGLET EXPOSITION : ORIENTATION DU VILLAGE ET DU DOMAINE (omis si aucune donnée vérifiée) -->
 <!-- ONGLET MÉTÉO & ENNEIGEMENT (fusionnés) -->
 <div class="tab-content" id="tab-meteo">
@@ -1550,6 +1574,70 @@ function hideOfficialSheet(){
 </script>
 <footer class="footer"><strong>SnowFinder</strong> — The complete guide to ski resorts in Europe<br/> <a href="/en/index.html">Home</a> · <a href="/en/recherche.html">Search</a> · <a href="/en/comparateur.html">Comparison tool</a> · <a href="/en/toutes-les-stations.html">All resorts</a> · <a href="/en/mentions-legales.html">Legal notice</a><br/> <span style="font-size:.7rem;opacity:.7">Indicative data · Peak-season adult lift pass prices · To be checked on each resort's official website</span></footer>
 <!-- LIGHTBOX GALERIE -->
+<div aria-hidden="true" class="plan-viewer" id="planViewer">
+<div class="plan-viewer-bar">
+<span class="plan-viewer-title" id="planViewerTitle"></span>
+<button aria-label="Zoom in" onclick="planZoom(1.5)" type="button">＋</button>
+<button aria-label="Zoom out" onclick="planZoom(1/1.5)" type="button">－</button>
+<button aria-label="Full map" onclick="planFit()" type="button">⤢</button>
+<button aria-label="Close" onclick="closePlan()" type="button">✕</button>
+</div>
+<div class="plan-viewer-stage" id="planStage"><img alt="" draggable="false" id="planImg"/></div>
+</div>
+<script>
+(function(){
+  var v=document.getElementById('planViewer'), st=document.getElementById('planStage'), im=document.getElementById('planImg');
+  if(!v||!st||!im) return;
+  var s=1,tx=0,ty=0,minS=0.1,maxS=8,ptrs={},pinch=null,lastTap=0,lastX=0,lastY=0;
+  function clamp(){
+    var sw=st.clientWidth, sh=st.clientHeight, w=im.naturalWidth*s, h=im.naturalHeight*s;
+    tx = w<=sw ? (sw-w)/2 : Math.min(0,Math.max(sw-w,tx));
+    ty = h<=sh ? (sh-h)/2 : Math.min(0,Math.max(sh-h,ty));
+  }
+  function apply(){ clamp(); im.style.transform='translate('+tx+'px,'+ty+'px) scale('+s+')'; }
+  function fit(){
+    var sw=st.clientWidth, sh=st.clientHeight, iw=im.naturalWidth||1, ih=im.naturalHeight||1;
+    minS=Math.min(sw/iw,sh/ih); s=minS; maxS=Math.max(minS*8,3); tx=0; ty=0; apply();
+  }
+  function zoomAt(f,cx,cy){
+    var ns=Math.min(maxS,Math.max(minS,s*f)); if(ns===s) return;
+    tx=cx-(cx-tx)*(ns/s); ty=cy-(cy-ty)*(ns/s); s=ns; apply();
+  }
+  function center(){ var r=st.getBoundingClientRect(); return [r.width/2,r.height/2]; }
+  window.openPlan=function(src,title){
+    document.getElementById('planViewerTitle').textContent=title||'';
+    v.classList.add('open'); v.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden';
+    im.onload=fit; im.src=src; if(im.complete&&im.naturalWidth) fit();
+  };
+  window.closePlan=function(){ v.classList.remove('open'); v.setAttribute('aria-hidden','true'); document.body.style.overflow=''; };
+  window.planZoom=function(f){ var c=center(); zoomAt(f,c[0],c[1]); };
+  window.planFit=fit;
+  function dist(a,b){ return Math.hypot(a.x-b.x,a.y-b.y); }
+  st.addEventListener('pointerdown',function(e){
+    st.setPointerCapture(e.pointerId); ptrs[e.pointerId]={x:e.clientX,y:e.clientY};
+    var ids=Object.keys(ptrs);
+    if(ids.length===2){ pinch={d:dist(ptrs[ids[0]],ptrs[ids[1]])}; }
+    else { lastX=e.clientX; lastY=e.clientY;
+      var now=Date.now(); if(now-lastTap<300){ var r=st.getBoundingClientRect(); if(s<=minS*1.05) zoomAt(3,e.clientX-r.left,e.clientY-r.top); else fit(); lastTap=0; } else lastTap=now; }
+  });
+  st.addEventListener('pointermove',function(e){
+    if(!ptrs[e.pointerId]) return;
+    ptrs[e.pointerId]={x:e.clientX,y:e.clientY};
+    var ids=Object.keys(ptrs);
+    if(ids.length>=2&&pinch){
+      var a=ptrs[ids[0]], b=ptrs[ids[1]], d=dist(a,b), r=st.getBoundingClientRect();
+      zoomAt(d/pinch.d,(a.x+b.x)/2-r.left,(a.y+b.y)/2-r.top); pinch.d=d;
+    } else {
+      tx+=e.clientX-lastX; ty+=e.clientY-lastY; lastX=e.clientX; lastY=e.clientY; apply();
+    }
+  });
+  function up(e){ delete ptrs[e.pointerId]; pinch=null; var ids=Object.keys(ptrs); if(ids.length===1){ lastX=ptrs[ids[0]].x; lastY=ptrs[ids[0]].y; } }
+  st.addEventListener('pointerup',up); st.addEventListener('pointercancel',up);
+  st.addEventListener('wheel',function(e){ e.preventDefault(); var r=st.getBoundingClientRect(); zoomAt(e.deltaY<0?1.2:1/1.2,e.clientX-r.left,e.clientY-r.top); },{passive:false});
+  window.addEventListener('resize',function(){ if(v.classList.contains('open')) fit(); });
+  document.addEventListener('keydown',function(e){ if(!v.classList.contains('open')) return; if(e.key==='Escape') closePlan(); else if(e.key==='+') planZoom(1.5); else if(e.key==='-') planZoom(1/1.5); });
+})();
+</script>
 <div class="lightbox" id="lightbox" onclick="if(event.target===this)closeLightbox()">
 <button aria-label="Close" class="lightbox-close" onclick="closeLightbox()">✕</button>
 <button aria-label="Previous" class="lightbox-nav lightbox-prev" onclick="lightboxPrev()">‹</button>
@@ -1558,7 +1646,7 @@ function hideOfficialSheet(){
 <div class="lightbox-count" id="lightboxCount"></div>
 </div>
 <script>
-var GALLERY_URLS = ["/img/lelioran1.jpg","/img/lelioran2.jpg","/img/lelioran3.jpg"];
+var GALLERY_URLS = ["/img/lelioran1.jpg","/img/lelioran2.jpg","/img/lelioran3.jpg","/img/lelioran4.jpg","/img/lelioran5.jpg","/img/lelioran6.jpg"];
 var lbIdx = 0;
 function openLightbox(i){
   if(!GALLERY_URLS.length) return;
