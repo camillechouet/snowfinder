@@ -431,7 +431,7 @@ function acceptSfNotif(){
 <td class="always">Always<br/> available</td>
 <td><a class="btn-small" href="/en/index.html#contact">Choose</a></td>
 </tr>
-<tr class="grp-row grp-row-rare"><td class="grp grp-rare" colspan="4">Limited-availability packs <span>3 max/season</span></td></tr>
+<tr class="grp-row grp-row-rare"><td class="grp grp-rare" colspan="4">Limited-places packs <span>3 max/season (2 for sidebar slots)</span></td></tr>
 <tr class="offer-row row-rare">
 <td class="fmt-name">Horizontal banner<ul class="fmt-inc"><li>Homepage and search results</li><li>Rotated among partners</li></ul></td>
 <td class="price-cell"><b>19 €</b><span>/month</span><br/><b>49 €</b><span>/3 months</span><br/><span class="price-old">119 €</span><b>79 €</b><span>/season</span></td>
@@ -444,6 +444,12 @@ function acceptSfNotif(){
 <td class="slots" id="slots-ecran">0 / 3 spots taken</td>
 <td><a class="btn-small btn-small-rare" href="/en/index.html#contact">Book</a></td>
 </tr>
+<tr class="offer-row row-rare">
+<td class="fmt-name">Sidebar slots<ul class="fmt-inc"><li>Left or right column of the main pages</li><li>Visual, text and link to your offer</li><li>One resort per column, no rotation</li></ul></td>
+<td class="price-cell"><b>25 €</b><span>/month</span><br/><b>65 €</b><span>/3 months</span><br/><span class="price-old">159 €</span><b>99 €</b><span>/season</span></td>
+<td class="slots" id="slots-lateraux">0 / 2 places taken</td>
+<td><a class="btn-small btn-small-rare" href="/en/index.html#contact">Book</a></td>
+</tr>
 <tr class="grp-row grp-row-unique"><td class="grp grp-unique" colspan="4">Scarcity Pack <span>1 spot</span></td></tr>
 <tr class="offer-row row-unique">
 <td class="fmt-name">Resort of the Moment Pack<ul class="fmt-inc"><li>Featured on the homepage</li><li>One resort at a time, across the whole site</li></ul></td>
@@ -454,7 +460,7 @@ function acceptSfNotif(){
 </tbody>
 </table>
 </div>
-<p class="offers-note">The 3 combinable packages can be added together freely, and alongside the limited-availability placements. The banner and the opening screen are sold independently of each other (you don't need to take both).</p>
+<p class="offers-note">The 3 packages can be combined freely with one another and with the limited-places slots. Banner, opening screen and side panels are sold independently of one another (you don't need to take them all).</p>
 <p class="offers-note"><b>On the Resort of the moment</b>: if nobody has booked the next slot by the time yours ends, you stay in place. You never lose your visibility as long as no other resort has taken over.</p>
 </div>
 </section>
@@ -491,6 +497,8 @@ function acceptSfNotif(){
       var elE = document.getElementById('slots-ecran');
       if (b && elB) elB.textContent = b.prises + ' / ' + b.total + ' spots taken';
       if (e && elE) elE.textContent = e.prises + ' / ' + e.total + ' spots taken';
+      var l = data.lateraux, elL = document.getElementById('slots-lateraux');
+      if (l && elL) elL.textContent = l.prises + ' / ' + l.total + ' spots taken';
       var sdm = data.stationDuMoment;
       var elAvail = document.getElementById('spotlight-avail');
       if (sdm && elAvail) elAvail.textContent = sdm.statut;
