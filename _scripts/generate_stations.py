@@ -3270,7 +3270,7 @@ PHOTO_CREDITS = {
     "La Rosière": "Office de tourisme de La Rosière",
     "Le Grand-Bornand": "Le Grand-Bornand Tourisme – Loris Poussin, P. Guilbaud, C. Hudry, Tilby Vattard",
     "Le Champ du Feu": "@montchampdufeu",
-    "Le Lioran": "Station du Lioran – Vincent Tiphine",
+    "Le Lioran": "Station du Lioran",
 }
 
 # Texte « domaine » des Informations pratiques fourni par l'office (remplace la phrase auto)
