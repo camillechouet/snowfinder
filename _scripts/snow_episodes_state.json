@@ -2,16 +2,16 @@
   "episodes": {
     "Alpes du Nord_2026-W53": {
       "massif": "Alpes du Nord",
-      "target_date": "2027-01-02",
-      "top_station": "Les Arcs",
-      "snow_cm": 67,
+      "target_date": "2027-01-01",
+      "top_station": "Val Thorens",
+      "snow_cm": 87,
       "stages_sent": []
     },
     "Alpes du Sud_2026-W53": {
       "massif": "Alpes du Sud",
       "target_date": "2027-01-01",
       "top_station": "Serre Chevalier",
-      "snow_cm": 51,
+      "snow_cm": 43,
       "stages_sent": [
         "j7"
       ]
@@ -25,9 +25,9 @@
     },
     "Pyrénées_2026-W53": {
       "massif": "Pyrénées",
-      "target_date": "2026-12-31",
+      "target_date": "2027-01-02",
       "top_station": "Cauterets",
-      "snow_cm": 40,
+      "snow_cm": 29,
       "stages_sent": [
         "j4"
       ]
@@ -43,8 +43,10 @@
       "massif": "Massif Central",
       "target_date": "2026-12-31",
       "top_station": "Super Besse",
-      "snow_cm": 37,
-      "stages_sent": []
+      "snow_cm": 34,
+      "stages_sent": [
+        "j4"
+      ]
     },
     "Alpes du Sud_2027-W01": {
       "massif": "Alpes du Sud",
