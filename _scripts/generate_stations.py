@@ -16,6 +16,9 @@ import re, json, unicodedata, os, sys, hashlib, math
 # s'affiche alors automatiquement sur sa fiche, sur sa vignette dans
 # recherche.html, et dans les stations du moment / articles / duels qui la
 # concernent (voir badge_html() plus bas).
+# Nombre minimum de stations partenaires pour afficher « Stations partenaires » (pastille, bandeau, page, lien du badge).
+MIN_PARTENAIRES_AFFICHES = 3
+
 PARTNER_STATIONS = set([
     "Le Lioran",
     # "Valmorel",
@@ -32,7 +35,7 @@ def badge_html(station_name, size="hero"):
         return '<img class="partner-badge-mini" src="/img/badge-partenaire-mini.svg" alt="Partenaire officiel SnowFinder" width="28" height="28" loading="lazy">'
     img = '<img src="/img/badge-partenaire-pastille.svg" alt="Partenaire officiel SnowFinder" width="64" height="94" loading="lazy">'
     # Lien vers la page Partenaires seulement quand elle est assez fournie (jamais vers la grille tarifaire, réservée aux stations)
-    if len(PARTNER_STATIONS) >= 2:
+    if len(PARTNER_STATIONS) >= MIN_PARTENAIRES_AFFICHES:
         return '<a class="partner-badge-hero" href="/partenaires.html" title="Partenaire officiel SnowFinder">' + img + '</a>'
     return '<span class="partner-badge-hero" title="Partenaire officiel SnowFinder">' + img + '</span>'
 
@@ -4045,6 +4048,7 @@ def render_page(s):
             </div>
             <div class="cv-scale">{euro_scale_html(cout_vie)}</div>
           </div>'''
+    cout_vie_block_html = ''  # bloc « Coût de la vie sur place » retiré de toutes les fiches (30 déc. 2026) ; l'échelle € reste dans l'entête et les vignettes
 
     return f"""<!DOCTYPE html>
 <html lang="fr">
@@ -6288,8 +6292,7 @@ document.getElementById('dmClose').addEventListener('click', function(e){{
 PAYS_CODE = {"France": "FR", "Suisse": "CH", "Italie": "IT", "Espagne": "ES", "Andorre": "AD", "Allemagne": "DE", "Liechtenstein": "LI", "Autriche": "AT", "Slovénie": "SI"}
 
 # Nombre minimum de stations partenaires pour afficher le bandeau (accueil) et la pastille (recherche).
-# Tant qu'il y en a moins, la page partenaires.html existe mais n'est pas mise en avant (noindex).
-MIN_PARTENAIRES_AFFICHES = 2
+# Tant qu'il y en a moins, la page partenaires.html renvoie vers l'accueil (et reste noindex).
 
 def _partenaires_liste():
     out = []
@@ -6387,7 +6390,7 @@ def render_partenaires():
     </a>''')
     n = len(liste)
     cards_html = "\n".join(cards)
-    noindex = '' if n >= MIN_PARTENAIRES_AFFICHES else '<meta name="robots" content="noindex,follow">'
+    noindex = '' if n >= MIN_PARTENAIRES_AFFICHES else '<meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url=/">'
     intro = (f"{n} stations nous font déjà confiance." if n > 1 else
              "Une première station nous fait confiance." if n == 1 else "Les premières stations partenaires arrivent.")
     return f"""<!DOCTYPE html>
