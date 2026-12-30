@@ -466,8 +466,6 @@ function toggleCompareStation(id){
 <div style="text-align:center;font-size:.72rem;color:rgba(255,255,255,.35)">© 2026 SnowFinder — All rights reserved · <a href="/en/mentions-legales.html" style="color:rgba(255,255,255,.45)">Legal notice &amp; GDPR</a></div>
 </div>
 </footer>
-<!-- COOKIE BANNER -->
-<div id="cookieBanner" style="display:none"><span>🍪 SnowFinder uses Google Analytics to measure its audience anonymously. No personally identifiable data is collected. <a href="/en/mentions-legales.html">Learn more</a></span> <button class="cookie-btn cookie-refuse" onclick="rejectCookies()">Decline</button> <button class="cookie-btn cookie-accept" onclick="acceptCookies()">Accept</button></div>
 <script>
 const DATA = window.SF_DATA;
 
@@ -911,19 +909,6 @@ function buildVerdictMulti(stations) {
 }
 
 // ── COOKIES ──
-(function(){
-  if (!localStorage.getItem('cookieChoice')) {
-    document.getElementById('cookieBanner').style.display = 'flex';
-  }
-})();
-function acceptCookies(){
-  localStorage.setItem('cookieChoice','accepted');
-  document.getElementById('cookieBanner').style.display='none';
-}
-function rejectCookies(){
-  localStorage.setItem('cookieChoice','refused');
-  document.getElementById('cookieBanner').style.display='none';
-}
 </script>
 <!-- Affiche les stations favorites en bas du menu latéral -->
 <script>

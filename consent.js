@@ -56,15 +56,16 @@
     d.setAttribute("translate", "no");
     d.innerHTML =
       "<style>#sf-consent{position:fixed;left:8px;right:8px;bottom:76px;z-index:100000;max-width:640px;margin:0 auto;" +
-      "background:#12283d;color:#fff;border-radius:14px;padding:14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.3);" +
+      "background:#12283d;color:#fff;border-radius:14px;padding:42px 16px 14px;box-shadow:0 6px 24px rgba(0,0,0,.3);" +
       "font:500 13px/1.5 'DM Sans',system-ui,sans-serif}#sf-consent a{color:#bfe0ff}" +
-      "#sf-consent div{display:flex;gap:8px;margin-top:10px}#sf-consent button{flex:1;padding:10px;border-radius:20px;" +
-      "border:1px solid #fff;background:#fff;color:#12283d;font:700 13px 'DM Sans',system-ui,sans-serif;cursor:pointer}" +
+      "#sf-consent button{display:block;cursor:pointer;font-family:'DM Sans',system-ui,sans-serif}" +
+      "#sf-consent .sf-oui{width:100%;margin-top:12px;padding:13px;border-radius:24px;border:0;background:#e8b64f;color:#12283d;font-size:16px;font-weight:800}" +
+      "#sf-consent .sf-non{position:absolute;top:8px;right:8px;padding:5px 8px;border:0;background:none;color:#fff;font-size:13px;font-weight:600;text-decoration:underline}" +
       "@media(min-width:1024px){#sf-consent{bottom:16px}}</style>" +
       (en ? "SnowFinder would like to use Google Analytics to measure its audience. Nothing is measured without your consent. <a href='/en/mentions-legales.html'>Learn more</a>"
           : "SnowFinder souhaite utiliser Google Analytics pour mesurer son audience. Rien n'est mesuré sans ton accord. <a href='/mentions-legales.html'>En savoir plus</a>") +
-      "<div><button type='button' data-v='refused'>" + (en ? "Decline" : "Refuser") + "</button>" +
-      "<button type='button' data-v='accepted'>" + (en ? "Accept" : "Accepter") + "</button></div>";
+      "<button type='button' class='sf-non' data-v='refused'>" + (en ? "Continue without accepting" : "Continuer sans accepter") + "</button>" +
+      "<button type='button' class='sf-oui' data-v='accepted'>" + (en ? "Accept" : "Accepter") + "</button>";
     d.addEventListener("click", function (e) {
       var v = e.target.getAttribute && e.target.getAttribute("data-v");
       if (v) choisir(v);
@@ -78,9 +79,13 @@
     if (t) choisir(t.className.indexOf("cookie-btn-accept") !== -1 ? "accepted" : "refused");
   }, true);
 
-  // L'ancien bandeau doit rester au-dessus de la bulle du Conseiller IA (sinon « Refuser » est masqué).
+  // L'ancien bandeau doit rester au-dessus de la bulle du Conseiller IA (sinon le refus est masqué).
+  // Présentation : un bouton « Accepter » et un lien « Continuer sans accepter » (exemple CNIL), le refus reste en un clic.
   var st = document.createElement("style");
-  st.textContent = "#cookieBanner{z-index:100000!important}";
+  st.textContent = "#cookieBanner{z-index:100000!important;padding-top:42px!important}" +
+    "#cookieBanner .cookie-btns{width:100%;flex:1 1 100%}" +
+    "#cookieBanner .cookie-btn-accept{flex:1;width:100%;padding:13px!important;border-radius:24px!important;border:0!important;background:#e8b64f!important;color:#12283d!important;font-size:16px!important;font-weight:800!important}" +
+    "#cookieBanner .cookie-btn-refuse{position:absolute!important;top:8px;right:8px;width:auto!important;padding:5px 8px!important;border:0!important;background:none!important;color:#fff!important;font-size:13px!important;font-weight:600!important;text-decoration:underline}";
   document.head.appendChild(st);
 
   window.sfResetCookies = function () { ecrire(null); couperGA(); location.reload(); };
