@@ -3,15 +3,17 @@
     "Alpes du Nord_2026-W53": {
       "massif": "Alpes du Nord",
       "target_date": "2027-01-01",
-      "top_station": "Alpe d'Huez",
-      "snow_cm": 81,
-      "stages_sent": []
+      "top_station": "Tignes",
+      "snow_cm": 68,
+      "stages_sent": [
+        "j1"
+      ]
     },
     "Alpes du Sud_2026-W53": {
       "massif": "Alpes du Sud",
       "target_date": "2027-01-01",
-      "top_station": "Serre Chevalier",
-      "snow_cm": 46,
+      "top_station": "Vars",
+      "snow_cm": 44,
       "stages_sent": [
         "j7"
       ]
@@ -25,9 +27,9 @@
     },
     "Pyrénées_2026-W53": {
       "massif": "Pyrénées",
-      "target_date": "2027-01-02",
+      "target_date": "2027-01-03",
       "top_station": "Cauterets",
-      "snow_cm": 25,
+      "snow_cm": 24,
       "stages_sent": [
         "j4"
       ]
@@ -41,9 +43,9 @@
     },
     "Massif Central_2026-W53": {
       "massif": "Massif Central",
-      "target_date": "2026-12-31",
+      "target_date": "2027-01-01",
       "top_station": "Super Besse",
-      "snow_cm": 35,
+      "snow_cm": 42,
       "stages_sent": [
         "j4",
         "j1"
@@ -61,6 +63,13 @@
       "target_date": "2027-01-05",
       "top_station": "Cauterets",
       "snow_cm": 48,
+      "stages_sent": []
+    },
+    "Jura_2027-W01": {
+      "massif": "Jura",
+      "target_date": "2027-01-08",
+      "top_station": "Les Rousses",
+      "snow_cm": 26,
       "stages_sent": []
     }
   }
