@@ -11,9 +11,9 @@
     },
     "Alpes du Sud_2026-W53": {
       "massif": "Alpes du Sud",
-      "target_date": "2027-01-01",
+      "target_date": "2027-01-02",
       "top_station": "Vars",
-      "snow_cm": 44,
+      "snow_cm": 22,
       "stages_sent": [
         "j7"
       ]
@@ -23,22 +23,24 @@
       "target_date": "2027-01-01",
       "top_station": "Les Rousses",
       "snow_cm": 30,
-      "stages_sent": []
+      "stages_sent": [
+        "j1"
+      ]
     },
     "Pyrénées_2026-W53": {
       "massif": "Pyrénées",
       "target_date": "2027-01-03",
       "top_station": "Cauterets",
-      "snow_cm": 24,
+      "snow_cm": 23,
       "stages_sent": [
         "j4"
       ]
     },
     "Alpes du Nord_2027-W01": {
       "massif": "Alpes du Nord",
-      "target_date": "2027-01-06",
-      "top_station": "Val Cenis",
-      "snow_cm": 95,
+      "target_date": "2027-01-07",
+      "top_station": "Val d'Isère",
+      "snow_cm": 37,
       "stages_sent": []
     },
     "Massif Central_2026-W53": {
