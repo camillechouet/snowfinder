@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T15:31Z",
+ "maj": "2027-01-01T15:57Z",
  "source": "bulletins des stations (ANMSM) via Skipass",
  "stations": {
   "Les 2 Alpes": {
@@ -91,7 +91,7 @@
    "bas": 53,
    "alt_haut": 2952,
    "alt_bas": 1100,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "couvre": [
     "Méribel",
     "Brides-les-Bains"
@@ -112,7 +112,7 @@
    "bas": 90,
    "alt_haut": 2700,
    "alt_bas": 1860,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "couvre": [
     "Montgenèvre"
    ]
@@ -122,7 +122,7 @@
    "bas": 110,
    "alt_haut": 2800,
    "alt_bas": 1190,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "couvre": [
     "La Rosière"
    ]
@@ -142,7 +142,7 @@
    "bas": 35,
    "alt_haut": 2800,
    "alt_bas": 1200,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "couvre": [
     "Serre Chevalier"
    ]
@@ -162,7 +162,7 @@
    "bas": 20,
    "alt_haut": 2750,
    "alt_bas": 1350,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "couvre": [
     "La Norma"
    ]
@@ -172,7 +172,7 @@
    "bas": 108,
    "alt_haut": 2277,
    "alt_bas": 1100,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "couvre": [
     "Avoriaz"
    ]
